@@ -1,0 +1,2 @@
+# the repo root ignores *.toml; this project needs its pyproject.toml tracked
+!pyproject.toml

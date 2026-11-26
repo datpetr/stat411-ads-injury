@@ -1,0 +1,18 @@
+[project]
+name = "stat411-ads-injury"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "imbalanced-learn",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "scipy",
+    "seaborn",
+    "statsmodels",
+    "umap-learn",
+]
+
+[dependency-groups]
+dev = ["ipykernel", "nbconvert", "nbformat"]
