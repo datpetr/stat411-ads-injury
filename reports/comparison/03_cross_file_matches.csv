@@ -1,0 +1,19 @@
+stage,rule,matched_keys,rows
+"all versions, all rows",Report ID,0,0
+"all versions, all rows",incident + vehicle ID,0,0
+"all versions, all rows",incident ID,0,0
+"all versions, all rows",vehicle ID + month + time,0,0
+"all versions, all rows",company + month + time + city,0,0
+"all versions, all rows",month + time + city (any company),0,0
+"latest version, all rows",Report ID,0,0
+"latest version, all rows",incident + vehicle ID,0,0
+"latest version, all rows",incident ID,0,0
+"latest version, all rows",vehicle ID + month + time,0,0
+"latest version, all rows",company + month + time + city,0,0
+"latest version, all rows",month + time + city (any company),0,0
+"latest version, ADS only",Report ID,0,0
+"latest version, ADS only",incident + vehicle ID,0,0
+"latest version, ADS only",incident ID,0,0
+"latest version, ADS only",vehicle ID + month + time,0,0
+"latest version, ADS only",company + month + time + city,0,0
+"latest version, ADS only",month + time + city (any company),0,0

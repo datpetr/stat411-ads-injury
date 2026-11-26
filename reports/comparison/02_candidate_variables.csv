@@ -1,0 +1,7 @@
+value,current,archive,current_%,archive_%,variable
+no,1680,1436,96.3,96.1,adverse_weather
+yes,64,58,3.7,3.9,adverse_weather
+no,1705,1414,97.8,94.6,wet_road
+yes,39,80,2.2,5.4,wet_road
+no,1712,1471,98.2,98.5,work_zone
+yes,32,23,1.8,1.5,work_zone

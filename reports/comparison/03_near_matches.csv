@@ -1,0 +1,6 @@
+Incident Date,City,gap_min,same_vehicle,Report ID cur,Report ID arc,Reporting Entity cur,Reporting Entity arc,Crash With cur,Crash With arc,SV Pre-Crash Movement cur,SV Pre-Crash Movement arc,SV Precrash Speed (MPH) cur,SV Precrash Speed (MPH) arc
+JUN-2025,san francisco,7.0,False,30270-11171,30270-11016,Waymo LLC,Waymo LLC,Van,Non-Motorist: Other,Parked,Stopped,0,0
+JUN-2025,san francisco,7.0,False,30270-11210,30270-11046,Waymo LLC,Waymo LLC,Passenger Car,Passenger Car,Stopped,Parked,0,0
+JUN-2025,san francisco,12.0,False,30270-11218,30270-11014,Waymo LLC,Waymo LLC,Bus,Non-Motorist: Other,Parked,Stopped,0,0
+JUN-2025,san francisco,15.0,False,30270-11192,30270-10977,Waymo LLC,Waymo LLC,Passenger Car,Non-Motorist: Other,Stopped,Proceeding Straight,0,18
+JUN-2025,san francisco,15.0,False,30270-11192,30610-10999,Waymo LLC,"Zoox, Inc.",Passenger Car,"Other, see Narrative",Stopped,Making Right Turn,0,0

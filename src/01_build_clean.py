@@ -1,4 +1,5 @@
-"""Step 1: rebuild the cleaned modelling table from the two raw NHTSA ADS files."""
+"""Step 1: build the clean table from one raw NHTSA ADS file (default: current)."""
+import argparse
 from pathlib import Path
 
 import pandas as pd
@@ -9,10 +10,9 @@ OUT = ROOT / "data" / "processed"
 TABLES = ROOT / "reports" / "tables"
 FILES = {
     "current": "SGO-2021-01_Incident_Reports_ADS_current.csv",
-    "archive": "SGO-2021-01_Incident_Reports_ADS_archive_2021_2025.csv",
+    "archive": "SGO-2021-01_Incident_Reports_ADS_archive_2021_2025.csv",  # kept for later
 }
 REDACTED = "[REDACTED"
-KEEP_BLANK_ID_ROWS = False
 
 CRASH_WITH = {
     "Light vehicle": ["Passenger Car", "SUV", "Pickup Truck", "Van"],
@@ -26,13 +26,12 @@ CRASH_WITH = {
 CRASH_WITH = {raw: group for group, raws in CRASH_WITH.items() for raw in raws}
 SIDES = ["Rear Left", "Left", "Front Left", "Rear", "Top", "Front",
          "Rear Right", "Right", "Front Right", "Bottom"]  # "Unknown" is not counted
-WEATHER = ["Clear", "Snow", "Cloudy", "Rain", "Severe Wind"]  # flags shared by both files
+WEATHER = ["Clear", "Snow", "Cloudy", "Rain", "Severe Wind"]  # in both files
 
 
-def log(step, got, expected=None):
-    note = "" if expected is None else f"   (brief: {expected:,}; diff {got - expected:+,})"
-    print(f"{step:<45}{got:>7,}{note}")
-    counts.append({"step": step, "rows": got, "brief": expected})
+def log(step, got):
+    print(f"{step:<45}{got:>7,}")
+    counts.append({"step": step, "rows": got})
 
 
 def clean_text(s):
@@ -52,37 +51,32 @@ def injury_label(s):
     return out
 
 
-counts = []
-frames = {k: pd.read_csv(RAW / f, dtype=str, keep_default_na=False) for k, f in FILES.items()}
-log("raw rows, current file", len(frames["current"]), 1595)
-log("raw rows, archive file", len(frames["archive"]), 2295)
-shared = [c for c in frames["current"].columns if c in frames["archive"].columns]
-log("shared columns", len(shared), 89)
+parser = argparse.ArgumentParser()
+parser.add_argument("--source", choices=FILES, default="current")
+source = parser.parse_args().source
 
-x = pd.concat([d[shared].assign(source_file=k) for k, d in frames.items()], ignore_index=True)
-log("1. stacked rows", len(x), 3890)
+counts = []
+x = pd.read_csv(RAW / FILES[source], dtype=str, keep_default_na=False)
+x["source_file"] = source
+print(f"source: {source}")
+log("1. raw rows", len(x))
 
 x["_version"] = x["Report Version"].astype(int)
 x["_submitted"] = pd.to_datetime(x["Report Submission Date"], format="%b-%Y")
 x = x.sort_values(["_version", "_submitted", "Report ID"], kind="stable")
 x = x.drop_duplicates("Report ID", keep="last")
-log("2. latest version per Report ID", len(x), 3450)
+log("2. latest version per Report ID", len(x))
 
 x = x[x["Automation System Engaged?"] == "ADS"]
-log("3. ADS engaged", len(x), 3411)
+log("3. ADS engaged", len(x))
 
-# Submission dates have month precision only, so ties are broken by version, then Report ID.
-# KEEP_BLANK_ID_ROWS = False follows the brief: blank IDs match each other, which merges
-# unrelated reports into one row. True keeps all of them. Student's decision.
+# Month-only dates: break ties by version, then Report ID
 key = ["Same Incident ID", "Same Vehicle ID"]
 x = x.sort_values(["_submitted", "_version", "Report ID"], kind="stable")
 blank = x[key].apply(lambda s: s.str.strip().eq("")).all(axis=1)
 log("   rows with blank incident and vehicle ID", int(blank.sum()))
-duplicate = x.duplicated(key, keep="last")
-if KEEP_BLANK_ID_ROWS:
-    duplicate &= ~blank
-x = x[~duplicate].sort_values("Report ID")
-log("4. one row per incident and vehicle", len(x), 3034)
+x = x[blank | ~x.duplicated(key, keep="last")].sort_values("Report ID")  # keep blank-ID rows
+log("4. one row per incident and vehicle", len(x))
 
 roadway = clean_text(x["Roadway Type"])
 odd = clean_text(x["Within ODD?"])
@@ -113,29 +107,28 @@ clean = pd.DataFrame({
 assert clean.shape[1] == 17 and clean["report_id"].is_unique
 
 modelling = clean.dropna(subset=["injury"])
-log("rows with missing injury", int(clean["injury"].isna().sum()), 53)
-log("modelling rows", len(modelling), 2981)
-log("injury = yes", int(modelling["injury"].eq("yes").sum()), 297)
-print(f"injury rate: {modelling['injury'].eq('yes').mean():.1%}   (brief: 10.0%)")
+log("rows with missing injury", int(clean["injury"].isna().sum()))
+log("modelling rows", len(modelling))
+log("injury = yes", int(modelling["injury"].eq("yes").sum()))
+print(f"injury rate: {modelling['injury'].eq('yes').mean():.1%}")
+print("incident months:", incident_date.min().strftime("%b %Y"), "to",
+      incident_date.max().strftime("%b %Y"))
 
 missing = clean.isna().sum()
 print("\nMissing values per column:\n" + missing[missing > 0].to_string())
 
 OUT.mkdir(parents=True, exist_ok=True)
 TABLES.mkdir(parents=True, exist_ok=True)
-clean.to_csv(OUT / "sgo_ads_clean_rebuilt.csv", index=False)
-# Incident ID is not one of the 17 columns; kept separately for grouped cross-validation.
-x[["Report ID", "Same Incident ID"]].rename(
-    columns={"Report ID": "report_id", "Same Incident ID": "same_incident_id"}
-).to_csv(OUT / "incident_groups.csv", index=False)
-pd.DataFrame(counts).astype({"brief": "Int64"}).to_csv(TABLES / "01_row_counts.csv", index=False)
-missing.rename("n_missing").to_csv(TABLES / "01_missing_counts.csv", index_label="column")
+clean.to_csv(OUT / f"sgo_ads_clean_{source}.csv", index=False)
+# CV groups; a blank incident ID gets its own group
+incident_id = x["Same Incident ID"].str.strip()
+incident_id = incident_id.mask(incident_id.eq(""), "blank_" + x["Report ID"])
+pd.DataFrame({"report_id": x["Report ID"], "same_incident_id": incident_id}).to_csv(
+    OUT / f"incident_groups_{source}.csv", index=False)
+pd.DataFrame(counts).to_csv(TABLES / f"01_row_counts_{source}.csv", index=False)
+missing.rename("n_missing").to_csv(TABLES / f"01_missing_counts_{source}.csv", index_label="column")
 
-# Levels, for checking our grouping rules against the student's table
-for col in ["crash_with", "roadway_type", "sv_movement", "operator_type", "within_odd",
-            "n_weather", "n_sv_contact", "n_cp_contact"]:
+# Category levels
+for col in ["crash_with", "roadway_type", "sv_movement", "operator_type", "within_odd"]:
     print(f"\n{col}\n" + clean[col].value_counts(dropna=False).to_string())
-print("\nn_weather == 0 share by source file:")
-print(clean.groupby("source_file")["n_weather"].apply(lambda s: s.eq(0).mean()).round(3).to_string())
-groups = x.loc[x["Same Incident ID"] != "", "Same Incident ID"].value_counts()
-print("\nincidents with more than one row:", int((groups > 1).sum()))
+print("\nincidents with more than one row:", int((incident_id.value_counts() > 1).sum()))

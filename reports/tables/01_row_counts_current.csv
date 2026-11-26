@@ -1,0 +1,9 @@
+step,rows
+1. raw rows,1792
+2. latest version per Report ID,1745
+3. ADS engaged,1745
+   rows with blank incident and vehicle ID,0
+4. one row per incident and vehicle,1744
+rows with missing injury,28
+modelling rows,1716
+injury = yes,178

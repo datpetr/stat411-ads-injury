@@ -1,19 +1,20 @@
-"""Compare the current and archive files. Run after 01_build_clean.py."""
+"""Compare the current and archive files. Build both tables first."""
 from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data" / "raw"
-TABLES = ROOT / "reports" / "tables"
+TABLES = ROOT / "reports" / "comparison"
 FILES = {
     "current": "SGO-2021-01_Incident_Reports_ADS_current.csv",
     "archive": "SGO-2021-01_Incident_Reports_ADS_archive_2021_2025.csv",
 }
 
 raw = {k: pd.read_csv(RAW / f, dtype=str, keep_default_na=False) for k, f in FILES.items()}
-clean = pd.read_csv(ROOT / "data" / "processed" / "sgo_ads_clean_rebuilt.csv",
-                    keep_default_na=False, na_values=[""])
+clean = pd.concat([pd.read_csv(ROOT / "data" / "processed" / f"sgo_ads_clean_{k}.csv",
+                               keep_default_na=False, na_values=[""]) for k in FILES],
+                  ignore_index=True)
 
 # Raw rows behind the clean table (latest version of each report)
 rows = {}

@@ -1,94 +1,104 @@
 # STAT 411 term project: injury in reported self-driving car crashes
 
-NHTSA Standing General Order, ADS reports. Response: `injury` (yes/no). Results are
-**associations only**: not causes, and not crash rates (counts are not normalized by miles).
+**Study:** circumstances associated with reported injury in ADS crashes in NHTSA's current
+Standing General Order dataset, collected under the third amended order. Response:
+`injury` (yes/no). Results are **associations among reported crashes**: not causes, not
+crash rates (counts are not normalized by miles), and not all self-driving crashes.
 
-Full requirements: [docs/project_brief.md](docs/project_brief.md).
+Original requirements: [docs/project_brief.md](docs/project_brief.md). The brief uses both
+files; see the decision below.
+
+## Decision: current file only
+
+Made by the student on 26 November 2026, before any modelling, to study recent crashes
+under the current reporting rules. The archive file was collected under different rules
+([comparison](docs/reporting_rules_comparison.md)). It is kept for later use and is not
+part of the main analysis.
 
 ## Run
 
 ```bash
 uv sync
-uv run python src/01_build_clean.py
+uv run python src/01_build_clean.py                    # main table (current)
+uv run python src/01_build_clean.py --source archive   # archive table, for later
+```
+
+Only needed to reproduce the file comparison (build both tables first):
+
+```bash
+uv run python src/comparison/02_compare_sources.py
+uv run python src/comparison/03_cross_file_duplicates.py
 ```
 
 ## Layout
 
 | Folder | Content |
 |---|---|
-| `data/raw/` | the two NHTSA ADS files |
-| `data/processed/` | cleaned tables |
-| `src/` | one script per step |
-| `reports/` | figures and tables written by the scripts |
+| `data/raw/` | both NHTSA ADS files |
+| `data/processed/` | `sgo_ads_clean_current.csv` (**main**), `sgo_ads_clean_archive.csv` (later), incident groups for each |
+| `src/` | main analysis scripts |
+| `src/comparison/` | current against archive checks |
+| `reports/tables/` | tables from the main scripts |
+| `reports/comparison/` | tables from the comparison scripts |
 | `paper/` | the 5-8 page report |
-| `docs/` | project brief, NHTSA data dictionary |
+| `docs/` | brief, data dictionaries, order texts, notes |
+
+Read the tables with `keep_default_na=False, na_values=['']`, otherwise the level "None" in
+`operator_type` becomes missing.
 
 ## Status
 
 | Step | State |
 |---|---|
-| Data build and check | run on a newer snapshot; **not yet verified against the student's files** |
+| Data build (current) | done; not verified against the student's own files |
+| File comparison and reporting rules | done; led to the current-only decision |
 | B missing data, C EDA, D tests, E features, F models, G evaluation | not started |
 
 ## Data
 
-Downloaded 26 November 2026. The current file has been renamed `..._current.csv` and the
-archive file `..._archive_2021_2025.csv`, because NHTSA gives both the same name.
+Downloaded 26 November 2026 from the links on
+<https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting> (link
+check done in a browser). NHTSA gives both files the same name, so they were renamed.
 
-Source of truth:
-<https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting>.
-**Checked 26 November 2026** in a browser: the page's ADS links (current and archive) and
-its data dictionary link are the URLs used here. Server `Last-Modified`: current file
-16 November 2026, archive 26 March 2026. The archive section links its own data
-dictionary, which has not been downloaded.
-
-What the page says (relevant to the report):
-
-- Current files cover 16 June 2025 to 15 October 2026; earlier data are in the archive.
-  The split follows the third amendment to the Order (effective 16 June 2025).
-- Counts are not normalized by vehicles or miles. Reports may be incomplete or unverified,
-  and one crash may have several reports.
-- `Report Submission Date` is when the report was **first** submitted. So "latest
-  submission" in step 4 means the most recently first-submitted report, not the latest
-  update.
-- `Same Incident ID` and `Same Vehicle ID` may be unavailable or inaccurate, for example
-  when the VIN is missing.
-- Companies may request confidentiality for the automation feature version, within-ODD
-  status and narrative.
-
-| File | SHA-256 (first 16) |
-|---|---|
-| current | `326809a7d3753dfd` |
-| archive | `cb2b38a21e2ce5c2` |
-
-## Data build: this snapshot against the brief
-
-From `src/01_build_clean.py`; also in `reports/tables/01_row_counts.csv`.
-
-| Quantity | Rebuilt | Brief |
+| File | Server `Last-Modified` | SHA-256 (first 16) |
 |---|---|---|
-| Current file rows | 1,792 | 1,595 |
-| Archive file rows | 2,295 | 2,295 |
-| Shared columns | 89 | 89 |
-| Stacked | 4,087 | 3,890 |
-| Latest version per report | 3,644 | 3,450 |
-| ADS engaged | 3,605 | 3,411 |
-| One row per incident and vehicle | 3,228 | 3,034 |
-| Missing injury | 56 | 53 |
-| Modelling rows | 3,172 | 2,981 |
-| Injury = yes | 318 (10.0%) | 297 (10.0%) |
-| Missing `within_odd` | 200 | 199 |
+| current | 16 November 2026 | `326809a7d3753dfd` |
+| archive | 26 March 2026 | `cb2b38a21e2ce5c2` |
 
-Missing `speed_mph` (9), `model_year` (3), `hour` (2), `roadway_type` (3) and
-`sv_movement` (3) are the same as in the brief.
+The page says the current files cover 16 June 2025 to 15 October 2026. Incident months in
+the clean current table run from April 2025 to October 2026.
 
-`sgo_ads_clean.csv`, the table the brief says to start from, is not in the project.
-The script writes `sgo_ads_clean_rebuilt.csv`. Read it with
-`keep_default_na=False, na_values=['']`.
+- Reports may be incomplete or unverified.
+- `Report Submission Date` is when a report was **first** submitted.
+- `Same Incident ID` and `Same Vehicle ID` may be unavailable or inaccurate.
+
+## Data build
+
+From `src/01_build_clean.py`; also in `reports/tables/01_row_counts_*.csv`.
+
+| Step | Current (main) | Archive (later) |
+|---|---|---|
+| Raw rows | 1,792 | 2,295 |
+| Latest version per report | 1,745 | 1,899 |
+| ADS engaged | 1,745 | 1,860 |
+| One row per incident and vehicle | **1,744** | 1,494 |
+| Missing injury | 28 | 28 |
+| Modelling rows | **1,716** | 1,466 |
+| Injury = yes | 178 (10.4%) | 140 (9.5%) |
+| Missing `within_odd` | 15 | 190 |
+| Missing `speed_mph` | 0 | 13 |
+| Missing `model_year` | 0 | 5 |
+| Missing `hour` | 0 | 2 |
+| Missing `roadway_type` | 1 | 2 |
+| Missing `sv_movement` | 1 | 2 |
+
+Both tables together have the same values as the earlier combined table (checked once
+before removing it).
+
+Step 4 differs from the brief: rows with blank incident and vehicle IDs are not treated as
+duplicates. This affects only the archive (11 rows).
 
 ### Column rules chosen here (the brief does not define them)
-
-Compare these with the student's table before using the rebuilt one.
 
 - `crash_with`: light = passenger car, SUV, pickup, van; heavy = heavy truck, bus;
   vulnerable = motorcycle and all non-motorists; fixed/animal = fixed object, pole/tree,
@@ -97,41 +107,50 @@ Compare these with the student's table before using the rebuilt one.
 - `n_sv_contact`, `n_cp_contact`: number of marked areas, "Unknown" not counted (no
   marked area gives 0, not missing).
 - `n_weather`: number of marked flags among Clear, Snow, Cloudy, Rain, Severe Wind.
-- `roadway_type`, `sv_movement`, `operator_type`: raw levels, not grouped.
+- `roadway_type`, `sv_movement`, `operator_type`: raw levels, not grouped yet.
 - Step 4 ties: submission date has month precision only; ties go to the higher version,
   then the higher Report ID.
 
-`incident_groups.csv` maps `report_id` to `Same Incident ID`, which is not one of the
-17 columns.
+`incident_groups_current.csv` maps `report_id` to `Same Incident ID`. No incident ID has
+more than one row in the current table, so grouping by ID changes nothing there.
 
-## Open issues
+`source_file` is constant within each table and is not a predictor.
 
-1. **Snapshot.** The brief's counts come from an older current file. A cut by submission
-   month cannot reproduce 1,595 rows (1,520 through August 2026, 1,665 through September).
-2. **Step 4 merges unrelated reports.** 11 archive rows have both IDs blank. The rule as
-   written keeps only one of them. The 10 rows inspected with blank IDs in the printout
-   differ in company, city or incident month. The script follows the brief;
-   `KEEP_BLANK_ID_ROWS = True` keeps them all (3,238 rows).
-3. **`n_weather` depends on the source file.** It is 0 for 10.2% of current-file rows and
-   0.9% of archive rows. The current file has weather options that are not among the shared
-   columns: of 188 raw current-file rows with none of the five shared flags, 181 have
-   "Partly Cloudy". As defined, the variable partly measures which form was used.
-4. **`within_odd` is nearly constant.** 3,020 Yes, 8 No, 200 missing. With only 8 "No"
-   before the train/test split, its coefficient cannot be estimated reliably.
-5. **Step order.** The plan lists imputation (B) before EDA (C), but the course rule says
-   EDA comes first. Suggested order: missingness table and tests, EDA, then imputation.
-   Imputation compared in B is descriptive; for modelling it is refitted inside CV folds.
-6. **Grouped CV.** Only 2 non-blank incident IDs have more than one row, so grouping will
-   change little. Blank IDs must each be their own group.
-7. **Reporting rules differ between the two files.** The page says the third amendment
-   changed the reporting requirements. If the injury or damage threshold changed, which
-   crashes get reported differs between archive and current, and that can affect the
-   injury rate. To do: compare the old and new Order texts, and check `source_file` and
-   `inc_year` as confounders. Injury rate by source file: not computed. The page's two
-   summaries of the current ADS criteria are worded differently, so cite the Order itself.
+## Open issues (current-only study)
+
+1. **Very little missing data.** Besides 28 unknown outcomes, only 17 predictor values are
+   missing (`within_odd` 15, `roadway_type` 1, `sv_movement` 1). Step B (missingness tests,
+   imputation, before/after comparison) will have little to work with. **Confirm with the
+   instructor.** No artificial missingness unless the instructor asks for it.
+2. **`within_odd` is nearly constant:** 1,727 Yes, 2 No, 15 missing. Proposed: do not use
+   it. Kept in the table until reviewed.
+3. **Rare categories** in `sv_movement`, `roadway_type` and `operator_type` need grouping.
+4. **Few injury cases:** 178; about 142 in an 80% training split. Keep models modest.
+5. **Weather is left out for now.** `n_weather` stays in the table but is 0 for many rows
+   with "Partly Cloudy", which it does not count. With one file, all current weather
+   columns could be used.
+6. **Reporting limits** under the third amendment: some lower-damage crashes, possibly
+   including some with injuries, need no report, and routine monthly updates are required
+   only for the 5-day group. See [reporting rules](docs/reporting_rules_comparison.md).
+7. **Manual driving at impact:** 51 rows are "Verified Not Engaged"; kept in the main
+   analysis, with a sensitivity analysis on reviewed cases later (not done). See
+   [engagement review](docs/engagement_and_merging_review.md).
+8. **Step order.** The plan lists imputation (B) before EDA (C), but the course rule says
+   EDA comes first. Suggested: missingness table and tests, EDA, then imputation, refitted
+   inside CV folds for modelling.
+9. **Snapshot.** The brief's counts come from an older release.
+
+## Notes on the archive and the earlier combined data
+
+For later use and for explaining the decision. Their counts refer to the combined data.
+
+- [Reporting rules comparison](docs/reporting_rules_comparison.md)
+- [Column harmonization](docs/column_harmonization.md)
+- [Cross-file duplicate check](docs/cross_file_duplicates.md)
+- [Engagement and merging review](docs/engagement_and_merging_review.md)
 
 ## AI tools used
 
 | Tool | Used for |
 |---|---|
-| Claude Code (Claude Sonnet 5.5) | project setup, data download, build script, data checks, this README |
+| Claude Code (Claude Sonnet 5.5) | project setup, data download, build and comparison scripts, data checks, reading data dictionaries, reporting orders and 51 crash narratives, web research, project notes |
