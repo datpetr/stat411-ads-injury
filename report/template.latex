@@ -1,0 +1,55 @@
+% IEEE-style layout built on article, because IEEEtran.cls is not installed.
+\documentclass[12pt,letterpaper,twocolumn]{article}
+\usepackage[left=0.65in,right=0.65in,top=0.75in,bottom=1in,columnsep=0.25in,headsep=0.2in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{newtxtext,newtxmath} % Times-like font
+\usepackage{microtype}
+\usepackage{booktabs,array,graphicx,enumitem,xurl}
+\usepackage[font=small,labelsep=period,justification=centering,skip=4pt]{caption}
+\usepackage{fancyhdr,titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{$graphicspath$}}
+\newcommand{\tref}[1]{Table~\ref{#1}}
+\newcommand{\fref}[1]{Fig.~\ref{#1}}
+\setlist{nosep,leftmargin=1.4em}
+\setlength{\parindent}{1em}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+% IEEE-like headings
+\renewcommand{\thesection}{\Roman{section}}
+\renewcommand{\thesubsection}{\Alph{subsection}}
+\titleformat{\section}{\normalfont\normalsize\scshape\filcenter}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalfont\normalsize\itshape}{\thesubsection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.4ex plus .4ex}{0.8ex}
+\titlespacing*{\subsection}{0pt}{1.2ex plus .3ex}{0.6ex}
+\renewcommand{\thetable}{\Roman{table}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\itshape\footnotesize $running-title$}
+\fancyhead[R]{\itshape\footnotesize $running-right$}
+\fancyfoot[C]{\footnotesize\thepage}
+
+\begin{document}
+\twocolumn[{%
+\centering
+{\LARGE $title$\par}
+\vspace{10pt}
+{\large $author-block$\par}
+{$affiliation-block$\par}
+\vspace{16pt}
+}]
+
+$if(abstract)$
+{\bfseries\small\textit{Abstract}---$abstract$\par}
+\vspace{4pt}
+{\bfseries\small\textit{Keywords}---$for(keywords)$$keywords$$sep$, $endfor$\par}
+$endif$
+
+$body$
+
+\end{document}

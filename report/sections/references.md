@@ -1,0 +1,21 @@
+# References {-}
+
+\small
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+
+\[1\] National Highway Traffic Safety Administration, "Standing General Order on Crash
+Reporting." [Online]. Available:
+<https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting>. Accessed:
+Nov. 26, 2026.
+
+\[2\] National Highway Traffic Safety Administration, "Third Amended Standing General Order
+2021-01," Apr. 24, 2025.
+
+\[3\] National Highway Traffic Safety Administration, "Standing General Order (SGO) 2021-01
+Data Dictionary," Nov. 16, 2026.
+
+\[4\] National Highway Traffic Safety Administration, "First Amended Standing General Order
+2021-01," Aug. 5, 2021.
+
+\[5\] National Highway Traffic Safety Administration, "Second Amended Standing General
+Order 2021-01," Apr. 5, 2023.

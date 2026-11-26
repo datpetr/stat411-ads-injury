@@ -5,8 +5,9 @@ Standing General Order dataset, collected under the third amended order. Respons
 `injury` (yes/no). Results are **associations among reported crashes**: not causes, not
 crash rates (counts are not normalized by miles), and not all self-driving crashes.
 
-Original requirements: [docs/project_brief.md](docs/project_brief.md). The brief uses both
-files; see the decision below.
+Official requirements: [docs/course_guidelines.md](docs/course_guidelines.md). Report due
+27 December 2026. [docs/project_brief.md](docs/project_brief.md) is the first prompt
+written for the AI; it used both files (see the decision below).
 
 ## Decision: current file only
 
@@ -21,7 +22,11 @@ part of the main analysis.
 uv sync
 uv run python src/01_build_clean.py                    # main table (current)
 uv run python src/01_build_clean.py --source archive   # archive table, for later
+uv run python src/report.py                            # report/build/report.pdf
 ```
+
+Records: [work log](docs/work_log.md), [checklist](docs/planning/report_requirements.md),
+[index](docs/README.md).
 
 Only needed to reproduce the file comparison (build both tables first):
 
@@ -40,7 +45,7 @@ uv run python src/comparison/03_cross_file_duplicates.py
 | `src/comparison/` | current against archive checks |
 | `reports/tables/` | tables from the main scripts |
 | `reports/comparison/` | tables from the comparison scripts |
-| `paper/` | the 5-8 page report |
+| `report/` | the 5-8 page course report: sections, template, built PDF |
 | `docs/` | brief, data dictionaries, order texts, notes |
 
 Read the tables with `keep_default_na=False, na_values=['']`, otherwise the level "None" in

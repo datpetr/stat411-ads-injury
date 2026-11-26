@@ -1,2 +1,6 @@
 # the repo root ignores *.toml; this project needs its pyproject.toml tracked
 !pyproject.toml
+
+# report build: keep only the PDF
+report/build/*
+!report/build/report.pdf

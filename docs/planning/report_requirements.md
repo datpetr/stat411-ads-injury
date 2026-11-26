@@ -1,0 +1,56 @@
+# Report checklist
+
+Status: 2026-11-26. Source: [official guidelines](../course_guidelines.md).
+**Due: 27 December 2026, 11:59 p.m.** (ODTUCLASS-Turnitin).
+
+## Urgent: check with the instructor
+- [ ] **Dataset link approval was due 15 November 2026.** Was it sent? Which link and file
+      did the instructor approve?
+- [ ] **Missing data.** The rule: the dataset must contain missing values; if it does not,
+      create 5-10%. Current table: 17 of 20,928 predictor cells (0.08%), 17 of 1,744
+      records (0.97%), plus 28 unknown outcomes. Is that enough, or must we create 5-10%?
+      (0.08% and 0.97% from a one-off check of `sgo_ads_clean_current.csv`.)
+
+## Dataset rules
+- [x] At least 200 observations and 10 variables (1,744 records; 12 candidate predictors)
+- [ ] 2 to 5 categorical variables plus the response (5 candidates; fix the final list)
+- [x] Not time series (month and hour are ordinary columns)
+
+## Report content
+- [ ] A. Introduction and data source: problem, aim, variables (drafted)
+- [ ] B. Cleaning: tidy data (drafted); missingness mechanism MCAR/MAR/MNAR; imputation;
+      before/after distributions very similar
+- [ ] C. EDA **before imputation**: descriptives, histograms, box plots; correlation matrix
+      and scatter plots; chi-square, odds ratios, Cramer's V; mosaic plots or box plots
+      with jitter
+- [ ] D. Confirmatory tests for EDA questions; show assumptions; report test and p-value
+- [ ] E. New features and EDA on them; feature selection; PCA; t-SNE or UMAP with tuning;
+      compare; discuss as model inputs
+- [ ] F. Seeded train/test split, CV, no leakage; binary logistic regression with
+      assumption checks (linearity of log-odds); Ridge, Lasso, Elastic Net with tuning;
+      SMOTE, ROSE or cost-sensitive; balanced against imbalanced
+- [ ] G. Models with all features, selected features and reduced dimensions; compare with
+      penalized and balanced models; sensitivity, specificity, Kappa, ROC/AUC, F1;
+      interpret coefficients against the EDA; say which assumptions held
+- [ ] Sensitivity analysis on manual-driving records (our addition, not required)
+
+## Format
+- [x] Article form: Abstract, Introduction, Methods, Results, Conclusion
+      (`report/`, `uv run python src/report.py`)
+- [ ] 5 to 8 pages (draft: 3)
+- [ ] IEEE conference format. The draft imitates it: `IEEEtran.cls` is not installed
+- [ ] Times New Roman 12 pt. The draft uses a Times-like font; Times New Roman is not
+      installed
+- [ ] Numbered captions: table headings above (done), figure descriptions below
+- [x] AI tools and purposes stated (keep up to date)
+- [ ] Similarity below 30%. **The student should rewrite the text in their own words** and
+      be able to explain it
+- [ ] Presentable on GitHub
+- [ ] Confirm author line and whether a student ID is needed
+
+## Open decisions
+- [ ] Current file only (the AI prompt used both files)
+- [ ] `within_odd` (1,727 Yes, 2 not Yes, 15 missing): drop?
+- [ ] Weather: a yes/no weather variable could be the fifth categorical if `within_odd` is
+      dropped
+- [ ] Grouping of rare categories
