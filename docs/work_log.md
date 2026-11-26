@@ -54,8 +54,15 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   27 December; if a dataset has no missing values, 5-10% must be created; Turnitin
   similarity limits apply.
 
+### Approval
+- The student confirmed that the dataset was approved. The approved link, and whether
+  using only the current file was discussed, are not recorded.
+- The report draft and records were committed (`ef2ea7b`), merged into `master` and pushed
+  with `a493c4d`.
+- At the student's request, AI rewrote the report text in simpler English. Numbers and
+  structure are unchanged.
+
 ### Waiting on the student
-- Was the dataset link sent for approval, and what was approved?
 - Instructor: are 17 missing predictor values (0.08% of cells) enough, or must 5-10% be
   created?
 - Decide: drop `within_odd`; how to treat weather.

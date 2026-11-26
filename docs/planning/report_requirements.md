@@ -4,8 +4,8 @@ Status: 2026-11-26. Source: [official guidelines](../course_guidelines.md).
 **Due: 27 December 2026, 11:59 p.m.** (ODTUCLASS-Turnitin).
 
 ## Urgent: check with the instructor
-- [ ] **Dataset link approval was due 15 November 2026.** Was it sent? Which link and file
-      did the instructor approve?
+- [x] **Dataset approval received** (confirmed by the student, 26 November 2026). Not
+      recorded: the approved link, and whether using only the current file was discussed.
 - [ ] **Missing data.** The rule: the dataset must contain missing values; if it does not,
       create 5-10%. Current table: 17 of 20,928 predictor cells (0.08%), 17 of 1,744
       records (0.97%), plus 28 unknown outcomes. Is that enough, or must we create 5-10%?

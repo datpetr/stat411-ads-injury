@@ -2,24 +2,26 @@
 
 ## Data Cleaning
 
-\tref{tbl:flow} shows how the analysis data set was built. Among the 1,716 records with a
-known response, 178 (10.4%) report an injury, so the classes are imbalanced.
+\tref{tbl:flow} shows how many records remained after each step. Injury status is known for
+1,716 records. Of these, 178 (10.4%) report an injury. This means the data are
+*imbalanced*: there are far fewer injury cases than no-injury cases.
 
 | Step | Records |
 |:-----|--------:|
-| Raw file | 1,792 |
+| Original file | 1,792 |
 | Latest version of each report | 1,745 |
-| ADS reported as engaged system | 1,745 |
-| One per incident and vehicle | 1,744 |
+| ADS named as the engaged system | 1,745 |
+| One per crash ID and vehicle ID | 1,744 |
 | Known injury status | 1,716 |
 | Injury reported | 178 |
 
-: Construction of the analysis data set {#tbl:flow}
+: Building the data set {#tbl:flow}
 
-Besides the 28 records with an unknown response, explicitly missing predictor values are
-rare (\tref{tbl:missing}); speed, model year and hour have none. Not all information is
-necessarily known: unknown crash partners fall in "Other/unknown", and a zero count of
-contact areas means only that no area was marked.
+Injury status is unknown for 28 records. Very few predictor values are marked as missing
+(\tref{tbl:missing}). Speed, model year and hour have none. However, this does not mean
+that all information is known. For example, unknown crash partners are in the
+"Other/unknown" group. Also, a count of zero contact areas only means that no area was
+marked.
 
 | Variable | Missing records |
 |:---------|----------------:|
@@ -27,12 +29,12 @@ contact areas means only that no area was marked.
 | Road type | 1 |
 | Movement | 1 |
 
-: Explicitly missing predictor values, among 1,744 records {#tbl:missing}
+: Missing predictor values among 1,744 records {#tbl:missing}
 
-Within-ODD status is almost constant (1,727 "Yes", 2 not "Yes", 15 missing). Several
-levels of road type, movement and operator type are very rare. The weather count is set
-aside for now: the file has weather options, such as "Partly Cloudy", that it does not
-include.
+The ODD variable is almost the same for every record: 1,727 say "Yes", only 2 do not, and
+15 are missing. Some road types, vehicle movements and operator types are very rare. We are
+not using the weather count for now. The file has some weather options, such as "Partly
+Cloudy", that this count does not include.
 
 ## Missing Data Analysis
 

@@ -45,9 +45,10 @@
 }]
 
 $if(abstract)$
-{\bfseries\small\textit{Abstract}---$abstract$\par}
+\section*{Abstract}
+$abstract$\par
 \vspace{4pt}
-{\bfseries\small\textit{Keywords}---$for(keywords)$$keywords$$sep$, $endfor$\par}
+\textit{Keywords} - $for(keywords)$$keywords$$sep$, $endfor$\par
 $endif$
 
 $body$
