@@ -81,7 +81,68 @@ test. We will fill in missing predictor values only after the exploratory analys
 
 ## Exploratory Analysis
 
-*Not computed yet.*
+**Numeric variables.** Speed is zero in 51.5% of records and strongly skewed, as are model
+year and the number of ADS contact areas (\tref{tbl:numeric}). Most model years are 2024
+or later (92.6%). Because of this, we avoid methods that assume normal data. We therefore
+grouped each variable into bands and compared the injury rate in each band
+(\fref{fig:uni}). Speed, hour of day and model year show little pattern: the rates stay
+between 8% and 14%, close to the overall 10.4%, and the intervals overlap. The number of
+contact areas is different. With 2 or more contact areas on the ADS vehicle, 23% of records
+(21 of 90) have an injury, against 10% with 0 or 1. With 2 or more contact areas on the
+partner, it is 36% (20 of 56), against 9% to 10%. This also holds when the crash partner is
+a light vehicle (37% and 35% against 11%), so it is not only an effect of crash partner.
+
+| Variable | No injury | Injury | Median | Skew |
+|:---------|----------:|-------:|-------:|-----:|
+| Speed (mph) | 6.26 | 6.74 | 0 | 2.43 |
+| Model year | 2024.02 | 2023.76 | 2024 | -2.18 |
+| Hour | 12.75 | 13.26 | 13 | -0.32 |
+| Month | 6.63 | 6.79 | 7 | -0.13 |
+| ADS contact areas | 1.05 | 1.17 | 1 | 6.01 |
+| Partner contact areas | 0.87 | 1.02 | 1 | 0.10 |
+
+: Numeric variables: mean by injury status, overall median and skew (1,716 records) {#tbl:numeric}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/04_numeric_bands.pdf}
+\caption{Numeric variables in bands. Top: number of records. Bottom: injury rate with a 95\%
+interval; the dotted line is the overall rate (10.4\%).}
+\label{fig:uni}
+\end{figure*}
+
+**Correlations.** The Spearman correlations between numeric variables are small. The
+largest is between speed and partner contact areas (-0.36). It has a simple reason: 264
+records have no partner contact area, and 87% of them involve a fixed object or an unknown
+partner. Their mean speed is 13.6 mph, against 5.0 mph for the others. The correlations with
+injury are at most 0.10 (ADS contact areas). This is low because most records have exactly
+one contact area; the link is in the small group with 2 or more.
+
+**Categorical variables.** Crash partner has the strongest link with injury
+(\tref{tbl:cat}, \fref{fig:circ}). Of the 43 crashes with a vulnerable road user, 21 (49%)
+involve an injury, against 12% for light vehicles, 6% for fixed objects or animals and
+3% for heavy vehicles. The odds of injury for a vulnerable road user are 7.0 times those for
+a light vehicle (95% interval 3.8 to 13.1). Parking lots have far fewer injuries than streets
+(1.4% against 11.2%; odds ratio 0.11, interval 0.03 to 0.45). Vehicle movement and operator
+type show no clear link. For road type, movement and operator type, 40% to 50% of the cells
+have expected counts below 5, so the chi-square p-values are rough; permutation p-values
+agree (0.042, 0.21 and 0.25).
+
+| Variable | Chi-sq. | df | p | V |
+|:---------|--------:|---:|--:|--:|
+| Crash partner | 100.8 | 4 | <0.0001 | 0.24 |
+| Road type | 15.1 | 6 | 0.019 | 0.09 |
+| Vehicle movement | 17.1 | 13 | 0.19 | 0.10 |
+| Operator type | 4.7 | 4 | 0.32 | 0.05 |
+| Company | 0.5 | 1 | 0.48 | 0.02 |
+
+: Chi-square tests against injury; V is Cramér's V; company is Waymo or other {#tbl:cat}
+
+![Injury rate by crash circumstance, with the number of injuries out of records and a 95% interval. Levels with fewer than 30 records are not shown.](figures/04_rates_by_circumstance.pdf){#fig:circ width=100%}
+
+Injury rates are similar for Waymo and other companies (10.6% and 9.2%) and for 2025 and
+2026 (11.0% and 10.1%), so company and year do not look like confounders here. However,
+operator type mostly shows which company reported: Cramér's V between them is 0.65.
 
 ## Confirmatory Analysis
 

@@ -1,0 +1,32 @@
+variable,level,records,injuries,rate,ci_low,ci_high
+crash_with,Fixed object/animal,124,7,0.0565,0.0276,0.1119
+crash_with,Heavy vehicle,221,7,0.0317,0.0154,0.0639
+crash_with,Light vehicle,1189,142,0.1194,0.1022,0.1391
+crash_with,Other/unknown,139,1,0.0072,0.0013,0.0396
+crash_with,Vulnerable road user,43,21,0.4884,0.3462,0.6325
+roadway_type,Highway / Freeway,40,4,0.1,0.0396,0.2305
+roadway_type,Intersection,337,39,0.1157,0.0858,0.1543
+roadway_type,Parking Garage,5,1,0.2,0.0362,0.6245
+roadway_type,Parking Lot,146,2,0.0137,0.0038,0.0486
+roadway_type,Street,1182,132,0.1117,0.095,0.1309
+roadway_type,Traffic Circle,4,0,0.0,0.0,0.4899
+roadway_type,Unpaved Road,1,0,0.0,0.0,0.7935
+sv_movement,Backing,28,0,0.0,0.0,0.1206
+sv_movement,Changing Lanes,39,3,0.0769,0.0265,0.2032
+sv_movement,Entering Traffic,3,0,0.0,0.0,0.5615
+sv_movement,Lane / Road Departure,11,4,0.3636,0.1517,0.6462
+sv_movement,Making Left Turn,76,6,0.0789,0.0367,0.1617
+sv_movement,Making Right Turn,47,5,0.1064,0.0463,0.2259
+sv_movement,Making U-Turn,1,0,0.0,0.0,0.7935
+sv_movement,Merging,3,0,0.0,0.0,0.5615
+sv_movement,"Other, see Narrative",12,1,0.0833,0.0149,0.3539
+sv_movement,Parked,131,10,0.0763,0.042,0.1348
+sv_movement,Parking Maneuver,8,0,0.0,0.0,0.3244
+sv_movement,Passing,25,1,0.04,0.0071,0.1954
+sv_movement,Proceeding Straight,587,62,0.1056,0.0833,0.1331
+sv_movement,Stopped,744,86,0.1156,0.0946,0.1406
+operator_type,In-Vehicle (Commercial / Test),253,30,0.1186,0.0843,0.1642
+operator_type,In-Vehicle and Remote (Commercial / Test),16,3,0.1875,0.0659,0.4301
+operator_type,None,1439,143,0.0994,0.085,0.1159
+operator_type,"Other, see Narrative",1,0,0.0,0.0,0.7935
+operator_type,Remote (Commercial / Test),7,2,0.2857,0.0822,0.6411

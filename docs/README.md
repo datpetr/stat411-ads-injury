@@ -1,7 +1,7 @@
 # Where things are
 
-The report is in `../report/` (`report/build/report.pdf`). The step B notebook is
-`../notebooks/step_b_data_cleaning.ipynb`.
+The report is in `../report/` (`report/build/report.pdf`). The step notebooks are in
+`../notebooks/` (`step_b_data_cleaning.ipynb`, `step_c_eda.ipynb`).
 
 | File | What is in it |
 |---|---|
@@ -10,6 +10,7 @@ The report is in `../report/` (`report/build/report.pdf`). The step B notebook i
 | [planning/report_requirements.md](planning/report_requirements.md) | Checklist; start here to see what is open |
 | [planning/numbers.md](planning/numbers.md) | The source of every number in the report |
 | [conclusions/step_b_data_cleaning.md](conclusions/step_b_data_cleaning.md) | Step B: cleaning and missing values, with decisions and oral questions |
+| [conclusions/step_c_eda.md](conclusions/step_c_eda.md) | Step C: exploratory analysis, with hypotheses for step D |
 | [project_brief.md](project_brief.md) | The first prompt written for the AI |
 | [reporting_rules_comparison.md](reporting_rules_comparison.md) | Reporting rules, old against current |
 | [engagement_and_merging_review.md](engagement_and_merging_review.md) | Manual-driving records; how others merge the files |

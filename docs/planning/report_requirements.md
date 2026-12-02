@@ -21,9 +21,10 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
 - [ ] B. Cleaning. Done: tidy data (`src/02_tidy_checks.py`, cleaning log); missingness
       mechanism (`src/03_missingness.py`, [conclusion](../conclusions/step_b_data_cleaning.md)).
       **Open: imputation** (after EDA) and before/after distributions very similar
-- [ ] C. EDA **before imputation**: descriptives, histograms, box plots; correlation matrix
-      and scatter plots; chi-square, odds ratios, Cramer's V; mosaic plots or box plots
-      with jitter
+- [x] C. EDA **before imputation**: descriptives, histograms, box plots with jitter;
+      correlation matrix and scatter plots; chi-square, odds ratios, Cramer's V; mosaic plot
+      (`src/04_eda.py`, [conclusion](../conclusions/step_c_eda.md)). Scatter plots are in the
+      notebook only; no interactive plots
 - [ ] D. Confirmatory tests for EDA questions; show assumptions; report test and p-value
 - [ ] E. New features and EDA on them; feature selection; PCA; t-SNE or UMAP with tuning;
       compare; discuss as model inputs

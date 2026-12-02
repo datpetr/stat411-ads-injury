@@ -1,0 +1,6 @@
+,crash_with,roadway_type,sv_movement,operator_type,company
+crash_with,1.0,0.229,0.249,0.085,0.14
+roadway_type,0.229,1.0,0.194,0.154,0.137
+sv_movement,0.249,0.194,1.0,0.166,0.247
+operator_type,0.085,0.154,0.166,1.0,0.653
+company,0.14,0.137,0.247,0.653,1.0

@@ -39,9 +39,13 @@ each filled-in variable before and after.
 
 ## Exploratory Analysis
 
-We will summarize and plot the data first. To measure the link between each categorical
-predictor and injury, we will use chi-square tests, odds ratios with 95% confidence
-intervals, and Cramér's V.
+We summarized and plotted each numeric variable with histograms and box plots with jitter,
+and measured links between numeric variables with Spearman rank correlations, which suit
+skewed data. For each categorical predictor and injury, we used a chi-square test, Cramér's
+V and odds ratios with 95% confidence intervals. When many cells had small expected counts,
+we also computed a permutation p-value with a fixed seed. Records with a missing value of a
+variable were left out of its comparison. We did not fill in any missing values for this
+step.
 
 ## Confirmatory Analysis
 

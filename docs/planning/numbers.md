@@ -19,6 +19,16 @@ Update this file whenever a number enters or changes in `report/`.
 | Unknown injury: Zoox 9 of 93 (9.7%), Waymo 18 of 1,441 (1.2%); chi-square 72.6, p = 0.038, V = 0.20 | Results, Fig. 1b | `reports/tables/03_missing_injury_by_company.csv`, `03_missing_tests.csv` |
 | Odds ratios for unknown injury (Table IV) | Results | `reports/tables/03_missing_injury_logit.csv` |
 | Injury share 11.8% if all 28 unknown were injuries, against 10.2% if none | Results | Arithmetic: 206/1,744 and 178/1,744 |
+| Speed zero 51.5%; skew 2.43, -2.18, 6.01, 0.10, -0.32, -0.13; means by injury (Table V) | Results, Table V | `src/04_eda.py`, `reports/tables/04_numeric_summary.csv` |
+| Injury rates and counts per band of speed, hour, model year, contact areas (Fig. 2); ADS 2+ 23% (21 of 90), partner 2+ 36% (20 of 56) | Results, Fig. 2 | `src/04_eda.py`, `reports/tables/04_rates_by_band.csv` |
+| Within light-vehicle partners: ADS 2+ 37% (54 records) and partner 2+ 35% (48) against 11% | Results | `reports/tables/04_facts.csv` |
+| Median speed of moving records 9 and 11 mph (832 records) | Notebook, conclusion | `reports/tables/04_facts.csv` |
+| 92.6% of model years 2024 or later; 264 records without partner contact, 87% object or unknown partner, mean speed 13.6 against 5.0 mph | Results | `src/04_eda.py`, `reports/tables/04_facts.csv` |
+| Spearman correlations: speed and partner contact -0.36; with injury at most 0.10 | Results | `reports/tables/04_spearman.csv` |
+| Chi-square, df, p, Cramér's V for crash partner, road type, movement, operator type, company (Table VI) | Results, Table VI | `reports/tables/04_chi_square.csv` (seed 411, 10,000 permutations) |
+| Injury rates: vulnerable road user 21 of 43, light vehicle 12%, fixed object 6%, heavy vehicle 3%; parking lot 1.4%, street 11.2% | Results, Fig. 3 | `reports/tables/04_injury_rate_by_level.csv` |
+| Odds ratios: vulnerable road user 7.04 (3.77 to 13.12); parking lot 0.11 (0.03 to 0.45) | Results | `reports/tables/04_odds_ratios.csv` |
+| Company 10.6% and 9.2%, year 11.0% and 10.1%; V operator type and company 0.65 | Results | `04_chi_square.csv`, `04_injury_rate_by_level.csv`, `04_cramers_v_predictors.csv` |
 
 ## Not from a script
 

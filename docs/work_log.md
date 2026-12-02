@@ -91,9 +91,31 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   claims; fixed to use the cleaned rows (15 of 15, matching the script).
 - Not done: imputation, and any change to the table, pending the decisions below.
 
+### Step C: exploratory analysis
+- `src/04_eda.py` and `src/eda_tools.py`; notebook `notebooks/step_c_eda.ipynb` (executed,
+  0 errors); [step C conclusion](conclusions/step_c_eda.md). No value was filled in.
+- Main findings: injury rate 10.4% (178 of 1,716). Crash partner is the strongest link
+  (chi-square 100.8, V = 0.24); vulnerable road users 48.8% against 11.9% for light
+  vehicles (OR 7.04, 95% CI 3.77 to 13.12). Parking lots 1.4% against streets 11.2%.
+  Vehicle movement, operator type, company and year show no clear link. Numeric variables
+  differ little between injury and no injury (Spearman at most 0.10). Speed is zero for 51.5%.
+- Corrections made while checking: the first draft of the notebook text said 83% of records
+  have a car as partner (it is 69%; 83% is Waymo's share) and 80% of model years are 2024 or
+  later (it is 92.6%). Facts quoted in the report were moved into `04_facts.csv`.
+- Report: Methods and Results updated with 2 figures and 2 tables (6 pages). The
+  correlation heatmap, mosaic and scatter plots are in the notebook only, to save space.
+- The student found the first figures confusing. Redesigned: numeric variables in bands
+  with record counts on top and injury rates below; one bar chart of injury rates by crash
+  circumstance with counts on the bars; a mosaic with readable labels; box plots with jitter
+  only for speed above 0 and hour. The redesign showed a finding the old plots hid: records
+  with 2 or more contact areas have a much higher injury rate (ADS vehicle 23%, 21 of 90;
+  partner 36%, 20 of 56), also within light-vehicle partners (37% and 35% against 11%). The
+  earlier text saying no numeric variable separated the groups was wrong and was corrected
+  in the notebook, conclusion and report.
+
 ### Waiting on the student
 - Instructor: are 17 missing predictor values (0.09% of cells) enough, or must 5-10% be
   created?
 - Decide: drop `within_odd` (recommended); how to treat weather; how to handle the single
   missing road type and movement.
-- Next step: exploratory analysis (step C), before any imputation.
+- Next steps: imputation (now allowed, EDA is done) and step D, confirmatory tests.
