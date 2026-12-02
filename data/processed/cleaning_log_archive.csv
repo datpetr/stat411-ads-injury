@@ -1,0 +1,802 @@
+report_id,version,action,reason
+10003-2932,1,drop_row,automation system engaged is not ADS
+10003-3210,1,drop_row,automation system engaged is not ADS
+12381-3438,1,drop_row,older version of the same report
+12381-3438,2,drop_row,same incident ID and vehicle ID as a later report
+12381-3557,1,drop_row,same incident ID and vehicle ID as a later report
+12381-6889,1,drop_row,same incident ID and vehicle ID as a later report
+1306-1065,1,drop_row,same incident ID and vehicle ID as a later report
+1306-1247,1,drop_row,same incident ID and vehicle ID as a later report
+1306-4389,1,drop_row,older version of the same report
+1306-4389,2,drop_row,automation system engaged is not ADS
+1306-4390,1,drop_row,older version of the same report
+1422-4087,1,drop_row,older version of the same report
+1422-4087,2,drop_row,automation system engaged is not ADS
+1712-2474,1,drop_row,older version of the same report
+1712-2474,2,drop_row,same incident ID and vehicle ID as a later report
+273-2632,1,drop_row,older version of the same report
+273-2632,2,drop_row,automation system engaged is not ADS
+28349-5694,1,drop_row,older version of the same report
+28349-5694,2,drop_row,older version of the same report
+28349-5694,3,drop_row,older version of the same report
+28349-5694,4,drop_row,older version of the same report
+28349-5694,5,drop_row,automation system engaged is not ADS
+30270-1,1,drop_row,older version of the same report
+30270-10042,1,drop_row,older version of the same report
+30270-10054,1,drop_row,older version of the same report
+30270-10075,1,drop_row,older version of the same report
+30270-10112,1,drop_row,older version of the same report
+30270-10148,1,drop_row,same incident ID and vehicle ID as a later report
+30270-10174,1,drop_row,older version of the same report
+30270-10182,1,drop_row,older version of the same report
+30270-10184,1,drop_row,older version of the same report
+30270-10320,1,drop_row,same incident ID and vehicle ID as a later report
+30270-10337,1,drop_row,older version of the same report
+30270-10346,1,drop_row,older version of the same report
+30270-10349,1,drop_row,older version of the same report
+30270-10364,1,drop_row,older version of the same report
+30270-10396,1,drop_row,older version of the same report
+30270-10422,1,drop_row,older version of the same report
+30270-10571,1,drop_row,older version of the same report
+30270-10589,1,drop_row,older version of the same report
+30270-10596,1,drop_row,older version of the same report
+30270-10638,1,drop_row,older version of the same report
+30270-10642,1,drop_row,older version of the same report
+30270-10768,1,drop_row,older version of the same report
+30270-10836,1,drop_row,older version of the same report
+30270-10868,1,drop_row,older version of the same report
+30270-10892,1,drop_row,older version of the same report
+30270-10977,1,drop_row,older version of the same report
+30270-11014,1,drop_row,older version of the same report
+30270-11016,1,drop_row,older version of the same report
+30270-1160,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1192,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1220,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1236,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1310,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1311,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1312,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1371,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1410,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1494,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1495,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1498,1,drop_row,older version of the same report
+30270-1501,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1535,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1613,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1727,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1728,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1729,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1731,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1747,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1748,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1778,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1779,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1786,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1787,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1813,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1815,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1831,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1872,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1920,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1921,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1922,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1923,1,drop_row,same incident ID and vehicle ID as a later report
+30270-1949,1,drop_row,same incident ID and vehicle ID as a later report
+30270-2160,1,drop_row,same incident ID and vehicle ID as a later report
+30270-2168,1,drop_row,same incident ID and vehicle ID as a later report
+30270-2198,1,drop_row,same incident ID and vehicle ID as a later report
+30270-2248,1,drop_row,same incident ID and vehicle ID as a later report
+30270-2258,1,drop_row,same incident ID and vehicle ID as a later report
+30270-2358,1,drop_row,older version of the same report
+30270-2359,1,drop_row,older version of the same report
+30270-2465,1,drop_row,older version of the same report
+30270-2591,1,drop_row,older version of the same report
+30270-2605,1,drop_row,older version of the same report
+30270-2609,1,drop_row,older version of the same report
+30270-2610,1,drop_row,older version of the same report
+30270-2646,1,drop_row,older version of the same report
+30270-2657,1,drop_row,older version of the same report
+30270-2743,1,drop_row,older version of the same report
+30270-2793,1,drop_row,older version of the same report
+30270-2818,1,drop_row,older version of the same report
+30270-2818,2,drop_row,same incident ID and vehicle ID as a later report
+30270-2895,1,drop_row,older version of the same report
+30270-2895,2,drop_row,same incident ID and vehicle ID as a later report
+30270-3055,1,drop_row,older version of the same report
+30270-3056,1,drop_row,older version of the same report
+30270-3057,1,drop_row,older version of the same report
+30270-31,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3219,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3220,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3221,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3255,1,drop_row,older version of the same report
+30270-3255,2,drop_row,same incident ID and vehicle ID as a later report
+30270-3323,1,drop_row,older version of the same report
+30270-3324,1,drop_row,older version of the same report
+30270-3338,1,drop_row,older version of the same report
+30270-3338,2,drop_row,same incident ID and vehicle ID as a later report
+30270-3435,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3437,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3545,1,drop_row,older version of the same report
+30270-3545,2,drop_row,same incident ID and vehicle ID as a later report
+30270-3595,1,drop_row,older version of the same report
+30270-3595,2,drop_row,same incident ID and vehicle ID as a later report
+30270-3625,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3628,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3633,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3635,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3636,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3655,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3786,1,drop_row,older version of the same report
+30270-3786,2,drop_row,same incident ID and vehicle ID as a later report
+30270-3837,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3841,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3843,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3844,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3848,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3851,1,drop_row,same incident ID and vehicle ID as a later report
+30270-3852,1,drop_row,same incident ID and vehicle ID as a later report
+30270-4,1,drop_row,older version of the same report
+30270-4,2,drop_row,same incident ID and vehicle ID as a later report
+30270-4051,1,drop_row,same incident ID and vehicle ID as a later report
+30270-4072,1,drop_row,same incident ID and vehicle ID as a later report
+30270-4073,1,drop_row,same incident ID and vehicle ID as a later report
+30270-4074,1,drop_row,same incident ID and vehicle ID as a later report
+30270-4104,1,drop_row,older version of the same report
+30270-4104,2,drop_row,same incident ID and vehicle ID as a later report
+30270-4274,1,drop_row,same incident ID and vehicle ID as a later report
+30270-4363,1,drop_row,older version of the same report
+30270-4482,1,drop_row,same incident ID and vehicle ID as a later report
+30270-4485,1,drop_row,same incident ID and vehicle ID as a later report
+30270-4505,1,drop_row,older version of the same report
+30270-4505,2,drop_row,same incident ID and vehicle ID as a later report
+30270-4706,1,drop_row,same incident ID and vehicle ID as a later report
+30270-4707,1,drop_row,same incident ID and vehicle ID as a later report
+30270-4708,1,drop_row,same incident ID and vehicle ID as a later report
+30270-4710,1,drop_row,same incident ID and vehicle ID as a later report
+30270-4768,1,drop_row,older version of the same report
+30270-4881,1,drop_row,same incident ID and vehicle ID as a later report
+30270-4906,1,drop_row,older version of the same report
+30270-4906,2,drop_row,same incident ID and vehicle ID as a later report
+30270-5082,1,drop_row,same incident ID and vehicle ID as a later report
+30270-5085,1,drop_row,older version of the same report
+30270-5114,1,drop_row,older version of the same report
+30270-5202,1,drop_row,older version of the same report
+30270-5202,2,drop_row,same incident ID and vehicle ID as a later report
+30270-5208,1,drop_row,older version of the same report
+30270-5320,1,drop_row,same incident ID and vehicle ID as a later report
+30270-5322,1,drop_row,same incident ID and vehicle ID as a later report
+30270-5323,1,drop_row,same incident ID and vehicle ID as a later report
+30270-5324,1,drop_row,same incident ID and vehicle ID as a later report
+30270-5325,1,drop_row,same incident ID and vehicle ID as a later report
+30270-5326,1,drop_row,same incident ID and vehicle ID as a later report
+30270-5429,1,drop_row,older version of the same report
+30270-5429,2,drop_row,same incident ID and vehicle ID as a later report
+30270-5456,1,drop_row,older version of the same report
+30270-5584,1,drop_row,same incident ID and vehicle ID as a later report
+30270-5586,1,drop_row,same incident ID and vehicle ID as a later report
+30270-5650,1,drop_row,older version of the same report
+30270-5757,1,drop_row,same incident ID and vehicle ID as a later report
+30270-5759,1,drop_row,same incident ID and vehicle ID as a later report
+30270-5762,1,drop_row,same incident ID and vehicle ID as a later report
+30270-5813,1,drop_row,same incident ID and vehicle ID as a later report
+30270-5817,1,drop_row,older version of the same report
+30270-5855,1,drop_row,older version of the same report
+30270-5855,2,drop_row,same incident ID and vehicle ID as a later report
+30270-5962,1,drop_row,same incident ID and vehicle ID as a later report
+30270-5998,1,drop_row,same incident ID and vehicle ID as a later report
+30270-6129,1,drop_row,same incident ID and vehicle ID as a later report
+30270-6130,1,drop_row,same incident ID and vehicle ID as a later report
+30270-6134,1,drop_row,same incident ID and vehicle ID as a later report
+30270-6149,1,drop_row,older version of the same report
+30270-6351,1,drop_row,same incident ID and vehicle ID as a later report
+30270-6385,1,drop_row,older version of the same report
+30270-6522,1,drop_row,older version of the same report
+30270-6529,1,drop_row,older version of the same report
+30270-6529,2,drop_row,same incident ID and vehicle ID as a later report
+30270-6579,1,drop_row,older version of the same report
+30270-6665,1,drop_row,same incident ID and vehicle ID as a later report
+30270-6839,1,drop_row,same incident ID and vehicle ID as a later report
+30270-6853,1,drop_row,same incident ID and vehicle ID as a later report
+30270-6857,1,drop_row,same incident ID and vehicle ID as a later report
+30270-6932,1,drop_row,older version of the same report
+30270-6981,1,drop_row,older version of the same report
+30270-7010,1,drop_row,same incident ID and vehicle ID as a later report
+30270-7034,1,drop_row,same incident ID and vehicle ID as a later report
+30270-7075,1,drop_row,older version of the same report
+30270-7157,1,drop_row,older version of the same report
+30270-7157,2,drop_row,older version of the same report
+30270-7159,1,drop_row,automation system engaged is not ADS
+30270-7164,1,drop_row,older version of the same report
+30270-7190,1,drop_row,older version of the same report
+30270-7237,1,drop_row,same incident ID and vehicle ID as a later report
+30270-7257,1,drop_row,older version of the same report
+30270-7316,1,drop_row,older version of the same report
+30270-7318,1,drop_row,older version of the same report
+30270-7318,2,drop_row,older version of the same report
+30270-7380,1,drop_row,older version of the same report
+30270-7523,1,drop_row,same incident ID and vehicle ID as a later report
+30270-7534,1,drop_row,same incident ID and vehicle ID as a later report
+30270-7541,1,drop_row,same incident ID and vehicle ID as a later report
+30270-7637,1,drop_row,older version of the same report
+30270-7639,1,drop_row,older version of the same report
+30270-7681,1,drop_row,older version of the same report
+30270-7719,1,drop_row,older version of the same report
+30270-7725,1,drop_row,same incident ID and vehicle ID as a later report
+30270-7730,1,drop_row,older version of the same report
+30270-7733,1,drop_row,older version of the same report
+30270-7795,1,drop_row,older version of the same report
+30270-7842,1,drop_row,older version of the same report
+30270-7855,1,drop_row,older version of the same report
+30270-7945,1,drop_row,older version of the same report
+30270-7948,1,drop_row,older version of the same report
+30270-7948,2,drop_row,same incident ID and vehicle ID as a later report
+30270-7949,1,drop_row,older version of the same report
+30270-7954,1,drop_row,same incident ID and vehicle ID as a later report
+30270-8021,1,drop_row,older version of the same report
+30270-8039,1,drop_row,older version of the same report
+30270-8088,1,drop_row,older version of the same report
+30270-8125,1,drop_row,same incident ID and vehicle ID as a later report
+30270-8182,1,drop_row,older version of the same report
+30270-8200,1,drop_row,older version of the same report
+30270-8217,1,drop_row,older version of the same report
+30270-8219,1,drop_row,same incident ID and vehicle ID as a later report
+30270-8243,1,drop_row,older version of the same report
+30270-8316,1,drop_row,older version of the same report
+30270-8343,1,drop_row,older version of the same report
+30270-8343,2,drop_row,same incident ID and vehicle ID as a later report
+30270-8398,1,drop_row,older version of the same report
+30270-8403,1,drop_row,older version of the same report
+30270-8443,1,drop_row,same incident ID and vehicle ID as a later report
+30270-8444,1,drop_row,older version of the same report
+30270-8444,2,drop_row,older version of the same report
+30270-8469,1,drop_row,older version of the same report
+30270-8514,1,drop_row,older version of the same report
+30270-8526,1,drop_row,older version of the same report
+30270-8626,1,drop_row,same incident ID and vehicle ID as a later report
+30270-8632,1,drop_row,older version of the same report
+30270-8673,1,drop_row,older version of the same report
+30270-8685,1,drop_row,older version of the same report
+30270-8760,1,drop_row,same incident ID and vehicle ID as a later report
+30270-8823,1,drop_row,older version of the same report
+30270-8827,1,drop_row,older version of the same report
+30270-8828,1,drop_row,older version of the same report
+30270-8832,1,drop_row,older version of the same report
+30270-8842,1,drop_row,older version of the same report
+30270-8851,1,drop_row,older version of the same report
+30270-8863,1,drop_row,same incident ID and vehicle ID as a later report
+30270-8870,1,drop_row,older version of the same report
+30270-8871,1,drop_row,older version of the same report
+30270-8873,1,drop_row,older version of the same report
+30270-8880,1,drop_row,same incident ID and vehicle ID as a later report
+30270-8889,1,drop_row,same incident ID and vehicle ID as a later report
+30270-8940,1,drop_row,older version of the same report
+30270-8940,2,drop_row,older version of the same report
+30270-8968,1,drop_row,older version of the same report
+30270-8979,1,drop_row,older version of the same report
+30270-8979,2,drop_row,older version of the same report
+30270-8982,1,drop_row,older version of the same report
+30270-9014,1,drop_row,older version of the same report
+30270-9015,1,drop_row,older version of the same report
+30270-9039,1,drop_row,older version of the same report
+30270-9059,1,drop_row,older version of the same report
+30270-9081,1,drop_row,older version of the same report
+30270-9107,1,drop_row,older version of the same report
+30270-9110,1,drop_row,older version of the same report
+30270-9194,1,drop_row,older version of the same report
+30270-9232,1,drop_row,same incident ID and vehicle ID as a later report
+30270-9234,1,drop_row,older version of the same report
+30270-9276,1,drop_row,older version of the same report
+30270-9282,1,drop_row,same incident ID and vehicle ID as a later report
+30270-9285,1,drop_row,older version of the same report
+30270-9286,1,drop_row,older version of the same report
+30270-9287,1,drop_row,older version of the same report
+30270-9295,1,drop_row,older version of the same report
+30270-9312,1,drop_row,older version of the same report
+30270-9326,1,drop_row,older version of the same report
+30270-9334,1,drop_row,older version of the same report
+30270-9391,1,drop_row,older version of the same report
+30270-9421,1,drop_row,same incident ID and vehicle ID as a later report
+30270-9454,1,drop_row,older version of the same report
+30270-9454,2,drop_row,same incident ID and vehicle ID as a later report
+30270-9459,1,drop_row,older version of the same report
+30270-9476,1,drop_row,older version of the same report
+30270-9534,1,drop_row,older version of the same report
+30270-9558,1,drop_row,same incident ID and vehicle ID as a later report
+30270-9593,1,drop_row,same incident ID and vehicle ID as a later report
+30270-9597,1,drop_row,same incident ID and vehicle ID as a later report
+30270-9631,1,drop_row,older version of the same report
+30270-9654,1,drop_row,older version of the same report
+30270-9682,1,drop_row,older version of the same report
+30270-9724,1,drop_row,older version of the same report
+30270-9761,1,drop_row,older version of the same report
+30270-9789,1,drop_row,older version of the same report
+30270-9807,1,drop_row,older version of the same report
+30270-9860,1,drop_row,older version of the same report
+30270-9876,1,drop_row,older version of the same report
+30270-9886,1,drop_row,same incident ID and vehicle ID as a later report
+30270-9893,1,drop_row,same incident ID and vehicle ID as a later report
+30270-9911,1,drop_row,same incident ID and vehicle ID as a later report
+30270-9926,1,drop_row,older version of the same report
+30270-9931,1,drop_row,older version of the same report
+30270-9978,1,drop_row,older version of the same report
+30270-9987,1,drop_row,older version of the same report
+30270-9988,1,drop_row,older version of the same report
+30270-9992,1,drop_row,older version of the same report
+30290-1161,1,drop_row,older version of the same report
+30290-1161,2,drop_row,same incident ID and vehicle ID as a later report
+30290-15,1,drop_row,older version of the same report
+30290-15,2,drop_row,same incident ID and vehicle ID as a later report
+30290-1642,1,drop_row,same incident ID and vehicle ID as a later report
+30290-2180,1,drop_row,older version of the same report
+30290-2180,2,drop_row,same incident ID and vehicle ID as a later report
+30290-2471,1,drop_row,same incident ID and vehicle ID as a later report
+30290-2481,1,drop_row,older version of the same report
+30290-2481,2,drop_row,same incident ID and vehicle ID as a later report
+30290-2696,1,drop_row,same incident ID and vehicle ID as a later report
+30290-3119,1,drop_row,same incident ID and vehicle ID as a later report
+30290-3135,1,drop_row,older version of the same report
+30290-3135,2,drop_row,same incident ID and vehicle ID as a later report
+30290-3346,1,drop_row,same incident ID and vehicle ID as a later report
+30290-3347,1,drop_row,same incident ID and vehicle ID as a later report
+30290-3797,1,drop_row,same incident ID and vehicle ID as a later report
+30290-3800,1,drop_row,same incident ID and vehicle ID as a later report
+30290-3913,1,drop_row,older version of the same report
+30290-3913,2,drop_row,same incident ID and vehicle ID as a later report
+30290-3985,1,drop_row,same incident ID and vehicle ID as a later report
+30290-4127,1,drop_row,same incident ID and vehicle ID as a later report
+30290-4128,1,drop_row,same incident ID and vehicle ID as a later report
+30310-3698,1,drop_row,same incident ID and vehicle ID as a later report
+30330-3482,1,drop_row,older version of the same report
+30370-2949,1,drop_row,automation system engaged is not ADS
+30391-10295,1,drop_row,same incident ID and vehicle ID as a later report
+30391-3678,1,drop_row,older version of the same report
+30391-3678,2,drop_row,same incident ID and vehicle ID as a later report
+30391-3808,1,drop_row,same incident ID and vehicle ID as a later report
+30391-4811,1,drop_row,older version of the same report
+30391-4811,2,drop_row,same incident ID and vehicle ID as a later report
+30391-5009,1,drop_row,same incident ID and vehicle ID as a later report
+30391-6563,1,drop_row,same incident ID and vehicle ID as a later report
+30391-8984,1,drop_row,same incident ID and vehicle ID as a later report
+30410-10072,1,drop_row,same incident ID and vehicle ID as a later report
+30410-10855,1,drop_row,older version of the same report
+30410-5003,1,drop_row,automation system engaged is not ADS
+30410-5786,1,drop_row,older version of the same report
+30410-6792,1,drop_row,same incident ID and vehicle ID as a later report
+30410-7276,1,drop_row,older version of the same report
+30410-8366,1,drop_row,same incident ID and vehicle ID as a later report
+30410-8493,1,drop_row,older version of the same report
+30410-8493,2,drop_row,same incident ID and vehicle ID as a later report
+30410-9752,1,drop_row,same incident ID and vehicle ID as a later report
+30410-9804,1,drop_row,same incident ID and vehicle ID as a later report
+30410-9857,1,drop_row,same incident ID and vehicle ID as a later report
+30410-9946,1,drop_row,same incident ID and vehicle ID as a later report
+30412-1138,1,drop_row,older version of the same report
+30412-1293,1,drop_row,older version of the same report
+30412-1293,2,drop_row,same incident ID and vehicle ID as a later report
+30412-16,1,drop_row,older version of the same report
+30412-1674,1,drop_row,older version of the same report
+30412-2017,1,drop_row,same incident ID and vehicle ID as a later report
+30412-2018,1,drop_row,same incident ID and vehicle ID as a later report
+30412-2019,1,drop_row,same incident ID and vehicle ID as a later report
+30412-2020,1,drop_row,same incident ID and vehicle ID as a later report
+30412-2173,1,drop_row,older version of the same report
+30412-2173,2,drop_row,older version of the same report
+30412-2216,1,drop_row,older version of the same report
+30412-2216,2,drop_row,same incident ID and vehicle ID as a later report
+30412-2476,1,drop_row,older version of the same report
+30412-2476,2,drop_row,same incident ID and vehicle ID as a later report
+30412-2588,1,drop_row,older version of the same report
+30412-2588,2,drop_row,same incident ID and vehicle ID as a later report
+30412-2593,1,drop_row,older version of the same report
+30412-2593,2,drop_row,same incident ID and vehicle ID as a later report
+30412-2654,1,drop_row,older version of the same report
+30412-2654,2,drop_row,same incident ID and vehicle ID as a later report
+30412-2823,1,drop_row,older version of the same report
+30412-2823,2,drop_row,same incident ID and vehicle ID as a later report
+30412-2884,1,drop_row,same incident ID and vehicle ID as a later report
+30412-2885,1,drop_row,same incident ID and vehicle ID as a later report
+30412-2886,1,drop_row,same incident ID and vehicle ID as a later report
+30412-2887,1,drop_row,same incident ID and vehicle ID as a later report
+30412-2888,1,drop_row,same incident ID and vehicle ID as a later report
+30412-3073,1,drop_row,same incident ID and vehicle ID as a later report
+30412-3080,1,drop_row,older version of the same report
+30412-3080,2,drop_row,same incident ID and vehicle ID as a later report
+30412-3084,1,drop_row,older version of the same report
+30412-3084,2,drop_row,same incident ID and vehicle ID as a later report
+30412-3281,1,drop_row,older version of the same report
+30412-3281,2,drop_row,same incident ID and vehicle ID as a later report
+30412-3580,1,drop_row,same incident ID and vehicle ID as a later report
+30412-3581,1,drop_row,same incident ID and vehicle ID as a later report
+30412-3582,1,drop_row,same incident ID and vehicle ID as a later report
+30412-3584,1,drop_row,same incident ID and vehicle ID as a later report
+30412-3748,1,drop_row,older version of the same report
+30412-3748,2,drop_row,older version of the same report
+30412-3748,3,drop_row,same incident ID and vehicle ID as a later report
+30412-3801,1,drop_row,same incident ID and vehicle ID as a later report
+30412-3806,1,drop_row,same incident ID and vehicle ID as a later report
+30412-3978,1,drop_row,older version of the same report
+30412-3978,2,drop_row,older version of the same report
+30412-3978,3,drop_row,same incident ID and vehicle ID as a later report
+30412-4511,1,drop_row,older version of the same report
+30412-4511,2,drop_row,same incident ID and vehicle ID as a later report
+30412-4540,1,drop_row,older version of the same report
+30412-4540,2,drop_row,same incident ID and vehicle ID as a later report
+30412-4640,1,drop_row,same incident ID and vehicle ID as a later report
+30412-4642,1,drop_row,same incident ID and vehicle ID as a later report
+30412-4829,1,drop_row,older version of the same report
+30412-4829,2,drop_row,same incident ID and vehicle ID as a later report
+30412-4960,1,drop_row,older version of the same report
+30412-4960,2,drop_row,same incident ID and vehicle ID as a later report
+30412-4996,1,drop_row,older version of the same report
+30412-4996,2,drop_row,same incident ID and vehicle ID as a later report
+30412-5035,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5036,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5101,1,drop_row,older version of the same report
+30412-5101,2,drop_row,same incident ID and vehicle ID as a later report
+30412-5136,1,drop_row,older version of the same report
+30412-5136,2,drop_row,same incident ID and vehicle ID as a later report
+30412-5140,1,drop_row,older version of the same report
+30412-5140,2,drop_row,same incident ID and vehicle ID as a later report
+30412-5220,1,drop_row,older version of the same report
+30412-5220,2,drop_row,same incident ID and vehicle ID as a later report
+30412-5229,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5240,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5241,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5242,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5243,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5287,1,drop_row,older version of the same report
+30412-5287,2,drop_row,same incident ID and vehicle ID as a later report
+30412-5288,1,drop_row,older version of the same report
+30412-5288,2,drop_row,same incident ID and vehicle ID as a later report
+30412-5422,1,drop_row,older version of the same report
+30412-5422,2,drop_row,older version of the same report
+30412-5422,3,drop_row,same incident ID and vehicle ID as a later report
+30412-5430,1,drop_row,older version of the same report
+30412-5430,2,drop_row,same incident ID and vehicle ID as a later report
+30412-5458,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5459,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5460,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5461,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5462,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5624,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5661,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5687,1,drop_row,older version of the same report
+30412-5687,2,drop_row,same incident ID and vehicle ID as a later report
+30412-5697,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5708,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5709,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5710,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5711,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5782,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5799,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5828,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5831,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5832,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5833,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5836,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5848,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5968,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5980,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5981,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5982,1,drop_row,older version of the same report
+30412-5982,2,drop_row,same incident ID and vehicle ID as a later report
+30412-5989,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5992,1,drop_row,same incident ID and vehicle ID as a later report
+30412-5993,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6006,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6020,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6037,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6038,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6039,1,drop_row,older version of the same report
+30412-6039,2,drop_row,same incident ID and vehicle ID as a later report
+30412-6040,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6041,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6042,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6043,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6044,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6051,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6052,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6139,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6144,1,drop_row,older version of the same report
+30412-6144,2,drop_row,older version of the same report
+30412-6144,3,drop_row,same incident ID and vehicle ID as a later report
+30412-6145,1,drop_row,older version of the same report
+30412-6158,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6159,1,drop_row,older version of the same report
+30412-6159,2,drop_row,same incident ID and vehicle ID as a later report
+30412-6160,1,drop_row,older version of the same report
+30412-6160,2,drop_row,same incident ID and vehicle ID as a later report
+30412-6167,1,drop_row,older version of the same report
+30412-6167,2,drop_row,same incident ID and vehicle ID as a later report
+30412-6175,1,drop_row,older version of the same report
+30412-6175,2,drop_row,same incident ID and vehicle ID as a later report
+30412-6179,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6180,1,drop_row,older version of the same report
+30412-6180,2,drop_row,same incident ID and vehicle ID as a later report
+30412-6181,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6191,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6242,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6262,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6268,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6269,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6270,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6271,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6272,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6273,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6274,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6275,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6276,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6277,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6278,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6279,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6280,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6281,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6282,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6363,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6371,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6384,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6395,1,drop_row,older version of the same report
+30412-6395,2,drop_row,older version of the same report
+30412-6395,3,drop_row,older version of the same report
+30412-6395,4,drop_row,same incident ID and vehicle ID as a later report
+30412-6436,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6437,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6438,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6439,1,drop_row,older version of the same report
+30412-6439,2,drop_row,same incident ID and vehicle ID as a later report
+30412-6440,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6441,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6442,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6444,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6445,1,drop_row,older version of the same report
+30412-6445,2,drop_row,same incident ID and vehicle ID as a later report
+30412-6446,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6447,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6525,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6528,1,drop_row,older version of the same report
+30412-6528,2,drop_row,same incident ID and vehicle ID as a later report
+30412-6596,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6597,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6598,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6613,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6614,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6616,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6617,1,drop_row,same incident ID and vehicle ID as a later report
+30412-6618,1,drop_row,same incident ID and vehicle ID as a later report
+30412-7840,1,drop_row,older version of the same report
+30412-7840,2,drop_row,same incident ID and vehicle ID as a later report
+30412-8748,1,drop_row,same incident ID and vehicle ID as a later report
+30412-9204,1,drop_row,older version of the same report
+30412-9204,2,drop_row,same incident ID and vehicle ID as a later report
+30412-9268,1,drop_row,same incident ID and vehicle ID as a later report
+30413-3138,1,drop_row,same incident ID and vehicle ID as a later report
+30413-3764,1,drop_row,same incident ID and vehicle ID as a later report
+30413-3943,1,drop_row,same incident ID and vehicle ID as a later report
+30413-4170,1,drop_row,automation system engaged is not ADS
+30413-4378,1,drop_row,same incident ID and vehicle ID as a later report
+30413-6257,1,drop_row,automation system engaged is not ADS
+30413-9723,1,drop_row,older version of the same report
+30414-1391,1,drop_row,older version of the same report
+30414-1540,1,drop_row,older version of the same report
+30414-1718,1,drop_row,same incident ID and vehicle ID as a later report
+30414-1719,1,drop_row,same incident ID and vehicle ID as a later report
+30414-3650,2,drop_row,same incident ID and vehicle ID as a later report
+30450-6116,1,drop_row,automation system engaged is not ADS
+30490-1314,1,drop_row,same incident ID and vehicle ID as a later report
+30490-4473,1,drop_row,automation system engaged is not ADS
+30490-6165,1,drop_row,older version of the same report
+30490-6165,2,drop_row,same incident ID and vehicle ID as a later report
+30490-6590,1,drop_row,same incident ID and vehicle ID as a later report
+30490-8091,1,drop_row,same incident ID and vehicle ID as a later report
+30530-10791,1,drop_row,same incident ID and vehicle ID as a later report
+30530-4264,1,drop_row,automation system engaged is not ADS
+30530-6818,1,drop_row,same incident ID and vehicle ID as a later report
+30530-7141,1,drop_row,same incident ID and vehicle ID as a later report
+30530-7475,1,drop_row,same incident ID and vehicle ID as a later report
+30530-7680,1,drop_row,same incident ID and vehicle ID as a later report
+30530-7891,1,drop_row,same incident ID and vehicle ID as a later report
+30530-7892,1,drop_row,same incident ID and vehicle ID as a later report
+30530-8087,1,drop_row,same incident ID and vehicle ID as a later report
+30530-8577,1,drop_row,same incident ID and vehicle ID as a later report
+30530-8579,1,drop_row,same incident ID and vehicle ID as a later report
+30530-8580,1,drop_row,same incident ID and vehicle ID as a later report
+30530-8670,1,drop_row,same incident ID and vehicle ID as a later report
+30530-9093,1,drop_row,same incident ID and vehicle ID as a later report
+30530-9960,1,drop_row,same incident ID and vehicle ID as a later report
+30531-10633,1,drop_row,same incident ID and vehicle ID as a later report
+30531-10650,1,drop_row,same incident ID and vehicle ID as a later report
+30531-1191,1,drop_row,older version of the same report
+30531-1191,2,drop_row,older version of the same report
+30531-1200,1,drop_row,older version of the same report
+30531-1200,2,drop_row,older version of the same report
+30531-1382,1,drop_row,older version of the same report
+30531-1505,1,drop_row,same incident ID and vehicle ID as a later report
+30531-1618,1,drop_row,older version of the same report
+30531-1761,1,drop_row,older version of the same report
+30531-1782,1,drop_row,older version of the same report
+30531-1795,1,drop_row,same incident ID and vehicle ID as a later report
+30531-1796,1,drop_row,older version of the same report
+30531-1821,1,drop_row,older version of the same report
+30531-1984,1,drop_row,older version of the same report
+30531-1984,2,drop_row,automation system engaged is not ADS
+30531-2,1,drop_row,older version of the same report
+30531-2,2,drop_row,older version of the same report
+30531-2155,1,drop_row,automation system engaged is not ADS
+30531-2156,1,drop_row,automation system engaged is not ADS
+30531-2161,1,drop_row,older version of the same report
+30531-2161,2,drop_row,automation system engaged is not ADS
+30531-2822,1,drop_row,older version of the same report
+30531-2902,1,drop_row,older version of the same report
+30531-3064,1,drop_row,older version of the same report
+30531-3064,2,drop_row,automation system engaged is not ADS
+30531-3065,1,drop_row,older version of the same report
+30531-3065,2,drop_row,automation system engaged is not ADS
+30531-3256,1,drop_row,older version of the same report
+30531-33,1,drop_row,older version of the same report
+30531-33,2,drop_row,older version of the same report
+30531-3342,1,drop_row,older version of the same report
+30531-3546,1,drop_row,older version of the same report
+30531-3626,1,drop_row,older version of the same report
+30531-3809,1,drop_row,older version of the same report
+30531-4108,1,drop_row,older version of the same report
+30531-4492,1,drop_row,older version of the same report
+30531-4506,1,drop_row,older version of the same report
+30531-4719,1,drop_row,older version of the same report
+30531-4719,2,drop_row,older version of the same report
+30531-4719,3,drop_row,older version of the same report
+30531-4720,1,drop_row,older version of the same report
+30531-4721,1,drop_row,older version of the same report
+30531-4721,2,drop_row,older version of the same report
+30531-4726,1,drop_row,older version of the same report
+30531-4883,1,drop_row,same incident ID and vehicle ID as a later report
+30531-4907,1,drop_row,older version of the same report
+30531-5205,1,drop_row,older version of the same report
+30531-5328,1,drop_row,older version of the same report
+30531-5329,1,drop_row,older version of the same report
+30531-5330,1,drop_row,older version of the same report
+30531-5440,1,drop_row,older version of the same report
+30531-5669,1,drop_row,same incident ID and vehicle ID as a later report
+30531-5818,1,drop_row,same incident ID and vehicle ID as a later report
+30531-5871,1,drop_row,older version of the same report
+30531-6,1,drop_row,older version of the same report
+30531-6,2,drop_row,older version of the same report
+30531-6532,1,drop_row,older version of the same report
+30531-6533,1,drop_row,same incident ID and vehicle ID as a later report
+30531-7177,1,drop_row,same incident ID and vehicle ID as a later report
+30531-7696,1,drop_row,same incident ID and vehicle ID as a later report
+30531-7965,1,drop_row,older version of the same report
+30531-8345,1,drop_row,older version of the same report
+30531-8902,1,drop_row,same incident ID and vehicle ID as a later report
+30531-9456,1,drop_row,older version of the same report
+30531-9520,1,drop_row,same incident ID and vehicle ID as a later report
+30571-10171,1,drop_row,automation system engaged is not ADS
+30571-4399,1,drop_row,older version of the same report
+30610-10018,1,drop_row,older version of the same report
+30610-10294,1,drop_row,older version of the same report
+30610-10399,1,drop_row,older version of the same report
+30610-10473,1,drop_row,older version of the same report
+30610-10711,1,drop_row,older version of the same report
+30610-10999,1,drop_row,older version of the same report
+30610-2151,1,drop_row,automation system engaged is not ADS
+30610-2227,1,drop_row,older version of the same report
+30610-2227,2,drop_row,automation system engaged is not ADS
+30610-2584,1,drop_row,older version of the same report
+30610-3072,1,drop_row,older version of the same report
+30610-3158,1,drop_row,older version of the same report
+30610-3215,1,drop_row,older version of the same report
+30610-3508,1,drop_row,older version of the same report
+30610-3703,1,drop_row,older version of the same report
+30610-3703,2,drop_row,older version of the same report
+30610-3719,1,drop_row,older version of the same report
+30610-3752,1,drop_row,older version of the same report
+30610-4810,1,drop_row,older version of the same report
+30610-4814,1,drop_row,older version of the same report
+30610-4993,1,drop_row,older version of the same report
+30610-4994,1,drop_row,older version of the same report
+30610-4995,1,drop_row,older version of the same report
+30610-5225,1,drop_row,older version of the same report
+30610-5232,1,drop_row,older version of the same report
+30610-6592,1,drop_row,older version of the same report
+30610-7578,1,drop_row,older version of the same report
+30610-7589,1,drop_row,older version of the same report
+30610-7819,1,drop_row,older version of the same report
+30610-8201,1,drop_row,older version of the same report
+30610-8290,1,drop_row,older version of the same report
+30610-8956,1,drop_row,older version of the same report
+30711-1759,1,drop_row,older version of the same report
+30711-1759,2,drop_row,older version of the same report
+30711-1759,3,drop_row,same incident ID and vehicle ID as a later report
+30711-7848,1,drop_row,automation system engaged is not ADS
+30792-6114,1,drop_row,automation system engaged is not ADS
+30792-8115,1,drop_row,automation system engaged is not ADS
+31101-10433,1,drop_row,automation system engaged is not ADS
+31101-7044,1,drop_row,older version of the same report
+31101-9685,1,drop_row,automation system engaged is not ADS
+33257-8085,1,drop_row,automation system engaged is not ADS
+33257-8638,1,drop_row,automation system engaged is not ADS
+33257-8867,1,drop_row,automation system engaged is not ADS
+33495-6725,1,drop_row,automation system engaged is not ADS
+33495-6726,1,drop_row,automation system engaged is not ADS
+502-1163,1,drop_row,older version of the same report
+502-1163,2,drop_row,older version of the same report
+502-1697,1,drop_row,older version of the same report
+502-18,1,drop_row,older version of the same report
+502-2178,1,drop_row,older version of the same report
+502-2479,1,drop_row,older version of the same report
+502-2973,1,drop_row,older version of the same report
+502-3140,1,drop_row,older version of the same report
+502-3914,1,drop_row,older version of the same report
+540-1517,1,drop_row,older version of the same report
+540-2177,1,drop_row,older version of the same report
+540-2177,2,drop_row,same incident ID and vehicle ID as a later report
+540-2220,1,drop_row,older version of the same report
+540-2512,1,drop_row,older version of the same report
+540-2590,1,drop_row,older version of the same report
+540-2594,1,drop_row,older version of the same report
+540-2706,1,drop_row,older version of the same report
+540-2827,1,drop_row,older version of the same report
+540-3083,1,drop_row,older version of the same report
+540-3085,1,drop_row,older version of the same report
+540-3283,1,drop_row,older version of the same report
+540-3753,1,drop_row,older version of the same report
+540-3753,2,drop_row,older version of the same report
+540-4019,1,drop_row,older version of the same report
+540-4019,2,drop_row,older version of the same report
+540-4524,1,drop_row,older version of the same report
+540-4541,1,drop_row,older version of the same report
+540-4541,2,drop_row,older version of the same report
+540-4832,1,drop_row,older version of the same report
+540-4965,1,drop_row,older version of the same report
+540-5000,1,drop_row,older version of the same report
+540-5102,1,drop_row,older version of the same report
+540-5102,2,drop_row,older version of the same report
+540-5137,1,drop_row,older version of the same report
+540-5141,1,drop_row,older version of the same report
+540-5227,1,drop_row,older version of the same report
+540-5296,1,drop_row,older version of the same report
+540-5297,1,drop_row,older version of the same report
+540-5425,1,drop_row,older version of the same report
+540-5425,2,drop_row,older version of the same report
+540-5445,1,drop_row,older version of the same report
+540-5688,1,drop_row,older version of the same report
+540-5987,1,drop_row,older version of the same report
+540-6070,1,drop_row,older version of the same report
+540-6148,1,drop_row,older version of the same report
+540-6148,2,drop_row,older version of the same report
+540-6151,1,drop_row,older version of the same report
+540-6162,1,drop_row,older version of the same report
+540-6163,1,drop_row,older version of the same report
+540-6178,1,drop_row,older version of the same report
+540-6189,1,drop_row,older version of the same report
+540-6293,1,drop_row,older version of the same report
+540-6294,1,drop_row,older version of the same report
+540-6304,1,drop_row,older version of the same report
+540-6400,1,drop_row,older version of the same report
+540-6400,2,drop_row,older version of the same report
+540-6400,3,drop_row,older version of the same report
+540-6454,1,drop_row,older version of the same report
+540-6468,1,drop_row,older version of the same report
+540-6530,1,drop_row,older version of the same report
+540-7876,1,drop_row,older version of the same report
+540-9211,1,drop_row,older version of the same report
+669-10862,1,drop_row,same incident ID and vehicle ID as a later report
+669-1762,1,drop_row,older version of the same report
+669-1762,2,drop_row,older version of the same report
+669-5206,1,drop_row,older version of the same report
+669-5206,2,drop_row,older version of the same report
+669-5206,3,drop_row,automation system engaged is not ADS
+669-5837,1,drop_row,same incident ID and vehicle ID as a later report
+669-7320,1,drop_row,same incident ID and vehicle ID as a later report
+669-8496,1,drop_row,older version of the same report
+753-7780,1,drop_row,older version of the same report
+753-7780,2,drop_row,automation system engaged is not ADS
+855-10223,1,drop_row,automation system engaged is not ADS
+855-2464,1,drop_row,older version of the same report
+855-3183,1,drop_row,older version of the same report
+855-4460,1,drop_row,automation system engaged is not ADS
+855-5058,1,drop_row,automation system engaged is not ADS
+988-3684,1,drop_row,older version of the same report
+988-5310,1,drop_row,automation system engaged is not ADS
+988-9975,1,drop_row,same incident ID and vehicle ID as a later report

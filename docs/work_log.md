@@ -62,7 +62,38 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
 - At the student's request, AI rewrote the report text in simpler English. Numbers and
   structure are unchanged.
 
+- Commits `ef2ea7b` and `c26a5bb` are pushed to GitHub. Branches were deleted; from now on
+  commits go straight to `master`.
+
+## 2026-12-02
+
+### Step B: data cleaning and missing values
+- The student pointed to the STAT467 project (`~/Documents/private/projects/stat467-skillcraft`)
+  as the model for how missing values are handled. Adopted from it: a log of every removed
+  row, Little's MCAR test (function adapted into `src/missing_data.py`), the
+  Observation / Statistical evidence / Conclusion format and a conclusion file with
+  decisions and likely oral questions. Not adopted: imputation, which the course here
+  places after the exploratory analysis.
+- `src/01_build_clean.py` now also writes `data/processed/cleaning_log_<source>.csv`
+  (current: 47 older versions, 1 duplicate). Table values did not change.
+- `src/02_tidy_checks.py`: no repeated IDs, label variants or impossible values; 16 speed
+  and movement contradictions flagged and kept. The one removed duplicate is the same
+  Motional vehicle reported by both Hyundai and Motional.
+- `src/03_missingness.py`: 17 missing predictor values. All 15 missing Within ODD values are
+  company confidentiality claims (Nuro 8 of 8); the dependence on company is strong
+  (V = 0.945) and Little's test rejects MCAR. 28 unknown injury statuses depend on company,
+  partner type and speed. Figure 1 added to the report.
+- Written up in [step B conclusion](conclusions/step_b_data_cleaning.md); report Methods and
+  Results updated (5 pages).
+- At the student's request, AI built `notebooks/step_b_data_cleaning.ipynb`: it repeats
+  every step of step B on the raw file and shows the outputs (executed, 0 errors). A first
+  version looked up older report versions for the confidentiality flag and counted 30
+  claims; fixed to use the cleaned rows (15 of 15, matching the script).
+- Not done: imputation, and any change to the table, pending the decisions below.
+
 ### Waiting on the student
-- Instructor: are 17 missing predictor values (0.08% of cells) enough, or must 5-10% be
+- Instructor: are 17 missing predictor values (0.09% of cells) enough, or must 5-10% be
   created?
-- Decide: drop `within_odd`; how to treat weather.
+- Decide: drop `within_odd` (recommended); how to treat weather; how to handle the single
+  missing road type and movement.
+- Next step: exploratory analysis (step C), before any imputation.

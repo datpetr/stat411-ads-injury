@@ -1,15 +1,15 @@
 # Report checklist
 
-Status: 2026-11-26. Source: [official guidelines](../course_guidelines.md).
+Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
 **Due: 27 December 2026, 11:59 p.m.** (ODTUCLASS-Turnitin).
 
 ## Urgent: check with the instructor
 - [x] **Dataset approval received** (confirmed by the student, 26 November 2026). Not
       recorded: the approved link, and whether using only the current file was discussed.
 - [ ] **Missing data.** The rule: the dataset must contain missing values; if it does not,
-      create 5-10%. Current table: 17 of 20,928 predictor cells (0.08%), 17 of 1,744
-      records (0.97%), plus 28 unknown outcomes. Is that enough, or must we create 5-10%?
-      (0.08% and 0.97% from a one-off check of `sgo_ads_clean_current.csv`.)
+      create 5-10%. Current table: 17 of 19,184 predictor cells (0.09%, weather left out),
+      17 of 1,744 records (0.97%), plus 28 unknown outcomes (`src/03_missingness.py`).
+      Is that enough, or must we create 5-10%? **Still unanswered.**
 
 ## Dataset rules
 - [x] At least 200 observations and 10 variables (1,744 records; 12 candidate predictors)
@@ -18,8 +18,9 @@ Status: 2026-11-26. Source: [official guidelines](../course_guidelines.md).
 
 ## Report content
 - [ ] A. Introduction and data source: problem, aim, variables (drafted)
-- [ ] B. Cleaning: tidy data (drafted); missingness mechanism MCAR/MAR/MNAR; imputation;
-      before/after distributions very similar
+- [ ] B. Cleaning. Done: tidy data (`src/02_tidy_checks.py`, cleaning log); missingness
+      mechanism (`src/03_missingness.py`, [conclusion](../conclusions/step_b_data_cleaning.md)).
+      **Open: imputation** (after EDA) and before/after distributions very similar
 - [ ] C. EDA **before imputation**: descriptives, histograms, box plots; correlation matrix
       and scatter plots; chi-square, odds ratios, Cramer's V; mosaic plots or box plots
       with jitter
@@ -37,7 +38,7 @@ Status: 2026-11-26. Source: [official guidelines](../course_guidelines.md).
 ## Format
 - [x] Article form: Abstract, Introduction, Methods, Results, Conclusion
       (`report/`, `uv run python src/report.py`)
-- [ ] 5 to 8 pages (draft: 3)
+- [x] 5 to 8 pages (draft: 5; will grow with results)
 - [ ] IEEE conference format. The draft imitates it: `IEEEtran.cls` is not installed
 - [ ] Times New Roman 12 pt. The draft uses a Times-like font; Times New Roman is not
       installed

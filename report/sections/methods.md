@@ -1,7 +1,7 @@
 # Methods
 
-*So far, only data cleaning has been done. The other parts describe our plan. They will be
-updated to show what we actually do.*
+*Data cleaning and the missing-value analysis are done. The other parts describe our plan.
+They will be updated to show what we actually do.*
 
 ## Data Cleaning
 
@@ -19,14 +19,29 @@ For the predictors, we treated blank, unknown and hidden (redacted) answers as m
 There is one exception: an unknown crash partner was placed in the "Other/unknown" group.
 We combined the crash partners into five groups.
 
-## Exploratory Analysis and Missing Data
+We then checked for repeated reports, labels written in different ways, values outside
+possible ranges, and answers that contradict each other. We wrote every removed record
+and the reason into a cleaning log.
 
-First, we will summarize and plot the data. Then we will study the pattern of missing
-values and test it. Only after that will we fill in missing values (imputation). Finally,
-we will compare each filled-in variable before and after.
+## Missing Data Analysis
 
-To measure the link between each categorical predictor and injury, we will use chi-square
-tests, odds ratios with 95% confidence intervals, and Cramér's V.
+We counted missing values for each variable. To study why values are missing, we compared
+the share of missing values between reporting companies. We used a permutation test with
+a fixed seed: we shuffled the missing-or-not labels 10,000 times and counted how often the
+shuffled data looked at least as different between companies as the real data. We report
+Cramér's V as the effect size. We also used Little's test, which checks whether data are
+missing completely at random. It assumes normally distributed data, so we use it only as
+supporting evidence. To see what is linked to a missing injury status, we fitted a
+logistic regression with the missing status as the outcome.
+
+Only after the exploratory analysis will we fill in missing values. We will then compare
+each filled-in variable before and after.
+
+## Exploratory Analysis
+
+We will summarize and plot the data first. To measure the link between each categorical
+predictor and injury, we will use chi-square tests, odds ratios with 95% confidence
+intervals, and Cramér's V.
 
 ## Confirmatory Analysis
 

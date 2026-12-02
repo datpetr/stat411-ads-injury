@@ -22,6 +22,8 @@ part of the main analysis.
 uv sync
 uv run python src/01_build_clean.py                    # main table (current)
 uv run python src/01_build_clean.py --source archive   # archive table, for later
+uv run python src/02_tidy_checks.py                    # duplicates, contradictions
+uv run python src/03_missingness.py                    # missing values and why
 uv run python src/report.py                            # report/build/report.pdf
 ```
 
@@ -40,8 +42,10 @@ uv run python src/comparison/03_cross_file_duplicates.py
 | Folder | Content |
 |---|---|
 | `data/raw/` | both NHTSA ADS files |
-| `data/processed/` | `sgo_ads_clean_current.csv` (**main**), `sgo_ads_clean_archive.csv` (later), incident groups for each |
-| `src/` | main analysis scripts |
+| `data/processed/` | `sgo_ads_clean_current.csv` (**main**), `sgo_ads_clean_archive.csv` (later), incident groups and a cleaning log for each |
+| `src/` | main analysis scripts; `missing_data.py` holds Little's test |
+| `reports/figures/` | figures from the main scripts |
+| `notebooks/` | `step_b_data_cleaning.ipynb`: step B shown step by step, with results |
 | `src/comparison/` | current against archive checks |
 | `reports/tables/` | tables from the main scripts |
 | `reports/comparison/` | tables from the comparison scripts |
@@ -57,7 +61,8 @@ Read the tables with `keep_default_na=False, na_values=['']`, otherwise the leve
 |---|---|
 | Data build (current) | done; not verified against the student's own files |
 | File comparison and reporting rules | done; led to the current-only decision |
-| B missing data, C EDA, D tests, E features, F models, G evaluation | not started |
+| B cleaning and missingness mechanism ([conclusion](docs/conclusions/step_b_data_cleaning.md)) | done; **imputation not done** (after EDA) |
+| C EDA, D tests, E features, F models, G evaluation | not started |
 
 ## Data
 

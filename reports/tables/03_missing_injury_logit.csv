@@ -1,0 +1,7 @@
+term,odds_ratio,ci_low,ci_high,p_value
+Zoox,9.183,3.691,22.848,0.0
+other_company,0.412,0.044,3.896,0.439
+speed_10mph,1.376,1.04,1.821,0.025
+night_or_early,1.062,0.472,2.39,0.884
+partner_vulnerable_user,5.136,1.596,16.53,0.006
+no_operator,1.589,0.446,5.664,0.475

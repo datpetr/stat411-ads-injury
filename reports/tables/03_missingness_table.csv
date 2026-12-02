@@ -1,0 +1,13 @@
+variable,missing,percent
+crash_with,0,0.0
+roadway_type,1,0.06
+sv_movement,1,0.06
+operator_type,0,0.0
+within_odd,15,0.86
+speed_mph,0,0.0
+model_year,0,0.0
+hour,0,0.0
+inc_month,0,0.0
+n_sv_contact,0,0.0
+n_cp_contact,0,0.0
+injury,28,1.61

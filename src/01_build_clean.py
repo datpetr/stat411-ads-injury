@@ -63,11 +63,24 @@ log("1. raw rows", len(x))
 
 x["_version"] = x["Report Version"].astype(int)
 x["_submitted"] = pd.to_datetime(x["Report Submission Date"], format="%b-%Y")
+dropped = []  # cleaning log: every removed row and why
+
+
+def drop_log(before, after, reason):
+    gone = before.loc[~before.index.isin(after.index)]
+    dropped.append(pd.DataFrame({"report_id": gone["Report ID"], "version": gone["_version"],
+                                 "action": "drop_row", "reason": reason}))
+
+
 x = x.sort_values(["_version", "_submitted", "Report ID"], kind="stable")
+before = x
 x = x.drop_duplicates("Report ID", keep="last")
+drop_log(before, x, "older version of the same report")
 log("2. latest version per Report ID", len(x))
 
+before = x
 x = x[x["Automation System Engaged?"] == "ADS"]
+drop_log(before, x, "automation system engaged is not ADS")
 log("3. ADS engaged", len(x))
 
 # Month-only dates: break ties by version, then Report ID
@@ -75,7 +88,9 @@ key = ["Same Incident ID", "Same Vehicle ID"]
 x = x.sort_values(["_submitted", "_version", "Report ID"], kind="stable")
 blank = x[key].apply(lambda s: s.str.strip().eq("")).all(axis=1)
 log("   rows with blank incident and vehicle ID", int(blank.sum()))
+before = x
 x = x[blank | ~x.duplicated(key, keep="last")].sort_values("Report ID")  # keep blank-ID rows
+drop_log(before, x, "same incident ID and vehicle ID as a later report")
 log("4. one row per incident and vehicle", len(x))
 
 roadway = clean_text(x["Roadway Type"])
@@ -125,6 +140,8 @@ incident_id = x["Same Incident ID"].str.strip()
 incident_id = incident_id.mask(incident_id.eq(""), "blank_" + x["Report ID"])
 pd.DataFrame({"report_id": x["Report ID"], "same_incident_id": incident_id}).to_csv(
     OUT / f"incident_groups_{source}.csv", index=False)
+pd.concat(dropped).sort_values(["report_id", "version"]).to_csv(
+    OUT / f"cleaning_log_{source}.csv", index=False)
 pd.DataFrame(counts).to_csv(TABLES / f"01_row_counts_{source}.csv", index=False)
 missing.rename("n_missing").to_csv(TABLES / f"01_missing_counts_{source}.csv", index_label="column")
 
