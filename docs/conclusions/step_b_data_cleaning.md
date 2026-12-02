@@ -1,6 +1,6 @@
 # Step B conclusion: data cleaning and missing values
 
-Status: cleaning and missingness analysis done (2 December 2026). **Imputation is not done:** the course says to explore the data first. Format follows the STAT467 module 01 conclusion.
+Status: cleaning and missingness analysis done (2 December 2026). Imputation was done afterwards, once the exploratory analysis was finished: see [step_b_imputation.md](step_b_imputation.md). Format follows the STAT467 module 01 conclusion.
 
 ## Objective
 One tidy table for the current ADS file, and a clear account of which values are missing and why.

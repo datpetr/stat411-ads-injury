@@ -77,7 +77,7 @@ brackets.](figures/03_missing_by_company.pdf){#fig:miss width=75%}
 We do not fill in the missing injury status, because it is the outcome we study. These
 records leave the modelling data. If all 28 were injuries, the injury share would be 11.8%
 instead of 10.2%. Road type and movement each have one missing value, which is too few to
-test. We will fill in missing predictor values only after the exploratory analysis.
+test. They are filled in after the exploratory analysis (see Imputation).
 
 ## Exploratory Analysis
 
@@ -143,6 +143,22 @@ agree (0.042, 0.21 and 0.25).
 Injury rates are similar for Waymo and other companies (10.6% and 9.2%) and for 2025 and
 2026 (11.0% and 10.1%), so company and year do not look like confounders here. However,
 operator type mostly shows which company reported: Cramér's V between them is 0.65.
+
+## Imputation
+
+Logistic regression recovered the most hidden values (\fref{fig:imp}): 74% for road type and
+72% for vehicle movement, against 69% and 65% for k-NN, and 68% and 43% for the most common
+value. We used it to fill in the 17 missing values: one road type (street), one vehicle
+movement (proceeding straight) and the 15 hidden Within ODD answers ("Yes"). The last is
+only an assumption, because the companies hid the answer. Even the best method guesses
+wrong about a quarter of the time, so the filled-in values are uncertain.
+
+![Share of hidden known values that each method recovered (mean of 30 repeats; bars show one standard deviation).](figures/05_imputation_accuracy.pdf){#fig:imp width=100%}
+
+After filling in, the share of every category changed by less than 0.04 percentage points, so
+the distributions are practically the same as before. The chi-square tests against injury
+were also almost unchanged (road type 15.13 without and 15.12 with the filled-in value;
+vehicle movement 17.12 and 17.12).
 
 ## Confirmatory Analysis
 

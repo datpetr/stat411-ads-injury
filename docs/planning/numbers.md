@@ -30,6 +30,11 @@ Update this file whenever a number enters or changes in `report/`.
 | Odds ratios: vulnerable road user 7.04 (3.77 to 13.12); parking lot 0.11 (0.03 to 0.45) | Results | `reports/tables/04_odds_ratios.csv` |
 | Company 10.6% and 9.2%, year 11.0% and 10.1%; V operator type and company 0.65 | Results | `04_chi_square.csv`, `04_injury_rate_by_level.csv`, `04_cramers_v_predictors.csv` |
 
+| Share of hidden values recovered: road type 68, 69, 74%; movement 43, 65, 72% (most common, k-NN, logistic); Fig. 4 | Results, Fig. 4 | `src/05_imputation.py`, `reports/tables/05_imputation_accuracy.csv` (seeds 411 to 440) |
+| 17 values filled: street, proceeding straight, 15 x "Yes" | Results | `reports/tables/05_imputed_values.csv` |
+| Largest change in a category share below 0.04 points | Results | `reports/tables/05_distribution_before_after.csv` |
+| Chi-square with and without filled values: 15.13 and 15.12; 17.12 and 17.12 | Results | `reports/tables/05_sensitivity_complete_vs_filled.csv` |
+
 ## Not from a script
 
 | Statement | Source |

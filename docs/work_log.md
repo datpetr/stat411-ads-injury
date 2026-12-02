@@ -113,9 +113,39 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   earlier text saying no numeric variable separated the groups was wrong and was corrected
   in the notebook, conclusion and report.
 
+### Step B, part 3: imputation
+- `src/imputation.py` (class `CategoricalImputer`: `fit` on training rows, `transform` on any
+  rows; never uses injury), `src/05_imputation.py`, notebook `notebooks/step_b2_imputation.ipynb`,
+  [conclusion](conclusions/step_b_imputation.md).
+- Methods compared by hiding 10% of known values (30 repeats): logistic regression recovers
+  the most (road type 74%, movement 72%) against k-NN (69%, 65%) and the most common value
+  (68%, 43%). Logistic regression was used. k-NN had been the first idea; the comparison
+  overturned it.
+- 17 values filled and flagged in `data/processed/sgo_ads_imputed_current.csv`: street,
+  proceeding straight, and 15 Within ODD answers as "Yes" (an assumption; the variable is
+  still proposed to be dropped). Category shares change by at most 0.04 points; the
+  chi-square tests against injury barely change.
+- Report: Methods and Results got an Imputation section and Fig. 4. It is now 7 pages, so
+  earlier text needs trimming before steps D to G are added (limit 8).
+
+### Step B, part 4: predictive mean matching on numeric variables (optional test)
+- The student asked about PMM. It does not apply to the 17 missing values (categories), and no
+  numeric predictor has a missing value. At the student's request AI tested it anyway:
+  `NumericImputer` in `src/imputation.py`, `src/06_numeric_imputation_test.py`, notebook
+  `notebooks/step_b3_numeric_imputation_test.ipynb`,
+  [conclusion](conclusions/step_b_numeric_imputation_test.md). Nothing was filled in and no
+  saved data changed; known values were hidden in copies (30 repeats).
+- Result: a trade-off. Regression and k-NN have the lowest error where the other variables are
+  informative (speed 0.67 and 0.78 of the mean method's error, partner contact areas 0.57 and
+  0.67). PMM has a larger error (0.76 to 1.41) but is the only method that keeps each variable's
+  distribution (KS 0.016 to 0.078 against 0.107 to 0.688), keeps whole numbers (100%) and the zero
+  spike of speed (50.5% zeros against 50.2% true; regression 20%, mean 0%).
+- Not added to the report (page limit). Ready if the instructor requires 5-10% missing values.
+- Fixed while checking: a double rounding turned a KS value of 0.107 into 0.108 in the saved table.
+
 ### Waiting on the student
 - Instructor: are 17 missing predictor values (0.09% of cells) enough, or must 5-10% be
-  created?
-- Decide: drop `within_odd` (recommended); how to treat weather; how to handle the single
-  missing road type and movement.
-- Next steps: imputation (now allowed, EDA is done) and step D, confirmatory tests.
+  created? If it must, the imputation comparison is repeated on that version, with PMM for
+  numeric variables.
+- Decide: drop `within_odd` (recommended); weather.
+- Next step: D, confirmatory tests.

@@ -20,7 +20,9 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
 - [ ] A. Introduction and data source: problem, aim, variables (drafted)
 - [ ] B. Cleaning. Done: tidy data (`src/02_tidy_checks.py`, cleaning log); missingness
       mechanism (`src/03_missingness.py`, [conclusion](../conclusions/step_b_data_cleaning.md)).
-      **Open: imputation** (after EDA) and before/after distributions very similar
+      Imputation done after EDA (`src/05_imputation.py`,
+      [conclusion](../conclusions/step_b_imputation.md)); before/after distributions very
+      similar (max change 0.04 points). **Open:** the 5-10% rule (instructor)
 - [x] C. EDA **before imputation**: descriptives, histograms, box plots with jitter;
       correlation matrix and scatter plots; chi-square, odds ratios, Cramer's V; mosaic plot
       (`src/04_eda.py`, [conclusion](../conclusions/step_c_eda.md)). Scatter plots are in the
@@ -39,7 +41,7 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
 ## Format
 - [x] Article form: Abstract, Introduction, Methods, Results, Conclusion
       (`report/`, `uv run python src/report.py`)
-- [x] 5 to 8 pages (draft: 5; will grow with results)
+- [x] 5 to 8 pages (draft: 7; **trim earlier text** before adding steps D to G)
 - [ ] IEEE conference format. The draft imitates it: `IEEEtran.cls` is not installed
 - [ ] Times New Roman 12 pt. The draft uses a Times-like font; Times New Roman is not
       installed

@@ -34,8 +34,7 @@ missing completely at random. It assumes normally distributed data, so we use it
 supporting evidence. To see what is linked to a missing injury status, we fitted a
 logistic regression with the missing status as the outcome.
 
-Only after the exploratory analysis will we fill in missing values. We will then compare
-each filled-in variable before and after.
+We did not fill in any missing value before the exploratory analysis.
 
 ## Exploratory Analysis
 
@@ -46,6 +45,18 @@ V and odds ratios with 95% confidence intervals. When many cells had small expec
 we also computed a permutation p-value with a fixed seed. Records with a missing value of a
 variable were left out of its comparison. We did not fill in any missing values for this
 step.
+
+## Imputation
+
+After the exploratory analysis, we filled in the missing predictor values. We compared three
+methods: the most common value, k-nearest neighbours (k = 5) and logistic regression. They
+use the other predictors as inputs. They never use the injury outcome. Only 17 values are
+missing, so they cannot show which method is best. We therefore hid 10% of the known values
+of a variable, let each method guess them and counted the correct guesses. We repeated this
+30 times with fixed seeds, without changing the saved data. We then compared the share of
+each category before and after filling in, and repeated the chi-square test against injury
+with and without the filled-in values. In modelling, the method is fitted again on the
+training part of each cross-validation fold, so no information from the test part is used.
 
 ## Confirmatory Analysis
 
