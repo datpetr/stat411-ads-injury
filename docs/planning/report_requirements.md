@@ -43,16 +43,18 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
       SMOTE, ROSE or cost-sensitive; balanced against imbalanced (`src/18_logistic.py`,
       `src/19_penalized.py`, `src/20_balancing.py`, [plan](step_f_plan.md),
       [conclusion](../conclusions/step_f_models.md))
-- [ ] G. Models with all features, selected features and reduced dimensions; compare with
+- [x] G. Models with all features, selected features and reduced dimensions; compare with
       penalized and balanced models; sensitivity, specificity, Kappa, ROC/AUC, F1;
       interpret coefficients against the EDA; say which assumptions held
+      (`src/21_evaluation.py`, [plan](step_g_plan.md),
+      [conclusion](../conclusions/step_g_evaluation.md))
 - [ ] Sensitivity analysis on manual-driving records (our addition, not required)
 
 ## Format
 - [x] Article form: Abstract, Introduction, Methods, Results, Conclusion
       (`report/`, `uv run python src/report.py`)
-- [ ] 6 to 8 pages (the newly pasted guidelines say 6 to 8 in section 4; draft: 8 with step F,
-      references half of page 8; **trim needed before step G is written**)
+- [x] 6 to 8 pages (the newly pasted guidelines say 6 to 8 in section 4): 8 pages with
+      step G and the conclusion, after removing Fig. 2
 - [ ] IEEE conference format. The draft imitates it: `IEEEtran.cls` is not installed
 - [ ] Times New Roman 12 pt. The draft uses a Times-like font; Times New Roman is not
       installed

@@ -62,6 +62,13 @@ Update this file whenever a number enters or changes in `report/`.
 | Model ORs: vulnerable road user 6.0, parking 0.11, night 1.74, 3+ areas 6.6 | Results (Models) | `reports/tables/18_odds_ratios.csv` |
 | Table VI and text: AUC, sensitivity, specificity, kappa, calibration slope and intercept, Brier, threshold 0.12; Holm p = 0.03 for the slopes | Results, Table VI | `src/20_balancing.py`, `reports/tables/20_summary.csv`, `20_comparisons.csv` (outer folds of step E, seeds 411 to 425 inner) |
 | 815 distinct profiles in 1,372 records | Results (Features) | `reports/tables/16_facts.csv` |
+| Table VII: test AUC, sensitivity, specificity, kappa, F1, calibration slope; test set 344 records, 36 injuries | Results, Table VII | `src/21_evaluation.py`, `reports/tables/21_test_metrics.csv` (settings fixed first in `21_final_settings.csv`) |
+| Selected model AUC 0.687 (0.594 to 0.780), sensitivity 0.50 (0.34 to 0.66), 18 of 36; accuracy 0.66 to 0.75; intercept about 0, slope 0.53 to 0.67 | Results (Models) | `reports/tables/21_test_metrics.csv` |
+| DeLong Holm p = 1.0 for all 23; McNemar Holm p < 0.001 for SMOTE-NC (all, PCA, penalized) and ROSE-PCA; specificity 0.36 to 0.38, sensitivity 0.75 to 0.78 | Results (Models) | `reports/tables/21_test_comparisons.csv`, `21_test_metrics.csv` |
+| Test AUC below CV mean by 0.05 (selected) and 0.08 to 0.11; 19 of 24 within 2 SD | Results (Models) | `reports/tables/21_cv_vs_test.csv` |
+| Firth all-features test AUC 0.660 | Results (Models) | `reports/tables/21_firth_test.csv` |
+| Archive: 1,457 records, 139 injuries; AUC 0.68 to 0.70; intercept -0.45 to -0.78 | Results (Models) | `reports/tables/21_archive.csv` |
+| Interpretation ORs (6.0, 6.6, 0.11, 0.25, 1.74, 0.29) and same signs for penalized models | Results, Conclusion, Abstract | `reports/tables/21_interpretation.csv` |
 
 ## Not from a script
 

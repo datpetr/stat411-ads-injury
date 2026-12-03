@@ -1,0 +1,42 @@
+test,model,against,difference,statistic,p,p_holm,discordant
+DeLong AUC,logistic (selected) | SMOTE-NC,logistic (selected) | none,-0.02732683982683981,-1.4224620999984063,0.15489214643645074,1.0,
+DeLong AUC,logistic (selected) | ROSE,logistic (selected) | none,0.00027056277056269895,0.026390239086181003,0.9789460795208897,1.0,
+DeLong AUC,logistic (selected) | cost-sensitive,logistic (selected) | none,-0.016955266955267168,-1.2049731249479219,0.22821367701762274,1.0,
+DeLong AUC,logistic (all) | none,logistic (selected) | none,-0.030122655122655106,-1.475512545680427,0.1400747978969754,1.0,
+DeLong AUC,logistic (all) | SMOTE-NC,logistic (selected) | none,-0.05708874458874469,-1.7528310765754882,0.0796310071355239,1.0,
+DeLong AUC,logistic (all) | ROSE,logistic (selected) | none,-0.032016594516594554,-1.4800231423260524,0.13886707076580704,1.0,
+DeLong AUC,logistic (all) | cost-sensitive,logistic (selected) | none,-0.031746031746031855,-1.3941899844012333,0.1632602416048664,1.0,
+DeLong AUC,logistic (PCA) | none,logistic (selected) | none,-0.06439393939393945,-1.6813835623674123,0.09268843625028599,1.0,
+DeLong AUC,logistic (PCA) | SMOTE-NC,logistic (selected) | none,-0.08730158730158755,-1.9153187866983168,0.05545186115888365,1.0,
+DeLong AUC,logistic (PCA) | ROSE,logistic (selected) | none,-0.0477092352092352,-1.2850019852592534,0.19879159028853777,1.0,
+DeLong AUC,logistic (PCA) | cost-sensitive,logistic (selected) | none,-0.059253246753246835,-1.6046302463900304,0.1085752009648123,1.0,
+DeLong AUC,Ridge (all) | none,logistic (selected) | none,-0.02867965367965364,-1.4045306860592002,0.16016088058377165,1.0,
+DeLong AUC,Ridge (all) | SMOTE-NC,logistic (selected) | none,-0.05465367965367973,-1.7874549184548418,0.07386399221206733,1.0,
+DeLong AUC,Ridge (all) | ROSE,logistic (selected) | none,-0.031024531024531177,-1.5260238874103287,0.1270039156088737,1.0,
+DeLong AUC,Ridge (all) | cost-sensitive,logistic (selected) | none,-0.031385281385281405,-1.3744925303433084,0.16928882764040964,1.0,
+DeLong AUC,Lasso (all) | none,logistic (selected) | none,-0.02741702741702734,-1.3915036603858553,0.16407275044610914,1.0,
+DeLong AUC,Lasso (all) | SMOTE-NC,logistic (selected) | none,-0.05708874458874469,-1.7886104816423005,0.07367756862884571,1.0,
+DeLong AUC,Lasso (all) | ROSE,logistic (selected) | none,-0.0287698412698415,-1.3665173206718384,0.17177664817266725,1.0,
+DeLong AUC,Lasso (all) | cost-sensitive,logistic (selected) | none,-0.031114718614718595,-1.348223756060789,0.17758642606919461,1.0,
+DeLong AUC,Elastic Net (all) | none,logistic (selected) | none,-0.02750721500721498,-1.369953731168179,0.17070134535207426,1.0,
+DeLong AUC,Elastic Net (all) | SMOTE-NC,logistic (selected) | none,-0.05519480519480535,-1.768811670544787,0.07692530850630654,1.0,
+DeLong AUC,Elastic Net (all) | ROSE,logistic (selected) | none,-0.030483405483405668,-1.4960252209711626,0.13464708291695274,1.0,
+DeLong AUC,Elastic Net (all) | cost-sensitive,logistic (selected) | none,-0.029761904761904767,-1.3099267108600456,0.19022063002194345,1.0,
+McNemar (exact),logistic (selected) | SMOTE-NC,logistic (selected) | none,0.005813953488372103,5.0,0.7744140625,1.0,12.0
+McNemar (exact),logistic (selected) | ROSE,logistic (selected) | none,-0.0174418604651162,2.0,0.109375,0.984375,10.0
+McNemar (exact),logistic (selected) | cost-sensitive,logistic (selected) | none,0.0,0.0,1.0,1.0,0.0
+McNemar,logistic (all) | SMOTE-NC,logistic (all) | none,-0.34593023255813954,94.72108843537416,2.1919158163534084e-22,3.945448469436135e-21,147.0
+McNemar (exact),logistic (all) | ROSE,logistic (all) | none,-0.029069767441860406,3.0,0.021270751953125,0.233978271484375,16.0
+McNemar (exact),logistic (all) | cost-sensitive,logistic (all) | none,-0.03197674418604646,3.0,0.012725830078125,0.1527099609375,17.0
+McNemar,logistic (PCA) | SMOTE-NC,logistic (PCA) | none,-0.1133720930232558,25.333333333333332,4.82301637510344e-07,6.2699212876344714e-06,57.0
+McNemar,logistic (PCA) | ROSE,logistic (PCA) | none,-0.25581395348837205,68.80909090909091,1.0847151553570595e-16,1.5186012174998833e-15,110.0
+McNemar (exact),logistic (PCA) | cost-sensitive,logistic (PCA) | none,0.0029069767441860517,4.0,1.0,1.0,9.0
+McNemar,Ridge (all) | SMOTE-NC,Ridge (all) | none,-0.3052325581395348,78.94890510948905,6.373725013961e-19,9.5605875209415e-18,137.0
+McNemar (exact),Ridge (all) | ROSE,Ridge (all) | none,-0.011627906976744096,2.0,0.2890625,1.0,8.0
+McNemar (exact),Ridge (all) | cost-sensitive,Ridge (all) | none,-0.0174418604651162,3.0,0.14599609375,1.0,12.0
+McNemar,Lasso (all) | SMOTE-NC,Lasso (all) | none,-0.32848837209302323,87.72027972027972,7.539736868439882e-21,1.28175526763478e-19,143.0
+McNemar (exact),Lasso (all) | ROSE,Lasso (all) | none,-0.014534883720930147,4.0,0.266845703125,1.0,13.0
+McNemar (exact),Lasso (all) | cost-sensitive,Lasso (all) | none,-0.023255813953488302,3.0,0.057373046875,0.57373046875,14.0
+McNemar,Elastic Net (all) | SMOTE-NC,Elastic Net (all) | none,-0.3110465116279069,79.68794326241135,4.384681404398497e-19,7.015490247037595e-18,141.0
+McNemar (exact),Elastic Net (all) | ROSE,Elastic Net (all) | none,-0.011627906976744096,5.0,0.4239501953125,1.0,14.0
+McNemar (exact),Elastic Net (all) | cost-sensitive,Elastic Net (all) | none,-0.005813953488372103,2.0,0.6875,1.0,6.0

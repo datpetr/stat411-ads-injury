@@ -370,3 +370,41 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   Results with Table VI), numbers.md, checklist and READMEs updated.
 - **The report is now 8 pages** (the references take half of page 8). Step G needs space, so
   a trim is needed.
+- Committed and pushed as `d30ef63`.
+
+### Step G plan (2026-12-03)
+- Wrote [step_g_plan.md](planning/step_g_plan.md):
+  - final fits and thresholds fixed on the training set before the test set is opened;
+  - test scores with intervals; DeLong and McNemar comparisons with Holm;
+  - CV against test; coefficient interpretation; an assumptions table;
+  - an optional archive check; the report trim, conclusion and abstract.
+- Waiting for the student's review.
+
+### Step G run (2026-12-03)
+- The student approved the plan with the defaults:
+  - best linear model = logistic regression on the selected features;
+  - archive check yes;
+  - all-features logistic plain, with Firth as a check;
+  - trim as needed.
+- `src/21_evaluation.py`:
+  - All 24 configurations were refitted on the whole training set.
+  - Their settings were saved to `21_final_settings.csv` before the test set was scored, and the test set was scored once.
+- Results:
+  - The selected logistic model ranks best on the test set (AUC 0.687, 0.594 to 0.780; sensitivity 0.50; specificity 0.75).
+  - No AUC differs from it (DeLong, Holm p = 1.0).
+  - SMOTE-NC (and ROSE on PCA) only trade specificity for sensitivity (McNemar, Holm p < 0.001).
+  - Test AUCs are 0.05 to 0.11 below the CV means; 19 of 24 lie within 2 CV SDs.
+  - Calibration slope on the test set is 0.53 to 0.67.
+  - Archive: AUC 0.68 to 0.70, with risks overstated.
+- Changes from the plan:
+  - The archive check used 1,457 of 1,494 records, those with the outcome and all features (the plan said 1,466, the step D count).
+  - The ROC/calibration figure stays in the notebook, because the report has no room.
+- Corrections:
+  - In the draft notebook, AI first wrote the DeLong differences as -0.064 to 0.000 (raw p from 0.056), and "20 of 24 within 2 SD, 4 outside".
+  - Checked against `21_test_comparisons.csv` and `21_cv_vs_test.csv`, the correct values are -0.087 to 0.000 (raw p from 0.055), and 19 of 24, with Elastic Net also outside. Both were corrected before the notebook was run.
+- Report:
+  - Fig. 2 (injury rate by circumstance) was removed; its numbers are in Tables III and IV and in the step C notebook.
+  - Added the test-set table (Table VII), the test and interpretation paragraphs, the Methods sentence, the conclusion and the abstract.
+  - Extended the AI-use section.
+  - The report is still 8 pages, with no overfull boxes.
+- Notebook `step_g_evaluation.ipynb` (23 cells, 0 errors), conclusion, numbers.md, checklist and READMEs updated.

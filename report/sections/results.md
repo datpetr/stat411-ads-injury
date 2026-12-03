@@ -59,7 +59,7 @@ interval; the dotted line is the overall rate (10.4\%).}
 \end{figure*}
 
 **Categorical variables.** Crash partner has the strongest link with injury
-(\tref{tbl:cat}, \fref{fig:circ}): 49% of the 43 crashes with a vulnerable road user involve
+(\tref{tbl:cat}): 49% of the 43 crashes with a vulnerable road user involve
 an injury, against 12% for light vehicles, 6% for fixed objects and 3% for heavy vehicles
 (odds ratio against light vehicles 7.0, interval 3.8 to 13.1). Parking lots have far fewer
 injuries than streets (1.4% against 11.2%; odds ratio 0.11). Movement and operator type show
@@ -76,8 +76,6 @@ other companies (10.6% and 9.2%), but operator type mostly reflects the company 
 | Company | 0.5 | 1 | 0.48 | 0.02 |
 
 : Chi-square tests against injury; V is Cramér's V; company is Waymo or other {#tbl:cat}
-
-![Injury rate by crash circumstance, with the number of injuries out of records and a 95% interval. Levels with fewer than 30 records are not shown.](figures/04_rates_by_circumstance.pdf){#fig:circ width=100%}
 
 ## Imputation
 
@@ -232,3 +230,44 @@ correction. With the threshold tuned (about 0.12), the imbalanced models already
 60% of injuries; class weights only moved the threshold. SMOTE-NC raised sensitivity to about
 0.78 but lowered specificity to 0.52. All balancing made the predicted risks too high
 (calibration intercept -1.4 to -2.2, Brier score 0.13 to 0.22 against 0.08).
+
+| Model | AUC | Sens. | Spec. | $\kappa$ | F1 | Slope |
+|:------|----:|----:|----:|----:|----:|----:|
+| Logistic, selected | 0.687 | 0.50 | 0.75 | 0.14 | 0.27 | 0.59 |
+| Logistic, all | 0.657 | 0.42 | 0.79 | 0.13 | 0.26 | 0.55 |
+| Logistic, PCA | 0.623 | 0.47 | 0.69 | 0.08 | 0.23 | 0.53 |
+| Ridge | 0.658 | 0.47 | 0.76 | 0.14 | 0.27 | 0.67 |
+| Lasso | 0.660 | 0.44 | 0.76 | 0.13 | 0.26 | 0.65 |
+| Elastic Net | 0.660 | 0.47 | 0.76 | 0.14 | 0.27 | 0.67 |
+| Selected, SMOTE-N | 0.660 | 0.44 | 0.76 | 0.12 | 0.25 | 0.53 |
+| Selected, ROSE | 0.687 | 0.53 | 0.72 | 0.14 | 0.27 | 0.64 |
+| Selected, weights | 0.670 | 0.50 | 0.75 | 0.14 | 0.27 | 0.59 |
+
+: Test set (344 records, 36 injuries), scored once with the settings and thresholds fixed on the training set; first six rows imbalanced; SMOTE-N is SMOTE-NC for categorical inputs only {#tbl:test}
+
+**Test set.** We refitted all 24 versions on the whole training part, saved their settings
+and thresholds, and then scored the test set once (\tref{tbl:test}). The selected logistic
+model ranked best (AUC 0.687, DeLong interval 0.594 to 0.780) and found 18 of 36 injuries
+(sensitivity 0.50, 0.34 to 0.66) at specificity 0.75. No model differed from it in AUC
+(DeLong, Holm p = 1.0 for all 23). Balancing changed the labels only with SMOTE-NC on the
+larger input sets and with ROSE on PCA (McNemar, Holm p < 0.001), and only by trading
+specificity (0.36 to 0.38) for sensitivity (0.75 to 0.78). Accuracy (0.66 to 0.75 for the
+imbalanced models) is not informative here, since labelling every crash "no injury" gives
+0.90. Test AUCs were below the cross-validated means, by 0.05 for the selected model and by
+0.08 to 0.11 for the models with more inputs, so those models overfitted a little; 19 of 24
+stayed within two cross-validation SDs. The average predicted risk was right (calibration
+intercept about 0), but the predictions were too spread out (slope 0.53 to 0.67). Firth's
+estimates did not change the all-features AUC (0.660). On the archive file (1,457 records,
+139 injuries) the imbalanced models reached AUC 0.68 to 0.70, but overstated the risk
+(intercept -0.45 to -0.78), as expected under other reporting rules.
+
+**Interpretation.** The coefficients agree with the EDA and the tests. Vulnerable road users
+(OR 6.0, 2.0 to 17.5) and three or more contact areas (6.6, 3.4 to 12.6) raise the odds of
+a reported injury; parking places (0.11) and heavy vehicles (0.25) lower them; night raises
+them (1.74), but only in this file. Zoox has lower odds (0.29) only with the other features
+fixed, so company acts as a confounder. Ridge, Lasso and Elastic Net give the same signs.
+Of the assumptions, independence, collinearity, influence and overall fit held; linearity
+failed for contact areas and was fixed with bands; separation was handled with Firth's
+correction; the all-features model had too few events per parameter (6.8), which
+penalization fixed in the cross-validation; and calibration on new data held only on
+average.

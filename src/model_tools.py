@@ -175,6 +175,25 @@ def fit_tuned(pipe, grid, x, y, seed):
     return best, params, youden(y, oof)
 
 
+def firth_fit(x, y, iters=100):
+    """Firth's penalized likelihood logistic regression (Newton steps with the hat-matrix adjustment);
+    returns the coefficients (constant first) and their standard errors."""
+    import statsmodels.api as sm
+    xx = sm.add_constant(x, has_constant="add").to_numpy(float)
+    b = np.zeros(xx.shape[1])
+    for _ in range(iters):
+        p = 1 / (1 + np.exp(-xx @ b))
+        w = p * (1 - p)
+        inv = np.linalg.inv(xx.T @ (xx * w[:, None]))
+        xw = xx * np.sqrt(w)[:, None]
+        h = np.einsum("ij,jk,ik->i", xw, inv, xw)
+        step = inv @ (xx.T @ (y - p + h * (0.5 - p)))
+        b += step
+        if np.abs(step).max() < 1e-8:
+            break
+    return pd.Series(b, index=["const"] + list(x.columns)), np.sqrt(np.diag(inv))
+
+
 def corrected_t(diff, n_train, n_test):
     """Nadeau-Bengio corrected t-test for repeated CV."""
     var = np.var(diff, ddof=1) * (1 / len(diff) + n_test / n_train)

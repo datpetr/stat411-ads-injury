@@ -17,6 +17,7 @@ The report is in `../report/` (`report/build/report.pdf`). The step notebooks ar
 | [planning/step_d_test_plan.md](planning/step_d_test_plan.md) | Step D: test plan written before the final run, with the student's rules |
 | [planning/step_e_plan.md](planning/step_e_plan.md) | Step E: features, selection, nested CV, PCA, t-SNE/UMAP; approved and run |
 | [planning/step_f_plan.md](planning/step_f_plan.md) | Step F: logistic regression, assumptions, Ridge/Lasso/Elastic Net, balancing; approved and run |
+| [planning/step_g_plan.md](planning/step_g_plan.md) | Step G: test-set evaluation, interpretation, archive check, report trim; approved and run |
 | [project_brief.md](project_brief.md) | The first prompt written for the AI |
 | [reporting_rules_comparison.md](reporting_rules_comparison.md) | Reporting rules, old against current |
 | [engagement_and_merging_review.md](engagement_and_merging_review.md) | Manual-driving records; how others merge the files |

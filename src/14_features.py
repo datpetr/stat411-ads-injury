@@ -9,20 +9,14 @@ from sklearn.model_selection import train_test_split
 from statsmodels.stats.contingency_tables import StratifiedTable
 from statsmodels.stats.multitest import multipletests
 
-from confirm_tests import ROAD_GROUPS, chi_square_groups, two_groups, welch
+from confirm_tests import chi_square_groups, two_groups, welch
 from eda_tools import wilson
-from feature_tools import BINARY, FEATURES, NOMINAL, NUMERIC, ORDINAL, design, gvif, lr_add, references
+from feature_tools import (BINARY, FEATURES, NOMINAL, NUMERIC, ORDINAL, build_features, design, gvif, lr_add,
+                           references)
 
 ROOT = Path(__file__).resolve().parents[1]
 TABLES, FIG = ROOT / "reports" / "tables", ROOT / "reports" / "figures"
 SEED, MIN_LEVEL = 411, 10  # levels with fewer training records are merged into "other"
-
-MOVEMENT = {"Stopped": "stopped/parked", "Parked": "stopped/parked", "Proceeding Straight": "straight",
-            "Making Left Turn": "turning", "Making Right Turn": "turning", "Making U-Turn": "turning",
-            "Changing Lanes": "lane change/merge", "Passing": "lane change/merge", "Merging": "lane change/merge",
-            "Entering Traffic": "lane change/merge", "Backing": "backing/parking",
-            "Parking Maneuver": "backing/parking", "Other, see Narrative": "other",
-            "Lane / Road Departure": "other"}
 
 d = pd.read_csv(ROOT / "data/processed/sgo_ads_imputed_current.csv", keep_default_na=False, na_values=[""])
 k = d.dropna(subset=["injury"]).copy()  # 28 unknown outcomes left out (decision 0.4)
@@ -33,21 +27,7 @@ train_idx, test_idx = train_test_split(k.index, test_size=0.2, stratify=k["y"], 
 k["split"] = "train"
 k.loc[test_idx, "split"] = "test"
 
-# New features
-k["stopped"] = (k["speed_mph"] == 0).astype(int)
-k["log_speed"] = np.log1p(k["speed_mph"])
-k["vru"] = (k["crash_with"] == "Vulnerable road user").astype(int)  # one dummy of crash_with
-k["road_group"] = k["roadway_type"].replace(ROAD_GROUPS)
-k["movement_group"] = k["sv_movement"].map(MOVEMENT)
-k["ads_areas_band"] = k["n_sv_contact"].clip(upper=2)
-k["cp_areas_band"] = k["n_cp_contact"].clip(upper=2)
-k["total_areas"] = k["n_sv_contact"] + k["n_cp_contact"]
-k["no_partner_contact"] = (k["n_cp_contact"] == 0).astype(int)
-k["night"] = ((k["hour"] >= 20) | (k["hour"] <= 5)).astype(int)
-k["hour_sin"], k["hour_cos"] = np.sin(2 * np.pi * k["hour"] / 24), np.cos(2 * np.pi * k["hour"] / 24)
-k["vehicle_age"] = k["inc_year"] - k["model_year"]
-k["operator_present"] = (k["operator_type"] != "None").astype(int)  # remote alone has 7 records: one flag
-k["company_group"] = k["reporting_entity"].map({"Waymo LLC": "Waymo", "Zoox, Inc.": "Zoox"}).fillna("other")
+k = build_features(k)  # new features (shared with the archive check of step G)
 
 # Rare levels merged by training counts, then applied to the test set
 merged = []

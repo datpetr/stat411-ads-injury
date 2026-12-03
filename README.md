@@ -41,6 +41,7 @@ uv run python src/17_more_reduction.py                 # FAMD, LDA, kernel PCA i
 uv run python src/18_logistic.py                       # step F: base logistic regression and its assumptions
 uv run python src/19_penalized.py                      # Ridge, Lasso, Elastic Net on the training set
 uv run python src/20_balancing.py                      # 24 models x versions in nested CV (about 25 min)
+uv run python src/21_evaluation.py                     # step G: final fits, test set once, archive check
 uv run python src/report.py                            # report/build/report.pdf
 ```
 
@@ -62,7 +63,7 @@ uv run python src/comparison/03_cross_file_duplicates.py
 | `data/processed/` | `sgo_ads_clean_current.csv` (**main**), `sgo_ads_clean_archive.csv` (later), incident groups and a cleaning log for each; `sgo_ads_imputed_current.csv`; `sgo_ads_features.csv` (step E features with the train/test split) |
 | `src/` | main analysis scripts; `missing_data.py` holds Little's test |
 | `reports/figures/` | figures from the main scripts |
-| `notebooks/` | `step_b_data_cleaning.ipynb`, `step_c_eda.ipynb`, `step_b2_imputation.ipynb`, `step_b3_numeric_imputation_test.ipynb`, `step_d_confirmatory.ipynb`, `step_e_features.ipynb`, `step_f_models.ipynb`: each step shown with its results |
+| `notebooks/` | `step_b_data_cleaning.ipynb`, `step_c_eda.ipynb`, `step_b2_imputation.ipynb`, `step_b3_numeric_imputation_test.ipynb`, `step_d_confirmatory.ipynb`, `step_e_features.ipynb`, `step_f_models.ipynb`, `step_g_evaluation.ipynb`: each step shown with its results |
 | `src/comparison/` | current against archive checks |
 | `reports/tables/` | tables from the main scripts |
 | `reports/comparison/` | tables from the comparison scripts |
@@ -84,8 +85,8 @@ Read the tables with `keep_default_na=False, na_values=['']`, otherwise the leve
 | PMM test on numeric variables ([conclusion](docs/conclusions/step_b_numeric_imputation_test.md)) | done, optional; nothing filled in |
 | D confirmatory tests ([conclusion](docs/conclusions/step_d_confirmatory.md)) | done |
 | E features and dimension reduction ([conclusion](docs/conclusions/step_e_features.md)) | done; train/test split in `data/processed/sgo_ads_features.csv` |
-| F models ([conclusion](docs/conclusions/step_f_models.md)) | done; test set not used yet |
-| G evaluation | not started |
+| F models ([conclusion](docs/conclusions/step_f_models.md)) | done |
+| G evaluation ([conclusion](docs/conclusions/step_g_evaluation.md)) | done; test set scored once; report complete at 8 pages |
 
 ## Data
 

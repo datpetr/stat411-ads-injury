@@ -10,6 +10,35 @@ ORDINAL = ["ads_areas_band", "cp_areas_band"]
 NUMERIC = ["log_speed", "vehicle_age", "total_areas", "hour_sin", "hour_cos"]
 FEATURES = NOMINAL + BINARY + ORDINAL + NUMERIC
 
+MOVEMENT = {"Stopped": "stopped/parked", "Parked": "stopped/parked", "Proceeding Straight": "straight",
+            "Making Left Turn": "turning", "Making Right Turn": "turning", "Making U-Turn": "turning",
+            "Changing Lanes": "lane change/merge", "Passing": "lane change/merge", "Merging": "lane change/merge",
+            "Entering Traffic": "lane change/merge", "Backing": "backing/parking",
+            "Parking Maneuver": "backing/parking", "Other, see Narrative": "other",
+            "Lane / Road Departure": "other"}
+
+
+def build_features(k):
+    """The step E features from the cleaned columns (movements not in the map become "other")."""
+    from confirm_tests import ROAD_GROUPS
+    k = k.copy()
+    k["stopped"] = (k["speed_mph"] == 0).astype(int)
+    k["log_speed"] = np.log1p(k["speed_mph"])
+    k["vru"] = (k["crash_with"] == "Vulnerable road user").astype(int)  # one dummy of crash_with
+    k["road_group"] = k["roadway_type"].replace(ROAD_GROUPS)
+    k["movement_group"] = k["sv_movement"].map(MOVEMENT)
+    k.loc[k["sv_movement"].notna() & k["movement_group"].isna(), "movement_group"] = "other"  # unmapped movements
+    k["ads_areas_band"] = k["n_sv_contact"].clip(upper=2)
+    k["cp_areas_band"] = k["n_cp_contact"].clip(upper=2)
+    k["total_areas"] = k["n_sv_contact"] + k["n_cp_contact"]
+    k["no_partner_contact"] = (k["n_cp_contact"] == 0).astype(int)
+    k["night"] = ((k["hour"] >= 20) | (k["hour"] <= 5)).astype(int)
+    k["hour_sin"], k["hour_cos"] = np.sin(2 * np.pi * k["hour"] / 24), np.cos(2 * np.pi * k["hour"] / 24)
+    k["vehicle_age"] = k["inc_year"] - k["model_year"]
+    k["operator_present"] = (k["operator_type"] != "None").astype(int)  # remote alone has 7 records: one flag
+    k["company_group"] = k["reporting_entity"].map({"Waymo LLC": "Waymo", "Zoox, Inc.": "Zoox"}).fillna("other")
+    return k
+
 
 def nominal(data, c):
     """A feature is nominal if listed as such or stored as text (e.g. the contact-area bands of step F)."""

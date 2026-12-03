@@ -12,7 +12,7 @@ from statsmodels.tools.sm_exceptions import ConvergenceWarning
 
 from eda_tools import wilson
 from feature_tools import design, gvif, references
-from model_tools import ALL, CAND, SELECTED, prepare
+from model_tools import ALL, CAND, SELECTED, firth_fit, prepare
 
 # Plain ML on the all-features set does not converge: backing/parking has no injury (separation, see the Firth fit)
 warnings.filterwarnings("ignore", category=ConvergenceWarning)
@@ -32,21 +32,8 @@ def logit(x, yy=None):
     return sm.Logit(yy, sm.add_constant(x, has_constant="add")).fit(disp=0, method="newton", maxiter=200)
 
 
-def firth(x, iters=100):
-    """Firth's penalized likelihood logistic regression (Newton steps with the hat-matrix adjustment)."""
-    xx = sm.add_constant(x, has_constant="add").to_numpy()
-    b = np.zeros(xx.shape[1])
-    for _ in range(iters):
-        p = 1 / (1 + np.exp(-xx @ b))
-        w = p * (1 - p)
-        inv = np.linalg.inv(xx.T @ (xx * w[:, None]))
-        xw = xx * np.sqrt(w)[:, None]
-        h = np.einsum("ij,jk,ik->i", xw, inv, xw)
-        step = inv @ (xx.T @ (y - p + h * (0.5 - p)))
-        b += step
-        if np.abs(step).max() < 1e-8:
-            break
-    return pd.Series(b, index=["const"] + list(x.columns)), np.sqrt(np.diag(inv))
+def firth(x):
+    return firth_fit(x, y)
 
 
 # 1. Linearity of the log-odds for the numeric inputs (step E form of each set)

@@ -76,6 +76,9 @@ separation (with Firth's correction where needed), collinearity, influence (DFBE
 imbalance (10% injuries) we compared SMOTE-NC, ROSE and class weights with the imbalanced
 fit. All 24 combinations of six models and four versions ran in the same nested
 cross-validation; penalties, sampling ratio and the classification threshold (Youden's J)
-were chosen in the inner folds, and resampling touched only training folds. *To be done
-(step G):* refit, score once on the test set (sensitivity, specificity, kappa, ROC AUC, F1)
-and interpret the coefficients.
+were chosen in the inner folds, and resampling touched only training folds. Finally we
+refitted every version on the whole training part, fixed its settings, and scored the test
+part once: AUC with DeLong intervals and paired tests, sensitivity and specificity with
+Wilson intervals, kappa and F1 with bootstrap intervals (2,000 samples), McNemar's test for
+balanced against imbalanced labels, and Holm adjustment. As an extra check we scored the
+archive file with the same settings.
