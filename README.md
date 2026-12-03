@@ -27,6 +27,10 @@ uv run python src/03_missingness.py                    # missing values and why
 uv run python src/04_eda.py                            # exploratory analysis
 uv run python src/05_imputation.py                     # fill in missing predictors
 uv run python src/06_numeric_imputation_test.py        # optional: PMM and others on numeric variables
+uv run python src/07_assumptions.py                    # assumption checks for step D
+uv run python src/08_confirmatory.py                   # confirmatory tests
+uv run python src/09_bootstrap_transform.py            # check: can a transformation make the data normal
+uv run python src/10_simpson.py                        # Simpson's paradox check
 uv run python src/report.py                            # report/build/report.pdf
 ```
 
@@ -48,7 +52,7 @@ uv run python src/comparison/03_cross_file_duplicates.py
 | `data/processed/` | `sgo_ads_clean_current.csv` (**main**), `sgo_ads_clean_archive.csv` (later), incident groups and a cleaning log for each |
 | `src/` | main analysis scripts; `missing_data.py` holds Little's test |
 | `reports/figures/` | figures from the main scripts |
-| `notebooks/` | `step_b_data_cleaning.ipynb`, `step_c_eda.ipynb`, `step_b2_imputation.ipynb`, `step_b3_numeric_imputation_test.ipynb`: each step shown with its results |
+| `notebooks/` | `step_b_data_cleaning.ipynb`, `step_c_eda.ipynb`, `step_b2_imputation.ipynb`, `step_b3_numeric_imputation_test.ipynb`, `step_d_confirmatory.ipynb`: each step shown with its results |
 | `src/comparison/` | current against archive checks |
 | `reports/tables/` | tables from the main scripts |
 | `reports/comparison/` | tables from the comparison scripts |
@@ -68,7 +72,8 @@ Read the tables with `keep_default_na=False, na_values=['']`, otherwise the leve
 | C EDA ([conclusion](docs/conclusions/step_c_eda.md)) | done |
 | B imputation ([conclusion](docs/conclusions/step_b_imputation.md)) | done (17 values; refitted inside folds when modelling) |
 | PMM test on numeric variables ([conclusion](docs/conclusions/step_b_numeric_imputation_test.md)) | done, optional; nothing filled in |
-| D tests, E features, F models, G evaluation | not started |
+| D confirmatory tests ([conclusion](docs/conclusions/step_d_confirmatory.md)) | done |
+| E features, F models, G evaluation | not started |
 
 ## Data
 

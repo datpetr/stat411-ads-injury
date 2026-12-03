@@ -162,7 +162,52 @@ vehicle movement 17.12 and 17.12).
 
 ## Confirmatory Analysis
 
-*Not computed yet.*
+**Assumptions.** Each record is a different vehicle in a different crash, so the records are
+independent. The expected counts were too small in two tables: vulnerable road users against
+other partners (4.5 expected injuries), where we used Fisher's exact test, and road type with
+its 7 levels, three of which have 5 or fewer records. We therefore grouped road type by meaning
+into 4 groups (parking lot or garage; street and other; intersection; highway). Model year,
+hour and speed were clearly not normal (Shapiro-Wilk p < 0.0001), and log, Yeo-Johnson and
+the Lambert W transform for heavy tails [6] did not help. However, the groups are large enough
+for the means to be nearly normal (178 and 1,538 records; model year needs 167). We used
+Welch's t-test, because the groups differ greatly in size and model year varies more in the
+injury group (SD 1.44 against 1.08 years). The odds ratios for contact areas differed between
+crash partners (Breslow-Day p < 0.001), so we also tested contact areas within crashes with a
+light vehicle.
+
+| Question | Test | Holm p | Effect | Strength |
+|:---------|:-----|-------:|:-------|:---------|
+| Crash partner, 5 groups | chi-sq. 100.8 | <0.0001 | | V 0.24 |
+| Vulnerable road user vs other | Fisher | <0.0001 | OR 9.2 (5.0 to 17.1) | phi 0.20 |
+| Road, 4 groups | chi-sq. 12.7 | 0.027 | | V 0.09 |
+| Parking vs other roads | chi-sq. 12.5 | 0.002 | OR 0.16 (0.05 to 0.51) | phi 0.09 |
+| 2+ ADS contact areas$^a$ | chi-sq. 33.9 | <0.0001 | OR 4.9 (2.7 to 8.8) | $\gamma$ 0.67 |
+| 2+ partner contact areas$^a$ | chi-sq. 26.2 | <0.0001 | OR 4.5 (2.4 to 8.3) | $\gamma$ 0.65 |
+| Speed 0 vs moving | chi-sq. 0.7 | 0.73 | OR 1.1 (0.8 to 1.6) | phi 0.02 |
+| Model year | Welch t | 0.078 | -0.26 years (-0.48 to -0.04) | |
+| Hour | Welch t | 0.73 | +0.5 hours (-0.6 to 1.6) | |
+| Speed of moving vehicles | Welch t | 0.50 | +2.0 mph (-0.8 to 4.8) | |
+
+: Confirmatory tests (12 in total, Holm-adjusted; contact areas over all records not shown); $^a$ crashes with a light vehicle; $\gamma$: gamma over 0, 1, 2+ areas {#tbl:tests .wide}
+
+**Results.** The tests confirm what the figures show (\tref{tbl:tests}). The injury share
+differs strongly between crash partners, and crashes with a vulnerable road user involve an
+injury far more often (49% against 9%). Road type matters too, through parking places (2.0%
+against 11.2%). With 2 or more contact areas an injury is much more common, also within crashes
+with a light vehicle (37% and 35% against 11%). Speed, model year and hour show no significant
+difference after the Holm correction; model year comes closest (vehicles in injury crashes are
+a quarter of a year older, p = 0.019 before the correction). The bootstrap and permutation
+tests give the same answers. The odds ratios show strong links (9.2 for vulnerable road users),
+while phi and V look small, because they cannot get near 1 when only 10% of records are
+injuries.
+
+**Blocking and Simpson's paradox.** Adding company as a block reduced the spread of model year
+(residual SD 1.12 to 1.02) and the difference to -0.20 years; road type did the same for moving
+speed (12.6 to 10.6 mph; difference +1.0 mph). No association reversed inside companies or crash
+partners, so there is no Simpson's paradox. Part of the parking effect comes from its crash
+partners (odds ratio 0.22 given crash partner), and the contact-area link is stronger within
+companies (odds ratios 8.4 and 6.3). These are associations among reported crashes, tested one
+variable at a time.
 
 ## Features and Dimension Reduction
 

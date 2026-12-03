@@ -35,6 +35,13 @@ Update this file whenever a number enters or changes in `report/`.
 | Largest change in a category share below 0.04 points | Results | `reports/tables/05_distribution_before_after.csv` |
 | Chi-square with and without filled values: 15.13 and 15.12; 17.12 and 17.12 | Results | `reports/tables/05_sensitivity_complete_vs_filled.csv` |
 
+| Assumption checks: Shapiro-Wilk, Levene, Breslow-Day (p < 0.001 partner contacts) | Results, Confirmatory | `src/07_assumptions.py`, `reports/tables/07_assumptions.csv` |
+| Expected counts 4.5 (vulnerable road users), road type 7 levels (5 or fewer records in three), 4 groups met; large-sample rule (178 against 167 needed); SD 1.44 and 1.08 | Results, Confirmatory | `src/07_assumptions.py`, `reports/tables/07_assumptions.csv` |
+| Confirmatory tests, Table VII and text: chi-square 100.8, 12.7, 12.5, 33.9, 26.2, 0.7; Fisher; OR 9.2, 0.16, 4.9, 4.5, 1.1; V 0.24, 0.09; phi; gamma 0.67, 0.65; Welch differences -0.26 (-0.48 to -0.04), +0.5 (-0.6 to 1.6), +2.0 (-0.8 to 4.8), p = 0.019; Holm p; 49% against 9%, 2.0% against 11.2% | Results, Table VII | `src/08_confirmatory.py`, `reports/tables/08_tests.csv` (resampling seed 411, 10,000 each) |
+| Blocking: residual SD 1.12 to 1.02 and 12.6 to 10.6; differences -0.20 and +1.0 | Results, Confirmatory | `src/08_confirmatory.py`, `08_tests.csv` (columns `resid_sd`, `diff_blocked`) |
+| Simpson's paradox: no reversal; parking OR 0.22 given crash partner; contact areas 8.4 and 6.3 given company | Results, Confirmatory | `src/10_simpson.py`, `reports/tables/10_simpson.csv`, `10_simpson_strata.csv` |
+| No transform gives normality (log, Yeo-Johnson, Lambert W) | Results, Confirmatory | `src/09_bootstrap_transform.py`, `reports/tables/09_transformations.csv` |
+
 ## Not from a script
 
 | Statement | Source |

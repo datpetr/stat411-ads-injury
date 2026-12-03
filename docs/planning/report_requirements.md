@@ -27,7 +27,11 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
       correlation matrix and scatter plots; chi-square, odds ratios, Cramer's V; mosaic plot
       (`src/04_eda.py`, [conclusion](../conclusions/step_c_eda.md)). Scatter plots are in the
       notebook only; no interactive plots
-- [ ] D. Confirmatory tests for EDA questions; show assumptions; report test and p-value
+- [x] D. Confirmatory tests for EDA questions; show assumptions; report test and p-value
+      (`src/07_assumptions.py`, `src/08_confirmatory.py`, `src/09_bootstrap_transform.py`,
+      `src/10_simpson.py`, [plan](step_d_test_plan.md),
+      [conclusion](../conclusions/step_d_confirmatory.md)). Q-Q plots, blocking and Simpson's
+      tables in the notebook; the report has a summary
 - [ ] E. New features and EDA on them; feature selection; PCA; t-SNE or UMAP with tuning;
       compare; discuss as model inputs
 - [ ] F. Seeded train/test split, CV, no leakage; binary logistic regression with
@@ -41,7 +45,7 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
 ## Format
 - [x] Article form: Abstract, Introduction, Methods, Results, Conclusion
       (`report/`, `uv run python src/report.py`)
-- [x] 5 to 8 pages (draft: 7; **trim earlier text** before adding steps D to G)
+- [ ] 5 to 8 pages (draft: **8, the maximum**; trim before adding steps E to G)
 - [ ] IEEE conference format. The draft imitates it: `IEEEtran.cls` is not installed
 - [ ] Times New Roman 12 pt. The draft uses a Times-like font; Times New Roman is not
       installed

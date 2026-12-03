@@ -1,0 +1,26 @@
+comparison,assumption,result,met,consequence
+all tests,independent records (one per vehicle and crash),0 incident IDs with more than one record,True,tests may treat records as independent
+crash partner (5 groups),Cochran: none < 1 and at most 20% < 5,smallest expected 4.5; 10% of cells < 5,True,use chi-square
+vulnerable road user vs other partners,all expected counts >= 5,smallest expected 4.5; 25% of cells < 5,False,use Fisher exact
+road type (7 original levels),Cochran: none < 1 and at most 20% < 5,smallest expected 0.1; 50% of cells < 5,False,use resampled p-value
+road type (4 groups),Cochran: none < 1 and at most 20% < 5,smallest expected 4.2; 12% of cells < 5,True,use chi-square
+parking (lot or garage) vs other roads,all expected counts >= 5,smallest expected 15.7; 0% of cells < 5,True,use chi-square
+"2+ ADS contact areas vs 0-1, light vehicles",all expected counts >= 5,smallest expected 6.4; 0% of cells < 5,True,use chi-square
+"2+ partner contact areas vs 0-1, light vehicles",all expected counts >= 5,smallest expected 5.7; 0% of cells < 5,True,use chi-square
+2+ ADS contact areas vs 0-1,all expected counts >= 5,smallest expected 9.3; 0% of cells < 5,True,use chi-square
+2+ partner contact areas vs 0-1,all expected counts >= 5,smallest expected 5.8; 0% of cells < 5,True,use chi-square
+speed 0 vs moving,all expected counts >= 5,smallest expected 86.3; 0% of cells < 5,True,use chi-square
+"2+ ADS contact areas, by crash partner",same odds ratio in every partner group (Breslow-Day),"p = 0.05; 5 usable groups, 4 with an empty cell",True,pooled Mantel-Haenszel odds ratio is meaningful
+"2+ partner contact areas, by crash partner",same odds ratio in every partner group (Breslow-Day),"p = 0.00; 4 usable groups, 2 with an empty cell",False,report odds ratios by group
+model year,normal in each group (Shapiro-Wilk),"injury p = 3e-21, skew -2.58 (n = 178); no injury p = 3e-51, skew -2.00 (n = 1538)",False,check the large-sample rule
+model year,mean near normal by the CLT (n > 25 skew^2 in each group),"injury n = 178, needs 167; no injury n = 1538, needs 100",True,t-test on the means is valid
+model year,"equal variances (Levene, median-centred)",p = 0.13; SD 1.44 (injury) and 1.08,True,Student or Welch t
+hour,normal in each group (Shapiro-Wilk),"injury p = 6e-08, skew -0.41 (n = 178); no injury p = 3e-19, skew -0.31 (n = 1538)",False,check the large-sample rule
+hour,mean near normal by the CLT (n > 25 skew^2 in each group),"injury n = 178, needs 4; no injury n = 1538, needs 2",True,t-test on the means is valid
+hour,"equal variances (Levene, median-centred)",p = 0.0068; SD 7.17 (injury) and 6.35,False,Welch t (unequal variances)
+"speed, all records",normal in each group (Shapiro-Wilk),"injury p = 3e-18, skew 2.04 (n = 178); no injury p = 7e-49, skew 2.47 (n = 1538)",False,check the large-sample rule
+"speed, all records",mean near normal by the CLT (n > 25 skew^2 in each group),"injury n = 178, needs 104; no injury n = 1538, needs 153",True,t-test on the means is valid
+"speed, all records","equal variances (Levene, median-centred)",p = 0.58; SD 11.03 (injury) and 10.91,True,Student or Welch t
+"speed, moving records",normal in each group (Shapiro-Wilk),"injury p = 6e-06, skew 1.27 (n = 81); no injury p = 8e-28, skew 1.69 (n = 751)",False,check the large-sample rule
+"speed, moving records",mean near normal by the CLT (n > 25 skew^2 in each group),"injury n = 81, needs 40; no injury n = 751, needs 72",True,t-test on the means is valid
+"speed, moving records","equal variances (Levene, median-centred)",p = 0.81; SD 12.17 (injury) and 12.64,True,Student or Welch t

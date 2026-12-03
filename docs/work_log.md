@@ -143,9 +143,81 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
 - Not added to the report (page limit). Ready if the instructor requires 5-10% missing values.
 - Fixed while checking: a double rounding turned a KS value of 0.107 into 0.108 in the saved table.
 
+## 2026-12-03
+
+### Step D: confirmatory tests
+- The student asked why an exact test would be used, then asked to check the assumptions
+  first and choose the tests from the results. Done in that order:
+  `src/07_assumptions.py` (no hypothesis tested) and `src/08_confirmatory.py`; notebook
+  `notebooks/step_d_confirmatory.ipynb`; [conclusion](conclusions/step_d_confirmatory.md).
+- Assumptions: records independent (no repeated incident ID); expected counts fail only for
+  vulnerable road users (4.5), so Fisher's exact test there; normality fails for model year,
+  hour and speed (Shapiro-Wilk and Q-Q plots), so Mann-Whitney U and no t-test
+  (later replaced by the bootstrap, see below); Breslow-Day
+  fails for partner contact areas (p < 0.001), so contact areas are tested within
+  light-vehicle crashes instead of pooled.
+- Results (11 tests, Holm): significant for crash partner (chi-square 100.8, V = 0.24),
+  vulnerable road user (Fisher, OR 9.22), parking lot (OR 0.11), 2+ ADS contact areas
+  (light vehicles OR 4.88) and 2+ partner contact areas (OR 4.46). Not significant: speed
+  zero against moving, model year, hour, moving speed (p = 0.0498 before Holm, 0.20 after).
+- Report: Methods and Results updated with Table VII. **The report is now 8 pages, the
+  maximum, with steps E to G still to write. Trimming is needed next.**
+- The student suggested a bootstrap or a transformation instead of the non-parametric
+  tests. Checked in `src/09_bootstrap_transform.py`: no transformation (log, Yeo-Johnson) made
+  model year, hour or moving speed normal, so no t-test. The bootstrap of the mean difference
+  agrees with Mann-Whitney for hour; for model year it finds -0.26 years (p = 0.019, Holm
+  0.074) where Mann-Whitney does not (p = 0.073); for moving speed p = 0.16 against 0.0498.
+  After Holm no numeric variable is significant by either method. A first run overflowed when
+  transforming model year (values near 2024); fixed by using years since the oldest model.
+- **Student decided** to make the bootstrap of the difference in means the main test for model
+  year, hour and moving speed, because Mann-Whitney compares whole distributions, not a
+  parameter. Mann-Whitney is kept as a check. The bootstrap moved into
+  `src/08_confirmatory.py` (Holm over the 11 tests: 0.074, 0.74, 0.48; speed zero against moving
+  now Holm 0.74 instead of 0.40). `07_assumptions.py` now names the bootstrap as the consequence
+  of non-normality. `09_bootstrap.csv` was removed; the bootstrap rows are in `08_tests.csv`.
+- At the student's request the Lambert W x Gaussian transform for heavy tails (Goerg 2015) was
+  added to `09_bootstrap_transform.py`. It does not give normality either: moving speed's tails
+  are corrected (kurtosis 6.2 to 3.0, delta 0.14) but the skew stays; hour has light tails
+  (delta 0); model year is discrete (8 values; delta at the upper limit 10). Report: Methods,
+  Results, Table VII and a new reference [6] updated; still 8 pages. Table VII (full width) is
+  placed on page 8 after the references, to be fixed when trimming.
+- The student asked about permutation tests and then **set the rule for choosing tests**:
+  parametric if the assumptions hold, otherwise resampling (Monte Carlo) methods, and a
+  non-parametric rank test only if nothing else works. Applied: Mann-Whitney is no longer
+  used; `08_confirmatory.py` adds a studentized permutation test (Welch t, 10,000 shuffles, own
+  seed-411 stream so the bootstrap numbers stay the same): p = 0.025, 0.36, 0.18, in agreement
+  with the bootstrap. A plain permutation of the raw difference gives 0.005 for model year,
+  too small because the small injury group has the wider spread; saved as a column to show this.
+- The student asked to use parametric tests where possible. The t-test needs normal means, not
+  normal data; the large-sample rule (n > 25 x skew^2) holds, model year only just (178 against
+  167). The student first asked to check equal variances before any Welch test. Levene picked
+  Student's t for model year, which gave p = 0.003 (Holm 0.013), while Welch, bootstrap and
+  studentized permutation all gave about 0.02: the small injury group has the wider spread
+  (SD 1.44 against 1.08), which Levene misses with 8 distinct values. AI recommended Welch for
+  all three; the student approved it with the test plan.
+- The student set further rules: an omnibus test before follow-ups (alpha error of pairwise
+  tests), blocking (randomized block design or Latin square) to reduce variance, an odds ratio
+  and a measure of association by scale for every count test, a Simpson's paradox check, and a
+  written test plan before running tests. AI wrote
+  [the test plan](planning/step_d_test_plan.md); the student approved it.
+- Applied: road type is tested in 4 groups fixed by meaning (parking lot and garage; street,
+  traffic circle and unpaved road; intersection; highway), because the 7 levels fail the
+  expected-count rule; omnibus chi-square 12.7, df 3, Holm p = 0.027, then parking against
+  others OR 0.16 (Holm 0.002). The 7 levels as a check: resampled p = 0.041. Phi, V, gamma and
+  Somers' d added; gamma 0.65 to 0.67 for contact areas within light vehicles. Blocking
+  (company for model year, road type for moving speed) reduced the residual SD and the
+  differences. New `src/10_simpson.py`: no reversal; parking confounded by crash partner (OR
+  0.16 to 0.22), contact areas stronger within companies (4.9 to 8.4, 4.5 to 6.3). RCBD and
+  Latin square cannot be used as designs (observational data). 12 tests in the Holm family;
+  model year Holm 0.078.
+- Notebook rebuilt in the plan's order (33 cells, 0 errors); conclusion rewritten; report
+  Methods, Results and Table VII updated, still 8 pages, Table VII now on page 7.
+- Process note: a variable in `08_confirmatory.py` was renamed with `sed` once, against the
+  rule to edit with visible diffs.
+
 ### Waiting on the student
 - Instructor: are 17 missing predictor values (0.09% of cells) enough, or must 5-10% be
   created? If it must, the imputation comparison is repeated on that version, with PMM for
   numeric variables.
 - Decide: drop `within_odd` (recommended); weather.
-- Next step: D, confirmatory tests.
+- Next step: trim the report (8 pages, the maximum), then E, features and dimension reduction.

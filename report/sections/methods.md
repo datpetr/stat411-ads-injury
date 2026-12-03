@@ -60,9 +60,21 @@ training part of each cross-validation fold, so no information from the test par
 
 ## Confirmatory Analysis
 
-We will use statistical tests to check the questions raised by the exploratory analysis.
-Before each test, we will check its assumptions. If they are not met, we will use a
-non-parametric test.
+We tested the questions raised by the exploratory analysis. We wrote a test plan first,
+checked the assumptions of each test and chose the test from the result. Our rule was: a
+parametric test if its assumptions hold, otherwise resampling, and a rank test only if nothing
+else works. For several groups we ran one overall (omnibus) test first and compared single
+groups only after it, to keep the false-positive rate low. The chi-square test needs expected
+counts of at least 5 in every cell (for larger tables, Cochran's rule); otherwise we used
+Fisher's exact test or a resampled p-value. The t-test needs normal group means: this holds if
+the data are normal or, by the central limit theorem, if each group has more than 25 x skew$^2$
+records. We checked normality with the Shapiro-Wilk test and Q-Q plots, and equal variances
+with the Levene test and the standard deviations. We checked the t-tests with a bootstrap and a
+permutation test (10,000 resamples each). Every count test got an odds ratio and a measure
+that fits the scale: phi or Cramér's V for nominal variables, gamma for ordered ones. To reduce
+variance, we added a block variable to the comparison of means, and we checked for Simpson's
+paradox by comparing each odds ratio with the odds ratios inside subgroups (Mantel-Haenszel,
+Breslow-Day). We adjusted the p-values of the 12 main tests with the Holm method.
 
 ## Features and Dimension Reduction
 
