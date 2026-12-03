@@ -68,6 +68,7 @@ Update this file whenever a number enters or changes in `report/`.
 | Test AUC below CV mean by 0.05 (selected) and 0.08 to 0.11; 19 of 24 within 2 SD | Results (Models) | `reports/tables/21_cv_vs_test.csv` |
 | Firth all-features test AUC 0.660 | Results (Models) | `reports/tables/21_firth_test.csv` |
 | Archive: 1,457 records, 139 injuries; AUC 0.68 to 0.70; intercept -0.45 to -0.78 | Results (Models) | `reports/tables/21_archive.csv` |
+| Without the 51 not engaged: test AUCs change by at most 0.011 | Conclusion | `src/22_not_engaged.py`, `reports/tables/22_not_engaged_test.csv`, `22_not_engaged_or.csv` |
 | Interpretation ORs (6.0, 6.6, 0.11, 0.25, 1.74, 0.29) and same signs for penalized models | Results, Conclusion, Abstract | `reports/tables/21_interpretation.csv` |
 
 ## Not from a script

@@ -42,6 +42,7 @@ uv run python src/18_logistic.py                       # step F: base logistic r
 uv run python src/19_penalized.py                      # Ridge, Lasso, Elastic Net on the training set
 uv run python src/20_balancing.py                      # 24 models x versions in nested CV (about 25 min)
 uv run python src/21_evaluation.py                     # step G: final fits, test set once, archive check
+uv run python src/22_not_engaged.py                    # models without the 51 verified-not-engaged records
 uv run python src/report.py                            # report/build/report.pdf
 ```
 
@@ -167,8 +168,8 @@ more than one row in the current table, so grouping by ID changes nothing there.
    including some with injuries, need no report, and routine monthly updates are required
    only for the 5-day group. See [reporting rules](docs/reporting_rules_comparison.md).
 7. **Manual driving at impact:** 51 rows are "Verified Not Engaged"; kept in the main
-   analysis. Leaving them out changes no step D test (`src/11_robustness.py`); repeat for the
-   models in step F. See
+   analysis. Leaving them out changes no step D test (`src/11_robustness.py`) and the
+   model test AUCs by at most 0.011 (`src/22_not_engaged.py`). See
    [engagement review](docs/engagement_and_merging_review.md).
 8. **Step order.** The plan lists imputation (B) before EDA (C), but the course rule says
    EDA comes first. Suggested: missingness table and tests, EDA, then imputation, refitted

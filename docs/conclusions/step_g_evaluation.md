@@ -54,6 +54,13 @@ Final settings (best linear model): threshold 0.123, no penalty. Ridge C = 0.070
 - Calibration intercept -0.45 to -0.78, slope 0.43 to 0.70: the archive has fewer injuries per crash than the current file (9.5% against 10.4%), and the models overstate them.
 - So the ranking power carries over to other years and reporting rules; the probability level does not.
 
+## Without the "Verified Not Engaged" records (`src/22_not_engaged.py`)
+51 records (43 training, 8 test, 7 injuries) may have had a person driving. Each imbalanced model was refitted without them and scored on the 336 engaged test records:
+- Test AUC changes by -0.011 to +0.005 (DeLong p 0.42 to 0.99).
+- Selected-model odds ratios keep direction and size: vulnerable road user 6.0 to 6.2, 3+ areas 6.6 to 6.9, night 1.74 to 1.79, Zoox 0.29 to 0.29.
+- Two p-values cross 0.05: parking 0.034 to 0.051 (OR 0.11 to 0.13) and fixed object 0.059 to 0.041. Intersection changes sign, but its OR stays about 1.0 (0.97 to 1.01).
+- Conclusion: the not-engaged records do not drive the model results.
+
 ## Interpretation (best linear model, training set)
 | Term (reference) | OR (95% CI) | Lasso OR per SD | Agrees with the EDA? |
 |---|---|---|---|

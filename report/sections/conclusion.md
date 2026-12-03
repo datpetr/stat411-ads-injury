@@ -14,6 +14,7 @@ Limitations: the data cover only reported crashes and do not show how often cras
 the reporting rules depend partly on how serious the crash was, so they may shape the links
 we find [2]; later injury claims may be missing for crashes outside the five-day group [2];
 contact areas partly result from how serious the crash was; 51 records are marked
-"Verified Not Engaged" (leaving them out changes no test result); the test set holds only
+"Verified Not Engaged" (leaving them out changes no test result, and the test AUCs by at
+most 0.011); the test set holds only
 36 injuries, so its intervals are wide; and the predicted probabilities need recalibration
 before any use. The results are associations, not causes.

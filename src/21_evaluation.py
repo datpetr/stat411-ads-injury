@@ -6,7 +6,6 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from scipy import stats
 from sklearn.exceptions import ConvergenceWarning
 from sklearn.metrics import roc_curve
 from statsmodels.stats.contingency_tables import mcnemar
@@ -14,7 +13,7 @@ from statsmodels.stats.multitest import multipletests
 
 from eda_tools import wilson
 from feature_tools import build_features, design, references
-from model_tools import ALL, firth_fit, fit_tuned, metrics, model, prepare
+from model_tools import ALL, delong_ci, delong_test, firth_fit, fit_tuned, metrics, model, prepare
 
 warnings.filterwarnings("ignore", category=ConvergenceWarning)  # unpenalized fit on the separated all-features set
 ROOT = Path(__file__).resolve().parents[1]
@@ -47,28 +46,6 @@ print(pd.DataFrame(settings).round(4).to_string())
 
 
 # 2. The test set, scored once
-def delong_parts(y, s):
-    """DeLong structural components of the AUC."""
-    pos, neg = s[y == 1], s[y == 0]
-    psi = (pos[:, None] > neg[None, :]) + 0.5 * (pos[:, None] == neg[None, :])
-    return psi.mean(axis=1), psi.mean(axis=0)
-
-
-def delong_ci(y, s):
-    v10, v01 = delong_parts(y, s)
-    auc, se = v10.mean(), np.sqrt(v10.var(ddof=1) / len(v10) + v01.var(ddof=1) / len(v01))
-    return auc, auc - 1.96 * se, auc + 1.96 * se
-
-
-def delong_test(y, s1, s2):
-    """DeLong test for two correlated ROC curves on the same records."""
-    a10, a01 = delong_parts(y, s1)
-    b10, b01 = delong_parts(y, s2)
-    var = (np.var(a10 - b10, ddof=1) / len(a10)) + (np.var(a01 - b01, ddof=1) / len(a01))
-    z = (a10.mean() - b10.mean()) / np.sqrt(var)
-    return a10.mean() - b10.mean(), z, 2 * stats.norm.sf(abs(z))
-
-
 def scores_with_ci(y, p, thr, rng):
     """Point estimates, DeLong interval for AUC, Wilson for sensitivity and specificity, bootstrap for the rest."""
     m = metrics(y, p, thr)

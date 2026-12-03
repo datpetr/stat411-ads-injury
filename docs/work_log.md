@@ -408,3 +408,15 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   - Extended the AI-use section.
   - The report is still 8 pages, with no overfull boxes.
 - Notebook `step_g_evaluation.ipynb` (23 cells, 0 errors), conclusion, numbers.md, checklist and READMEs updated.
+- Committed and pushed as `3435846`.
+
+### Open item: models without the verified-not-engaged records (2026-12-03)
+- `src/22_not_engaged.py`:
+  - The six imbalanced models were refitted without the 51 records (43 training, 8 test, 7 injuries).
+  - Both versions were scored on the 336 engaged test records.
+- Results:
+  - Test AUCs change by -0.011 to +0.005 (DeLong p 0.42 to 0.99).
+  - The selected-model odds ratios keep their direction and size.
+  - Parking p moves from 0.034 to 0.051, and fixed object from 0.059 to 0.041.
+- The DeLong functions moved from `21_evaluation.py` to `model_tools.py` unchanged; script 21 was not rerun, so the test set is not scored again.
+- The report conclusion sentence, the step G conclusion, numbers.md, the checklist and the README were updated.

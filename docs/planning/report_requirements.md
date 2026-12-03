@@ -48,7 +48,8 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
       interpret coefficients against the EDA; say which assumptions held
       (`src/21_evaluation.py`, [plan](step_g_plan.md),
       [conclusion](../conclusions/step_g_evaluation.md))
-- [ ] Sensitivity analysis on manual-driving records (our addition, not required)
+- [x] Sensitivity analysis on manual-driving records (our addition, not required):
+      tests (`src/11_robustness.py`) and models (`src/22_not_engaged.py`); nothing changes
 
 ## Format
 - [x] Article form: Abstract, Introduction, Methods, Results, Conclusion
