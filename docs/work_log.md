@@ -249,10 +249,25 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   conclusion, notebook (Part 8 added, 54 cells, 0 errors) and report. While writing, AI first
   gave the Zoox counts as 8 of 31 and 3 of 53; checked against the data and corrected to 8 of
   28 and 3 of 56 before anything was saved to the report.
+- Committed and pushed as `217ae0c`.
+
+### Report trimmed
+- At the student's request the report was cut from 8 to 6 pages (the last page holds only the
+  references), leaving about 3 pages for steps E to G. Everything the guidelines require
+  stays: variables table, missingness mechanism (now stated as not MCAR, MAR given company,
+  MNAR not testable), before/after imputation check, EDA statistics and plots, assumption
+  checks and tests. Moved out of the report (still in the notebooks and conclusions): the
+  cleaning-steps table, the missing-counts table, the table of odds of an unknown injury
+  status, the missing-by-company figure and the imputation-accuracy figure; their key numbers
+  stay in the text. Introduction (reporting rules), Methods (one paragraph per step; E to G
+  as short plans) and the confirmatory text were shortened. The earlier EDA sentence saying
+  company and year "do not look like confounders" was dropped, because step D showed that
+  company confounds contact areas and model year. Tables and figures were renumbered
+  (Table IV is now the confirmatory table).
 
 ### Waiting on the student
 - Instructor: are 17 missing predictor values (0.09% of cells) enough, or must 5-10% be
   created? If it must, the imputation comparison is repeated on that version, with PMM for
   numeric variables.
 - Decide: drop `within_odd` (recommended); weather.
-- Next step: trim the report (8 pages, the maximum), then E, features and dimension reduction.
+- Next step: E, features and dimension reduction.

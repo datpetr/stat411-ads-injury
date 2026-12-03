@@ -45,7 +45,7 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
 ## Format
 - [x] Article form: Abstract, Introduction, Methods, Results, Conclusion
       (`report/`, `uv run python src/report.py`)
-- [ ] 5 to 8 pages (draft: **8, the maximum**; trim before adding steps E to G)
+- [ ] 5 to 8 pages (draft: 6 after the trim, last page references only; about 3 pages left for E to G)
 - [ ] IEEE conference format. The draft imitates it: `IEEEtran.cls` is not installed
 - [ ] Times New Roman 12 pt. The draft uses a Times-like font; Times New Roman is not
       installed
