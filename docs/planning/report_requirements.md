@@ -32,8 +32,12 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
       `src/10_simpson.py`, `src/11_robustness.py`, `src/12_replication.py`, `src/13_interactions.py`, [plan](step_d_test_plan.md),
       [conclusion](../conclusions/step_d_confirmatory.md)). Q-Q plots, blocking and Simpson's
       tables in the notebook; the report has a summary
-- [ ] E. New features and EDA on them; feature selection; PCA; t-SNE or UMAP with tuning;
-      compare; discuss as model inputs
+- [x] E. New features and EDA on them; feature selection (filter, wrapper, embedded); nested
+      CV; PCA, FAMD, LDA, kernel PCA; t-SNE and UMAP with tuning; compared; discussed as
+      model inputs (`src/14_features.py`, `src/15_selection.py`, `src/16_dimension_reduction.py`,
+      `src/17_more_reduction.py`,
+      [plan](step_e_plan.md), [conclusion](../conclusions/step_e_features.md)). Train/test
+      split (seed 411) already made here; step F must reuse the `split` column
 - [ ] F. Seeded train/test split, CV, no leakage; binary logistic regression with
       assumption checks (linearity of log-odds); Ridge, Lasso, Elastic Net with tuning;
       SMOTE, ROSE or cost-sensitive; balanced against imbalanced
@@ -45,7 +49,8 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
 ## Format
 - [x] Article form: Abstract, Introduction, Methods, Results, Conclusion
       (`report/`, `uv run python src/report.py`)
-- [ ] 5 to 8 pages (draft: 6 after the trim, last page references only; about 3 pages left for E to G)
+- [ ] 6 to 8 pages (the newly pasted guidelines say 6 to 8 in section 4; draft: 7 with step E,
+      last page about one third full; about 1.7 pages left for F and G)
 - [ ] IEEE conference format. The draft imitates it: `IEEEtran.cls` is not installed
 - [ ] Times New Roman 12 pt. The draft uses a Times-like font; Times New Roman is not
       installed
@@ -58,7 +63,8 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
 
 ## Open decisions
 - [ ] Current file only (the AI prompt used both files)
-- [ ] `within_odd` (1,727 Yes, 2 not Yes, 15 missing): drop?
-- [ ] Weather: a yes/no weather variable could be the fifth categorical if `within_odd` is
-      dropped
-- [ ] Grouping of rare categories
+- [x] `within_odd`: dropped (step E plan, approved)
+- [x] Weather: dropped (count is 1 in 1,555 records)
+- [x] Grouping of rare categories: road 4 groups, movement 6 groups, company 3 groups
+- [ ] Guideline line "Write placebo in 5 different places": not in our saved copy; the student
+      checks the official PDF

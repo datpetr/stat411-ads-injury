@@ -1,0 +1,21 @@
+column,coefficient,structure_r
+crash_with=Fixed object/animal,0.051,-0.147
+crash_with=Heavy vehicle,-0.252,-0.285
+crash_with=Other/unknown,-0.185,-0.278
+crash_with=Vulnerable road user,0.789,0.703
+road_group=Highway / Freeway,0.051,0.038
+road_group=Intersection,-0.048,0.094
+road_group=Parking,-0.123,-0.294
+movement_group=backing/parking,-0.109,-0.152
+movement_group=lane change/merge,-0.109,-0.111
+movement_group=other,0.075,0.105
+movement_group=straight,0.043,0.056
+movement_group=turning,0.034,-0.066
+company_group=Zoox,-0.319,-0.011
+company_group=other,-0.269,-0.077
+night,0.264,0.292
+operator_present,0.314,0.152
+ads_areas_band,0.077,0.223
+vehicle_age,0.074,0.209
+total_areas,0.441,0.299
+hour_sin,-0.077,-0.115

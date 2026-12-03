@@ -47,6 +47,17 @@ Update this file whenever a number enters or changes in `report/`.
 | Detectable differences 0.3 years, 1.6 hours, 4 mph | Results, Confirmatory | `reports/tables/11_power.csv` |
 | Interactions: no flip (Gail-Simon), no size difference (Breslow-Day) in 26 splits; model year x company p = 0.019; Zoox 8 of 28 and 3 of 56; without Zoox p = 0.51; residual SD 12.6 to 10.6 | Methods, Results, Confirmatory | `src/13_interactions.py`, `reports/tables/13_interactions.csv`, `13_block_interactions.csv`, `13_model_year_by_company.csv` |
 
+| Training part 1,372 records, 142 injuries (seed 411, stratified 80/20) | Methods, Results (Features) | `src/14_features.py` (printed), `data/processed/sgo_ads_features.csv` |
+| Night 14.7% against 8.2%, OR 1.91 (1.35 to 2.72), Holm p = 0.003; no change within companies | Results (Features) | `reports/tables/14_feature_tests.csv`, `14_rates.csv`, `14_simpson.csv` |
+| Night in the archive: OR 0.93, p = 0.69 | Results (Features) | `reports/tables/14_night_archive.csv` |
+| Five features removed, LR p 0.19 to 0.80; GVIF^(1/2df) at most 2.06; ten candidates | Results (Features) | `reports/tables/14_redundant_pairs.csv`, `14_vif.csv`, `14_candidates.csv` |
+| Table V: filter, AIC, Lasso frequencies, outer-fold shares; company p = 0.61 | Results, Table V | `src/15_selection.py`, `reports/tables/15_selection.csv`, `15_stability.csv` |
+| Nested CV AUC 0.744 (0.042), 0.716 (0.053), 0.730, 0.745; corrected p 0.11, 0.47, 0.78 | Results (Features) | `reports/tables/15_nested_cv.csv` (seeds 411 to 413 outer, 5 x 3 folds) |
+| PC1 12%, PC2 10%; 8 components (60%) by parallel analysis; 13 by the 80% rule | Results (Features) | `src/16_dimension_reduction.py`, `reports/tables/16_pca_rules.csv`, `16_pca_variance.csv` |
+| Trustworthiness 0.996 (t-SNE perplexity 30), 0.994 (UMAP 15, 0.1), 0.860 (PCA); silhouette at most 0.18; Procrustes 0.65 to 0.81 | Results (Features), Fig. 3 | `reports/tables/16_tuning.csv`, `16_stability.csv` |
+| FAMD 0.727 (9 dimensions), kernel PCA 0.741 (20 components), LDA 0.730; corrected p 0.35, 0.71, 0.15; LDA axis inputs; Box's M p < 0.001 | Methods, Results (Features) | `src/17_more_reduction.py`, `reports/tables/17_nested_cv.csv`, `17_lda.csv`, `17_lda_assumptions.csv` |
+| 815 distinct profiles in 1,372 records | Results (Features) | `reports/tables/16_facts.csv` |
+
 ## Not from a script
 
 | Statement | Source |

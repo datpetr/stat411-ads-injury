@@ -48,8 +48,24 @@ the tests on the archive file, and adjusted the 12 main p-values with the Holm m
 
 ## Features and Dimension Reduction
 
-*To be done:* new features and feature selection, principal component analysis (PCA), and
-t-SNE or UMAP with tuned settings.
+We first split the records 80/20 with stratification by injury (seed 411); every step that
+learns from data used the training part only. New features came from the earlier findings:
+grouped road type and movement, 0/1/2+ contact-area bands and their total, a night flag (8 p.m.
+to 6 a.m.) and the hour as sine and cosine, vehicle age, a stopped flag and log speed, and
+company (Waymo, Zoox, other). For pairs of features with an association above 0.7 we kept a
+feature only if a likelihood-ratio test showed it added information given the other, and
+checked the rest with generalized VIF. We then selected features with three methods: a
+filter (Holm-adjusted tests and Cramér's V), a wrapper (backward elimination by AIC) and an
+embedded method (Lasso with the one-standard-error penalty, kept if non-zero in 70% of 500
+bootstrap samples). We kept features chosen by two methods, and company as a confounder.
+To measure this honestly we used nested cross-validation: 5 outer folds repeated 3 times only
+score, and the whole selection, the Lasso penalty and the number of principal components are
+redone inside each outer training part. Models were compared by AUC with the corrected
+resampled t-test [7]. For PCA we chose the number of components by parallel analysis, and we
+compared it with FAMD (PCA for mixed data), LDA (one supervised axis) and kernel PCA (RBF,
+tuned in the inner loop) on the same folds. We
+tuned t-SNE (perplexity) and UMAP (neighbours, minimum distance) by trustworthiness, the
+share of near neighbours that a map keeps.
 
 ## Modelling and Evaluation
 

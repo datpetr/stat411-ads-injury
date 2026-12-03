@@ -271,3 +271,60 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   numeric variables.
 - Decide: drop `within_odd` (recommended); weather.
 - Next step: E, features and dimension reduction.
+
+### Step E plan (2026-12-03)
+- The student pasted the guidelines again. Differences from our copy: "6 to 8 pages" in
+  section 4, "Fall 2027-2028", and a line "Write placebo in 5 different places", which is
+  not in our copy and looks like an AI-use trap; not acted on, the student will check the
+  official PDF.
+- Wrote [step_e_plan.md](planning/step_e_plan.md): split first (seed 411, 80/20 stratified),
+  12 new features tied to step C/D findings, EDA on them, filter/wrapper/embedded
+  selection, PCA, t-SNE and UMAP with tuning. Waiting for the student's review.
+
+### Step E run (2026-12-03)
+- The student approved the plan and added nested cross-validation (written into the plan as
+  step 4b).
+- `src/14_features.py`: split (1,372 train, 142 injuries; 344 test, 36), new features, EDA
+  with the step D rules, redundancy, Simpson by company. Night is the one new link (OR 1.91,
+  Holm p = 0.003), but it does not replicate in the archive (OR 0.93, p = 0.69).
+- Corrections during the run:
+  - The first redundancy rule (drop the weaker feature of each pair by p-value) dropped the
+    partner contact areas only because they are linked to crash partner. It was replaced by
+    likelihood-ratio tests of each feature given the other.
+  - The VIFs were inflated by small reference levels; now the most common level is the
+    reference and the generalized VIF is used (`src/feature_tools.py`).
+  - At the best-AUC penalty, Lasso kept every feature (at least 82.6% of bootstrap samples),
+    so for selection it uses the one-standard-error penalty.
+  - The t-SNE seed check first gave identical maps (the PCA start is deterministic); it now
+    uses random starts.
+  - UMAP's spectral start failed (the neighbour graph splits; only 815 distinct profiles in
+    1,372 records), so it uses a PCA start.
+  - Injury points hid the grey points in the maps; they are now drawn smaller and
+    see-through.
+  - In the draft notebook, AI first wrote the night shares as 15.1% against 8.5%. Checked
+    against `14_rates.csv`: 14.7% against 8.2%. Corrected before anything reached the report.
+- `src/15_selection.py`: five features selected (crash partner, road group, night, total
+  contact areas, company). In nested CV, none of the models differs significantly from the
+  all-features model (AUC 0.744; selected 0.716, PCA 0.730, Lasso 0.745; Nadeau-Bengio
+  corrected t-test p = 0.11, 0.47, 0.78).
+- `src/16_dimension_reduction.py`: 8 PCA components by parallel analysis. Best settings:
+  t-SNE perplexity 30, UMAP 15 neighbours and min_dist 0.1. Injuries form no region of
+  their own. t-SNE and UMAP are not used as model inputs.
+- Notebook `step_e_features.ipynb` (41 cells, 0 errors), conclusion, report (Methods
+  paragraph, Results with Table V and Fig. 3, reference [7]), numbers.md, checklist and
+  READMEs updated. The report is now 7 pages, with about 1.7 pages left for F and G.
+
+### Step E, more reduction methods (2026-12-03)
+- The student asked whether LDA and other methods had been tried. They had not. Plan step 4c
+  was added: FAMD, LDA and kernel PCA (`src/17_more_reduction.py`), on the same outer folds
+  as step 4b (checked: identical all-features scores).
+- First run:
+  - Bug: an inner fold missing a rare level gave a design one column short, so some kernel
+    PCA settings failed silently. Fixed: the design keeps its training columns, and
+    GridSearchCV now raises on errors.
+  - The kernel PCA grid had its best at the edge, so it was widened.
+- Results: FAMD 0.727, LDA 0.730 (one axis), kernel PCA 0.741, all against 0.744 for all
+  features; none significant (corrected p = 0.35, 0.15, 0.71). LDA assumptions fail (Box's M
+  p < 0.001), so it is read as a projection. None are added to step F.
+- Notebook (Part 9, now 48 cells, 0 errors), conclusion, report (two sentences), numbers.md,
+  README updated. The report is still 7 pages.

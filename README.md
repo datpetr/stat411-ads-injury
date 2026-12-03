@@ -34,6 +34,10 @@ uv run python src/10_simpson.py                        # Simpson's paradox check
 uv run python src/11_robustness.py                     # follow-ups, sensitivity reruns, power
 uv run python src/12_replication.py                    # the 12 main tests on the archive file (needs its table)
 uv run python src/13_interactions.py                   # interactions: size and direction in subgroups
+uv run python src/14_features.py                       # step E: split, new features, EDA on them
+uv run python src/15_selection.py                      # filter, wrapper, embedded selection; nested CV
+uv run python src/16_dimension_reduction.py            # PCA, t-SNE, UMAP with tuning
+uv run python src/17_more_reduction.py                 # FAMD, LDA, kernel PCA in the same nested CV (about 10 min)
 uv run python src/report.py                            # report/build/report.pdf
 ```
 
@@ -52,10 +56,10 @@ uv run python src/comparison/03_cross_file_duplicates.py
 | Folder | Content |
 |---|---|
 | `data/raw/` | both NHTSA ADS files |
-| `data/processed/` | `sgo_ads_clean_current.csv` (**main**), `sgo_ads_clean_archive.csv` (later), incident groups and a cleaning log for each |
+| `data/processed/` | `sgo_ads_clean_current.csv` (**main**), `sgo_ads_clean_archive.csv` (later), incident groups and a cleaning log for each; `sgo_ads_imputed_current.csv`; `sgo_ads_features.csv` (step E features with the train/test split) |
 | `src/` | main analysis scripts; `missing_data.py` holds Little's test |
 | `reports/figures/` | figures from the main scripts |
-| `notebooks/` | `step_b_data_cleaning.ipynb`, `step_c_eda.ipynb`, `step_b2_imputation.ipynb`, `step_b3_numeric_imputation_test.ipynb`, `step_d_confirmatory.ipynb`: each step shown with its results |
+| `notebooks/` | `step_b_data_cleaning.ipynb`, `step_c_eda.ipynb`, `step_b2_imputation.ipynb`, `step_b3_numeric_imputation_test.ipynb`, `step_d_confirmatory.ipynb`, `step_e_features.ipynb`: each step shown with its results |
 | `src/comparison/` | current against archive checks |
 | `reports/tables/` | tables from the main scripts |
 | `reports/comparison/` | tables from the comparison scripts |
@@ -76,7 +80,8 @@ Read the tables with `keep_default_na=False, na_values=['']`, otherwise the leve
 | B imputation ([conclusion](docs/conclusions/step_b_imputation.md)) | done (17 values; refitted inside folds when modelling) |
 | PMM test on numeric variables ([conclusion](docs/conclusions/step_b_numeric_imputation_test.md)) | done, optional; nothing filled in |
 | D confirmatory tests ([conclusion](docs/conclusions/step_d_confirmatory.md)) | done |
-| E features, F models, G evaluation | not started |
+| E features and dimension reduction ([conclusion](docs/conclusions/step_e_features.md)) | done; train/test split in `data/processed/sgo_ads_features.csv` |
+| F models, G evaluation | not started |
 
 ## Data
 

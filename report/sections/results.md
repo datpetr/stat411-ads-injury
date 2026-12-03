@@ -148,7 +148,54 @@ variable at a time.
 
 ## Features and Dimension Reduction
 
-*Not computed yet.*
+**New features.** The training part has 1,372 records (142 injuries). The grouped features kept
+the earlier links. One link was new: crashes at night involve an injury more often (14.7%
+against 8.2%, OR 1.91, 1.35 to 2.72, Holm p = 0.003), with no change within companies. The
+mean hour had shown nothing, because hour is circular. Night, however, was found by
+exploring and did not replicate in the archive (OR 0.93, p = 0.69), so we read it with care.
+The redundancy check removed five features: stopped, log speed, no partner contact,
+partner-contact band and hour cosine. Each added nothing to a related feature (likelihood-ratio
+p from 0.19 to 0.80); for example, the movement group already contains "stopped". No
+generalized VIF was high (at most 2.06 on the square-root scale), and ten candidates remained.
+
+| Feature | Filter | AIC | Lasso | Folds |
+|:--------|:------:|:---:|------:|------:|
+| Crash partner | yes | yes | 100% | 100% |
+| Road group | yes | yes | 100% | 87% |
+| Night | yes | yes | 99% | 100% |
+| Total contact areas | yes | yes | 97% | 80% |
+| Company group | no | yes | 98% | 100% |
+| Operator present | no | yes | 62% | 40% |
+| Movement group | no | no | 100% | 40% |
+| Age, ADS band, hour | no | no | 48-72% | 0-13% |
+
+: Feature selection on the training set; Lasso: share of bootstrap samples with a non-zero coefficient; folds: share of the 15 outer nested-CV folds that selected the feature; age: vehicle age {#tbl:select}
+
+**Selection.** Five features were selected (\tref{tbl:select}): crash partner, road group,
+night, total contact areas and company. Company has no link on its own (p = 0.61), but the
+AIC and Lasso methods keep it next to the others, as a confounder. In nested cross-validation,
+logistic regression with all ten features reached an AUC of 0.744 (SD 0.042), with the
+selected five 0.716 (0.053), with 8 principal components 0.730, and Lasso 0.745. None of the
+differences is significant (corrected t-test p = 0.11, 0.47, 0.78). Selection therefore gives
+a smaller model, not a better one, and its core (crash partner, night, company) was chosen in
+every fold.
+
+**Dimension reduction.** The first two principal components explain only 12% and 10% of the
+variance. Parallel analysis keeps 8 components (60%); the 80% rule would need 13 of 20. PC1
+contrasts vehicle crashes on the street with many contact areas against parking and object
+crashes. Other reductions did no better on the same folds: FAMD 0.727 (9 dimensions), kernel
+PCA 0.741 (20 components) and LDA 0.730 (corrected p = 0.35, 0.71, 0.15). LDA reached this
+with a single axis, built mainly from vulnerable road user, contact areas, parking and night;
+its assumptions fail (Box's M p < 0.001), so we read it only as a projection. The best settings were perplexity 30 for t-SNE and 15 neighbours with minimum
+distance 0.1 for UMAP. Both keep local neighbourhoods far better than two principal components
+(trustworthiness 0.996 and 0.994 against 0.860). In all three maps (\fref{fig:dr}), injuries do
+not form their own region (silhouette at most 0.18). The groups are crash-partner groups of
+near-identical crashes (815 distinct profiles in 1,372 records), and the vulnerable-road-user
+group holds many of the injuries. We use the principal components as one model input set. We
+do not use t-SNE or UMAP coordinates: t-SNE cannot place new records, and in both methods the
+cluster positions change with the random seed (Procrustes disparity 0.65 to 0.81).
+
+![Training records in PCA (first two components), UMAP and t-SNE maps with the tuned settings; left: injury (red), right: crash partner (VRU: vulnerable road user).](figures/16_comparison_column.pdf){#fig:dr width=100%}
 
 ## Models and Evaluation
 

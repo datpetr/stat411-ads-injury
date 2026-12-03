@@ -1,0 +1,25 @@
+,dim1_pct,dim2_pct
+night,0.03,0.45
+operator_present,4.3,29.55
+ads_areas_band,6.42,13.83
+vehicle_age,2.69,1.0
+total_areas,27.13,8.23
+hour_sin,0.9,0.06
+crash_with=Fixed object/animal,13.41,0.28
+crash_with=Heavy vehicle,1.08,1.44
+crash_with=Light vehicle,2.14,0.2
+crash_with=Other/unknown,3.02,0.02
+crash_with=Vulnerable road user,0.35,0.07
+road_group=Highway / Freeway,1.73,4.0
+road_group=Intersection,0.04,0.37
+road_group=Parking,8.32,0.62
+road_group=Street/other,1.93,0.15
+movement_group=backing/parking,2.21,0.08
+movement_group=lane change/merge,0.1,0.48
+movement_group=other,0.74,2.72
+movement_group=stopped/parked,4.79,2.96
+movement_group=straight,2.21,2.42
+movement_group=turning,2.45,0.0
+company_group=Waymo,0.27,5.4
+company_group=Zoox,5.53,10.4
+company_group=other,8.2,15.27

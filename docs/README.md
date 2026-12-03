@@ -15,6 +15,7 @@ The report is in `../report/` (`report/build/report.pdf`). The step notebooks ar
 | [conclusions/step_b_numeric_imputation_test.md](conclusions/step_b_numeric_imputation_test.md) | Step B, part 4: optional test of PMM and other methods on numeric variables |
 | [conclusions/step_d_confirmatory.md](conclusions/step_d_confirmatory.md) | Step D: assumption checks, confirmatory tests, blocking, Simpson's paradox |
 | [planning/step_d_test_plan.md](planning/step_d_test_plan.md) | Step D: test plan written before the final run, with the student's rules |
+| [planning/step_e_plan.md](planning/step_e_plan.md) | Step E: features, selection, nested CV, PCA, t-SNE/UMAP; approved and run |
 | [project_brief.md](project_brief.md) | The first prompt written for the AI |
 | [reporting_rules_comparison.md](reporting_rules_comparison.md) | Reporting rules, old against current |
 | [engagement_and_merging_review.md](engagement_and_merging_review.md) | Manual-driving records; how others merge the files |

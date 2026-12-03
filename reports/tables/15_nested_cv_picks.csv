@@ -1,0 +1,16 @@
+crash_with,road_group,movement_group,company_group,night,operator_present,ads_areas_band,vehicle_age,total_areas,hour_sin,fold,C,pca_components
+True,False,True,True,True,False,False,False,True,False,0,0.5134832907437549,8
+True,True,True,True,True,False,False,False,True,False,1,0.3359818286283781,8
+True,True,False,True,True,True,False,False,True,False,2,1.1993539462092344,8
+True,True,False,True,True,False,False,False,False,False,3,0.2198392648862289,8
+True,True,False,True,True,True,True,False,True,False,4,10.0,9
+True,True,False,True,True,True,False,False,True,False,5,0.7847599703514607,8
+True,True,False,True,True,True,False,False,True,False,6,0.7847599703514607,8
+True,False,True,True,True,False,False,False,True,False,7,10.0,8
+True,True,False,True,True,True,True,False,False,False,8,0.7847599703514607,8
+True,True,True,True,True,False,False,False,True,False,9,0.2198392648862289,8
+True,True,False,True,True,True,False,False,True,False,10,0.7847599703514607,9
+True,True,False,True,True,False,False,False,True,False,11,2.8013567611988672,8
+True,True,True,True,True,False,False,False,False,False,12,1.8329807108324356,8
+True,True,True,True,True,False,False,False,True,False,13,2.8013567611988672,8
+True,True,False,True,True,False,False,True,True,False,14,0.2198392648862289,7
