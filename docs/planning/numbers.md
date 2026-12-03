@@ -56,6 +56,11 @@ Update this file whenever a number enters or changes in `report/`.
 | PC1 12%, PC2 10%; 8 components (60%) by parallel analysis; 13 by the 80% rule | Results (Features) | `src/16_dimension_reduction.py`, `reports/tables/16_pca_rules.csv`, `16_pca_variance.csv` |
 | Trustworthiness 0.996 (t-SNE perplexity 30), 0.994 (UMAP 15, 0.1), 0.860 (PCA); silhouette at most 0.18; Procrustes 0.65 to 0.81 | Results (Features), Fig. 3 | `reports/tables/16_tuning.csv`, `16_stability.csv` |
 | FAMD 0.727 (9 dimensions), kernel PCA 0.741 (20 components), LDA 0.730; corrected p 0.35, 0.71, 0.15; LDA axis inputs; Box's M p < 0.001 | Methods, Results (Features) | `src/17_more_reduction.py`, `reports/tables/17_nested_cv.csv`, `17_lda.csv`, `17_lda_assumptions.csv` |
+| Linearity: contact areas linear against groups p = 0.002; shares 10.8%, 9.0%, 29.3%; vehicle age p = 0.97; hour spline p = 0.996 | Results (Models) | `src/18_logistic.py`, `reports/tables/18_linearity.csv`; shares from the training part (notebook F, Part 1) |
+| Selected AUC 0.716 to 0.733 after banding | Results (Models) | `reports/tables/15_nested_cv.csv`, `20_summary.csv` |
+| Backing/parking 0 of 31; Firth OR 0.14; GVIF at most 1.43; Hosmer-Lemeshow p = 0.46; one record DFBETAS > 1 | Results (Models) | `reports/tables/18_separation.csv`, `18_firth.csv`, `18_gvif.csv`, `18_fit.csv`, `18_influence_summary.csv` |
+| Model ORs: vulnerable road user 6.0, parking 0.11, night 1.74, 3+ areas 6.6 | Results (Models) | `reports/tables/18_odds_ratios.csv` |
+| Table VI and text: AUC, sensitivity, specificity, kappa, calibration slope and intercept, Brier, threshold 0.12; Holm p = 0.03 for the slopes | Results, Table VI | `src/20_balancing.py`, `reports/tables/20_summary.csv`, `20_comparisons.csv` (outer folds of step E, seeds 411 to 425 inner) |
 | 815 distinct profiles in 1,372 records | Results (Features) | `reports/tables/16_facts.csv` |
 
 ## Not from a script

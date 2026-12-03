@@ -199,4 +199,36 @@ cluster positions change with the random seed (Procrustes disparity 0.65 to 0.81
 
 ## Models and Evaluation
 
-*Not computed yet.*
+**Assumptions.** Linearity of the log-odds failed for total contact areas (linear against
+groups p = 0.002): injury shares were 10.8%, 9.0% and 29.3% for 0-1, 2 and 3+ areas, a jump
+rather than a line. We therefore used three bands, which also raised the selected model's
+cross-validated AUC from 0.716 to 0.733. Vehicle age (p = 0.97) and hour (spline p = 0.996)
+were linear. In the all-features set, backing or parking manoeuvres had no injury (0 of 31),
+so the coefficient diverged; Firth's correction gave a finite odds ratio of 0.14. The selected
+model had no such problem, no collinearity (GVIF at most 1.43 on the square-root scale) and a
+good fit (Hosmer-Lemeshow p = 0.46). Only one record moved a coefficient by more than one
+standard error. In this model every link kept its EDA direction (vulnerable road user OR 6.0,
+parking 0.11, night 1.74, 3+ areas 6.6).
+
+| Model | AUC | Sens. | Spec. | $\kappa$ | Slope |
+|:------|----:|----:|----:|----:|----:|
+| Logistic, selected | 0.733 | 0.59 | 0.75 | 0.19 | 0.83 |
+| Logistic, all | 0.746 | 0.61 | 0.73 | 0.18 | 0.75 |
+| Logistic, PCA | 0.730 | 0.68 | 0.63 | 0.14 | 0.97 |
+| Ridge | 0.743 | 0.60 | 0.73 | 0.18 | 1.04 |
+| Lasso | 0.745 | 0.63 | 0.72 | 0.19 | 1.02 |
+| Elastic Net | 0.745 | 0.64 | 0.72 | 0.19 | 1.02 |
+| Logistic, all, SMOTE-NC | 0.730 | 0.78 | 0.52 | 0.11 | 0.52 |
+| Logistic, all, ROSE | 0.739 | 0.67 | 0.67 | 0.17 | 0.64 |
+| Logistic, all, weights | 0.740 | 0.62 | 0.73 | 0.19 | 0.72 |
+
+: Nested cross-validation on the training set (means over 15 outer folds); sens./spec. at the Youden threshold chosen in the inner folds; slope: calibration slope (ideal 1); penalized models use all features {#tbl:cv}
+
+**Penalized and balanced models.** All models ranked records about equally well (AUC 0.70 to
+0.75, \tref{tbl:cv}). Ridge, Lasso and Elastic Net did not raise the AUC, but corrected the
+overfitting of the all-features model: their calibration slope was about 1.0 against 0.75
+(Holm p = 0.03). Balancing gave no gain in AUC, kappa or F1 for any model after the Holm
+correction. With the threshold tuned (about 0.12), the imbalanced models already found about
+60% of injuries; class weights only moved the threshold. SMOTE-NC raised sensitivity to about
+0.78 but lowered specificity to 0.52. All balancing made the predicted risks too high
+(calibration intercept -1.4 to -2.2, Brier score 0.13 to 0.22 against 0.08).

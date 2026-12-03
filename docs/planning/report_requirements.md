@@ -38,9 +38,11 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
       `src/17_more_reduction.py`,
       [plan](step_e_plan.md), [conclusion](../conclusions/step_e_features.md)). Train/test
       split (seed 411) already made here; step F must reuse the `split` column
-- [ ] F. Seeded train/test split, CV, no leakage; binary logistic regression with
+- [x] F. Seeded train/test split, CV, no leakage; binary logistic regression with
       assumption checks (linearity of log-odds); Ridge, Lasso, Elastic Net with tuning;
-      SMOTE, ROSE or cost-sensitive; balanced against imbalanced
+      SMOTE, ROSE or cost-sensitive; balanced against imbalanced (`src/18_logistic.py`,
+      `src/19_penalized.py`, `src/20_balancing.py`, [plan](step_f_plan.md),
+      [conclusion](../conclusions/step_f_models.md))
 - [ ] G. Models with all features, selected features and reduced dimensions; compare with
       penalized and balanced models; sensitivity, specificity, Kappa, ROC/AUC, F1;
       interpret coefficients against the EDA; say which assumptions held
@@ -49,8 +51,8 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
 ## Format
 - [x] Article form: Abstract, Introduction, Methods, Results, Conclusion
       (`report/`, `uv run python src/report.py`)
-- [ ] 6 to 8 pages (the newly pasted guidelines say 6 to 8 in section 4; draft: 7 with step E,
-      last page about one third full; about 1.7 pages left for F and G)
+- [ ] 6 to 8 pages (the newly pasted guidelines say 6 to 8 in section 4; draft: 8 with step F,
+      references half of page 8; **trim needed before step G is written**)
 - [ ] IEEE conference format. The draft imitates it: `IEEEtran.cls` is not installed
 - [ ] Times New Roman 12 pt. The draft uses a Times-like font; Times New Roman is not
       installed

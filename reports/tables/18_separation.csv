@@ -1,0 +1,62 @@
+feature,level,records,injuries,zero_cell
+crash_with,Fixed object/animal,101,5,False
+crash_with,Heavy vehicle,180,5,False
+crash_with,Light vehicle,942,112,False
+crash_with,Other/unknown,115,1,False
+crash_with,Vulnerable road user,34,19,False
+road_group,Highway / Freeway,31,4,False
+road_group,Intersection,259,32,False
+road_group,Parking,126,1,False
+road_group,Street/other,956,105,False
+company_group,Waymo,1131,121,False
+company_group,Zoox,71,7,False
+company_group,other,170,14,False
+night,0,922,76,False
+night,1,450,66,False
+areas_group,0-1,194,21,False
+areas_group,2,1103,99,False
+areas_group,3+,75,22,False
+movement_group,backing/parking,31,0,True
+movement_group,lane change/merge,60,3,False
+movement_group,other,21,4,False
+movement_group,stopped/parked,693,75,False
+movement_group,straight,466,52,False
+movement_group,turning,101,8,False
+operator_present,0,1149,111,False
+operator_present,1,223,31,False
+ads_areas_band,0,5,0,True
+ads_areas_band,1,1290,127,False
+ads_areas_band,2,77,15,False
+vehicle_age,-1,13,1,False
+vehicle_age,0,118,6,False
+vehicle_age,1,458,51,False
+vehicle_age,2,691,69,False
+vehicle_age,3,11,1,False
+vehicle_age,4,31,4,False
+vehicle_age,5,27,4,False
+vehicle_age,6,5,0,True
+vehicle_age,7,13,4,False
+vehicle_age,8,2,2,True
+vehicle_age,9,3,0,True
+hour_sin,-1.0,62,4,False
+hour_sin,-0.9659258262890684,54,5,False
+hour_sin,-0.9659258262890683,76,8,False
+hour_sin,-0.8660254037844386,51,14,False
+hour_sin,-0.8660254037844384,73,6,False
+hour_sin,-0.7071067811865477,64,9,False
+hour_sin,-0.7071067811865471,81,6,False
+hour_sin,-0.5000000000000004,77,14,False
+hour_sin,-0.4999999999999997,88,7,False
+hour_sin,-0.25881904510252157,59,6,False
+hour_sin,-0.2588190451025208,73,5,False
+hour_sin,0.0,52,5,False
+hour_sin,1.2246467991473532e-16,80,7,False
+hour_sin,0.25881904510252074,38,9,False
+hour_sin,0.258819045102521,72,9,False
+hour_sin,0.49999999999999994,110,8,False
+hour_sin,0.7071067811865475,20,2,False
+hour_sin,0.7071067811865476,69,6,False
+hour_sin,0.8660254037844386,20,1,False
+hour_sin,0.8660254037844387,57,3,False
+hour_sin,0.9659258262890683,68,4,False
+hour_sin,1.0,28,4,False

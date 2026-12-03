@@ -1,0 +1,127 @@
+model,penalty,column,coef
+Ridge,best,crash_with=Fixed object/animal,-0.1930725611319627
+Ridge,best,crash_with=Heavy vehicle,-0.33426170452636905
+Ridge,best,crash_with=Other/unknown,-0.486798082775004
+Ridge,best,crash_with=Vulnerable road user,0.3343128548808128
+Ridge,best,road_group=Highway / Freeway,0.06743870319501277
+Ridge,best,road_group=Intersection,-0.0019334073665665248
+Ridge,best,road_group=Parking,-0.33090510077102464
+Ridge,best,movement_group=backing/parking,-0.2579667688352445
+Ridge,best,movement_group=lane change/merge,-0.12610987303117976
+Ridge,best,movement_group=other,0.04851772165930992
+Ridge,best,movement_group=straight,0.03247287250109936
+Ridge,best,movement_group=turning,-0.04454351900723319
+Ridge,best,company_group=Zoox,-0.28543572786227783
+Ridge,best,company_group=other,-0.19285539340442864
+Ridge,best,night,0.25484458674852895
+Ridge,best,operator_present,0.19467421560239662
+Ridge,best,ads_areas_band,0.045887937327934586
+Ridge,best,vehicle_age,0.1219846041733308
+Ridge,best,areas_group=0-1,0.1305734165888004
+Ridge,best,areas_group=3+,0.33495810035158097
+Ridge,best,hour_sin,-0.07960572750710677
+Ridge,1-SE,crash_with=Fixed object/animal,-0.08251311969691073
+Ridge,1-SE,crash_with=Heavy vehicle,-0.18012132149932203
+Ridge,1-SE,crash_with=Other/unknown,-0.2102556749518573
+Ridge,1-SE,crash_with=Vulnerable road user,0.2944018582713349
+Ridge,1-SE,road_group=Highway / Freeway,0.038964433812902745
+Ridge,1-SE,road_group=Intersection,0.017268022686433994
+Ridge,1-SE,road_group=Parking,-0.1661819764846726
+Ridge,1-SE,movement_group=backing/parking,-0.1066891403972567
+Ridge,1-SE,movement_group=lane change/merge,-0.0703502401751291
+Ridge,1-SE,movement_group=other,0.04904742570352529
+Ridge,1-SE,movement_group=straight,0.024366517215318295
+Ridge,1-SE,movement_group=turning,-0.03419704307894149
+Ridge,1-SE,company_group=Zoox,-0.12270932004678817
+Ridge,1-SE,company_group=other,-0.07805543169752052
+Ridge,1-SE,night,0.17169876190598984
+Ridge,1-SE,operator_present,0.09047471269302733
+Ridge,1-SE,ads_areas_band,0.049870733027398605
+Ridge,1-SE,vehicle_age,0.09476673732288073
+Ridge,1-SE,areas_group=0-1,0.02736734888140235
+Ridge,1-SE,areas_group=3+,0.22395993190822497
+Ridge,1-SE,hour_sin,-0.05619753364978241
+Lasso,best,crash_with=Fixed object/animal,-0.21861403805794283
+Lasso,best,crash_with=Heavy vehicle,-0.3757912348286478
+Lasso,best,crash_with=Other/unknown,-0.6480210697647403
+Lasso,best,crash_with=Vulnerable road user,0.3245595256012545
+Lasso,best,road_group=Highway / Freeway,0.06360016991068745
+Lasso,best,road_group=Intersection,0.0
+Lasso,best,road_group=Parking,-0.39208475210256666
+Lasso,best,movement_group=backing/parking,-0.3095213714241049
+Lasso,best,movement_group=lane change/merge,-0.1174499950174134
+Lasso,best,movement_group=other,0.03243976315844362
+Lasso,best,movement_group=straight,0.019938801829911295
+Lasso,best,movement_group=turning,-0.026101664929486828
+Lasso,best,company_group=Zoox,-0.316071080461694
+Lasso,best,company_group=other,-0.2148990150221884
+Lasso,best,night,0.2580228534247717
+Lasso,best,operator_present,0.21321259539660586
+Lasso,best,ads_areas_band,0.02025262066251611
+Lasso,best,vehicle_age,0.11723856198745793
+Lasso,best,areas_group=0-1,0.18061515288581212
+Lasso,best,areas_group=3+,0.37116684008917084
+Lasso,best,hour_sin,-0.06133415168162142
+Lasso,1-SE,crash_with=Fixed object/animal,-0.016419724693012464
+Lasso,1-SE,crash_with=Heavy vehicle,-0.26796085783597356
+Lasso,1-SE,crash_with=Other/unknown,-0.34278641571622087
+Lasso,1-SE,crash_with=Vulnerable road user,0.354556548799785
+Lasso,1-SE,road_group=Highway / Freeway,0.023558777058338583
+Lasso,1-SE,road_group=Intersection,0.0
+Lasso,1-SE,road_group=Parking,-0.2724402681290533
+Lasso,1-SE,movement_group=backing/parking,-0.1250901421560504
+Lasso,1-SE,movement_group=lane change/merge,-0.046460829944439515
+Lasso,1-SE,movement_group=other,0.013583414288024927
+Lasso,1-SE,movement_group=straight,0.0
+Lasso,1-SE,movement_group=turning,0.0
+Lasso,1-SE,company_group=Zoox,-0.187031828036384
+Lasso,1-SE,company_group=other,-0.05630212772531605
+Lasso,1-SE,night,0.2071485139045916
+Lasso,1-SE,operator_present,0.0776260421653027
+Lasso,1-SE,ads_areas_band,0.0
+Lasso,1-SE,vehicle_age,0.10919269528452856
+Lasso,1-SE,areas_group=0-1,0.0
+Lasso,1-SE,areas_group=3+,0.3275467323648763
+Lasso,1-SE,hour_sin,-0.008697373819951306
+Elastic Net,best,crash_with=Fixed object/animal,-0.16805698500521749
+Elastic Net,best,crash_with=Heavy vehicle,-0.3509460583223462
+Elastic Net,best,crash_with=Other/unknown,-0.5292580387955563
+Elastic Net,best,crash_with=Vulnerable road user,0.34160790418114906
+Elastic Net,best,road_group=Highway / Freeway,0.06205189899452964
+Elastic Net,best,road_group=Intersection,0.0
+Elastic Net,best,road_group=Parking,-0.35676440996426306
+Elastic Net,best,movement_group=backing/parking,-0.26381924597349116
+Elastic Net,best,movement_group=lane change/merge,-0.11426060947149994
+Elastic Net,best,movement_group=other,0.038539001991809714
+Elastic Net,best,movement_group=straight,0.02373315612302183
+Elastic Net,best,movement_group=turning,-0.029774438189003865
+Elastic Net,best,company_group=Zoox,-0.28878052658645875
+Elastic Net,best,company_group=other,-0.18862450654044471
+Elastic Net,best,night,0.2547255849058778
+Elastic Net,best,operator_present,0.19413515846520563
+Elastic Net,best,ads_areas_band,0.01867091771498719
+Elastic Net,best,vehicle_age,0.1194167205680537
+Elastic Net,best,areas_group=0-1,0.11114230549710385
+Elastic Net,best,areas_group=3+,0.35854817964551866
+Elastic Net,best,hour_sin,-0.06400916594459777
+Elastic Net,1-SE,crash_with=Fixed object/animal,-0.039320675942558565
+Elastic Net,1-SE,crash_with=Heavy vehicle,-0.23917070923188882
+Elastic Net,1-SE,crash_with=Other/unknown,-0.28485566056436756
+Elastic Net,1-SE,crash_with=Vulnerable road user,0.3426117600850857
+Elastic Net,1-SE,road_group=Highway / Freeway,0.02496614386989839
+Elastic Net,1-SE,road_group=Intersection,0.0
+Elastic Net,1-SE,road_group=Parking,-0.23182526620291904
+Elastic Net,1-SE,movement_group=backing/parking,-0.11835789803435534
+Elastic Net,1-SE,movement_group=lane change/merge,-0.05337818728267404
+Elastic Net,1-SE,movement_group=other,0.026571441783132733
+Elastic Net,1-SE,movement_group=straight,0.0
+Elastic Net,1-SE,movement_group=turning,-0.0004436706839614622
+Elastic Net,1-SE,company_group=Zoox,-0.15623678833095261
+Elastic Net,1-SE,company_group=other,-0.05953709567351811
+Elastic Net,1-SE,night,0.2019249145206669
+Elastic Net,1-SE,operator_present,0.08219107059850006
+Elastic Net,1-SE,ads_areas_band,0.0
+Elastic Net,1-SE,vehicle_age,0.10319474288619036
+Elastic Net,1-SE,areas_group=0-1,0.0
+Elastic Net,1-SE,areas_group=3+,0.3031642770437289
+Elastic Net,1-SE,hour_sin,-0.022884025996056073

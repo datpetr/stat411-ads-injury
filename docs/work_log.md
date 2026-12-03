@@ -328,3 +328,45 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   p < 0.001), so it is read as a projection. None are added to step F.
 - Notebook (Part 9, now 48 cells, 0 errors), conclusion, report (two sentences), numbers.md,
   README updated. The report is still 7 pages.
+- Committed and pushed as `8bb1a85`.
+
+### Step F plan (2026-12-03)
+- Wrote [step_f_plan.md](planning/step_f_plan.md): base logistic regression with assumption
+  checks (Box-Tidwell and spline for linearity, separation and Firth, influence, fit),
+  Ridge/Lasso/Elastic Net tuned in nested CV, SMOTE-NC/ROSE/cost-sensitive balancing inside
+  the folds, threshold by Youden's J in the inner folds, test set kept for step G. Waiting
+  for the student's review.
+
+### Step F run (2026-12-03)
+- Plan approved with the defaults (three balancing methods, Youden's J, five l1 ratios).
+- `src/18_logistic.py`: linearity fails for total contact areas (linear against groups
+  p = 0.002; 10.8%, 9.0%, 29.3% for 0-1, 2, 3+), so it enters every model as 3 bands. The
+  all-features set has separation (backing/parking 0 of 31), so Firth is used there. GVIF,
+  DFBETAS and Hosmer-Lemeshow are fine. All odds ratios keep their EDA direction.
+- Corrections during the run:
+  - The plan's influence check (refit without records with Cook's distance above 4/n)
+    flagged 72 records (56 injuries); a refit without even the top 1% created separation.
+    Replaced by DFBETAS, with the reason in the code.
+  - Text bands were not recognized as categories under pandas 3 (string type), so
+    `feature_tools.nominal` now tests for non-numeric data.
+  - The first nested-CV run crashed because SMOTE-NC saw the ID columns; a column-selection
+    step was added to every pipeline.
+  - With the bands, the selected set is all categorical, so SMOTE-NC is replaced there by
+    SMOTE-N, and ROSE becomes random over-sampling.
+  - The Hosmer-Lemeshow/le Cessie pair of the plan became Hosmer-Lemeshow and Stukel (le
+    Cessie is not available in Python).
+  - Calibration slope was added to the penalized-against-plain comparisons after the
+    results showed the difference.
+  - In the draft notebook, AI first gave the imbalanced kappa as 0.18 to 0.19, F1 as about
+    0.31, and SMOTE-NC sensitivity as 0.73 to 0.78. Checked against `20_summary.csv`: 0.14
+    to 0.19, 0.28 to 0.32, and 0.75 to 0.78. Corrected before the report.
+- `src/19_penalized.py`: Ridge, Lasso and Elastic Net agree; the Lasso 1-SE penalty drops 5
+  weak columns.
+- `src/20_balancing.py`, 24 configurations in the step E nested CV:
+  - No balancing beats imbalanced after Holm. SMOTE-NC trades specificity for sensitivity,
+    and all balancing biases the probabilities upwards.
+  - Penalization raises the calibration slope from 0.75 to about 1.0 (Holm p = 0.03).
+- Notebook `step_f_models.ipynb` (31 cells, 0 errors), conclusion, report (Methods,
+  Results with Table VI), numbers.md, checklist and READMEs updated.
+- **The report is now 8 pages** (the references take half of page 8). Step G needs space, so
+  a trim is needed.

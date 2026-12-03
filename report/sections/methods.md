@@ -69,6 +69,13 @@ share of near neighbours that a map keeps.
 
 ## Modelling and Evaluation
 
-*To be done:* a seeded train/test split with cross-validation, all learning steps fitted on
-training data only; logistic regression with assumption checks, Ridge, Lasso and Elastic
-Net, with and without class balancing; sensitivity, specificity, kappa, ROC AUC and F1.
+We fitted binary logistic regression on the training part. We checked linearity of the
+log-odds (Box-Tidwell, the linear term against one dummy per value, a spline for the hour),
+separation (with Firth's correction where needed), collinearity, influence (DFBETAS) and fit
+(Hosmer-Lemeshow, Stukel). Ridge, Lasso and Elastic Net were tuned on log-loss. For the
+imbalance (10% injuries) we compared SMOTE-NC, ROSE and class weights with the imbalanced
+fit. All 24 combinations of six models and four versions ran in the same nested
+cross-validation; penalties, sampling ratio and the classification threshold (Youden's J)
+were chosen in the inner folds, and resampling touched only training folds. *To be done
+(step G):* refit, score once on the test set (sensitivity, specificity, kappa, ROC AUC, F1)
+and interpret the coefficients.

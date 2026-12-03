@@ -11,16 +11,21 @@ NUMERIC = ["log_speed", "vehicle_age", "total_areas", "hour_sin", "hour_cos"]
 FEATURES = NOMINAL + BINARY + ORDINAL + NUMERIC
 
 
+def nominal(data, c):
+    """A feature is nominal if listed as such or stored as text (e.g. the contact-area bands of step F)."""
+    return c in NOMINAL or not pd.api.types.is_numeric_dtype(data[c])
+
+
 def references(train):
     """Reference level of each nominal feature: its most common level in the training data."""
-    return {c: train[c].value_counts().idxmax() for c in NOMINAL if c in train}
+    return {c: train[c].value_counts().idxmax() for c in train.columns if nominal(train, c)}
 
 
 def design(data, cols, refs):
     """Dummies for nominal features (reference level left out), the rest as numbers."""
     parts = []
     for c in cols:
-        if c in NOMINAL:
+        if nominal(data, c):
             levels = sorted(lv for lv in data[c].unique() if lv != refs[c])
             parts.append(pd.DataFrame({f"{c}={lv}": (data[c] == lv).astype(float) for lv in levels}, index=data.index))
         else:

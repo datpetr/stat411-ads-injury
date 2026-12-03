@@ -1,0 +1,5 @@
+finding,one_at_a_time,source,model,model_reference
+vulnerable road user,OR 9.22 (4.96 to 17.14),"step D, against all other partners",5.976258060792333,light vehicle
+parking,OR 0.16 (0.05 to 0.51),step D,0.11118220267786105,street/other
+night,1.9132401315789473,"step E, training set",1.7425489897657112,day
+3+ contact areas,4.071383647798742,"training set, against 0-2",6.573893723328679,2 areas
