@@ -1,0 +1,27 @@
+result,stratum_by,crude_or,strata_used,strata_flipped,strata_or_range,breslow_day_p,gail_simon_p,gail_simon_q,breslow_day_holm,gail_simon_holm,verdict
+vulnerable road user,company,9.21713954834974,2,0,6.43 to 10.63,0.5059996172278244,0.5,0.0,1.0,1.0,no interaction found
+vulnerable road user,road_group,9.21713954834974,2,0,5.84 to 12.17,0.28591559899995134,0.5,0.0,1.0,1.0,no interaction found
+vulnerable road user,stopped,9.21713954834974,2,0,9.02 to 9.48,0.9384909256742803,0.5,0.0,1.0,1.0,no interaction found
+vulnerable road user,year,9.21713954834974,2,0,7.66 to 11.85,0.4988616768898164,0.5,0.0,1.0,1.0,no interaction found
+parking,company,0.1608880308880309,2,0,0.13 to 0.36,0.3956989667716433,0.5,0.0,1.0,1.0,no interaction found
+parking,crash_with,0.1608880308880309,4,0,0.16 to 0.80,0.7373184320816044,0.8750000000000002,0.0,1.0,1.0,no interaction found
+parking,stopped,0.1608880308880309,2,0,0.16 to 0.17,0.9526343252693106,0.5,0.0,1.0,1.0,no interaction found
+parking,year,0.1608880308880309,2,0,0.08 to 0.31,0.2601572661049031,0.5,0.0,1.0,1.0,no interaction found
+"2+ ADS contact areas, all",company,2.847687621157574,2,0,2.84 to 4.12,0.5111309308002265,0.5,0.0,1.0,1.0,no interaction found
+"2+ ADS contact areas, all",crash_with,2.847687621157574,4,0,0.33 to 4.88,0.05876665028813988,0.5968717497795614,0.4704066373532999,1.0,1.0,no interaction found
+"2+ ADS contact areas, all",road_group,2.847687621157574,2,0,2.52 to 5.84,0.18319197963818645,0.5,0.0,1.0,1.0,no interaction found
+"2+ ADS contact areas, all",stopped,2.847687621157574,2,0,2.35 to 4.00,0.32009829213530827,0.5,0.0,1.0,1.0,no interaction found
+"2+ ADS contact areas, all",year,2.847687621157574,2,0,1.67 to 3.61,0.1910280427206611,0.5,0.0,1.0,1.0,no interaction found
+"2+ ADS contact areas, light vehicle",company,4.884281581485053,2,0,6.69 to 11.52,0.4482914627103163,0.5,0.0,1.0,1.0,no interaction found
+"2+ ADS contact areas, light vehicle",road_group,4.884281581485053,2,0,4.24 to 6.71,0.5159518456589458,0.5,0.0,1.0,1.0,no interaction found
+"2+ ADS contact areas, light vehicle",stopped,4.884281581485053,2,0,4.58 to 5.34,0.7970858215584439,0.5,0.0,1.0,1.0,no interaction found
+"2+ ADS contact areas, light vehicle",year,4.884281581485053,2,0,3.77 to 5.43,0.5847443926573306,0.5,0.0,1.0,1.0,no interaction found
+"2+ partner contact areas, all",company,5.281293952180028,2,0,4.06 to 9.90,0.15694113188185854,0.5,0.0,1.0,1.0,no interaction found
+"2+ partner contact areas, all",crash_with,5.281293952180028,3,0,3.29 to 6.97,0.8286092266408782,0.7500000000000002,0.0,1.0,1.0,no interaction found
+"2+ partner contact areas, all",road_group,5.281293952180028,2,0,4.71 to 6.70,0.645746762087891,0.5,0.0,1.0,1.0,no interaction found
+"2+ partner contact areas, all",stopped,5.281293952180028,2,0,3.90 to 8.41,0.19706527390592077,0.5,0.0,1.0,1.0,no interaction found
+"2+ partner contact areas, all",year,5.281293952180028,2,0,3.77 to 5.99,0.507769450506321,0.5,0.0,1.0,1.0,no interaction found
+"2+ partner contact areas, light vehicle",company,4.457290322580645,2,0,4.86 to 7.43,0.5536616280365749,0.5,0.0,1.0,1.0,no interaction found
+"2+ partner contact areas, light vehicle",road_group,4.457290322580645,2,0,4.24 to 5.27,0.7958600255041808,0.5,0.0,1.0,1.0,no interaction found
+"2+ partner contact areas, light vehicle",stopped,4.457290322580645,2,0,4.21 to 4.94,0.8101392735664384,0.5,0.0,1.0,1.0,no interaction found
+"2+ partner contact areas, light vehicle",year,4.457290322580645,2,0,3.11 to 5.01,0.5462271034128751,0.5,0.0,1.0,1.0,no interaction found

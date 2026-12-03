@@ -98,6 +98,8 @@ injuries are shown but not interpreted. These are checks, not in the Holm family
 
 Holm over the 12 main tests: Q1 omnibus and follow-up, Q2 omnibus and follow-up, four Q3
 tests, Q4, three Q5 tests. Checks, blocking and Simpson's tables are not in the family.
+The archive replication (7.3) repeats the 12 tests with its own Holm family; the
+sensitivity reruns (7.2, 7.4) apply Holm over their 12 or 9 tests the same way.
 
 ## Step 6. Reading the strength
 
@@ -108,9 +110,111 @@ tests, Q4, three Q5 tests. Checks, blocking and Simpson's tables are not in the 
 - Gamma: about 0.1 weak, 0.3 moderate, 0.5 strong; it ignores ties, so it is larger than
   Somers' d, which is also given.
 
-## Step 7. Write-up
+## Step 7. Robustness, follow-ups and replication (added after the first run)
+
+Added on 3 December 2026 after a review of Steps 1 to 6 found gaps. The 12 main tests and
+their Holm family do not change; everything below is a check, except the archive
+replication, which has its own Holm family. Code: `src/11_robustness.py` (items 7.1, 7.2,
+7.4 to 7.7) and `src/12_replication.py` (item 7.3); tables `reports/tables/11_*.csv`,
+`12_*.csv`.
+
+### 7.1 Speed and movement contradictions (promised in the report)
+- **What:** 16 records whose speed contradicts the movement (11 "Stopped" with speed above
+  0, 5 "Proceeding Straight" with speed 0), listed in `reports/tables/02_flagged_rows.csv`.
+- **How:** rerun Q4 (speed 0 against moving) and the moving-speed part of Q5 without them.
+- **Reading:** the result holds if the conclusion (significant or not after the same Holm
+  threshold) and the direction stay the same.
+
+### 7.2 Records where a person may have been driving
+- **What:** 51 records with Engagement Status "Verified Not Engaged" in the raw current file.
+- **How:** rerun all 12 main tests without them, with Holm over the 12.
+- **Reading:** as in 7.1, for every test; report the largest change in an odds ratio or a
+  difference in means.
+
+### 7.3 Replication on the archive file
+- **Why:** the hypotheses came from the exploratory analysis of the same data, so the
+  p-values of the main tests are too optimistic. The archive file holds other crashes
+  (2021 to 2025; no crash found in both files, see `docs/cross_file_duplicates.md`).
+- **Data:** `data/processed/sgo_ads_clean_archive.csv`, 1,466 records with known injury,
+  140 injuries. The same cleaning and the same variable definitions as the current file
+  (`src/01_build_clean.py --source archive`). Levels checked before the run (no test
+  computed): the archive has the same 5 crash partners and the road levels Street 842,
+  Intersection 463, Parking Lot 102, Highway / Freeway 53, Traffic Circle 4, missing 2; no
+  level that the current file lacks, so the same 4 road groups are used.
+- **How:** the same 12 tests, with the same assumption checks (expected counts decide
+  chi-square or Fisher; the large-sample rule and Welch for the means), Holm over the 12.
+  Then, for each 2 x 2 test, the odds ratios of the two files are compared with Breslow-Day,
+  using the file as the stratum.
+- **Reading:** a result replicates if it has the same direction and Holm p < 0.05 in the
+  archive. Breslow-Day p < 0.05 means the size differs between the files. Caveat: the
+  archive was reported under the first and second amended orders, which required more
+  property-damage crashes, so the injury share and some sizes can differ; the direction is
+  the main check.
+
+### 7.4 Unknown injury status (28 records)
+- **What:** the 28 records left out because injury is unknown. They are more common for
+  vulnerable road users and for Zoox (step B).
+- **How:** two extreme cases: all 28 counted as injuries, then all 28 as no injury. Rerun
+  the 9 count tests (Q1 to Q4) in both cases.
+- **Reading:** a result is robust if it keeps its direction and Holm significance in both
+  cases; report the range of the odds ratios.
+
+### 7.5 Follow-up of the omnibus tests: adjusted residuals
+- **What:** Q1 (5 crash partners) and Q2 (4 road groups); so far only one group of each was
+  followed up.
+- **How:** adjusted standardized residual of the injury cell of every group (observed minus
+  expected, divided by its standard error; normal under H0). Bonferroni cut-off over the
+  groups: 2.58 for 5 groups (alpha 0.05 / 5), 2.50 for 4 groups (0.05 / 4).
+- **Reading:** a residual above the cut-off means more injuries than expected in that
+  group, below minus the cut-off means fewer.
+
+### 7.6 Trend test for contact areas (ordinal)
+- **What:** the number of contact areas is ordered; the main tests split it at 2+, a
+  cut-off taken from the exploratory analysis.
+- **How:** Cochran-Armitage trend test over 0, 1, 2+ areas (scores 0, 1, 2), for ADS and
+  partner contact areas, all records and light vehicles. Expected counts as in Step 2.
+- **Reading:** if the trend test agrees with the split test, the result does not depend on
+  the cut-off. The main family stays as approved; the trend tests are checks.
+
+### 7.7 Power of the tests that found nothing
+- **What:** Q4 and Q5 are not significant; "not significant" only means no evidence.
+- **How:** smallest difference the test could detect with 80% power at alpha 0.05
+  (two-sided), from the group sizes and standard deviations: about 2.8 x the standard error
+  of the difference for Welch t (model year, hour, moving speed); smallest detectable odds
+  ratio for speed 0 against moving (two proportions). Alpha 0.05 is the most generous case;
+  after Holm the detectable differences are larger.
+- **Reading:** if the detectable difference is large compared with a meaningful one, the
+  result is "no evidence, but differences of that size cannot be ruled out".
+
+### 7.8 Interactions: does any result change size or flip direction in a subgroup?
+Added on 3 December 2026 at the student's request. Code: `src/13_interactions.py`; tables
+`reports/tables/13_*.csv`.
+- **What:** the 6 significant 2 x 2 results (vulnerable road user; parking; 2+ ADS and 2+
+  partner contact areas, all records and light vehicles). The two omnibus results are
+  covered through their follow-ups.
+- **Strata:** each of company (Waymo, other), crash partner (5 groups), road group (4),
+  stopped or moving, and year of the crash (2025, 2026), except the variable that defines
+  the result (for example, no crash-partner strata for vulnerable road users).
+- **How:** for every result and stratifier: odds ratio with Woolf 95% interval in each
+  stratum; Breslow-Day test (do the odds ratios differ in size?); Gail-Simon test (do they
+  differ in direction, a crossover?). Strata with fewer than 5 injuries, or with an empty
+  row, are shown but left out of the tests. Holm over all Breslow-Day p-values, and
+  separately over all Gail-Simon p-values.
+- **Blocked means (Step 3):** the block analysis assumes the injury difference is the same
+  in every block. Test the injury x block interaction (robust HC3 Wald test) for model year
+  x company and moving speed x road type, using the blocks with at least 2 records in each
+  injury group.
+- **Reading:** Gail-Simon Holm p < 0.05, or a stratum whose interval excludes 1 on the other
+  side, is a flip: the report must say where the result does not hold. Breslow-Day Holm
+  p < 0.05 without a flip: the size differs, the direction holds. A significant interaction
+  in a block model: report the difference by block, not the average. Many strata are small,
+  so "no flip found" means "no evidence of one"; stratum sizes are reported.
+
+## Step 8. Write-up
 
 For each question: Observation, Statistical evidence, Conclusion (notebook and
 `docs/conclusions/step_d_confirmatory.md`); the report gets the main table, the
 assumption summary, the strength measures and one paragraph on blocking and Simpson's
-paradox.
+paradox. Step 7 goes into the notebook (new parts) and the conclusion; the report gets one
+short paragraph (replication result first) and, if space allows, the archive column in
+Table VII.

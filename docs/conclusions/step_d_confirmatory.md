@@ -1,6 +1,6 @@
 # Step D conclusion: confirmatory tests
 
-Status: done (3 December 2026). Plan: `docs/planning/step_d_test_plan.md` (approved by the student before the final run). Notebook: `notebooks/step_d_confirmatory.ipynb`. Code: `src/07_assumptions.py` (checks, run first), `src/09_bootstrap_transform.py` (transformations), `src/08_confirmatory.py` (tests, blocking), `src/10_simpson.py` (Simpson's paradox). Tables: `reports/tables/07_assumptions.csv`, `08_tests.csv`, `09_transformations.csv`, `10_simpson.csv`, `10_simpson_strata.csv`. Figures: `reports/figures/07_qq.*`, `09_qq_speed_transformed.*`. Data: cleaned current file, 1,716 records with known injury status, no imputed values.
+Status: done (3 December 2026). Plan: `docs/planning/step_d_test_plan.md` (approved by the student before the final run). Notebook: `notebooks/step_d_confirmatory.ipynb`. Code: `src/07_assumptions.py` (checks, run first), `src/09_bootstrap_transform.py` (transformations), `src/08_confirmatory.py` (tests, blocking), `src/10_simpson.py` (Simpson's paradox), `src/11_robustness.py` (follow-ups, sensitivity, power), `src/12_replication.py` (archive file), `src/13_interactions.py` (interactions), `src/confirm_tests.py` (the 12 main tests as one function; reproduces `08` exactly). Tables: `reports/tables/07_assumptions.csv`, `08_tests.csv`, `09_transformations.csv`, `10_simpson.csv`, `10_simpson_strata.csv`, `11_adjusted_residuals.csv`, `11_trend.csv`, `11_sensitivity.csv`, `11_power.csv`, `12_replication.csv`, `13_interactions.csv`, `13_interaction_strata.csv`, `13_block_interactions.csv`, `13_model_year_by_company.csv`. Figures: `reports/figures/07_qq.*`, `09_qq_speed_transformed.*`. Data: cleaned current file, 1,716 records with known injury status, no imputed values.
 
 ## Objective
 Test the questions from step C, choosing each test only after checking its assumptions (course requirement).
@@ -114,13 +114,13 @@ A plain permutation of the raw difference gives 0.005 for model year: like Stude
 
 ### Speed, model year and hour
 **Observation:** Stopped 11.0% (97 of 884) and moving 9.7% (81 of 832). Means (injury against no injury): model year 2023.76 and 2024.02; hour 13.26 and 12.75; moving speed 14.81 and 12.82 mph.
-**Conclusion:** No significant difference after the Holm correction. Model year comes closest: injury crashes involve vehicles about a quarter of a year older, significant only before Holm.
+**Conclusion:** No significant difference after the Holm correction. Model year comes closest (a quarter of a year older in injury crashes, significant only before Holm), but this is a Zoox effect, not a general one (see Interactions).
 
 ## Blocking
 A randomized block design or a Latin square cannot be used as a design: the data are observational and injury is an outcome, not an assigned treatment. The analysis side was used: a block factor in a linear model with robust (HC3) errors. With two groups, one-way ANOVA equals the t-test (F = t^2).
 **Observation:** Company explains 19% of the variance of model year, road type 30% of moving speed; nothing explains hour (at most 1%).
 **Statistical evidence:** Model year blocked by company: residual SD 1.12 to 1.02; difference -0.20 (-0.40 to -0.01), p = 0.039. Moving speed blocked by road type: residual SD 12.6 to 10.6; difference +0.96 (-1.75 to 3.66), p = 0.49.
-**Conclusion:** Blocking makes the comparisons more precise and shrinks both differences: part of the model-year difference is a company difference, part of the speed difference a road-type difference. Neither is significant after Holm.
+**Conclusion:** Blocking makes the comparisons more precise and shrinks both differences: part of the model-year difference is a company difference, part of the speed difference a road-type difference. Neither is significant after Holm. The block analysis assumes no injury x block interaction; this holds for speed but not for model year (see Interactions), so for model year the differences are reported by company.
 
 ## Simpson's paradox
 Crude odds ratio against odds ratios in strata of a likely confounder (`src/10_simpson.py`). A stratum counts as reversed only if its 95% interval excludes 1 on the other side; strata with fewer than 5 injuries are not interpreted.
@@ -138,18 +138,75 @@ Crude odds ratio against odds ratios in strata of a likely confounder (`src/10_s
 **Observation:** No association reverses. Parking is confounded by crash partner (56 of 151 parking records involve a fixed object or animal, which rarely cause injury). Contact areas are confounded by company in the other direction: other companies report 2 or more contact areas more often (33 of 198 light-vehicle crashes against 21 of 991 for Waymo) but have fewer injuries overall (8% against 13%).
 **Conclusion:** No Simpson's paradox. The parking effect is partly explained by crash partner but stays below 1; the contact-area link is stronger within companies than in the pooled data.
 
+## Follow-ups, robustness and replication (test plan, Step 7)
+Added after a review of the first run found gaps; approved by the student before running. The 12 main tests and their Holm family did not change.
+
+### Follow-up of the omnibus tests: adjusted residuals
+**Observation:** Crash partner: more injuries than expected with vulnerable road users (adjusted residual +8.4) and light vehicles (+3.2); fewer with heavy vehicles (-3.8, 7 of 221) and other/unknown partners (-3.9, 1 of 139); fixed objects -1.8. Road group: only parking (-3.5); highway -0.1, intersection +0.8, street and other +1.5.
+**Statistical evidence:** Bonferroni cut-offs 2.58 (5 groups) and 2.50 (4 groups).
+**Conclusion:** Heavy-vehicle crashes are also significantly less often injury crashes; the road-type effect is only parking.
+
+### Trend test for contact areas
+**Observation:** The injury share rises over 0, 1, 2+ contact areas in all four comparisons. Few records have 0 areas (4 to 6), except partner contact areas over all records (264).
+**Statistical evidence:** Cochran-Armitage z = 4.20 (ADS, all), 5.79 (ADS, light vehicle), 3.36 (partner, all), 5.10 (partner, light vehicle); all p < 0.001.
+**Conclusion:** The contact-area result does not depend on the 2+ cut-off taken from the exploratory analysis.
+
+### Sensitivity reruns
+**Observation:** The 12 main tests were rerun without the 16 speed and movement contradictions, without the 51 verified-not-engaged records, and with the 28 unknown injury statuses counted all as injuries and all as no injury. All 48 reruns keep the direction; 47 keep the conclusion.
+**Statistical evidence:** The one change: with all 28 unknown as injuries, model year -0.34 years, Holm p = 0.012. Largest odds-ratio changes about 14% (vulnerable road users 9.2 to 7.9 with all unknown as no injury; parking 0.16 to 0.14 with all as injury). Without the 51 records the moving-speed difference falls by 29% (2.0 to 1.4 mph), still not significant.
+**Conclusion:** The results do not depend on the contradictory records, the possibly human-driven records or the unknown injuries. Model year is fragile (9 of the 28 unknown statuses are Zoox records).
+
+### Power of the non-significant tests
+**Observation:** Smallest difference detectable with 80% power at alpha 0.05: model year 0.31 years (found 0.26), hour 1.6 hours (found 0.5), moving speed 4.0 mph (found 2.0), stopped against moving an odds ratio below 0.60 or above 1.52 (found 1.14).
+**Conclusion:** "Not significant" here means no evidence for differences of about these sizes; smaller ones cannot be ruled out. After Holm the detectable sizes are larger.
+
+### Replication on the archive file
+The hypotheses came from the exploratory analysis of the current file, so its p-values are too optimistic. The archive file holds other crashes (2021 to 2025; 1,466 records with known injury, 140 injuries; no crash in both files). Same 12 tests, same code, own Holm family; Breslow-Day by file for the 2 x 2 tests.
+
+| Question | Current | Archive | Archive Holm p | Breslow-Day p (files) | Verdict |
+|---|---|---|---|---|---|
+| Crash partner, 5 groups | V 0.24 | V 0.22 | < 0.0001 | | replicated |
+| Vulnerable road user | OR 9.22 | OR 6.35 (3.78 to 10.65) | < 0.0001 | 0.36 | replicated |
+| Road, 4 groups | V 0.09 | V 0.10 | 0.013 | | replicated |
+| Parking | OR 0.16 | OR 0.18 (0.04 to 0.73) | 0.021 | 0.92 | replicated |
+| 2+ ADS contact areas, all | OR 2.85 | OR 2.23 (1.53 to 3.27) | 0.0002 | 0.46 | replicated |
+| 2+ ADS contact areas, light vehicle | OR 4.88 | OR 3.39 (2.20 to 5.21) | < 0.0001 | 0.32 | replicated |
+| 2+ partner contact areas, all | OR 5.28 | OR 3.64 (2.51 to 5.30) | < 0.0001 | 0.28 | replicated |
+| 2+ partner contact areas, light vehicle | OR 4.46 | OR 4.40 (2.88 to 6.73) | < 0.0001 | 0.97 | replicated |
+| Speed 0 against moving | OR 1.14 | OR 0.51 (0.36 to 0.73) | 0.0009 | 0.0007 | archive finds the opposite effect |
+| Model year | -0.26 years | -0.57 years (-0.97 to -0.17) | 0.021 | | archive finds an effect, same direction (a Zoox effect in both files, see Interactions) |
+| Hour | +0.51 hours | +0.14 hours | 0.80 | | no effect in either file |
+| Moving speed | +2.0 mph | -2.5 mph | 0.23 | | no effect in either file |
+
+**Observation:** All 8 significant results replicate with similar sizes. Stopped vehicles: archive 7.1% injured (of 841) against 13.1% moving (of 612); current 11.0% against 9.7%.
+**Conclusion:** The main findings hold on independent crashes, so they are not an artefact of testing on the data that suggested them. The stopped-or-moving link differs between the files; the change in reporting rules is a possible reason that cannot be tested, so no conclusion is drawn. Model year points the same way in both files, but the interaction check shows that this is a Zoox effect in both.
+
+### Interactions (test plan, item 7.8)
+`src/13_interactions.py`. Each of the 6 significant 2 x 2 results split by company, crash partner, road group, stopped or moving, and year of the crash (except the variable that defines the result): 26 splits. Odds ratio per stratum, Breslow-Day (size), Gail-Simon (direction, crossover), Holm over each set. Strata with fewer than 5 injuries or an empty row are shown but not tested.
+**Observation:** No result flips direction in any stratum. The smallest Breslow-Day p is 0.059 (ADS contact areas over all records, by crash partner; Holm 1.0). There, the vulnerable-road-user and fixed-object strata have odds ratios below 1 (0.33 and 0.76), but they rest on 1 and 9 records with 2 or more contact areas, none injured, with intervals from 0.01 to 14.
+**Statistical evidence:** All Gail-Simon p >= 0.50 and all Holm-adjusted Breslow-Day p = 1.0. Stratum odds ratios, for example: vulnerable road user 6.4 to 10.6 by company, 7.7 to 11.9 by year; parking 0.08 to 0.31 by year; partner contact areas within light vehicles 3.1 to 5.0 by year.
+**Conclusion:** No interaction found; the six results hold in every subgroup with enough data. Many strata are small, so this is no evidence of an interaction, not proof that there is none.
+
+**Blocked means: injury x block interaction** (robust Wald test, blocks with at least 2 records in each injury group).
+**Observation:** Moving speed x road type: chi-square 4.6, df 2, p = 0.10 (highway -10.8 mph with 35 records, intersection +6.1, street +0.2): no significant interaction. Model year x company: chi-square 13.6, df 5, p = 0.019: the difference is Zoox -3.43 years (84 records), all other companies between -0.08 and +0.34, Waymo -0.01.
+**Statistical evidence:** Welch t for model year (`13_model_year_by_company.csv`): current file, all companies -0.26 (p = 0.019), without Zoox -0.05 (p = 0.51), Waymo only -0.01 (p = 0.91), Zoox only -3.43 (p = 0.004; model years 2017 and 2019: 8 of 28 injured, 2024 and 2026: 3 of 56). Archive: all -0.57 (p = 0.005), without Zoox -0.09 (p = 0.57), Waymo only -0.02 (p = 0.90); Zoox there had an old fleet (mean model year about 2018) and a high injury share (24 of 90, 27%).
+**Conclusion:** There is no general link between model year and injury. In both files the model-year result comes from Zoox: older Zoox vehicles in the current file, and in the archive an old Zoox fleet with many injuries, which makes the pooled difference a between-company effect. This is the confounding pattern that Simpson's paradox warns about, found here for a numeric variable. The archive "replication" of model year is therefore not a replication of a model-year effect.
+
 ## Decisions for modelling
 - Keep crash partner (vulnerable road user as its own level) and road type in 4 groups (parking, street and other, intersection, highway).
 - Keep the contact area variables, but note that they describe damage and may partly reflect crash severity. The report must say this when the model coefficients are read.
-- Company should be in the model or checked as a confounder (it changes the contact-area and model-year results).
-- Speed, model year and hour may still enter the model; the tests give no support for a link on their own.
+- Company should be in the model or checked as a confounder (it changes the contact-area results and explains the model-year result).
+- Speed, model year and hour may still enter the model; the tests give no support for a link on their own. Model year should not be read without company (Zoox).
+- The archive file is a possible external test set for the model in step G, with the reporting-rule caveat.
 
 ## Limitations
 - Associations among reported crashes, not causes.
 - Each test looks at one variable at a time; step F fits them together.
 - The contact-area result within light-vehicle crashes does not cover the other partner groups, which are too small.
 - Hour is cyclic (23 is next to 0); the mean treats it as linear.
-- The road groups were chosen by meaning, but after the exploratory analysis had shown the parking result; the 7-level test is given as a check.
+- The road groups were chosen by meaning, but after the exploratory analysis had shown the parking result; the 7-level test is given as a check, and the archive replicates the result.
+- Records are clustered by company (Waymo 83%), and reporting practice differs by company; the Simpson check by company covers part of this, step F can model it.
+- The archive replication shares the data source and the cleaning code, so it does not rule out a bias common to all SGO reports.
 
 ## Likely oral questions
 1. Why check assumptions before choosing a test? A test whose assumptions fail can give wrong p-values; the course requires showing the checks.
@@ -165,3 +222,10 @@ Crude odds ratio against odds ratios in strata of a likely confounder (`src/10_s
 11. Why not a rank test (Mann-Whitney)? Our rule is parametric first, resampling second, rank tests last; a rank test compares whole distributions, not means.
 12. Why the Holm correction? With 12 tests the chance of at least one false positive is much higher than 5% without it.
 13. Are contact areas a cause of injury? No conclusion about causes; they may be part of the crash severity.
+14. You tested hypotheses on the data that suggested them. Are the p-values valid? They are too optimistic, so we repeated the tests on the archive file, which holds other crashes; all 8 significant results replicate.
+15. Which crash partners differ? Adjusted residuals: vulnerable road users and light vehicles have more injuries than expected, heavy vehicles and other/unknown partners fewer.
+16. Does "not significant" mean speed does not matter? No: the test could only detect differences of about 4 mph among moving vehicles; smaller ones cannot be ruled out.
+17. Do the 51 possibly human-driven records or the 28 unknown injuries change anything? No conclusion changes, except that model year becomes significant if all 28 unknown were injuries.
+18. Why does stopped against moving differ between the files? We cannot tell; the reporting rules changed between the files, so no conclusion is drawn.
+19. Did you check for interactions? Yes: 26 splits of the 6 significant results by company, crash partner, road group, stopped or moving, and year; no flip (Gail-Simon) and no difference in size (Breslow-Day after Holm).
+20. Are older vehicles more often in injury crashes? Not in general: the difference comes from Zoox alone in both files; without Zoox, or within Waymo, there is none. The block design's no-interaction assumption fails for model year.

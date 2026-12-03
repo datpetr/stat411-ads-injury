@@ -72,9 +72,10 @@ records. We checked normality with the Shapiro-Wilk test and Q-Q plots, and equa
 with the Levene test and the standard deviations. We checked the t-tests with a bootstrap and a
 permutation test (10,000 resamples each). Every count test got an odds ratio and a measure
 that fits the scale: phi or Cramér's V for nominal variables, gamma for ordered ones. To reduce
-variance, we added a block variable to the comparison of means, and we checked for Simpson's
-paradox by comparing each odds ratio with the odds ratios inside subgroups (Mantel-Haenszel,
-Breslow-Day). We adjusted the p-values of the 12 main tests with the Holm method.
+variance, we added a block variable to the comparison of means and tested whether the
+difference was the same in every block. We checked for Simpson's paradox and other interactions
+by comparing each odds ratio with the odds ratios inside subgroups (Mantel-Haenszel,
+Breslow-Day, and the Gail-Simon test for a change of direction). We adjusted the p-values of the 12 main tests with the Holm method.
 
 ## Features and Dimension Reduction
 

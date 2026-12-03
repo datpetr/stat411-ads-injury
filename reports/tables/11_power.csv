@@ -1,0 +1,5 @@
+test,n_injury,n_no_injury,observed,detectable_difference,unit
+model year,178,1538,-0.26172908052194543,0.3111023490368262,years
+hour,178,1538,0.5111190660568941,1.572782917192368,hours
+moving speed,81,751,1.9905804606204072,4.001624438525776,mph
+speed 0 vs moving,884,832,1.1427518157717227,OR below 0.60 or above 1.52,"odds ratio (groups: stopped, moving)"

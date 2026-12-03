@@ -13,5 +13,6 @@
 - **A person may have been driving.** All records name ADS as the engaged system, but 51
   are also marked "Verified Not Engaged". We keep them in the main analysis because the
   reporting rules cover ADS use at any time in the 30-second period [2]. In some of these
-  records, speed and movement may reflect human driving.
+  records, speed and movement may reflect human driving. Leaving them out changes no test
+  result.
 - **Few injury cases.** There are only 178, so results for rare groups will be uncertain.

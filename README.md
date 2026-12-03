@@ -31,6 +31,9 @@ uv run python src/07_assumptions.py                    # assumption checks for s
 uv run python src/08_confirmatory.py                   # confirmatory tests
 uv run python src/09_bootstrap_transform.py            # check: can a transformation make the data normal
 uv run python src/10_simpson.py                        # Simpson's paradox check
+uv run python src/11_robustness.py                     # follow-ups, sensitivity reruns, power
+uv run python src/12_replication.py                    # the 12 main tests on the archive file (needs its table)
+uv run python src/13_interactions.py                   # interactions: size and direction in subgroups
 uv run python src/report.py                            # report/build/report.pdf
 ```
 
@@ -154,7 +157,8 @@ more than one row in the current table, so grouping by ID changes nothing there.
    including some with injuries, need no report, and routine monthly updates are required
    only for the 5-day group. See [reporting rules](docs/reporting_rules_comparison.md).
 7. **Manual driving at impact:** 51 rows are "Verified Not Engaged"; kept in the main
-   analysis, with a sensitivity analysis on reviewed cases later (not done). See
+   analysis. Leaving them out changes no step D test (`src/11_robustness.py`); repeat for the
+   models in step F. See
    [engagement review](docs/engagement_and_merging_review.md).
 8. **Step order.** The plan lists imputation (B) before EDA (C), but the course rule says
    EDA comes first. Suggested: missingness table and tests, EDA, then imputation, refitted

@@ -41,8 +41,8 @@ two companies reported for the same vehicle. Both reports hide the same answer, 
 information was lost. We found no repeated report IDs, no impossible values and no labels
 written in different ways. However, 16 records have a speed that contradicts the
 movement: 11 vehicles marked "Stopped" have a speed above zero (1 to 27 mph), and 5 marked
-"Proceeding Straight" have a speed of zero. We keep them as reported and will check later
-whether they change the results.
+"Proceeding Straight" have a speed of zero. We keep them as reported; leaving them out
+changes no test result (see Confirmatory Analysis).
 
 ## Missing Data Analysis
 
@@ -196,17 +196,39 @@ injury far more often (49% against 9%). Road type matters too, through parking p
 against 11.2%). With 2 or more contact areas an injury is much more common, also within crashes
 with a light vehicle (37% and 35% against 11%). Speed, model year and hour show no significant
 difference after the Holm correction; model year comes closest (vehicles in injury crashes are
-a quarter of a year older, p = 0.019 before the correction). The bootstrap and permutation
+a quarter of a year older, p = 0.019 before the correction), but this comes from one company
+(see below). The bootstrap and permutation
 tests give the same answers. The odds ratios show strong links (9.2 for vulnerable road users),
 while phi and V look small, because they cannot get near 1 when only 10% of records are
 injuries.
 
-**Blocking and Simpson's paradox.** Adding company as a block reduced the spread of model year
-(residual SD 1.12 to 1.02) and the difference to -0.20 years; road type did the same for moving
-speed (12.6 to 10.6 mph; difference +1.0 mph). No association reversed inside companies or crash
-partners, so there is no Simpson's paradox. Part of the parking effect comes from its crash
-partners (odds ratio 0.22 given crash partner), and the contact-area link is stronger within
-companies (odds ratios 8.4 and 6.3). These are associations among reported crashes, tested one
+**Blocking, interactions and Simpson's paradox.** Adding road type as a block reduced the
+spread of moving speed (residual SD 12.6 to 10.6 mph) and the difference to +1.0 mph. For model
+year, company did not work as a block, because the difference is not the same in every company
+(interaction p = 0.019). It comes from Zoox alone: Zoox injury crashes involve older vehicles
+(8 of 28 injured for model years 2017 and 2019, 3 of 56 for 2024 and 2026). Without Zoox the
+difference disappears (p = 0.51), and the archive shows the same. So there is no general link
+between model year and injury. We also split each of the 6 significant two-group results by
+company, crash partner, road group, stopped or moving, and year. No result changed direction in
+any subgroup (Gail-Simon test) or differed in size (Breslow-Day test), so there is no Simpson's
+paradox. Part of the parking effect comes from its crash partners (odds ratio 0.22 given crash
+partner), and the contact-area link is stronger within companies (odds ratios 8.4 and 6.3).
+
+**Robustness and replication.** We chose these questions after looking at the same data, so
+the p-values are too optimistic. We therefore repeated all 12 tests on the archive file,
+which holds 1,466 other crashes from 2021 to 2025. All 8 significant results were significant
+there too, in the same direction and of similar size (for example, odds ratio 6.3 for
+vulnerable road users and 0.18 for parking). Only stopped against moving differed: in the
+archive, stopped vehicles had fewer injuries (7.1% against 13.1%). The reporting rules changed
+between the files, so we draw no conclusion about speed. The archive also shows older vehicles
+in injury crashes, but again only because of Zoox. In the current file, no conclusion
+changed when we left out the 16 contradictory records or the 51 "Verified Not Engaged"
+records, or counted the 28 unknown injury statuses all as injuries or all as none, except
+that model year became significant in the last case. Follow-up residuals showed that crashes
+with heavy vehicles also have fewer injuries than expected, and a trend test confirmed that
+the injury share rises with the number of contact areas (p < 0.001). The tests that found
+nothing could detect differences of about 0.3 years, 1.6 hours or 4 mph, so smaller
+differences cannot be ruled out. These are associations among reported crashes, tested one
 variable at a time.
 
 ## Features and Dimension Reduction

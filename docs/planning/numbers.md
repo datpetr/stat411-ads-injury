@@ -41,6 +41,11 @@ Update this file whenever a number enters or changes in `report/`.
 | Blocking: residual SD 1.12 to 1.02 and 12.6 to 10.6; differences -0.20 and +1.0 | Results, Confirmatory | `src/08_confirmatory.py`, `08_tests.csv` (columns `resid_sd`, `diff_blocked`) |
 | Simpson's paradox: no reversal; parking OR 0.22 given crash partner; contact areas 8.4 and 6.3 given company | Results, Confirmatory | `src/10_simpson.py`, `reports/tables/10_simpson.csv`, `10_simpson_strata.csv` |
 | No transform gives normality (log, Yeo-Johnson, Lambert W) | Results, Confirmatory | `src/09_bootstrap_transform.py`, `reports/tables/09_transformations.csv` |
+| Archive replication: 1,466 records, 8 of 8 significant results replicated, OR 6.3 and 0.18, stopped 7.1% against moving 13.1% | Results, Confirmatory | `src/12_replication.py`, `reports/tables/12_replication.csv` |
+| Sensitivity: no conclusion changes without the 16 contradictions or the 51 not engaged; model year significant if all 28 unknown are injuries | Results (Cleaning, Confirmatory), Conclusion | `src/11_robustness.py`, `reports/tables/11_sensitivity.csv` |
+| Heavy vehicles fewer injuries than expected (adjusted residuals); trend test p < 0.001 | Results, Confirmatory | `reports/tables/11_adjusted_residuals.csv`, `11_trend.csv` |
+| Detectable differences 0.3 years, 1.6 hours, 4 mph | Results, Confirmatory | `reports/tables/11_power.csv` |
+| Interactions: no flip (Gail-Simon), no size difference (Breslow-Day) in 26 splits; model year x company p = 0.019; Zoox 8 of 28 and 3 of 56; without Zoox p = 0.51; residual SD 12.6 to 10.6 | Methods, Results, Confirmatory | `src/13_interactions.py`, `reports/tables/13_interactions.csv`, `13_block_interactions.csv`, `13_model_year_by_company.csv` |
 
 ## Not from a script
 

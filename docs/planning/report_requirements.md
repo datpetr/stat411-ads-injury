@@ -29,7 +29,7 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
       notebook only; no interactive plots
 - [x] D. Confirmatory tests for EDA questions; show assumptions; report test and p-value
       (`src/07_assumptions.py`, `src/08_confirmatory.py`, `src/09_bootstrap_transform.py`,
-      `src/10_simpson.py`, [plan](step_d_test_plan.md),
+      `src/10_simpson.py`, `src/11_robustness.py`, `src/12_replication.py`, `src/13_interactions.py`, [plan](step_d_test_plan.md),
       [conclusion](../conclusions/step_d_confirmatory.md)). Q-Q plots, blocking and Simpson's
       tables in the notebook; the report has a summary
 - [ ] E. New features and EDA on them; feature selection; PCA; t-SNE or UMAP with tuning;

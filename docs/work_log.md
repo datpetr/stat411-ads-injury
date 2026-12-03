@@ -214,6 +214,41 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   Methods, Results and Table VII updated, still 8 pages, Table VII now on page 7.
 - Process note: a variable in `08_confirmatory.py` was renamed with `sed` once, against the
   rule to edit with visible diffs.
+- Committed and pushed as `70ab3b6`.
+- The student asked whether everything possible had been checked. AI's review found gaps: the
+  promised checks of the 16 contradictions and the 51 "Verified Not Engaged" records were never
+  done; the hypotheses were tested on the data that suggested them; the 28 unknown injuries;
+  incomplete follow-ups of the omnibus tests; no ordinal test for contact areas; no power for
+  the non-significant results. The student asked to add items 1 to 7 to the plan; added as
+  Step 7 of [the test plan](planning/step_d_test_plan.md), with the archive file as an
+  independent replication. Archive road levels were looked up before any test (same levels
+  as the current file). The student approved it.
+- Applied Step 7. `src/confirm_tests.py` holds the 12 main tests as one function (checked: it
+  reproduces `08_confirmatory.py` exactly); `src/11_robustness.py` and `src/12_replication.py`.
+  Results: all 8 significant results replicate in the archive with similar odds ratios
+  (Breslow-Day by file p = 0.28 to 0.97); stopped against moving goes the other way in the
+  archive (OR 0.51, files differ p = 0.0007), so no conclusion on it; model year significant in
+  the archive (-0.57 years). Sensitivity: 48 reruns, all same direction, 47 same conclusion
+  (model year significant if all 28 unknown were injuries). Adjusted residuals: heavy vehicles
+  and other/unknown partners fewer injuries than expected, light vehicles more; road: only
+  parking. Trend tests p < 0.001. Detectable differences: 0.31 years, 1.6 hours, 4.0 mph,
+  OR outside 0.60 to 1.52.
+- The report's promise to check the 16 contradictions is now kept (Results, Cleaning); the
+  Conclusion notes that leaving out the 51 records changes nothing. Report: new robustness
+  paragraph, still 8 pages. Notebook: Parts 5 to 7 added (47 cells, 0 errors).
+- The student asked whether interactions had been checked, so that nothing reverses or flips.
+  Only partly (Simpson check by company and crash partner, Breslow-Day by file). Added as item
+  7.8 of the plan (approved) and run: `src/13_interactions.py`. 26 splits of the 6 significant
+  2 x 2 results by company, crash partner, road group, stopped or moving and year: no flip
+  (all Gail-Simon p >= 0.50), no size difference after Holm. Block additivity: holds for moving
+  speed x road type (p = 0.10), fails for model year x company (p = 0.019).
+- Finding: the model-year difference is a Zoox effect in both files (current: older Zoox
+  vehicles, 8 of 28 injured against 3 of 56; archive: an old Zoox fleet with 27% injuries).
+  Without Zoox p = 0.51 and 0.57; within Waymo p = 0.91 and 0.90. The earlier statements that
+  model year "replicates" and is "the most promising" variable were corrected in the
+  conclusion, notebook (Part 8 added, 54 cells, 0 errors) and report. While writing, AI first
+  gave the Zoox counts as 8 of 31 and 3 of 53; checked against the data and corrected to 8 of
+  28 and 3 of 56 before anything was saved to the report.
 
 ### Waiting on the student
 - Instructor: are 17 missing predictor values (0.09% of cells) enough, or must 5-10% be
