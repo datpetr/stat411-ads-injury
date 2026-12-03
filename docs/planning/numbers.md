@@ -26,7 +26,7 @@ Update this file whenever a number enters or changes in `report/`.
 | 92.6% of model years 2024 or later; 264 records without partner contact, 87% object or unknown partner, mean speed 13.6 against 5.0 mph | Results | `src/04_eda.py`, `reports/tables/04_facts.csv` |
 | Spearman correlations: speed and partner contact -0.36; with injury at most 0.10 | Results | `reports/tables/04_spearman.csv` |
 | Chi-square, df, p, Cramér's V for crash partner, road type, movement, operator type, company | Results, Table III | `reports/tables/04_chi_square.csv` (seed 411, 10,000 permutations) |
-| Injury rates: vulnerable road user 21 of 43, light vehicle 12%, fixed object 6%, heavy vehicle 3%; parking lot 1.4%, street 11.2% | Results, Fig. 2 | `reports/tables/04_injury_rate_by_level.csv` |
+| Injury rates: vulnerable road user 21 of 43, light vehicle 12%, fixed object 6%, heavy vehicle 3%; parking lot 1.4%, street 11.2% | Results (text; the figure was removed in step G) | `reports/tables/04_injury_rate_by_level.csv` |
 | Odds ratios: vulnerable road user 7.04 (3.77 to 13.12); parking lot 0.11 (0.03 to 0.45) | Results | `reports/tables/04_odds_ratios.csv` |
 | Company 10.6% and 9.2%; V operator type and company 0.65 | Results | `04_chi_square.csv`, `04_injury_rate_by_level.csv`, `04_cramers_v_predictors.csv` |
 
@@ -54,7 +54,7 @@ Update this file whenever a number enters or changes in `report/`.
 | Table V: filter, AIC, Lasso frequencies, outer-fold shares; company p = 0.61 | Results, Table V | `src/15_selection.py`, `reports/tables/15_selection.csv`, `15_stability.csv` |
 | Nested CV AUC 0.744 (0.042), 0.716 (0.053), 0.730, 0.745; corrected p 0.11, 0.47, 0.78 | Results (Features) | `reports/tables/15_nested_cv.csv` (seeds 411 to 413 outer, 5 x 3 folds) |
 | PC1 12%, PC2 10%; 8 components (60%) by parallel analysis; 13 by the 80% rule | Results (Features) | `src/16_dimension_reduction.py`, `reports/tables/16_pca_rules.csv`, `16_pca_variance.csv` |
-| Trustworthiness 0.996 (t-SNE perplexity 30), 0.994 (UMAP 15, 0.1), 0.860 (PCA); silhouette at most 0.18; Procrustes 0.65 to 0.81 | Results (Features), Fig. 3 | `reports/tables/16_tuning.csv`, `16_stability.csv` |
+| Trustworthiness 0.996 (t-SNE perplexity 30), 0.994 (UMAP 15, 0.1), 0.860 (PCA); silhouette at most 0.18; Procrustes 0.65 to 0.81 | Results (Features), Fig. 2 | `reports/tables/16_tuning.csv`, `16_stability.csv` |
 | FAMD 0.727 (9 dimensions), kernel PCA 0.741 (20 components), LDA 0.730; corrected p 0.35, 0.71, 0.15; LDA axis inputs; Box's M p < 0.001 | Methods, Results (Features) | `src/17_more_reduction.py`, `reports/tables/17_nested_cv.csv`, `17_lda.csv`, `17_lda_assumptions.csv` |
 | Linearity: contact areas linear against groups p = 0.002; shares 10.8%, 9.0%, 29.3%; vehicle age p = 0.97; hour spline p = 0.996 | Results (Models) | `src/18_logistic.py`, `reports/tables/18_linearity.csv`; shares from the training part (notebook F, Part 1) |
 | Selected AUC 0.716 to 0.733 after banding | Results (Models) | `reports/tables/15_nested_cv.csv`, `20_summary.csv` |

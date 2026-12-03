@@ -18,14 +18,15 @@ within five days if it involved a death, a hospital visit, a vulnerable road use
 bag or a towed vehicle, and otherwise monthly only if it caused property damage and met
 further conditions. An injury alone therefore does not make a crash reportable. The older
 archive file was collected under different rules [4], [5], so we did not use it for the
-main analysis; we used it only to repeat the tests.
+main analysis; we used it only to repeat the tests and to check the models.
 
 ## Variables
 
 The outcome (dependent variable) is **injury**: yes or no, based on the most serious
 injury *claimed* in the report [3]. \tref{tbl:vars} lists the candidate predictors; the
-course allows at most five categorical variables. ODD (*operational design domain*) means
-the conditions in which the system is designed to work.
+course allows at most five categorical variables, and we use five. ODD
+(*operational design domain*) means the conditions in which the system is designed to
+work; Within ODD was later dropped because it is almost constant.
 
 | Variable | Type | Meaning |
 |:---------|:-----|:--------|
@@ -33,6 +34,7 @@ the conditions in which the system is designed to work.
 | Road type | cat. | Type of road |
 | Movement | cat. | What the ADS vehicle was doing |
 | Operator type | cat. | Who operated or supervised it |
+| Company | cat. | Company that sent the report |
 | Within ODD | cat. | Within its design conditions? |
 | Speed | num. | Speed in miles per hour |
 | Model year | num. | Model year of the vehicle |

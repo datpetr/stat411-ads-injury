@@ -1,6 +1,6 @@
 # Report checklist
 
-Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
+Status: 2026-12-03. Source: [official guidelines](../course_guidelines.md).
 **Due: 27 December 2026, 11:59 p.m.** (ODTUCLASS-Turnitin).
 
 ## Urgent: check with the instructor
@@ -13,11 +13,13 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
 
 ## Dataset rules
 - [x] At least 200 observations and 10 variables (1,744 records; 12 candidate predictors)
-- [ ] 2 to 5 categorical variables plus the response (5 candidates; fix the final list)
+- [x] 2 to 5 categorical variables plus the response: crash partner, road type, movement,
+      operator type, company (Within ODD dropped); listed in report Table I
 - [x] Not time series (month and hour are ordinary columns)
 
 ## Report content
-- [ ] A. Introduction and data source: problem, aim, variables (drafted)
+- [x] A. Introduction and data source: problem, aim, variables (updated after step G:
+      company added to Table I, Within ODD marked as dropped, archive use stated)
 - [ ] B. Cleaning. Done: tidy data (`src/02_tidy_checks.py`, cleaning log); missingness
       mechanism (`src/03_missingness.py`, [conclusion](../conclusions/step_b_data_cleaning.md)).
       Imputation done after EDA (`src/05_imputation.py`,
@@ -57,9 +59,11 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
 - [x] 6 to 8 pages (the newly pasted guidelines say 6 to 8 in section 4): 8 pages with
       step G and the conclusion, after removing Fig. 2
 - [ ] IEEE conference format. The draft imitates it: `IEEEtran.cls` is not installed
-- [ ] Times New Roman 12 pt. The draft uses a Times-like font; Times New Roman is not
-      installed
-- [ ] Numbered captions: table headings above (done), figure descriptions below
+      (2026-12-03: kept as is for now; the student did not choose to switch)
+- [ ] Times New Roman 12 pt. The draft uses newtx (Times-like, 12 pt); Times New Roman is
+      not installed (2026-12-03: kept as is for now)
+- [x] Numbered captions: table headings above, figure descriptions below (checked in the
+      PDF: Tables I to VII, Figures 1 and 2)
 - [x] AI tools and purposes stated (keep up to date)
 - [ ] Similarity below 30%. **The student should rewrite the text in their own words** and
       be able to explain it
@@ -67,7 +71,8 @@ Status: 2026-12-02. Source: [official guidelines](../course_guidelines.md).
 - [ ] Confirm author line and whether a student ID is needed
 
 ## Open decisions
-- [ ] Current file only (the AI prompt used both files)
+- [x] Current file only (decided by the student on 26 November 2026; the archive is used
+      only for replication and the model check)
 - [x] `within_odd`: dropped (step E plan, approved)
 - [x] Weather: dropped (count is 1 in 1,555 records)
 - [x] Grouping of rare categories: road 4 groups, movement 6 groups, company 3 groups

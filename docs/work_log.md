@@ -420,3 +420,20 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   - Parking p moves from 0.034 to 0.051, and fixed object from 0.059 to 0.041.
 - The DeLong functions moved from `21_evaluation.py` to `model_tools.py` unchanged; script 21 was not rerun, so the test set is not scored again.
 - The report conclusion sentence, the step G conclusion, numbers.md, the checklist and the README were updated.
+- Committed and pushed as `5f2a388`.
+
+### Checklist pass (2026-12-03)
+- Introduction:
+  - Company was added to Table I; it is used in the models but was missing from the table.
+  - Within ODD is now marked as dropped.
+  - The archive use now includes the model check.
+  - So five categorical source variables are used: crash partner, road type, movement, operator type and company.
+- Checked in the PDF: Tables I to VII and Figures 1 and 2 are numbered, with table titles above and figure captions below.
+- numbers.md: figure numbers updated after Fig. 2 was removed.
+- IEEE class and font: kept as they are; the student did not choose a switch.
+- Still for the student or the instructor:
+  - the 5-10% missing-data rule;
+  - rewriting the text in their own words;
+  - the "placebo" line;
+  - the author line and student ID.
+- The report is still 8 pages, with no overfull boxes.
