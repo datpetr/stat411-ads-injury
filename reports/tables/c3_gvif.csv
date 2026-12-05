@@ -1,0 +1,12 @@
+variable,df,gvif,gvif_adjusted
+n_cp_contact,1,4.059,2.015
+operator_present,1,2.689,1.64
+speed_mph,1,2.126,1.458
+n_sv_contact,1,2.009,1.417
+reporting_entity,2,3.661,1.383
+model_year,1,1.487,1.219
+crash_with,4,3.959,1.188
+sv_movement,3,2.043,1.126
+roadway_type,3,1.878,1.111
+hour,1,1.042,1.021
+weather,3,1.098,1.016

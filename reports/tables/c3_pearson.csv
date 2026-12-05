@@ -1,0 +1,6 @@
+,speed_mph,model_year,hour,n_sv_contact,n_cp_contact
+speed_mph,1.0,0.003,-0.022,0.053,-0.139
+model_year,0.003,1.0,0.027,-0.107,-0.136
+hour,-0.022,0.027,1.0,0.042,0.05
+n_sv_contact,0.053,-0.107,0.042,1.0,0.34
+n_cp_contact,-0.139,-0.136,0.05,0.34,1.0

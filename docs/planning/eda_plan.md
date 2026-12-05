@@ -175,6 +175,30 @@ Notes for later (student, 5 Dec):
   crude link can hide a link inside strata (C3, Simpson's paradox) or in the model with other
   predictors; decide after C3 and the feature selection (step 6).
 
+**C3 (done 5 Dec, `src/eda_c3_predictors.py` on the gaps file after the drop; tables
+`c3_*.csv`; figures in `reports/figures/c3_predictors/`).** Known values of each pair.
+- Numbers: all correlations weak (largest Spearman: speed - partner contact -0.25, ADS -
+  partner contact 0.20). No redundant numeric pair.
+- Categories (Cramér's V): company - operator present 0.78 (Waymo 95% without operator;
+  Avride, May, Motional, Nuro, Aurora always with one; Zoox 35%, Tesla 16%). All other pairs
+  0.07-0.32.
+- Category - number (eta): partner - partner contact areas 0.73 (fixed object: always 0;
+  vulnerable road user: 64% 0), movement - speed 0.63 (stopped/parked = 0 mph), road - speed
+  0.51 (highway median 54 mph), company - model year 0.41 (Tesla all 2026+, Zoox 31% <= 2021),
+  company - ADS contact 0.42.
+- Strata (crude odds ratio vs within company / year / partner, Mantel-Haenszel, Breslow-Day):
+  no direction changes, so **no Simpson's paradox**. Vulnerable road user (MH 7.3 by company,
+  6.8 by year), parking lot (0.09), model year <= 2023 (1.86 by company; not only a company
+  effect, though it weakens within Waymo: 1.41, CI 0.65-3.03), contact areas stay.
+  Changes: **operator present** rises within company (crude 1.44, 0.96-2.15 -> MH 1.98,
+  1.12-3.49; Waymo 2.41): company hid the effect (confounding). **Interactions with the
+  partner** (Breslow-Day p < 0.05): operator present (light vehicle 0.93, other partners 4.71),
+  ADS contact areas 2+ (light vehicle 4.45, other 0.44), partner contact areas 2+ (4.05 vs
+  29.4). Candidates for interaction terms in step 7.
+- Collinearity (GVIF^(1/(2df)), draft set with rare levels grouped, 784 complete records):
+  all below 2.2 (largest: partner contact areas 2.01, operator 1.64). No predictor must go for
+  collinearity; partner and partner contact areas overlap most.
+
 ## 4. First look (from the script run on 5 Dec, to be shown again in order)
 
 Only to show that the scripts work on the new table; the student goes through them in
