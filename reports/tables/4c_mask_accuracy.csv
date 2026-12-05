@@ -1,0 +1,12 @@
+variable,masked,measure,MICE,simple guess
+Crash partner,122,share correct (guess = mode),0.6385245901639345,0.680327868852459
+Hour,122,mean absolute error (guess = median),7.516803278688524,5.360655737704918
+Model year,122,mean absolute error (guess = median),0.7274590163934426,0.5491803278688525
+Partner contact areas,3,mean absolute error (guess = median),0.0,0.0
+ADS contact areas,112,mean absolute error (guess = median),0.10803571428571429,0.08035714285714286
+Operator present,122,share correct (guess = mode),0.8680327868852459,0.8278688524590164
+Company,122,share correct (guess = mode),0.8061475409836065,0.8114754098360656
+Road type,121,share correct (guess = mode),0.5661157024793388,0.6528925619834711
+Speed (mph),122,mean absolute error (guess = median),4.098770491803279,4.639344262295082
+ADS movement,121,share correct (guess = mode),0.49049586776859505,0.371900826446281
+Weather,122,share correct (guess = mode),0.5901639344262295,0.7704918032786885

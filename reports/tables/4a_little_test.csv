@@ -1,0 +1,13 @@
+variables,chi2,df,p_value,patterns,decision (5%)
+0. whole data set: 11 predictors + injury (categories as 0/1),3360.6,2438,1.1037693469870248e-32,141,reject MCAR
+0b. whole data set without partner contact areas,1953.8,1844,0.037154300937293,114,reject MCAR
+"0c. 10 predictors (no partner contact areas, no injury)",1416.7,1504,0.9464643520002978,100,MCAR not rejected
+"0d. 11 predictors, no injury",2862.0,2093,5.670502576852041e-27,129,reject MCAR
+A. 5 numeric predictors,178.7,66,2.493877887428616e-12,24,reject MCAR
+"B. as A, without partner contact areas",19.7,27,0.8415998565838683,14,MCAR not rejected
+C. 5 numeric + operator present + injury (0/1),359.1,187,5.8401835309952e-13,40,reject MCAR
+"D. as C, without partner contact areas",130.1,104,0.04232101056986178,27,reject MCAR
+D1. as B + operator present,57.3,60,0.5748757434487665,21,MCAR not rejected
+D2. as B + injury,70.7,55,0.07494757475197582,19,MCAR not rejected
+E. partner contact areas + crash partner (0/1 per level),827.9,5,1.0569976088123502e-176,4,reject MCAR
+F. ADS contact areas + crash partner (0/1 per level),2.1,5,0.83233889772033,4,MCAR not rejected
