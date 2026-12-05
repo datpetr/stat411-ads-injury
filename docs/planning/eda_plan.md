@@ -131,6 +131,37 @@ Rerun after the gaps were changed to "7% per predictor" (each predictor 122 miss
 - The IQR rule flags 370 model years and 89/196 contact counts only because the IQR is 0
   (q1 = q3); they are real values, not outliers.
 
+**C2 (done 5 Dec, `src/eda_c2_vs_injury.py`; tables `c2_*.csv`; figures in
+`reports/figures/c2_vs_injury/`).** Known values of each pair (injury known: 1,716, 10.4%).
+p-value: chi-square if Cochran's rule holds, otherwise permutation; Fisher for 2 levels.
+Figures (student: bars with interval lines were confusing): 100% share bars per level (a
+mosaic with equal widths) and an odds-ratio forest plot against the most common level (levels
+with 20+ records); numbers: box plot with jitter (model year: grouped bars), jittered 0/1
+scatter with a logistic fit and observed band rates, empirical logit. Overviews: share bars by
+group, all odds ratios, numbers, mosaic of crash partner, and an association matrix of all 14
+variables (Cramér's V; eta; |Spearman|; student's request).
+
+| Variable | Test | Strength | Main odds ratios (95% CI) |
+|---|---|---|---|
+| Crash partner | p < 0.001 | V 0.24 | vulnerable road user 6.86 (3.62-12.98); heavy vehicle 0.25; other/unknown 0.06 |
+| Road type | p = 0.032 (perm.) | V 0.10 | parking lot 0.06 (0.01-0.42) |
+| Movement | p = 0.44 | V 0.09 | none clear |
+| Company | p = 0.70 | V 0.09 | none clear |
+| Operator present | Fisher p = 0.090 | V 0.04 | yes 1.44 (0.96-2.15) |
+| Within ODD | Fisher p = 1.0 | V 0.01 | only 2 "no" |
+| Weather | p = 0.34 | gamma -0.10 | partly cloudy 0.49 (0.24-0.99) |
+| ADS contact areas | p = 0.0003 | gamma 0.46 | 2 areas 2.29 (1.25-4.21) |
+| Partner contact areas | p = 0.0001 | gamma 0.11 | 0 areas 1.79; 2 areas 3.89 (1.94-7.80) |
+| Speed | logistic p = 0.93 | r 0.00 | flat, not linear in log-odds |
+| Hour | | r 0.03 | higher at night (0-2 h, 21-23 h); circular |
+| Month | | r 0.02 | flat |
+| Model year | logistic p = 0.0002 | r -0.09, gamma -0.24 | older vehicles more injuries (<= 2021: 19%) |
+
+Strong links between predictors (for C3): company - operator 0.78, partner - partner contact
+areas 0.73, movement - speed 0.63, road - speed 0.51, company - model year 0.41, company -
+ADS contact 0.42. The model-year effect may come from the company.
+Open: the student decides about dropping Within ODD and month.
+
 ## 4. First look (from the script run on 5 Dec, to be shown again in order)
 
 Only to show that the scripts work on the new table; the student goes through them in

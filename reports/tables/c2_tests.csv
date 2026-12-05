@@ -1,0 +1,14 @@
+variable,n,levels,chi2,df,p_value,p_from,cramers_v,cells_expected_below_5,gamma,somers_d,point_biserial_r,spearman_rho
+crash_with,1595,5.0,92.15058,4.0,0.0,chi-square,0.24036,0.1,,,,
+roadway_type,1597,7.0,16.29745,6.0,0.0316,permutation,0.10102,0.5,,,,
+sv_movement,1596,14.0,12.71993,13.0,0.43586,permutation,0.08927,0.46429,,,,
+reporting_entity,1600,19.0,12.69527,18.0,0.69663,permutation,0.08908,0.71053,,,,
+operator_present,1595,2.0,3.11579,1.0,0.09045,Fisher,0.0442,0.0,,,,
+within_odd,1702,2.0,0.23387,1.0,1.0,Fisher,0.01172,0.5,,,,
+weather,1596,5.0,4.48915,4.0,0.34384,chi-square,0.05304,0.2,-0.10218,-0.01788,,
+n_sv_contact,1599,4.0,23.57455,3.0,0.0003,permutation,0.12142,0.375,0.4649,0.1276,,
+n_cp_contact,1599,4.0,47.45032,3.0,0.0001,permutation,0.17226,0.25,0.10925,0.02983,,
+speed_mph,1595,,,,,,,,,,0.0023,-0.00791
+hour,1595,,,,,,,,,,0.02557,0.03421
+inc_month,1716,,,,,,,,,,0.01551,0.01896
+model_year,1595,,,,,,,,-0.24071,-0.04326,-0.09474,-0.06544

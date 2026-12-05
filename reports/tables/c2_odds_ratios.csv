@@ -1,0 +1,26 @@
+level,records,injury_rate,odds_ratio,ci_low,ci_high,zero_cell_correction,variable,reference
+fixed object/animal,114.0,0.061,0.471,0.215,1.033,False,crash_with,light vehicle
+heavy vehicle,207.0,0.034,0.252,0.116,0.547,False,crash_with,light vehicle
+other/unknown,126.0,0.008,0.058,0.008,0.416,False,crash_with,light vehicle
+vulnerable road user,41.0,0.488,6.857,3.622,12.982,False,crash_with,light vehicle
+highway / freeway,38.0,0.105,0.914,0.319,2.619,False,roadway_type,street
+intersection,309.0,0.12,1.057,0.715,1.562,False,roadway_type,street
+parking lot,135.0,0.007,0.058,0.008,0.418,False,roadway_type,street
+backing,24.0,0.0,0.155,0.009,2.571,True,sv_movement,stopped
+changing lanes,34.0,0.088,0.738,0.221,2.47,False,sv_movement,stopped
+making left turn,70.0,0.086,0.715,0.3,1.704,False,sv_movement,stopped
+making right turn,40.0,0.125,1.09,0.415,2.862,False,sv_movement,stopped
+parked,123.0,0.073,0.602,0.294,1.234,False,sv_movement,stopped
+passing,20.0,0.05,0.402,0.053,3.04,False,sv_movement,stopped
+proceeding straight,553.0,0.108,0.929,0.652,1.323,False,sv_movement,stopped
+avride inc.,82.0,0.049,0.428,0.154,1.188,False,reporting_entity,waymo llc
+may mobility,20.0,0.2,2.088,0.689,6.332,False,reporting_entity,waymo llc
+"tesla, inc.",36.0,0.083,0.759,0.23,2.508,False,reporting_entity,waymo llc
+"zoox, inc.",82.0,0.134,1.294,0.67,2.5,False,reporting_entity,waymo llc
+yes,256.0,0.133,1.437,0.959,2.152,False,operator_present,no
+cloudy,225.0,0.102,0.922,0.577,1.473,False,weather,clear
+partly cloudy,157.0,0.057,0.492,0.245,0.989,False,weather,clear
+rain,56.0,0.107,0.971,0.408,2.311,False,weather,clear
+2.0,73.0,0.192,2.291,1.248,4.207,False,n_sv_contact,1.0
+0.0,150.0,0.16,1.79,1.117,2.868,False,n_cp_contact,1.0
+2.0,41.0,0.293,3.888,1.938,7.797,False,n_cp_contact,1.0

@@ -515,3 +515,8 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   - four overview figures grouped by meaning and scale;
   - all saved in `reports/figures/c1_univariate/{overview,variables}/`.
 - Committed `15a970c` (gaps, EDA plan, C1). C1 figures redone at the student's request: one figure per variable (14), every level shown, jittered dots for binary variables and whole-number values.
+- Committed `c571007` (C1 figures with box plots instead of violins, readable text).
+- C2, each predictor against injury (`src/eda_c2_vs_injury.py`, known values of each pair; tables `c2_*.csv`; figures `reports/figures/c2_vs_injury/`). Results in [eda_plan.md](planning/eda_plan.md).
+  - Student: bars with black interval lines were confusing, and the dot-and-interval plot as well. Now: 100% share bars (a mosaic with equal widths) plus an odds-ratio forest plot per category; for numbers a box plot (model year: grouped bars, since its box collapses), a jittered 0/1 scatter with a logistic fit, and the empirical logit.
+  - Student asked for a matrix of associations: `overview/association_matrix` (Cramér's V, eta, |Spearman|) for all 14 variables.
+  - Within ODD and month show no link with injury; the student decides about dropping them.

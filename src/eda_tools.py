@@ -54,6 +54,15 @@ def odds_ratios(x: pd.Series, y: pd.Series, reference: str, min_n: int = 20) -> 
     return pd.DataFrame(rows)
 
 
+def gamma_somers(x: pd.Series, y: pd.Series) -> tuple[float, float]:
+    """Goodman-Kruskal gamma and Somers' d (y given x) for an ordered x (sorted levels) against 0/1 y."""
+    from scipy.stats import somersd
+    t = pd.crosstab(x, y).sort_index().to_numpy()
+    conc = sum(t[i, 1] * t[j, 0] for i in range(len(t)) for j in range(i))  # higher x, y = 1
+    disc = sum(t[i, 0] * t[j, 1] for i in range(len(t)) for j in range(i))
+    return (conc - disc) / (conc + disc), somersd(t).statistic
+
+
 def cramers_v_matrix(df: pd.DataFrame) -> pd.DataFrame:
     """Cramer's V between every pair of categorical columns."""
     cols = list(df.columns)
