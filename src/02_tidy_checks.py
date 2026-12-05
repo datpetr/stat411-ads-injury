@@ -37,8 +37,7 @@ check("same month, time and city as another row", near,
       "possible second vehicle in one crash; kept as separate records")
 
 # 2. Labels written in different ways
-for col in ["crash_with", "roadway_type", "sv_movement", "weather", "operator_present",
-            "within_odd", "reporting_entity"]:
+for col in ["crash_with", "roadway_type", "sv_movement", "weather", "operator_present", "reporting_entity"]:
     levels = d[col].dropna().unique()
     key = pd.Series(levels).str.lower().str.replace(r"[^a-z0-9]", "", regex=True)
     clash = key.duplicated(keep=False).sum()
@@ -48,7 +47,6 @@ for col in ["crash_with", "roadway_type", "sv_movement", "weather", "operator_pr
 
 # 3. Impossible or contradictory values
 check("hour outside 0-23", ~d["hour"].between(0, 23))
-check("month outside 1-12", ~d["inc_month"].between(1, 12))
 check("negative or over 100 mph speed", ~d["speed_mph"].between(0, 100))
 check("model year after the year following the crash", d["model_year"] > d["inc_year"] + 1)
 check("movement 'stopped' or 'parked' with speed above 0",

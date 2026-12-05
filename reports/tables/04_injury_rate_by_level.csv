@@ -32,5 +32,3 @@ weather,partly cloudy,169,11,0.0651,0.0367,0.1128
 weather,rain,59,6,0.1017,0.0474,0.2046
 operator_present,no,1439,143,0.0994,0.085,0.1159
 operator_present,yes,277,35,0.1264,0.0923,0.1707
-within_odd,no,2,0,0.0,0.0,0.6576
-within_odd,yes,1700,178,0.1047,0.091,0.1202

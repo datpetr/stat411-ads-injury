@@ -1,19 +1,19 @@
 level,records,injury_rate,odds_ratio,ci_low,ci_high,zero_cell_correction,variable,reference
-fixed object/animal,124.0,0.056,0.441,0.202,0.965,False,crash_with,light vehicle
-heavy vehicle,221.0,0.032,0.241,0.111,0.522,False,crash_with,light vehicle
-other/unknown,139.0,0.007,0.053,0.007,0.385,False,crash_with,light vehicle
-vulnerable road user,43.0,0.488,7.038,3.774,13.124,False,crash_with,light vehicle
-highway / freeway,40.0,0.1,0.884,0.31,2.523,False,roadway_type,street
-intersection,337.0,0.116,1.041,0.712,1.522,False,roadway_type,street
-parking lot,146.0,0.014,0.11,0.027,0.451,False,roadway_type,street
-backing,27.0,0.0,0.153,0.009,2.542,True,sv_movement,proceeding straight
-changing lanes,39.0,0.077,0.707,0.211,2.363,False,sv_movement,proceeding straight
-making left turn,77.0,0.078,0.717,0.299,1.718,False,sv_movement,proceeding straight
-making right turn,47.0,0.106,1.01,0.385,2.648,False,sv_movement,proceeding straight
-parked,131.0,0.076,0.701,0.349,1.407,False,sv_movement,proceeding straight
-passing,25.0,0.04,0.353,0.047,2.659,False,sv_movement,proceeding straight
-stopped,743.0,0.116,1.111,0.786,1.57,False,sv_movement,proceeding straight
-cloudy,237.0,0.101,0.914,0.578,1.444,False,weather,clear
-partly cloudy,169.0,0.065,0.565,0.299,1.067,False,weather,clear
-rain,59.0,0.102,0.918,0.387,2.175,False,weather,clear
-yes,277.0,0.126,1.311,0.884,1.944,False,operator_present,no
+fixed object/animal,124,0.056,0.441,0.202,0.965,False,crash_with,light vehicle
+heavy vehicle,221,0.032,0.241,0.111,0.522,False,crash_with,light vehicle
+other/unknown,139,0.007,0.053,0.007,0.385,False,crash_with,light vehicle
+vulnerable road user,43,0.488,7.038,3.774,13.124,False,crash_with,light vehicle
+highway / freeway,40,0.1,0.884,0.31,2.523,False,roadway_type,street
+intersection,337,0.116,1.041,0.712,1.522,False,roadway_type,street
+parking lot,146,0.014,0.11,0.027,0.451,False,roadway_type,street
+backing,27,0.0,0.153,0.009,2.542,True,sv_movement,proceeding straight
+changing lanes,39,0.077,0.707,0.211,2.363,False,sv_movement,proceeding straight
+making left turn,77,0.078,0.717,0.299,1.718,False,sv_movement,proceeding straight
+making right turn,47,0.106,1.01,0.385,2.648,False,sv_movement,proceeding straight
+parked,131,0.076,0.701,0.349,1.407,False,sv_movement,proceeding straight
+passing,25,0.04,0.353,0.047,2.659,False,sv_movement,proceeding straight
+stopped,743,0.116,1.111,0.786,1.57,False,sv_movement,proceeding straight
+cloudy,237,0.101,0.914,0.578,1.444,False,weather,clear
+partly cloudy,169,0.065,0.565,0.299,1.067,False,weather,clear
+rain,59,0.102,0.918,0.387,2.175,False,weather,clear
+yes,277,0.126,1.311,0.884,1.944,False,operator_present,no

@@ -8,10 +8,8 @@ roadway_type,1
 sv_movement,1
 weather,0
 operator_present,0
-within_odd,15
 speed_mph,0
 model_year,0
 hour,0
-inc_month,0
 n_sv_contact,10
 n_cp_contact,119

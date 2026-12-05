@@ -1,4 +1,7 @@
-"""Step 3, C2: each predictor against injury, on the data with its gaps (known values of each pair)."""
+"""Step 3, C2: each predictor against injury, on the data with its gaps (known values of each pair).
+
+Run before Within ODD and month were dropped (this step is the evidence); outputs are from commit 105e2eb's data.
+"""
 from pathlib import Path
 
 import matplotlib

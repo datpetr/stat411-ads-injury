@@ -160,7 +160,8 @@ variables (Cramér's V; eta; |Spearman|; student's request).
 Strong links between predictors (for C3): company - operator 0.78, partner - partner contact
 areas 0.73, movement - speed 0.63, road - speed 0.51, company - model year 0.41, company -
 ADS contact 0.42. The model-year effect may come from the company.
-Open: the student decides about dropping Within ODD and month.
+Decision (student, 5 Dec): Within ODD and month dropped from the build and all later steps.
+C3 next.
 
 ## 4. First look (from the script run on 5 Dec, to be shown again in order)
 

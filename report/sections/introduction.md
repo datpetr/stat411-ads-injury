@@ -34,9 +34,10 @@ injury, so the outcome is imbalanced. The candidate predictors (independent vari
 are in \tref{tbl:vars}, with their NHTSA definitions [3]. The course allows at most five
 categorical variables; we use five, and record the operator as present or not. We keep
 weather because the sensors of a self-driving car may react to rain or fog differently
-from a human driver. Within ODD (whether the car was within its *operational design
-domain*, the conditions it is built for) is almost constant, and the month mixes season
-with period; we checked both in the exploratory analysis before deciding to keep them.
+from a human driver. We dropped two more fields after the exploratory analysis showed no
+link with injury: Within ODD (whether the car was within its *operational design domain*,
+the conditions it is built for; 1,727 "yes", 2 "no", 15 hidden by the company; Fisher
+p = 1.0) and the month (point-biserial r = 0.02, flat injury rate across months).
 
 | Variable | Type | Meaning |
 |:---------|:-----|:--------|
@@ -48,7 +49,7 @@ with period; we checked both in the exploratory analysis before deciding to keep
 | Operator present | binary | Safety driver or remote operator |
 | Speed | num. | Speed at the crash (mph) |
 | Model year | num. | Model year of the vehicle |
-| Hour, month | num. | Time of the crash |
+| Hour | num. | Time of the crash |
 | Contact areas | count | Areas hit, ADS vehicle or partner |
 
 : Candidate predictors {#tbl:vars}

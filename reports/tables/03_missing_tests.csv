@@ -1,5 +1,4 @@
 variable,test,statistic,p_value,cramers_v,note
-within_odd,"permutation chi-square, company",1556.4,0.0001,0.945,"15 missing, SEED=411, 10,000 permutations"
-n_cp_contact,"permutation chi-square, company",52.3,0.01,0.173,"119 missing, SEED=411, 10,000 permutations"
-injury,"permutation chi-square, company",72.6,0.0396,0.204,"28 missing, SEED=411, 10,000 permutations"
-6 numeric variables and within_odd (1 = yes),Little's MCAR,211.3,2.653264273107848e-28,,"df = 32, 7 patterns"
+n_cp_contact,"permutation chi-square, company",52.3,0.0099,0.173,"119 missing, SEED=411, 10,000 permutations"
+injury,"permutation chi-square, company",72.6,0.0377,0.204,"28 missing, SEED=411, 10,000 permutations"
+5 numeric variables,Little's MCAR,153.3,3.2109127223340526e-27,,"df = 11, 4 patterns"

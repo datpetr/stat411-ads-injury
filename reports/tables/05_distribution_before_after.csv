@@ -20,5 +20,3 @@ sv_movement,parking maneuver,0.00459,0.00459,-0.0
 sv_movement,entering traffic,0.00229,0.00229,-0.0
 sv_movement,merging,0.00172,0.00172,-0.0
 sv_movement,making u-turn,0.00057,0.00057,-0.0
-within_odd,yes,0.99884,0.99885,1e-05
-within_odd,no,0.00116,0.00115,-1e-05

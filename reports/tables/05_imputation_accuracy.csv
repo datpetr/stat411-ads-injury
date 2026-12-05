@@ -1,7 +1,7 @@
 variable,method,mean,std
-roadway_type,knn,0.6918,0.0336
-roadway_type,logistic,0.736,0.0309
+roadway_type,knn,0.6864,0.0378
+roadway_type,logistic,0.7379,0.0311
 roadway_type,mode,0.6833,0.0302
-sv_movement,knn,0.6276,0.0383
-sv_movement,logistic,0.7211,0.0348
+sv_movement,knn,0.6653,0.033
+sv_movement,logistic,0.7222,0.0364
 sv_movement,mode,0.4268,0.0378

@@ -7,7 +7,7 @@ versions were dropped: updates changed the injury status of 7 crashes (5 from no
 keeping them would count crashes twice with outdated outcomes. All 1,745 name ADS
 as engaged, and 1,744 remain with one record per crash and vehicle (one vehicle was reported
 by its operator and its manufacturer). Duplicates were found by NHTSA's crash and vehicle IDs,
-not by values: 145 records with the same values in all 15 kept columns and 8 pairs at the
+not by values: 479 records with the same values in all 13 kept columns and 8 pairs at the
 same month, time and city have different IDs, so they are separate crashes and were kept. Injury status is known for 1,716 records, and 178 of them (10.4%) report
 an injury, so the data are *imbalanced*. We found no repeated IDs, impossible values or label
 variants. Two codings were wrong and are corrected: 129 contact-area counts were 0 although
@@ -16,33 +16,29 @@ model year is sold the autumn before (now 0). Movement is recorded before the cr
 at the crash [3], so we read the narrative of all 32 records where the two disagree. In 28
 the car was braking, creeping or yielding, so both fields are plausible; in 3 the narrative
 shows a wrong movement label (for example "Stopped" at 27 mph for a car proceeding
-straight), which we corrected from the narrative. Within ODD is almost constant (1,727 "Yes", 2 not), and some road types and
-movements are very rare. Weather is always reported: clear 1,272, cloudy 237, partly cloudy
+straight), which we corrected from the narrative. Some road types and movements are very rare. Weather is always reported: clear 1,272, cloudy 237, partly cloudy
 171, rain 61 and other adverse conditions 3.
 
 ## Missing Data Analysis
 
-After cleaning, few values were missing: 146 of 22,672 predictor values (0.6%) in the 13
-candidate columns, and the injury status of 28 records. The gaps were in the partner's
-contact areas (119, only "Unknown" ticked; 111 of them with an unknown partner), Within ODD
-(15), the ADS vehicle's contact areas (10), road type (1) and movement (1); crash partner,
-company, weather, operator, speed, model year, hour and month had none.
+After cleaning, few values were missing: 131 of 19,184 predictor values (0.7%) in the 11
+predictors, and the injury status of 28 records. The gaps were in the partner's
+contact areas (119, only "Unknown" ticked; 111 of them with an unknown partner), the ADS
+vehicle's contact areas (10), road type (1) and movement (1); crash partner, company,
+weather, operator, speed, model year and hour had none.
 
 Because the course asks for 5 to 10% missing data, we then removed known values of the 11
 predictors completely at random until each predictor had 7% missing (122 of 1,744): 1,211
 values in all, almost none for the partner's contact areas, which already had 119 gaps
 (seed 411). The true values were kept to score the imputation. Now 7.0% of the predictor
-values (5.3% of all values) are missing, and 960 records (55%) have at least one gap, so
+values (5.0% of all values) are missing, and 960 records (55%) have at least one gap, so
 dropping incomplete records is not an option. As intended, the created gaps are not linked
 to injury, the company or the hidden value (2 of 47 checks at p < 0.05, about the 2.4
 expected by chance; Little's test p = 0.97).
 
-All 15 missing Within ODD values are answers that the company
-asked NHTSA to keep confidential: all 8 Nuro reports, none of the 1,441 Waymo reports. The
-missing share clearly depends on the company (permutation test: chi-square 1,556.4,
-p = 0.0001, V = 0.95), and Little's test rejects missing completely at random (chi-square
-26.9, df 6, p = 0.00015). So these values are not MCAR; they depend on the company (MAR given
-company), and we cannot test whether they also depend on the hidden answer (MNAR).
+The real gaps are not random: the missing partner contact areas almost all belong to an
+unknown partner, and Little's test on the five numeric predictors rejects missing completely
+at random (chi-square 153.3, df 11, p < 0.0001).
 
 The 28 unknown injury statuses are not random either: they are more common for Zoox (9 of 93)
 than for Waymo (18 of 1,441). In a logistic regression, their odds are higher for Zoox (odds

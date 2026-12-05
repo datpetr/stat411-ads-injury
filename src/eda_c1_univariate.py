@@ -1,4 +1,7 @@
-"""Step 3, C1: one variable at a time, on the data with its gaps (real and created)."""
+"""Step 3, C1: one variable at a time, on the data with its gaps (real and created).
+
+Run before Within ODD and month were dropped; its outputs are from commit 105e2eb's data.
+"""
 from pathlib import Path
 
 import matplotlib

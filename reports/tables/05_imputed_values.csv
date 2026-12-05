@@ -1,18 +1,3 @@
 report_id,reporting_entity,value,variable
 30270-15631,waymo llc,street,roadway_type
 31101-14654,avride inc.,proceeding straight,sv_movement
-30291-11324,nuro,yes,within_odd
-30291-11458,nuro,yes,within_odd
-30291-11595,nuro,yes,within_odd
-30291-13950,nuro,yes,within_odd
-30291-14538,nuro,yes,within_odd
-30291-16241,nuro,yes,within_odd
-30291-16243,nuro,yes,within_odd
-30291-17071,nuro,yes,within_odd
-30330-16576,"torc robotics, inc.",yes,within_odd
-30410-12017,motional,yes,within_odd
-30634-14991,plusai inc,yes,within_odd
-30634-16662,plusai inc,yes,within_odd
-34952-11803,stack av,yes,within_odd
-34952-14990,stack av,yes,within_odd
-669-11335,hyundai motor america,yes,within_odd

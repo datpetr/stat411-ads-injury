@@ -520,3 +520,9 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   - Student: bars with black interval lines were confusing, and the dot-and-interval plot as well. Now: 100% share bars (a mosaic with equal widths) plus an odds-ratio forest plot per category; for numbers a box plot (model year: grouped bars, since its box collapses), a jittered 0/1 scatter with a logistic fit, and the empirical logit.
   - Student asked for a matrix of associations: `overview/association_matrix` (Cramér's V, eta, |Spearman|) for all 14 variables.
   - Within ODD and month show no link with injury; the student decides about dropping them.
+- Committed `105e2eb` (C2). Student: drop Within ODD and month now; C3 next.
+  - Removed from the build (14 columns), tidy checks, missingness (step 3 figure now 2 panels), 04, imputation lists.
+  - Rerun 01, 02, 02b, 03, 04, 05-13: all run. Gaps file identical apart from the two columns.
+  - New numbers: 479 identical rows over 13 kept columns; real gaps 131 of 19,184 predictor cells (0.7%); created gaps 5.0% of all cells; Little's test on the 5 numeric predictors (real gaps) chi-square 153.3, df 11.
+  - Report: introduction (why both are dropped, Table I), data cleaning and missing-data paragraphs updated; the Within-ODD confidentiality paragraph removed. Old EDA and imputation paragraphs (month row, 15 Within ODD answers) wait for the rewrite after step 3/4.
+  - C1 and C2 scripts are kept as the evidence; their outputs are from the data before the drop.

@@ -9,8 +9,8 @@ import pandas as pd
 from sklearn.linear_model import LinearRegression, LogisticRegression
 from sklearn.neighbors import NearestNeighbors
 
-CATEGORICAL = ["crash_with", "roadway_type", "sv_movement", "weather", "operator_present", "within_odd"]
-NUMERIC = ["speed_mph", "model_year", "hour", "inc_month", "n_sv_contact", "n_cp_contact"]
+CATEGORICAL = ["crash_with", "roadway_type", "sv_movement", "weather", "operator_present"]
+NUMERIC = ["speed_mph", "model_year", "hour", "n_sv_contact", "n_cp_contact"]
 
 
 class CategoricalImputer:

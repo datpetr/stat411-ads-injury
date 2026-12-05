@@ -20,9 +20,9 @@ d = pd.read_csv(ROOT / "data/processed/sgo_ads_clean_current.csv",
 k = d.dropna(subset=["injury"]).copy()  # EDA of the outcome uses known injury only
 k["y"] = (k["injury"] == "yes").astype(int)
 
-NUM = ["speed_mph", "model_year", "hour", "inc_month", "n_sv_contact", "n_cp_contact"]
+NUM = ["speed_mph", "model_year", "hour", "n_sv_contact", "n_cp_contact"]
 CAT = {"crash_with": "light vehicle", "roadway_type": "street", "sv_movement": "proceeding straight",
-       "weather": "clear", "operator_present": "no", "within_odd": "yes"}
+       "weather": "clear", "operator_present": "no"}
 
 # 1. Univariate: numeric summaries, overall and by injury
 rows = []
@@ -122,6 +122,7 @@ for ax, c in zip(axes.flat, NUM):
     ax.hist(v, bins=bins, color=BLUE)
     ax.set_xlabel(labels[c])
     ax.xaxis.set_major_locator(MaxNLocator(integer=True, nbins=5))
+axes.flat[-1].set_visible(False)  # 5 variables in a 2 x 3 grid
 axes[0, 0].set_ylabel("Records")
 axes[1, 0].set_ylabel("Records")
 fig.tight_layout()

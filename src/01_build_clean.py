@@ -133,11 +133,6 @@ for level, boxes in WEATHER:
     cols = [f"Weather - {b}" for b in boxes if f"Weather - {b}" in x]
     weather[x[cols].eq("Y").any(axis=1)] = level
 
-odd = clean_text(x["Within ODD?"])
-within_odd = pd.Series(pd.NA, index=x.index, dtype="object")
-within_odd[odd.eq("Yes").fillna(False)] = "yes"
-within_odd[odd.isin(["No, see Narrative", "Exiting ODD"])] = "no"
-
 operator = clean_text(x["Driver / Operator Type"])
 incident_date = pd.to_datetime(x["Incident Date"].replace("", pd.NA), format="%b-%Y")
 clean = pd.DataFrame({
@@ -150,17 +145,15 @@ clean = pd.DataFrame({
     "sv_movement": clean_text(x["SV Pre-Crash Movement"]),
     "weather": weather,
     "operator_present": operator.map(lambda v: "no" if v == "None" else "yes", na_action="ignore"),
-    "within_odd": within_odd,  # kept until the EDA decides
     "speed_mph": pd.to_numeric(clean_text(x["SV Precrash Speed (MPH)"])),
     "model_year": pd.to_numeric(clean_text(x["Model Year"])).astype("Int64"),
     "hour": pd.to_numeric(x["Incident Time (24:00)"].str.extract(r"^(\d{1,2}):")[0]).astype("Int64"),
-    "inc_month": incident_date.dt.month.astype("Int64"),  # kept until the EDA decides
     "n_sv_contact": n_areas("SV"),
     "n_cp_contact": n_areas("CP"),
 })
 TEXT = ["reporting_entity", "crash_with", "roadway_type", "sv_movement", "weather", "operator_present"]
 clean[TEXT] = clean[TEXT].apply(lambda s: s.str.lower())  # one spelling for every label
-assert clean.shape[1] == 16 and clean["report_id"].is_unique
+assert clean.shape[1] == 14 and clean["report_id"].is_unique  # Within ODD and month dropped after C2 (no link)
 
 modelling = clean.dropna(subset=["injury"])
 log("rows with missing injury", int(clean["injury"].isna().sum()))
@@ -187,6 +180,6 @@ pd.DataFrame(counts).to_csv(TABLES / f"01_row_counts_{source}.csv", index=False)
 missing.rename("n_missing").to_csv(TABLES / f"01_missing_counts_{source}.csv", index_label="column")
 
 # Category levels
-for col in TEXT[1:] + ["within_odd", "n_sv_contact", "n_cp_contact"]:
+for col in TEXT[1:] + ["n_sv_contact", "n_cp_contact"]:
     print(f"\n{col}\n" + clean[col].value_counts(dropna=False).to_string())
 print("\nincidents with more than one row:", int((incident_id.value_counts() > 1).sum()))
