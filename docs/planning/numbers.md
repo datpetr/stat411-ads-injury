@@ -75,6 +75,8 @@ Update this file whenever a number enters or changes in `report/`.
 
 | Statement | Source |
 |---|---|
+| 193 identical records; 8 pairs (16 rows) at the same month, time and city; one vehicle reported by operator and manufacturer | `src/02_tidy_checks.py`, `reports/tables/02_tidy_checks.csv` (16 after the version fix of 5 Dec 2026) |
+| 47 older versions; updates changed the injury status of 7 crashes (5 no to yes, 1 yes to no, 1 no to unknown) | Query on the raw file, 5 Dec 2026 (walk-through 2.1): first against latest version of the 39 reports with more than one row; not yet in a script |
 | Server date 16 November 2026 | HTTP `Last-Modified` header, checked 2026-11-26 |
 | Current files cover 16 June 2025 to 15 October 2026 | NHTSA reporting page |
 | Reporting rules, 30 s window, $1,000, five days | Third amended order; archive-period rules from the first and second amendments |

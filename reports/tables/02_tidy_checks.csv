@@ -1,7 +1,7 @@
 check,rows_flagged,note
 repeated report ID,0,
 identical rows apart from report ID,193,may be legitimate: separate vehicles with the same answers
-"same month, time and city as another row",18,possible second vehicle in one crash; kept as separate records
+"same month, time and city as another row",16,possible second vehicle in one crash; kept as separate records
 labels differing only in case or punctuation: crash_with,0,5 distinct labels
 labels differing only in case or punctuation: roadway_type,0,7 distinct labels
 labels differing only in case or punctuation: sv_movement,0,14 distinct labels

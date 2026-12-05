@@ -2,9 +2,13 @@
 
 ## Data Cleaning
 
-Of the 1,792 rows in the file, 1,745 are the latest version of a report, all of them name ADS
+Of the 1,792 rows in the file, 1,745 are the latest version of a report. The 47 older
+versions were dropped: updates changed the injury status of 7 crashes (5 from no to yes), so
+keeping them would count crashes twice with outdated outcomes. All 1,745 name ADS
 as engaged, and 1,744 remain with one record per crash and vehicle (one vehicle was reported
-by two companies). Injury status is known for 1,716 records, and 178 of them (10.4%) report
+by its operator and its manufacturer). Duplicates were found by NHTSA's crash and vehicle IDs,
+not by values: 193 records with identical answers and 8 pairs at the same month, time and
+city have different IDs, so they are separate crashes and were kept. Injury status is known for 1,716 records, and 178 of them (10.4%) report
 an injury, so the data are *imbalanced*. We found no repeated IDs, impossible values or label
 variants. 16 records have a speed that contradicts the movement (11 "Stopped" at 1 to 27 mph,
 5 "Proceeding Straight" at 0 mph); we kept them, and leaving them out changes no test
@@ -250,8 +254,9 @@ and thresholds, and then scored the test set once (\tref{tbl:test}). The selecte
 model ranked best (AUC 0.687, DeLong interval 0.594 to 0.780) and found 18 of 36 injuries
 (sensitivity 0.50, 0.34 to 0.66) at specificity 0.75. No model differed from it in AUC
 (DeLong, Holm p = 1.0 for all 23). Balancing changed the labels only with SMOTE-NC on the
-larger input sets and with ROSE on PCA (McNemar, Holm p < 0.001), and only by trading
-specificity (0.36 to 0.38) for sensitivity (0.75 to 0.78). Accuracy (0.66 to 0.75 for the
+larger input sets and with ROSE on PCA (McNemar, Holm p < 0.001). With all features, SMOTE-NC
+traded specificity (0.36 to 0.38) for sensitivity (0.75 to 0.78), as did ROSE on PCA (0.36
+and 0.78); SMOTE-NC on PCA lowered specificity to 0.56 with no gain in sensitivity (0.50). Accuracy (0.66 to 0.75 for the
 imbalanced models) is not informative here, since labelling every crash "no injury" gives
 0.90. Test AUCs were below the cross-validated means, by 0.05 for the selected model and by
 0.08 to 0.11 for the models with more inputs, so those models overfitted a little; 19 of 24

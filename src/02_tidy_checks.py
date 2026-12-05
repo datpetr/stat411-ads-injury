@@ -9,6 +9,7 @@ d = pd.read_csv(ROOT / "data" / "processed" / "sgo_ads_clean_current.csv",
                 keep_default_na=False, na_values=[""])
 raw = pd.read_csv(ROOT / "data" / "raw" / "SGO-2021-01_Incident_Reports_ADS_current.csv",
                   dtype=str, keep_default_na=False).apply(lambda s: s.str.strip())
+raw = raw.assign(_v=raw["Report Version"].astype(int)).sort_values("_v", kind="stable")  # last row = latest version
 
 checks, flagged = [], []
 

@@ -437,3 +437,20 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   - the "placebo" line;
   - the author line and student ID.
 - The report is still 8 pages, with no overfull boxes.
+
+### Review and stage 1 (KDD selection, part A) (2026-12-05)
+- The student asked for a review of the records. Two report errors were found:
+  - The SMOTE-NC sentence did not hold for PCA (sensitivity 0.50, specificity 0.56). Corrected in the report results and the step G conclusion.
+  - Methods and the README say the imputation is refitted inside the CV folds. In fact it was done once, before the split (2 filled values enter the models). Not yet corrected: the edit was stopped while the student reviewed.
+- The student will go through the project stage by stage, following the KDD process (selection, preprocessing, transformation, data mining, interpretation).
+- Stage 1, the report introduction: added the unit of observation (one ADS vehicle in one crash), the injury coding (yes = minor to fatal; no = no injury or property damage only; unknown = missing), the imbalance, and the words dependent and independent variables.
+- Missing-value counts stay in part B; the guideline asks for them there, not in A.
+- The report is still 8 pages, with no overfull boxes.
+- Plan written: [walkthrough_plan.md](planning/walkthrough_plan.md). Tidying is split into subtasks 2.1 to 2.7. Artificial missingness (step 2b) comes after tidying and before the EDA; the student decided to create it.
+- 2.1 Report versions: 39 reports had 2 to 5 versions, so 47 older rows were dropped. Updates changed the injury status of 7 crashes (5 from no to yes). Added to the report.
+- 2.2 Duplicates:
+  - **Bug found and fixed** in `src/02_tidy_checks.py`. For the same-crash check and the model-year check, it took the raw file's last row per report without sorting by version. The file lists the newest version first, so for the 39 updated reports it read the oldest version.
+  - Fixed by sorting by version at load. After the rerun, the same month/time/city rows go from 18 to 16 (8 pairs); every other check is unchanged.
+  - The clean data were never affected (`01_build_clean.py` sorts correctly).
+  - Updated: the step B conclusion, the step B notebook (re-executed, 0 errors) and the report (Data Cleaning: duplicates found by IDs, 193 identical rows and 8 pairs kept).
+  - The report is still 8 pages.

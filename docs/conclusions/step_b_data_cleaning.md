@@ -60,11 +60,11 @@ Scripts: `src/01_build_clean.py`, `src/02_tidy_checks.py`, `src/03_missingness.p
 **Conclusion:** Unknown injury is not MCAR: it is more common for Zoox, for vulnerable road users and at higher speed. With 28 events and 6 terms the estimates are uncertain. The response is not imputed.
 
 ### Duplicates and contradictions (script 02)
-**Observation:** No repeated report ID, no repeated incident and vehicle ID, no labels that differ only in case or punctuation, no hour, month or speed out of range, no model year after the year following the crash. 193 rows share identical answers in all 16 columns apart from the report ID; 18 rows share month, time and city with another row. 16 rows disagree on speed and movement: 11 "Stopped" with speed 1 to 27 mph, and 5 "Proceeding Straight" with speed 0.
+**Observation:** No repeated report ID, no repeated incident and vehicle ID, no labels that differ only in case or punctuation, no hour, month or speed out of range, no model year after the year following the crash. 193 rows share identical answers in all 16 columns apart from the report ID; 16 rows (8 pairs) share month, time and city with another row (corrected 5 Dec 2026 from 18: the check had read the oldest version of the 39 updated reports). 16 rows disagree on speed and movement: 11 "Stopped" with speed 1 to 27 mph, and 5 "Proceeding Straight" with speed 0.
 
-**Statistical evidence:** The 18 rows are mostly Waymo in large cities with different crash partners and movements. Dates are given as month only, so same-minute coincidences are expected. The one removed duplicate is report 30410-11101 (Motional): Hyundai's report 669-11335 describes the same Motional vehicle and crash (same month, time 17:06, similar narrative, Las Vegas), with the same incident and vehicle IDs. Motional's report leaves the city blank. Both hide the Within ODD answer, so no information is lost. Speed has 51.2% zeros, 99th percentile 55.6 mph, maximum 65 mph.
+**Statistical evidence:** The 16 rows are all Waymo in large cities, with different incident IDs and different crash partners and movements within each pair. Dates are given as month only, so same-minute coincidences are expected. The one removed duplicate is report 30410-11101 (Motional): Hyundai's report 669-11335 describes the same Motional vehicle and crash (same month, time 17:06, similar narrative, Las Vegas), with the same incident and vehicle IDs. Motional's report leaves the city blank. Both hide the Within ODD answer, so no information is lost. Speed has 51.2% zeros, 99th percentile 55.6 mph, maximum 65 mph.
 
-**Conclusion:** The table is tidy. The 18 rows are kept. The contradictions are kept as reported and listed in `reports/tables/02_flagged_rows.csv`.
+**Conclusion:** The table is tidy. The 16 rows are kept. The contradictions are kept as reported and listed in `reports/tables/02_flagged_rows.csv`.
 
 ## Decisions
 1. **Unknown injury is not imputed.** The 28 rows leave the modelling set. If all 28 were injuries, the injury share of all 1,744 records would be 11.8%; if none, 10.2%. The known share is 10.4%.
@@ -79,7 +79,7 @@ Scripts: `src/01_build_clean.py`, `src/02_tidy_checks.py`, `src/03_missingness.p
 - Within ODD missingness cannot be tested against the hidden value, so MAR against MNAR stays open.
 - Little's test assumes normal data and is a rough check here.
 - The injury-missing regression has 28 events.
-- The 18 same-month-time-city rows were not checked against the narratives.
+- The 16 same-month-time-city rows were not checked against the narratives.
 - Dates are month only, so same-day duplicates cannot be separated from coincidences.
 - The reason for the speed and movement contradictions is not known.
 

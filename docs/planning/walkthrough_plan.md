@@ -1,0 +1,83 @@
+# Walk-through plan: the project step by step (KDD order)
+
+Started 5 December 2026. The student goes through the whole project in the order of the
+work, checks each step against the guidelines, and decides what to keep or change. Nothing
+is rerun until the instructor answers the 5-10% missingness question (see "Open").
+
+KDD stages: selection -> preprocessing -> transformation -> data mining ->
+interpretation/evaluation.
+
+## Order of work
+
+The guideline letters are not the order of work: B is split in two, with C in the middle,
+because the EDA must come before imputation.
+
+| # | Step | Guideline | KDD stage | State |
+|---|---|---|---|---|
+| 1 | Problem, aim, unit, dependent and independent variables | A | selection | **done** (5 Dec: unit, injury coding, imbalance added to the report) |
+| 2 | Tidy the data (subtasks 2.1 to 2.7 below) | B, first half | preprocessing | **next** |
+| 2b | **Create artificial missingness (5-10%)** in the tidy data (design below) | B, rule in section 2 | preprocessing | student decided 5 Dec; design to approve |
+| 3 | EDA on the data with its missing values: univariate, bivariate, association measures, plots, where values are missing | C | preprocessing | to review |
+| 4 | Missingness mechanism (MCAR/MAR/MNAR), imputation, before/after check | B, second half | preprocessing | to review; depends on the instructor |
+| 5 | Confirmatory tests of the EDA questions, with assumption checks | D | preprocessing / mining | to review |
+| 6 | New features, EDA on them, selection (filter, wrapper, embedded), dimension reduction; training data only | E | transformation | to review |
+| 7 | Logistic regression with assumption checks; Ridge, Lasso, Elastic Net; SMOTE, ROSE, cost-sensitive | F | data mining | to review |
+| 8 | Test-set evaluation, comparison, interpretation, assumptions, conclusion | G | interpretation | to review |
+
+For each step: what was done, why, the evidence, how it maps to the guideline, and what
+could be asked in the oral exam.
+
+## Step 2 subtasks: tidying
+
+| # | Subtask | Result so far |
+|---|---|---|
+| 2.1 | Report versions: keep the latest version of each report | **done 5 Dec.** 1,792 -> 1,745 rows; 47 older versions in the cleaning log; 39 reports had 2 to 5 versions; updates changed the injury status of 7 crashes (5 no to yes). Added to the report (Results, Data Cleaning) |
+| 2.2 | Duplicates: repeated report IDs; one vehicle reported twice; identical rows; same crash, two vehicles | **done 5 Dec.** 0 repeated IDs; 1 vehicle reported by its operator (Motional) and manufacturer (Hyundai), 1,745 -> 1,744; 193 identical rows (83 groups, all Waymo) and 16 same month/time/city rows (8 pairs, different incident IDs) kept. Bug fixed in `02_tidy_checks.py` (read the oldest version of updated reports; 18 -> 16). Added to the report |
+| 2.3 | Scope: ADS engaged; engagement status | all 1,745 name ADS; 51 "Verified Not Engaged" kept (sensitivity check) |
+| 2.4 | Label inconsistencies: case, punctuation, spelling variants | 0 in all 6 text variables |
+| 2.5 | Impossible values: hour, month, speed, model year, one vehicle with two model years | 0 |
+| 2.6 | Contradictions between fields: speed against movement | 16 flagged and kept (sensitivity check) |
+| 2.7 | Variable building and useless columns: 116 raw columns -> 17; drop constant or near-constant ones; outcome coding | see variable decisions below |
+
+Each subtask: what was checked, how, what was found, the decision, the oral question.
+
+## Step 2b: artificial missingness (design to approve)
+
+Why here: after tidying (rows removed in tidying would otherwise take created gaps with
+them) and before the EDA (the guideline wants the EDA on the data with its gaps, to study
+the mechanism). Current share: 17 of 19,184 predictor cells (0.09%), 17 of 1,744 records.
+
+| Choice | Recommendation | Alternative |
+|---|---|---|
+| Share | 7% of predictor cells (middle of 5-10%) | 5% (least change) or 10% |
+| Mechanism | MCAR: each cell removed with the same probability (guideline: "randomly create") | part MAR (probability depends on another variable), to make the mechanism analysis more interesting |
+| Columns | the 10 kept predictors, numeric and categorical | categorical only |
+| Outcome | never removed (the 28 unknown outcomes stay as they are) | - |
+| Real gaps | the 17 real gaps kept; the analysis then has real MAR gaps (by company) and created MCAR gaps | - |
+| Seed | 411, saved so the gaps can be rebuilt | - |
+| Record | a mask file of the created gaps, so imputation accuracy can be checked against the true values | - |
+
+Consequence: steps 3 to 8 are rerun on the new data; every number in the report from
+part B onwards changes.
+
+## Variable decisions (step 1 and 2, proposed 5 Dec)
+
+| Group | Variables | Reason |
+|---|---|---|
+| Drop in cleaning | `within_odd`, `n_weather`, `source_file`, `inc_year` | constant or almost constant (1,727 of 1,744 Yes; 1 in 1,555), one value, or only 2 years |
+| Student to decide | `inc_month` | no link with injury (Spearman 0.02); never used in the models |
+| ID only | `report_id` | identifier |
+| Outcome | `injury` | yes = minor to fatal, no = none or property damage, unknown = missing (28) |
+| Keep (10 predictors) | `crash_with`, `roadway_type`, `sv_movement`, `operator_type`, company, `speed_mph`, `model_year`, `hour`, `n_sv_contact`, `n_cp_contact` | weak ones (speed, movement, operator, model year) are left to feature selection, not dropped early |
+
+## Open
+
+- **5-10% missingness rule** (guideline: "you must randomly create missingness in
+  5-10% of the data"; we have 0.09% of predictor cells). The student decided on 5 Dec to
+  create the gaps (step 2b); steps 3 to 8 are rerun.
+- **Imputation sentence:** Methods and the README say the imputation is refitted inside
+  the CV folds; it was done once before the split. Fix in step 4.
+- **Uncommitted:** SMOTE-NC correction (report results, step G conclusion), part A
+  additions, work log entry.
+- Records to update after the walk-through: README (archive use, open issues, AI table),
+  docs/README (steps E-G), checklist.

@@ -22,8 +22,11 @@ main analysis; we used it only to repeat the tests and to check the models.
 
 ## Variables
 
-The outcome (dependent variable) is **injury**: yes or no, based on the most serious
-injury *claimed* in the report [3]. \tref{tbl:vars} lists the candidate predictors; the
+Each record is one ADS vehicle in one crash. The outcome (dependent variable) is
+**injury**, based on the most serious injury *claimed* in the report [3]: "yes" for minor
+to fatal injuries, "no" for no injury or property damage only; an unknown status is
+missing. About one crash in ten reports an injury, so the outcome is imbalanced. The
+candidate predictors (independent variables) are in \tref{tbl:vars}; the
 course allows at most five categorical variables, and we use five. ODD
 (*operational design domain*) means the conditions in which the system is designed to
 work; Within ODD was later dropped because it is almost constant.
