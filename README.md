@@ -156,7 +156,10 @@ more than one row in the current table, so grouping by ID changes nothing there.
 1. **Very little missing data.** Besides 28 unknown outcomes, only 17 predictor values are
    missing (`within_odd` 15, `roadway_type` 1, `sv_movement` 1). Step B (missingness tests,
    imputation, before/after comparison) will have little to work with. **Confirm with the
-   instructor.** No artificial missingness unless the instructor asks for it.
+   instructor.** No artificial missingness unless the instructor asks for it. Note: the
+   guideline says "you must randomly create missingness in 5-10%" when the data has too
+   little (course_guidelines.md, lines 21-22), so without an exemption step B onwards would
+   need a rerun.
 2. **`within_odd` is nearly constant:** 1,727 Yes, 2 No, 15 missing. Proposed: do not use
    it. Kept in the table until reviewed.
 3. **Rare categories** in `sv_movement`, `roadway_type` and `operator_type` need grouping.

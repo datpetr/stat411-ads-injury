@@ -9,7 +9,11 @@ Status: 2026-12-03. Source: [official guidelines](../course_guidelines.md).
 - [ ] **Missing data.** The rule: the dataset must contain missing values; if it does not,
       create 5-10%. Current table: 17 of 19,184 predictor cells (0.09%, weather left out),
       17 of 1,744 records (0.97%), plus 28 unknown outcomes (`src/03_missingness.py`).
-      Is that enough, or must we create 5-10%? **Still unanswered.**
+      Is that enough, or must we create 5-10%? **Still unanswered.** Note (2026-12-05):
+      the guideline wording is a requirement, not an option (L21-22: "If it does not, you
+      must randomly create missingness in 5-10% of the data"), and 0.09% is far below 5%.
+      Without an instructor exemption, step B (and everything after it) would need a rerun
+      with 5-10% created missingness.
 
 ## Dataset rules
 - [x] At least 200 observations and 10 variables (1,744 records; 12 candidate predictors)
