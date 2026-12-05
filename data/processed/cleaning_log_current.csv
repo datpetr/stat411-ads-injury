@@ -10,6 +10,7 @@ report_id,version,action,reason
 13781-11784,1,drop_row,older version of the same report
 13781-11786,1,drop_row,older version of the same report
 13781-11787,1,drop_row,older version of the same report
+13781-11787,2,fix_value,sv_movement Stopped -> Proceeding Straight; narrative: the Tesla ADS was proceeding straight
 13781-11986,1,drop_row,older version of the same report
 13781-11986,2,drop_row,older version of the same report
 13781-13237,1,drop_row,older version of the same report
@@ -19,6 +20,7 @@ report_id,version,action,reason
 13781-13647,1,drop_row,older version of the same report
 13781-13648,1,drop_row,older version of the same report
 13781-14043,1,drop_row,older version of the same report
+13781-15342,1,fix_value,sv_movement Backing -> Stopped; narrative: ADS stopped; the SUV ahead reversed into it
 13781-16256,1,drop_row,older version of the same report
 13781-17179,1,drop_row,older version of the same report
 30270-11327,1,drop_row,older version of the same report
@@ -32,6 +34,7 @@ report_id,version,action,reason
 30270-15594,1,drop_row,older version of the same report
 30270-16286,1,drop_row,older version of the same report
 30270-16293,1,drop_row,older version of the same report
+30270-16654,1,fix_value,sv_movement Stopped -> Making Left Turn; narrative: completing the left turn into a parking lot
 30410-11101,1,drop_row,same incident ID and vehicle ID as a later report
 30413-11593,1,drop_row,older version of the same report
 30610-11847,1,drop_row,older version of the same report

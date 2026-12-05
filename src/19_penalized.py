@@ -56,8 +56,8 @@ print("zero coefficients:", coefs.assign(zero=coefs["coef"] == 0).groupby(["mode
 
 plt.rcParams.update({"font.size": 8, "axes.spines.top": False, "axes.spines.right": False})
 fig, axes = plt.subplots(1, 3, figsize=(9, 3.0), sharey=True)
-show = {"crash_with=Vulnerable road user": "VRU", "areas_group=3+": "3+ areas", "night": "night",
-        "road_group=Parking": "parking", "company_group=Zoox": "Zoox", "crash_with=Heavy vehicle": "heavy vehicle"}
+show = {"crash_with=vulnerable road user": "VRU", "areas_group=3+": "3+ areas", "night": "night",
+        "road_group=Parking": "parking", "company_group=Zoox": "Zoox", "crash_with=heavy vehicle": "heavy vehicle"}
 lam = np.log10(1 / C_GRID)
 for ax, (pen, (path, cb, c1)) in zip(axes, paths.items()):
     for j, c in enumerate(cols):

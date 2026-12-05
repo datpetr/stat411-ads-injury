@@ -478,3 +478,18 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
 - Operator type becomes binary "operator present", so the categorical variables stay at 5.
 - No encoding before step 6.
 - Report rewritten for these decisions: introduction (Table I), Methods and Results (Data Cleaning). The numbers that depend on the build rerun are unchanged for now. The report is 9 pages.
+- 2.6 Movement against speed: the narratives of all 32 records where the two fields disagree were read.
+  - 28 are plausible (braking, creeping, yielding; movement is "prior to" the crash, speed "at the time").
+  - 1 doubtful speed (8 mph while "stopped") is kept as reported; speed is never changed.
+  - 3 movement labels contradict the narrative. The student chose to correct them from the narrative, with each change in the cleaning log; not applied yet.
+  - Results (Data Cleaning) rewritten for this.
+- 2.7 Columns: the student ruled that a variable is dropped only after the EDA has checked its link with injury. So `within_odd` and `inc_month` stay until step 3; only `source_file` (one value) is dropped; `inc_year` stays as a helper.
+- Applied the 2.4, 2.6 and 2.7 changes in `01_build_clean.py`:
+  - contact counts missing when only "Unknown" is ticked;
+  - `weather` and `operator_present` replace `n_weather` and `operator_type`;
+  - all labels in lower case;
+  - an error on unmapped crash-partner labels;
+  - 3 movement labels corrected, each in the cleaning log.
+  - Checked against the old table: nothing else changed.
+- Updated the scripts that compare labels or use the old columns; scripts 01 to 13 run. Scripts 14 to 22 wait for step 4, because the imputed file still has missing contact counts.
+- Tidy checks after the change: 145 identical rows (was 193), 9 "stopped" records above 0 mph (was 11). Report (Results, Introduction) updated.

@@ -1,71 +1,71 @@
 result,stratum_by,stratum,records,injuries,exposed,exposed_injured,or,or_low,or_high,used,flip
 vulnerable road user,company,Waymo,1423,151,32,17,10.631343283582089,5.191395596221421,21.77169085238506,True,False
 vulnerable road user,company,other,293,27,11,4,6.434782608695652,1.7529691348214196,23.620739463499014,True,False
-vulnerable road user,road_group,Highway / Freeway,40,4,1,0,2.6296296296296298,0.09248408211807918,74.76910437622543,False,False
-vulnerable road user,road_group,Intersection,337,39,15,6,5.838383838383838,1.9551426840340775,17.43439295896804,True,False
 vulnerable road user,road_group,Parking,151,3,1,0,14.047619047619047,0.48230411192666595,409.15181112334,False,False
 vulnerable road user,road_group,Street/other,1187,132,26,15,12.167832167832168,5.461022442005275,27.11143219733143,True,False
+vulnerable road user,road_group,highway / freeway,40,4,1,0,2.6296296296296298,0.09248408211807918,74.76910437622543,False,False
+vulnerable road user,road_group,intersection,337,39,15,6,5.838383838383838,1.9551426840340775,17.43439295896804,True,False
 vulnerable road user,stopped,moving,832,81,21,10,9.475032010243277,3.8896767588614907,23.080640670360552,True,False
 vulnerable road user,stopped,stopped,884,97,22,11,9.023255813953488,3.799545757127724,21.428652446495203,True,False
 vulnerable road user,year,2025,563,62,18,10,11.850961538461538,4.480652463123755,31.34482991974367,True,False
 vulnerable road user,year,2026,1153,116,25,11,7.655102040816327,3.3889622285644743,17.291602355843565,True,False
 parking,company,Waymo,1422,151,124,2,0.12641654747496975,0.030937069540591843,0.5165694008129236,True,False
 parking,company,other,293,27,27,1,0.35502958579881655,0.04626020098808645,2.7247180967704905,True,False
-parking,crash_with,Fixed object/animal,124,7,56,2,0.4666666666666667,0.08700459571054676,2.5030606256972536,True,False
-parking,crash_with,Heavy vehicle,221,7,16,0,0.802020202020202,0.04384496390107276,14.670702110734032,True,False
-parking,crash_with,Light vehicle,1188,142,46,1,0.15776201733648543,0.021576447088870205,1.1535195767664626,True,False
-parking,crash_with,Other/unknown,139,1,32,0,1.0923076923076922,0.04343957911922482,27.46656663960439,False,False
-parking,crash_with,Vulnerable road user,43,21,1,0,0.3333333333333333,0.012847244506137168,8.648633647318928,True,False
+parking,crash_with,fixed object/animal,124,7,56,2,0.4666666666666667,0.08700459571054676,2.5030606256972536,True,False
+parking,crash_with,heavy vehicle,221,7,16,0,0.802020202020202,0.04384496390107276,14.670702110734032,True,False
+parking,crash_with,light vehicle,1188,142,46,1,0.15776201733648543,0.021576447088870205,1.1535195767664626,True,False
+parking,crash_with,other/unknown,139,1,32,0,1.0923076923076922,0.04343957911922482,27.46656663960439,False,False
+parking,crash_with,vulnerable road user,43,21,1,0,0.3333333333333333,0.012847244506137168,8.648633647318928,True,False
 parking,stopped,moving,832,81,105,2,0.15927245913727417,0.038549232029646385,0.6580602233560857,True,False
 parking,stopped,stopped,883,97,46,1,0.17152777777777778,0.0233761177415596,1.2586255286126808,True,False
 parking,year,2025,563,62,51,2,0.3074829931972789,0.07289869199488266,1.2969477026034262,True,False
 parking,year,2026,1152,116,100,1,0.08230127360562144,0.011370424986213932,0.5957120903853537,True,False
 "2+ ADS contact areas, all",company,Waymo,1423,151,41,10,2.839167238618165,1.3630669764300631,5.913774413312027,True,False
 "2+ ADS contact areas, all",company,other,293,27,49,11,4.125,1.7790268148616601,9.564569155368892,True,False
-"2+ ADS contact areas, all",crash_with,Fixed object/animal,124,7,9,0,0.7614035087719299,0.04030971821382463,14.382023215716252,True,False
-"2+ ADS contact areas, all",crash_with,Heavy vehicle,221,7,8,0,1.619607843137255,0.0852968410455355,30.752950911175702,True,False
-"2+ ADS contact areas, all",crash_with,Light vehicle,1189,142,54,20,4.884281581485053,2.725434266540844,8.75317627730304,True,False
-"2+ ADS contact areas, all",crash_with,Other/unknown,139,1,18,1,20.82857142857143,0.8160043915167646,531.650800247181,False,False
-"2+ ADS contact areas, all",crash_with,Vulnerable road user,43,21,1,0,0.3333333333333333,0.012847244506137168,8.648633647318928,True,False
-"2+ ADS contact areas, all",road_group,Highway / Freeway,40,4,1,0,2.6296296296296298,0.09248408211807918,74.76910437622543,False,False
-"2+ ADS contact areas, all",road_group,Intersection,337,39,15,6,5.838383838383838,1.9551426840340775,17.43439295896804,True,False
+"2+ ADS contact areas, all",crash_with,fixed object/animal,124,7,9,0,0.7614035087719299,0.04030971821382463,14.382023215716252,True,False
+"2+ ADS contact areas, all",crash_with,heavy vehicle,221,7,8,0,1.619607843137255,0.0852968410455355,30.752950911175702,True,False
+"2+ ADS contact areas, all",crash_with,light vehicle,1189,142,54,20,4.884281581485053,2.725434266540844,8.75317627730304,True,False
+"2+ ADS contact areas, all",crash_with,other/unknown,139,1,18,1,20.82857142857143,0.8160043915167646,531.650800247181,False,False
+"2+ ADS contact areas, all",crash_with,vulnerable road user,43,21,1,0,0.3333333333333333,0.012847244506137168,8.648633647318928,True,False
 "2+ ADS contact areas, all",road_group,Parking,151,3,8,0,2.361344537815126,0.11261174158206891,49.51480145794307,False,False
 "2+ ADS contact areas, all",road_group,Street/other,1187,132,66,15,2.523881347410759,1.3758772766966307,4.6297567113701765,True,False
+"2+ ADS contact areas, all",road_group,highway / freeway,40,4,1,0,2.6296296296296298,0.09248408211807918,74.76910437622543,False,False
+"2+ ADS contact areas, all",road_group,intersection,337,39,15,6,5.838383838383838,1.9551426840340775,17.43439295896804,True,False
 "2+ ADS contact areas, all",stopped,moving,832,81,58,11,2.3537993920972644,1.1677702458019898,4.744402075797444,True,False
 "2+ ADS contact areas, all",stopped,stopped,884,97,32,10,3.9968652037617556,1.832708435238108,8.71657005003418,True,False
 "2+ ADS contact areas, all",year,2025,563,62,30,5,1.6701754385964913,0.6152072644370408,4.534221484272563,True,False
 "2+ ADS contact areas, all",year,2026,1153,116,60,16,3.610909090909091,1.9658703698938378,6.6325148710156485,True,False
 "2+ ADS contact areas, light vehicle",company,Waymo,991,126,21,10,6.692789968652038,2.7814098863656067,16.10457983343826,True,False
 "2+ ADS contact areas, light vehicle",company,other,198,16,33,10,11.521739130434783,3.8254911099900024,34.70155040829227,True,False
-"2+ ADS contact areas, light vehicle",road_group,Highway / Freeway,16,2,0,0,5.8,0.09203669236932024,365.5063989589185,False,False
-"2+ ADS contact areas, light vehicle",road_group,Intersection,272,30,12,5,6.714285714285714,1.9832909274909716,22.73072095887275,True,False
 "2+ ADS contact areas, light vehicle",road_group,Parking,46,1,0,0,30.333333333333332,0.4352671215092723,2113.899868937173,False,False
 "2+ ADS contact areas, light vehicle",road_group,Street/other,854,109,42,15,4.243498817966903,2.1784199301680074,8.266212573944694,True,False
+"2+ ADS contact areas, light vehicle",road_group,highway / freeway,16,2,0,0,5.8,0.09203669236932024,365.5063989589185,False,False
+"2+ ADS contact areas, light vehicle",road_group,intersection,272,30,12,5,6.714285714285714,1.9832909274909716,22.73072095887275,True,False
 "2+ ADS contact areas, light vehicle",stopped,moving,524,61,29,10,4.58204334365325,2.0206311471215974,10.390377894067779,True,False
 "2+ ADS contact areas, light vehicle",stopped,stopped,665,81,25,10,5.342723004694836,2.312671281135797,12.342735146897567,True,False
 "2+ ADS contact areas, light vehicle",year,2025,365,46,15,5,3.768292682926829,1.2272110720419187,11.57097590439181,True,False
 "2+ ADS contact areas, light vehicle",year,2026,824,96,39,15,5.432098765432099,2.7386031281809537,10.774725513809171,True,False
 "2+ partner contact areas, all",company,Waymo,1423,151,23,12,9.896664486592543,4.286650826280679,22.84859950796675,True,False
 "2+ partner contact areas, all",company,other,293,27,33,8,4.058947368421053,1.6126658397879685,10.21603690804185,True,False
-"2+ partner contact areas, all",crash_with,Fixed object/animal,124,7,0,0,15.666666666666666,0.2901484020962264,845.9272657412185,False,False
-"2+ partner contact areas, all",crash_with,Heavy vehicle,221,7,6,1,6.966666666666667,0.7017351903673054,69.16347521212431,True,False
-"2+ partner contact areas, all",crash_with,Light vehicle,1189,142,48,17,4.457290322580645,2.397749487891516,8.285868528009445,True,False
-"2+ partner contact areas, all",crash_with,Other/unknown,139,1,1,1,831.0,12.004381081028129,57525.7479197634,False,False
-"2+ partner contact areas, all",crash_with,Vulnerable road user,43,21,1,1,3.292682926829268,0.12689061065459561,85.44178959107482,True,False
-"2+ partner contact areas, all",road_group,Highway / Freeway,40,4,0,0,8.11111111111111,0.14266903685955756,461.13806404646505,False,False
-"2+ partner contact areas, all",road_group,Intersection,337,39,9,4,6.6971428571428575,1.717636316720541,26.112467471935133,True,False
+"2+ partner contact areas, all",crash_with,fixed object/animal,124,7,0,0,15.666666666666666,0.2901484020962264,845.9272657412185,False,False
+"2+ partner contact areas, all",crash_with,heavy vehicle,221,7,6,1,6.966666666666667,0.7017351903673054,69.16347521212431,True,False
+"2+ partner contact areas, all",crash_with,light vehicle,1189,142,48,17,4.457290322580645,2.397749487891516,8.285868528009445,True,False
+"2+ partner contact areas, all",crash_with,other/unknown,139,1,1,1,831.0,12.004381081028129,57525.7479197634,False,False
+"2+ partner contact areas, all",crash_with,vulnerable road user,43,21,1,1,3.292682926829268,0.12689061065459561,85.44178959107482,True,False
 "2+ partner contact areas, all",road_group,Parking,151,3,1,0,14.047619047619047,0.48230411192666595,409.15181112334,False,False
 "2+ partner contact areas, all",road_group,Street/other,1187,132,46,16,4.712643678160919,2.493876734258689,8.905416267060113,True,False
+"2+ partner contact areas, all",road_group,highway / freeway,40,4,0,0,8.11111111111111,0.14266903685955756,461.13806404646505,False,False
+"2+ partner contact areas, all",road_group,intersection,337,39,9,4,6.6971428571428575,1.717636316720541,26.112467471935133,True,False
 "2+ partner contact areas, all",stopped,moving,832,81,20,9,8.409090909090908,3.3727679439696625,20.965809415909042,True,False
 "2+ partner contact areas, all",stopped,stopped,884,97,36,11,3.8986046511627905,1.853804850368066,8.198877148827403,True,False
 "2+ partner contact areas, all",year,2025,563,62,13,4,3.7701149425287355,1.1255461917326024,12.628328170164723,True,False
 "2+ partner contact areas, all",year,2026,1153,116,43,16,5.985185185185185,3.1195011314736067,11.483387949289895,True,False
 "2+ partner contact areas, light vehicle",company,Waymo,991,126,22,11,7.426086956521739,3.148340073953565,17.516140629805303,True,False
 "2+ partner contact areas, light vehicle",company,other,198,16,26,6,4.86,1.5958183487123805,14.80093271208341,True,False
-"2+ partner contact areas, light vehicle",road_group,Highway / Freeway,16,2,0,0,5.8,0.09203669236932024,365.5063989589185,False,False
-"2+ partner contact areas, light vehicle",road_group,Intersection,272,30,8,3,5.266666666666667,1.1920616914119861,23.26874353702503,True,False
 "2+ partner contact areas, light vehicle",road_group,Parking,46,1,1,0,9.88888888888889,0.2727814938003459,358.49251389599266,False,False
 "2+ partner contact areas, light vehicle",road_group,Street/other,854,109,39,14,4.24421052631579,2.1322916778370167,8.447870044665914,True,False
+"2+ partner contact areas, light vehicle",road_group,highway / freeway,16,2,0,0,5.8,0.09203669236932024,365.5063989589185,False,False
+"2+ partner contact areas, light vehicle",road_group,intersection,272,30,8,3,5.266666666666667,1.1920616914119861,23.26874353702503,True,False
 "2+ partner contact areas, light vehicle",stopped,moving,524,61,16,6,4.941818181818181,1.7291193484360743,14.123702313687705,True,False
 "2+ partner contact areas, light vehicle",stopped,stopped,665,81,32,11,4.2129251700680275,1.9494076736695063,9.10468278560894,True,False
 "2+ partner contact areas, light vehicle",year,2025,365,46,10,3,3.1096345514950166,0.7748437374394758,12.47971245893555,True,False

@@ -21,8 +21,8 @@ k = d.dropna(subset=["injury"]).copy()  # EDA of the outcome uses known injury o
 k["y"] = (k["injury"] == "yes").astype(int)
 
 NUM = ["speed_mph", "model_year", "hour", "inc_month", "n_sv_contact", "n_cp_contact"]
-CAT = {"crash_with": "Light vehicle", "roadway_type": "Street",
-       "sv_movement": "Proceeding Straight", "operator_type": "None"}
+CAT = {"crash_with": "light vehicle", "roadway_type": "street", "sv_movement": "proceeding straight",
+       "weather": "clear", "operator_present": "no", "within_odd": "yes"}
 
 # 1. Univariate: numeric summaries, overall and by injury
 rows = []
@@ -46,7 +46,7 @@ facts = {
     "most_records_hour": hours.idxmax(), "most_records_count": hours.max(),
     "no_partner_contact_records": len(no_partner),
     "no_partner_contact_object_or_unknown_share":
-        no_partner["crash_with"].isin(["Fixed object/animal", "Other/unknown"]).mean(),
+        no_partner["crash_with"].isin(["fixed object/animal", "other/unknown"]).mean(),
     "mean_speed_no_partner_contact": no_partner["speed_mph"].mean(),
     "mean_speed_other_records": others["speed_mph"].mean(),
     "median_speed_no_partner_contact": no_partner["speed_mph"].median(),
@@ -54,21 +54,21 @@ facts = {
     "moving_records": (k["speed_mph"] > 0).sum(),
     "median_speed_moving_no_injury": k.loc[(k["speed_mph"] > 0) & (k["y"] == 0), "speed_mph"].median(),
     "median_speed_moving_injury": k.loc[(k["speed_mph"] > 0) & (k["y"] == 1), "speed_mph"].median(),
-    "light_vehicle_records": (k["crash_with"] == "Light vehicle").sum(),
-    "light_vehicle_ads_2plus_records": ((k["crash_with"] == "Light vehicle") & (k["n_sv_contact"] >= 2)).sum(),
+    "light_vehicle_records": (k["crash_with"] == "light vehicle").sum(),
+    "light_vehicle_ads_2plus_records": ((k["crash_with"] == "light vehicle") & (k["n_sv_contact"] >= 2)).sum(),
     "light_vehicle_ads_2plus_injury_rate":
-        k.loc[(k["crash_with"] == "Light vehicle") & (k["n_sv_contact"] >= 2), "y"].mean(),
+        k.loc[(k["crash_with"] == "light vehicle") & (k["n_sv_contact"] >= 2), "y"].mean(),
     "light_vehicle_ads_0to1_injury_rate":
-        k.loc[(k["crash_with"] == "Light vehicle") & (k["n_sv_contact"] < 2), "y"].mean(),
-    "light_vehicle_partner_2plus_records": ((k["crash_with"] == "Light vehicle") & (k["n_cp_contact"] >= 2)).sum(),
+        k.loc[(k["crash_with"] == "light vehicle") & (k["n_sv_contact"] < 2), "y"].mean(),
+    "light_vehicle_partner_2plus_records": ((k["crash_with"] == "light vehicle") & (k["n_cp_contact"] >= 2)).sum(),
     "light_vehicle_partner_2plus_injury_rate":
-        k.loc[(k["crash_with"] == "Light vehicle") & (k["n_cp_contact"] >= 2), "y"].mean(),
+        k.loc[(k["crash_with"] == "light vehicle") & (k["n_cp_contact"] >= 2), "y"].mean(),
     "light_vehicle_partner_0to1_injury_rate":
-        k.loc[(k["crash_with"] == "Light vehicle") & (k["n_cp_contact"] < 2), "y"].mean(),
-    "waymo_share_all_records": (d["reporting_entity"] == "Waymo LLC").mean(),
-    "operator_none_share_all_records": (d["operator_type"] == "None").mean(),
-    "light_vehicle_share_all_records": (d["crash_with"] == "Light vehicle").mean(),
-    "street_share_all_records": (d["roadway_type"] == "Street").mean(),
+        k.loc[(k["crash_with"] == "light vehicle") & (k["n_cp_contact"] < 2), "y"].mean(),
+    "waymo_share_all_records": (d["reporting_entity"] == "waymo llc").mean(),
+    "operator_none_share_all_records": (d["operator_present"] == "no").mean(),
+    "light_vehicle_share_all_records": (d["crash_with"] == "light vehicle").mean(),
+    "street_share_all_records": (d["roadway_type"] == "street").mean(),
 }
 pd.Series(facts).round(6).to_csv(TABLES / "04_facts.csv", header=["value"], index_label="fact")
 print(pd.Series(facts).round(3).to_string())
@@ -85,7 +85,7 @@ for c, ref in CAT.items():
         lo, hi = wilson(g["y"].sum(), len(g))
         rates.append({"variable": c, "level": level, "records": len(g),
                       "injuries": int(g["y"].sum()), "rate": g["y"].mean(), "ci_low": lo, "ci_high": hi})
-k["company"] = np.where(k["reporting_entity"] == "Waymo LLC", "Waymo", "Other company")
+k["company"] = np.where(k["reporting_entity"] == "waymo llc", "Waymo", "Other company")
 for c in ["company", "inc_year"]:  # possible confounders
     tests.append({"variable": c, **chi_square_report(k[c], k["y"], SEED)})
 pd.DataFrame(tests).round(5).to_csv(TABLES / "04_chi_square.csv", index=False)
@@ -117,8 +117,9 @@ labels = {"speed_mph": "Speed (mph)", "model_year": "Model year", "hour": "Hour"
 
 fig, axes = plt.subplots(2, 3, figsize=(7, 3.8))
 for ax, c in zip(axes.flat, NUM):
-    bins = np.arange(k[c].min() - 0.5, k[c].max() + 1.5) if k[c].nunique() <= 25 else 30
-    ax.hist(k[c], bins=bins, color=BLUE)
+    v = k[c].dropna()
+    bins = np.arange(v.min() - 0.5, v.max() + 1.5) if v.nunique() <= 25 else 30
+    ax.hist(v, bins=bins, color=BLUE)
     ax.set_xlabel(labels[c])
     ax.xaxis.set_major_locator(MaxNLocator(integer=True, nbins=5))
 axes[0, 0].set_ylabel("Records")

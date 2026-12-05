@@ -10,12 +10,12 @@ ORDINAL = ["ads_areas_band", "cp_areas_band"]
 NUMERIC = ["log_speed", "vehicle_age", "total_areas", "hour_sin", "hour_cos"]
 FEATURES = NOMINAL + BINARY + ORDINAL + NUMERIC
 
-MOVEMENT = {"Stopped": "stopped/parked", "Parked": "stopped/parked", "Proceeding Straight": "straight",
-            "Making Left Turn": "turning", "Making Right Turn": "turning", "Making U-Turn": "turning",
-            "Changing Lanes": "lane change/merge", "Passing": "lane change/merge", "Merging": "lane change/merge",
-            "Entering Traffic": "lane change/merge", "Backing": "backing/parking",
-            "Parking Maneuver": "backing/parking", "Other, see Narrative": "other",
-            "Lane / Road Departure": "other"}
+MOVEMENT = {"stopped": "stopped/parked", "parked": "stopped/parked", "proceeding straight": "straight",
+            "making left turn": "turning", "making right turn": "turning", "making u-turn": "turning",
+            "changing lanes": "lane change/merge", "passing": "lane change/merge", "merging": "lane change/merge",
+            "entering traffic": "lane change/merge", "backing": "backing/parking",
+            "parking maneuver": "backing/parking", "other, see narrative": "other",
+            "lane / road departure": "other"}
 
 
 def build_features(k):
@@ -24,7 +24,7 @@ def build_features(k):
     k = k.copy()
     k["stopped"] = (k["speed_mph"] == 0).astype(int)
     k["log_speed"] = np.log1p(k["speed_mph"])
-    k["vru"] = (k["crash_with"] == "Vulnerable road user").astype(int)  # one dummy of crash_with
+    k["vru"] = (k["crash_with"] == "vulnerable road user").astype(int)  # one dummy of crash_with
     k["road_group"] = k["roadway_type"].replace(ROAD_GROUPS)
     k["movement_group"] = k["sv_movement"].map(MOVEMENT)
     k.loc[k["sv_movement"].notna() & k["movement_group"].isna(), "movement_group"] = "other"  # unmapped movements
@@ -35,8 +35,8 @@ def build_features(k):
     k["night"] = ((k["hour"] >= 20) | (k["hour"] <= 5)).astype(int)
     k["hour_sin"], k["hour_cos"] = np.sin(2 * np.pi * k["hour"] / 24), np.cos(2 * np.pi * k["hour"] / 24)
     k["vehicle_age"] = k["inc_year"] - k["model_year"]
-    k["operator_present"] = (k["operator_type"] != "None").astype(int)  # remote alone has 7 records: one flag
-    k["company_group"] = k["reporting_entity"].map({"Waymo LLC": "Waymo", "Zoox, Inc.": "Zoox"}).fillna("other")
+    k["operator_present"] = (k["operator_present"] == "yes").astype(int)  # text yes/no -> 0/1
+    k["company_group"] = k["reporting_entity"].map({"waymo llc": "Waymo", "zoox, inc.": "Zoox"}).fillna("other")
     return k
 
 

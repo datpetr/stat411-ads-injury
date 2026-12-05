@@ -84,7 +84,7 @@ def armitage(x, y):
     return z, 2 * stats.norm.sf(abs(z)), " / ".join(f"{int(a)} of {int(b)}" for a, b in zip(r, n))
 
 
-cars = k[k["crash_with"] == "Light vehicle"]
+cars = k[k["crash_with"] == "light vehicle"]
 trend = []
 for name, data, col in [("ADS contact areas, all", k, "n_sv_contact"), ("ADS contact areas, light vehicle", cars, "n_sv_contact"),
                         ("partner contact areas, all", k, "n_cp_contact"),

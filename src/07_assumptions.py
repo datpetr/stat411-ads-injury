@@ -28,16 +28,16 @@ rows.append({"comparison": "all tests", "assumption": "independent records (one 
 # 1. Tables against injury: expected counts
 TABLES_TO_CHECK = {
     "crash partner (5 groups)": k["crash_with"],
-    "vulnerable road user vs other partners": k["crash_with"].eq("Vulnerable road user"),
+    "vulnerable road user vs other partners": k["crash_with"].eq("vulnerable road user"),
     "road type (7 original levels)": k["roadway_type"],
-    "road type (4 groups)": k["roadway_type"].replace({"Parking Lot": "Parking", "Parking Garage": "Parking",
-                                                       "Street": "Street/other", "Traffic Circle": "Street/other",
-                                                       "Unpaved Road": "Street/other"}),
+    "road type (4 groups)": k["roadway_type"].replace({"parking lot": "Parking", "parking garage": "Parking",
+                                                       "street": "Street/other", "traffic circle": "Street/other",
+                                                       "unpaved road": "Street/other"}),
     "parking (lot or garage) vs other roads":
-        k["roadway_type"].isin(["Parking Lot", "Parking Garage"]).where(k["roadway_type"].notna()),
-    "2+ ADS contact areas vs 0-1, light vehicles": k["n_sv_contact"].ge(2).where(k["crash_with"] == "Light vehicle"),
+        k["roadway_type"].isin(["parking lot", "parking garage"]).where(k["roadway_type"].notna()),
+    "2+ ADS contact areas vs 0-1, light vehicles": k["n_sv_contact"].ge(2).where(k["crash_with"] == "light vehicle"),
     "2+ partner contact areas vs 0-1, light vehicles":
-        k["n_cp_contact"].ge(2).where(k["crash_with"] == "Light vehicle"),
+        k["n_cp_contact"].ge(2).where(k["crash_with"] == "light vehicle"),
     "2+ ADS contact areas vs 0-1": k["n_sv_contact"].ge(2),
     "2+ partner contact areas vs 0-1": k["n_cp_contact"].ge(2),
     "speed 0 vs moving": k["speed_mph"].eq(0),

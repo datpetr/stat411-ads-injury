@@ -4,6 +4,7 @@ step,rows
 3. ADS engaged,1860
    rows with blank incident and vehicle ID,11
 4. one row per incident and vehicle,1494
+   movement labels corrected from the narrative,0
 rows with missing injury,28
 modelling rows,1466
 injury = yes,140

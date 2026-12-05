@@ -1,3 +1,3 @@
 variable,block,blocks_used,records,wald_chi2,df,p,difference_by_block
-model year,reporting_entity,6,1675,13.554976975759232,5,0.018697595371753698,"Avride Inc.: +0.34 (n = 89); May Mobility: +0.22 (n = 21); Motional: -0.08 (n = 15); Tesla, Inc.: +0.00 (n = 43); Waymo LLC: -0.01 (n = 1423); Zoox, Inc.: -3.43 (n = 84)"
-moving speed,roadway_type,3,723,4.596617843972448,2,0.10042853268730963,Highway / Freeway: -10.75 (n = 35); Intersection: +6.11 (n = 176); Street: +0.20 (n = 512)
+model year,reporting_entity,6,1675,13.554976975759232,5,0.018697595371753698,"avride inc.: +0.34 (n = 89); may mobility: +0.22 (n = 21); motional: -0.08 (n = 15); tesla, inc.: +0.00 (n = 43); waymo llc: -0.01 (n = 1423); zoox, inc.: -3.43 (n = 84)"
+moving speed,roadway_type,3,723,4.596617843972448,2,0.10042853268730963,highway / freeway: -10.75 (n = 35); intersection: +6.11 (n = 176); street: +0.20 (n = 512)

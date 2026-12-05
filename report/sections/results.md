@@ -7,14 +7,16 @@ versions were dropped: updates changed the injury status of 7 crashes (5 from no
 keeping them would count crashes twice with outdated outcomes. All 1,745 name ADS
 as engaged, and 1,744 remain with one record per crash and vehicle (one vehicle was reported
 by its operator and its manufacturer). Duplicates were found by NHTSA's crash and vehicle IDs,
-not by values: 193 records with identical answers and 8 pairs at the same month, time and
-city have different IDs, so they are separate crashes and were kept. Injury status is known for 1,716 records, and 178 of them (10.4%) report
+not by values: 145 records with the same values in all 15 kept columns and 8 pairs at the
+same month, time and city have different IDs, so they are separate crashes and were kept. Injury status is known for 1,716 records, and 178 of them (10.4%) report
 an injury, so the data are *imbalanced*. We found no repeated IDs, impossible values or label
 variants. Two codings were wrong and are corrected: 129 contact-area counts were 0 although
 the areas were only marked "Unknown" (now missing), and 18 vehicles had age -1 because a
-model year is sold the autumn before (now 0). 16 records have a speed that contradicts the movement (11 "Stopped" at 1 to 27 mph,
-5 "Proceeding Straight" at 0 mph); we kept them, and leaving them out changes no test
-result. Within ODD is almost constant (1,727 "Yes", 2 not), and some road types and
+model year is sold the autumn before (now 0). Movement is recorded before the crash and speed
+at the crash [3], so we read the narrative of all 32 records where the two disagree. In 28
+the car was braking, creeping or yielding, so both fields are plausible; in 3 the narrative
+shows a wrong movement label (for example "Stopped" at 27 mph for a car proceeding
+straight), which we corrected from the narrative. Within ODD is almost constant (1,727 "Yes", 2 not), and some road types and
 movements are very rare. Weather is always reported: clear 1,272, cloudy 237, partly cloudy
 171, rain 61 and other adverse conditions 3.
 

@@ -20,7 +20,7 @@ raw = pd.read_csv(ROOT / "data" / "raw" / "SGO-2021-01_Incident_Reports_ADS_curr
 raw = raw.assign(_v=raw["Report Version"].astype(int)).sort_values("_v")
 raw = raw.drop_duplicates("Report ID", keep="last").set_index("Report ID").loc[d["report_id"]]
 
-PRED = ["crash_with", "roadway_type", "sv_movement", "operator_type", "within_odd",
+PRED = ["crash_with", "roadway_type", "sv_movement", "weather", "operator_present", "within_odd",
         "speed_mph", "model_year", "hour", "inc_month", "n_sv_contact", "n_cp_contact"]
 
 # 1. Missingness table and patterns
@@ -40,6 +40,10 @@ cbi = raw["Within ODD? - CBI"].eq("Y").to_numpy()
 print("\nmissing within_odd:", int(d["within_odd"].isna().sum()),
       "| CBI claim on Within ODD:", int(cbi.sum()),
       "| both:", int((d["within_odd"].isna().to_numpy() & cbi).sum()))
+
+# Missing partner contact areas by crash partner (only "Unknown" ticked)
+print("\nmissing n_cp_contact by crash partner:")
+print(d.groupby("crash_with")["n_cp_contact"].agg(records="size", missing=lambda s: s.isna().sum()).to_string())
 
 # 3. Does missingness depend on the reporting company? (permutation test)
 rng = np.random.default_rng(SEED)
@@ -61,7 +65,7 @@ def permutation_p(flag, reps=10_000):
 
 
 rows = []
-for var in ["within_odd", "injury"]:
+for var in ["within_odd", "n_cp_contact", "injury"]:
     flag = d[var].isna().to_numpy()
     stat, p = permutation_p(flag)
     by = (d.assign(flag=flag).groupby("reporting_entity")["flag"].agg(["size", "sum"])
@@ -79,12 +83,12 @@ for var in ["within_odd", "injury"]:
 
 # 4. Does a missing injury depend on other variables? (logistic regression)
 x = pd.DataFrame({
-    "Zoox": d["reporting_entity"].eq("Zoox, Inc.").astype(int),
-    "other_company": (~d["reporting_entity"].isin(["Waymo LLC", "Zoox, Inc."])).astype(int),
+    "Zoox": d["reporting_entity"].eq("zoox, inc.").astype(int),
+    "other_company": (~d["reporting_entity"].isin(["waymo llc", "zoox, inc."])).astype(int),
     "speed_10mph": d["speed_mph"] / 10,
     "night_or_early": ((d["hour"] < 6) | (d["hour"] >= 20)).astype(int),
-    "partner_vulnerable_user": d["crash_with"].eq("Vulnerable road user").astype(int),
-    "no_operator": d["operator_type"].eq("None").astype(int),
+    "partner_vulnerable_user": d["crash_with"].eq("vulnerable road user").astype(int),
+    "no_operator": d["operator_present"].eq("no").astype(int),
 })
 fit = sm.Logit(d["injury"].isna().astype(int), sm.add_constant(x)).fit(disp=0)
 ci = np.exp(fit.conf_int())
@@ -94,24 +98,25 @@ print("\nlogistic regression of 'injury is missing' (28 events):")
 print(out.to_string())
 out.to_csv(TABLES / "03_missing_injury_logit.csv", index_label="term")
 
-# 5. Little's MCAR test (numeric columns; Within ODD coded 1 = Yes, 0 = No)
+# 5. Little's MCAR test (numeric columns)
 numeric = d[["speed_mph", "model_year", "hour", "inc_month", "n_sv_contact", "n_cp_contact"]].astype(float)
-numeric["within_odd"] = d["within_odd"].map({"Yes": 1.0, "No": 0.0})
+numeric["within_odd"] = d["within_odd"].map({"yes": 1.0, "no": 0.0})
 chi2_value, dof, p_value, n_patterns = little_mcar_test(numeric)
 print(f"\nLittle's MCAR test: chi-square = {chi2_value:.1f}, df = {dof}, p = {p_value:.2e}, "
       f"{n_patterns} patterns")
-rows.append({"variable": "within_odd (with 6 numeric variables)", "test": "Little's MCAR",
+rows.append({"variable": "6 numeric variables and within_odd (1 = yes)", "test": "Little's MCAR",
              "statistic": round(chi2_value, 1), "p_value": p_value, "cramers_v": "",
-             "note": f"df = {dof}, {n_patterns} patterns; within_odd has only 2 zeros"})
+             "note": f"df = {dof}, {n_patterns} patterns"})
 
 pd.DataFrame(rows).to_csv(TABLES / "03_missing_tests.csv", index=False)
 
 # 6. Figure: missing share by company
 FIG = ROOT / "reports" / "figures"
 FIG.mkdir(parents=True, exist_ok=True)
-fig, axes = plt.subplots(2, 1, figsize=(3.4, 4.4))
-for ax, var, title in zip(axes, ["within_odd", "injury"],
-                          ["(a) Within-ODD value missing", "(b) Injury status unknown"]):
+fig, axes = plt.subplots(3, 1, figsize=(3.4, 6.4))
+for ax, var, title in zip(axes, ["within_odd", "n_cp_contact", "injury"],
+                          ["(a) Within-ODD value missing", "(b) Partner contact areas unknown",
+                           "(c) Injury status unknown"]):
     by = (d.assign(flag=d[var].isna()).groupby("reporting_entity")["flag"].agg(["size", "mean"]))
     by = by[by["mean"] > 0].sort_values("mean")
     ax.barh([f"{name} ({n})" for name, n in zip(by.index, by["size"])], 100 * by["mean"],

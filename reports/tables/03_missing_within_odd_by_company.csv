@@ -1,21 +1,21 @@
 reporting_entity,records,missing,percent
-Nuro,8,8,100.0
-PlusAI Inc,2,2,100.0
-Stack AV,3,2,66.7
-Hyundai Motor America,1,1,100.0
-Motional,15,1,6.7
-"TORC Robotics, Inc.",1,1,100.0
-Avride Inc.,89,0,0.0
-"Aurora Operations, Inc.",8,0,0.0
-Bot Auto,1,0,0.0
-"Beep, Inc.",4,0,0.0
-May Mobility,21,0,0.0
-Gatik AI Inc.,4,0,0.0
-Oxbotica,1,0,0.0
-"Ohmio, Inc.",1,0,0.0
-MOIA America LLC,5,0,0.0
-"Tesla, Inc.",43,0,0.0
-Waabi,2,0,0.0
-Waymo LLC,1441,0,0.0
-WeRide Corp,1,0,0.0
-"Zoox, Inc.",93,0,0.0
+nuro,8,8,100.0
+plusai inc,2,2,100.0
+stack av,3,2,66.7
+hyundai motor america,1,1,100.0
+motional,15,1,6.7
+"torc robotics, inc.",1,1,100.0
+avride inc.,89,0,0.0
+"aurora operations, inc.",8,0,0.0
+bot auto,1,0,0.0
+"beep, inc.",4,0,0.0
+moia america llc,5,0,0.0
+gatik ai inc.,4,0,0.0
+oxbotica,1,0,0.0
+"ohmio, inc.",1,0,0.0
+may mobility,21,0,0.0
+"tesla, inc.",43,0,0.0
+waabi,2,0,0.0
+waymo llc,1441,0,0.0
+weride corp,1,0,0.0
+"zoox, inc.",93,0,0.0

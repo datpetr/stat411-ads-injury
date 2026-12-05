@@ -1,24 +1,24 @@
 variable,level,share_before,share_after,difference
-roadway_type,Street,0.68847,0.68865,0.00018
-roadway_type,Intersection,0.19679,0.19667,-0.00011
-roadway_type,Parking Lot,0.08376,0.08372,-5e-05
-roadway_type,Highway / Freeway,0.02524,0.02523,-1e-05
-roadway_type,Parking Garage,0.00287,0.00287,-0.0
-roadway_type,Traffic Circle,0.00229,0.00229,-0.0
-roadway_type,Unpaved Road,0.00057,0.00057,-0.0
-sv_movement,Stopped,0.43144,0.43119,-0.00025
-sv_movement,Proceeding Straight,0.34538,0.34576,0.00038
-sv_movement,Parked,0.07573,0.07569,-4e-05
-sv_movement,Making Left Turn,0.0436,0.04358,-3e-05
-sv_movement,Making Right Turn,0.02754,0.02752,-2e-05
-sv_movement,Changing Lanes,0.02295,0.02294,-1e-05
-sv_movement,Backing,0.01606,0.01606,-1e-05
-sv_movement,Passing,0.01434,0.01433,-1e-05
-sv_movement,"Other, see Narrative",0.00746,0.00745,-0.0
-sv_movement,Lane / Road Departure,0.00631,0.00631,-0.0
-sv_movement,Parking Maneuver,0.00459,0.00459,-0.0
-sv_movement,Entering Traffic,0.00229,0.00229,-0.0
-sv_movement,Merging,0.00172,0.00172,-0.0
-sv_movement,Making U-Turn,0.00057,0.00057,-0.0
-within_odd,Yes,0.99884,0.99885,1e-05
-within_odd,No,0.00116,0.00115,-1e-05
+roadway_type,street,0.68847,0.68865,0.00018
+roadway_type,intersection,0.19679,0.19667,-0.00011
+roadway_type,parking lot,0.08376,0.08372,-5e-05
+roadway_type,highway / freeway,0.02524,0.02523,-1e-05
+roadway_type,parking garage,0.00287,0.00287,-0.0
+roadway_type,traffic circle,0.00229,0.00229,-0.0
+roadway_type,unpaved road,0.00057,0.00057,-0.0
+sv_movement,stopped,0.43087,0.43062,-0.00025
+sv_movement,proceeding straight,0.34596,0.34633,0.00038
+sv_movement,parked,0.07573,0.07569,-4e-05
+sv_movement,making left turn,0.04418,0.04415,-3e-05
+sv_movement,making right turn,0.02754,0.02752,-2e-05
+sv_movement,changing lanes,0.02295,0.02294,-1e-05
+sv_movement,backing,0.01549,0.01548,-1e-05
+sv_movement,passing,0.01434,0.01433,-1e-05
+sv_movement,"other, see narrative",0.00746,0.00745,-0.0
+sv_movement,lane / road departure,0.00631,0.00631,-0.0
+sv_movement,parking maneuver,0.00459,0.00459,-0.0
+sv_movement,entering traffic,0.00229,0.00229,-0.0
+sv_movement,merging,0.00172,0.00172,-0.0
+sv_movement,making u-turn,0.00057,0.00057,-0.0
+within_odd,yes,0.99884,0.99885,1e-05
+within_odd,no,0.00116,0.00115,-1e-05

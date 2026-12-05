@@ -165,7 +165,7 @@ a, b = crude_3.loc[True, "sum"], crude_3.loc[True, "size"] - crude_3.loc[True, "
 c_, d_ = crude_3.loc[False, "sum"], crude_3.loc[False, "size"] - crude_3.loc[False, "sum"]
 comp = pd.DataFrame([
     {"finding": "vulnerable road user", "one_at_a_time": d_tests.loc["vulnerable road user against other partners", "effect"],
-     "source": "step D, against all other partners", "model": sel.loc["crash_with=Vulnerable road user", "odds_ratio"],
+     "source": "step D, against all other partners", "model": sel.loc["crash_with=vulnerable road user", "odds_ratio"],
      "model_reference": "light vehicle"},
     {"finding": "parking", "one_at_a_time": d_tests.loc["parking (lot or garage) against other roads", "effect"],
      "source": "step D", "model": sel.loc["road_group=Parking", "odds_ratio"], "model_reference": "street/other"},

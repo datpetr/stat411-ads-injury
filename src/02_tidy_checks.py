@@ -37,8 +37,8 @@ check("same month, time and city as another row", near,
       "possible second vehicle in one crash; kept as separate records")
 
 # 2. Labels written in different ways
-for col in ["crash_with", "roadway_type", "sv_movement", "operator_type", "within_odd",
-            "reporting_entity"]:
+for col in ["crash_with", "roadway_type", "sv_movement", "weather", "operator_present",
+            "within_odd", "reporting_entity"]:
     levels = d[col].dropna().unique()
     key = pd.Series(levels).str.lower().str.replace(r"[^a-z0-9]", "", regex=True)
     clash = key.duplicated(keep=False).sum()
@@ -51,11 +51,11 @@ check("hour outside 0-23", ~d["hour"].between(0, 23))
 check("month outside 1-12", ~d["inc_month"].between(1, 12))
 check("negative or over 100 mph speed", ~d["speed_mph"].between(0, 100))
 check("model year after the year following the crash", d["model_year"] > d["inc_year"] + 1)
-check("movement 'Stopped' or 'Parked' with speed above 0",
-      d["sv_movement"].isin(["Stopped", "Parked"]) & (d["speed_mph"] > 0),
+check("movement 'stopped' or 'parked' with speed above 0",
+      d["sv_movement"].isin(["stopped", "parked"]) & (d["speed_mph"] > 0),
       "speed and movement disagree")
-check("movement 'Proceeding Straight' with speed 0",
-      d["sv_movement"].eq("Proceeding Straight") & (d["speed_mph"] == 0),
+check("movement 'proceeding straight' with speed 0",
+      d["sv_movement"].eq("proceeding straight") & (d["speed_mph"] == 0),
       "speed and movement disagree")
 
 # 4. Same vehicle, different model year
@@ -70,8 +70,8 @@ print(f"{'vehicle ID with more than one model year':<58}{int(varies.sum()):>6}")
 pd.DataFrame(checks).to_csv(TABLES / "02_tidy_checks.csv", index=False)
 pd.DataFrame(flagged).to_csv(TABLES / "02_flagged_rows.csv", index=False)
 
-print("\nrows 'Stopped' with speed above 0, by speed:")
-print(d.loc[d["sv_movement"].eq("Stopped") & (d["speed_mph"] > 0), "speed_mph"]
+print("\nrows 'stopped' with speed above 0, by speed:")
+print(d.loc[d["sv_movement"].eq("stopped") & (d["speed_mph"] > 0), "speed_mph"]
       .value_counts().sort_index().to_string())
 print("\nspeed: share of zero", round((d["speed_mph"] == 0).mean(), 3),
       "| 99th percentile", d["speed_mph"].quantile(0.99), "| max", d["speed_mph"].max())

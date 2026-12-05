@@ -1,18 +1,18 @@
 report_id,reporting_entity,value,variable
-30270-15631,Waymo LLC,Street,roadway_type
-31101-14654,Avride Inc.,Proceeding Straight,sv_movement
-30291-11324,Nuro,Yes,within_odd
-30291-11458,Nuro,Yes,within_odd
-30291-11595,Nuro,Yes,within_odd
-30291-13950,Nuro,Yes,within_odd
-30291-14538,Nuro,Yes,within_odd
-30291-16241,Nuro,Yes,within_odd
-30291-16243,Nuro,Yes,within_odd
-30291-17071,Nuro,Yes,within_odd
-30330-16576,"TORC Robotics, Inc.",Yes,within_odd
-30410-12017,Motional,Yes,within_odd
-30634-14991,PlusAI Inc,Yes,within_odd
-30634-16662,PlusAI Inc,Yes,within_odd
-34952-11803,Stack AV,Yes,within_odd
-34952-14990,Stack AV,Yes,within_odd
-669-11335,Hyundai Motor America,Yes,within_odd
+30270-15631,waymo llc,street,roadway_type
+31101-14654,avride inc.,proceeding straight,sv_movement
+30291-11324,nuro,yes,within_odd
+30291-11458,nuro,yes,within_odd
+30291-11595,nuro,yes,within_odd
+30291-13950,nuro,yes,within_odd
+30291-14538,nuro,yes,within_odd
+30291-16241,nuro,yes,within_odd
+30291-16243,nuro,yes,within_odd
+30291-17071,nuro,yes,within_odd
+30330-16576,"torc robotics, inc.",yes,within_odd
+30410-12017,motional,yes,within_odd
+30634-14991,plusai inc,yes,within_odd
+30634-16662,plusai inc,yes,within_odd
+34952-11803,stack av,yes,within_odd
+34952-14990,stack av,yes,within_odd
+669-11335,hyundai motor america,yes,within_odd

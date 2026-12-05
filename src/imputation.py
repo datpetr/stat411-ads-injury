@@ -9,7 +9,7 @@ import pandas as pd
 from sklearn.linear_model import LinearRegression, LogisticRegression
 from sklearn.neighbors import NearestNeighbors
 
-CATEGORICAL = ["crash_with", "roadway_type", "sv_movement", "operator_type", "within_odd"]
+CATEGORICAL = ["crash_with", "roadway_type", "sv_movement", "weather", "operator_present", "within_odd"]
 NUMERIC = ["speed_mph", "model_year", "hour", "inc_month", "n_sv_contact", "n_cp_contact"]
 
 
@@ -23,7 +23,7 @@ class CategoricalImputer:
         """One-hot other categoricals (missing = all zeros) and standardized numerics."""
         parts = [(df[c].to_numpy()[:, None] == np.array(self.levels_[c])).astype(float)
                  for c in CATEGORICAL if c != target]
-        num = (df[NUMERIC] - self.mean_) / self.std_
+        num = ((df[NUMERIC] - self.mean_) / self.std_).fillna(0)  # missing number = mean
         return np.hstack(parts + [num.to_numpy(dtype=float)])
 
     def fit(self, train):

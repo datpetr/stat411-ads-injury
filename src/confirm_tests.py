@@ -8,8 +8,8 @@ import pandas as pd
 from scipy import stats
 from statsmodels.stats.multitest import multipletests
 
-ROAD_GROUPS = {"Parking Lot": "Parking", "Parking Garage": "Parking", "Street": "Street/other",
-               "Traffic Circle": "Street/other", "Unpaved Road": "Street/other"}
+ROAD_GROUPS = {"parking lot": "Parking", "parking garage": "Parking", "street": "Street/other",
+               "traffic circle": "Street/other", "unpaved road": "Street/other"}
 
 
 def prepare(d, injury_unknown=None):
@@ -83,11 +83,11 @@ def welch(data, col):
 def main_tests(k, seed=411):
     """The 12 main tests on a prepared table; Holm over the 12."""
     rng = np.random.default_rng(seed)
-    cars = k[k["crash_with"] == "Light vehicle"]
+    cars = k[k["crash_with"] == "light vehicle"]
     road = k[k["roadway_type"].notna()]
     rows = [
         ("crash partner, 5 groups", chi_square_groups(k, "crash_with", rng)),
-        ("vulnerable road user vs others", two_groups(k, k["crash_with"] == "Vulnerable road user")),
+        ("vulnerable road user vs others", two_groups(k, k["crash_with"] == "vulnerable road user")),
         ("road, 4 groups", chi_square_groups(road, "road_group", rng)),
         ("parking vs other roads", two_groups(road, road["road_group"] == "Parking")),
         ("2+ ADS contact areas, all", two_groups(k, k["n_sv_contact"] >= 2)),

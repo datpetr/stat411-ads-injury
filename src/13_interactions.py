@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TABLES = ROOT / "reports" / "tables"
 d = pd.read_csv(ROOT / "data/processed/sgo_ads_clean_current.csv", keep_default_na=False, na_values=[""])
 k = prepare(d)
-k["company"] = np.where(k["reporting_entity"] == "Waymo LLC", "Waymo", "other")
+k["company"] = np.where(k["reporting_entity"] == "waymo llc", "Waymo", "other")
 k["stopped"] = np.where(k["speed_mph"] == 0, "stopped", "moving")
 k["year"] = k["inc_year"].astype(str)
 MIN_INJ = 5
@@ -35,10 +35,10 @@ def table(g):
                      [(~x & (y == 1)).sum(), (~x & (y == 0)).sum()]], dtype=float)
 
 
-cars = k[k["crash_with"] == "Light vehicle"]
+cars = k[k["crash_with"] == "light vehicle"]
 road = k[k["roadway_type"].notna()]
 RESULTS = [  # name, data, exposure, variables that define the result (not used as strata)
-    ("vulnerable road user", k, k["crash_with"] == "Vulnerable road user", {"crash_with"}),
+    ("vulnerable road user", k, k["crash_with"] == "vulnerable road user", {"crash_with"}),
     ("parking", road, road["road_group"] == "Parking", {"road_group"}),
     ("2+ ADS contact areas, all", k, k["n_sv_contact"] >= 2, set()),
     ("2+ ADS contact areas, light vehicle", cars, cars["n_sv_contact"] >= 2, {"crash_with"}),
@@ -117,9 +117,9 @@ my = []
 for source in ["current", "archive"]:
     f = prepare(pd.read_csv(ROOT / f"data/processed/sgo_ads_clean_{source}.csv", keep_default_na=False,
                             na_values=[""])).dropna(subset=["model_year"])
-    for label, sub in [("all companies", f), ("without Zoox", f[f["reporting_entity"] != "Zoox, Inc."]),
-                       ("Zoox only", f[f["reporting_entity"] == "Zoox, Inc."]),
-                       ("Waymo only", f[f["reporting_entity"] == "Waymo LLC"])]:
+    for label, sub in [("all companies", f), ("without Zoox", f[f["reporting_entity"] != "zoox, inc."]),
+                       ("Zoox only", f[f["reporting_entity"] == "zoox, inc."]),
+                       ("Waymo only", f[f["reporting_entity"] == "waymo llc"])]:
         g1, g0 = sub.loc[sub["y"] == 1, "model_year"], sub.loc[sub["y"] == 0, "model_year"]
         tt = stats.ttest_ind(g1, g0, equal_var=False)
         my.append({"file": source, "records": label, "injury_n": len(g1), "no_injury_n": len(g0),

@@ -1,8 +1,6 @@
 """Optional test: how well do imputation methods recover hidden values of the numeric predictors?
 
-Known values are hidden in a copy of the data; the saved data is not changed. No numeric
-variable is actually missing; this prepares for the case that the instructor asks for 5-10%
-missing values.
+Known values are hidden in a copy of the complete records; the saved data is not changed.
 """
 from pathlib import Path
 
@@ -21,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TABLES, FIG = ROOT / "reports" / "tables", ROOT / "reports" / "figures"
 d = pd.read_csv(ROOT / "data/processed/sgo_ads_imputed_current.csv",
                 keep_default_na=False, na_values=[""])
-assert d[NUMERIC].notna().all().all(), "numeric variables should have no missing values"
+d = d.dropna(subset=NUMERIC).reset_index(drop=True)  # hidden values need a known truth
 METHODS = ["mean", "regression", "knn", "pmm"]
 
 rows = []

@@ -11,13 +11,13 @@ d = pd.read_csv(ROOT / "data/processed/sgo_ads_clean_current.csv",
                 keep_default_na=False, na_values=[""])
 k = d.dropna(subset=["injury"]).copy()
 k["y"] = (k["injury"] == "yes").astype(int)
-k["company"] = np.where(k["reporting_entity"] == "Waymo LLC", "Waymo", "other")
-k["parking"] = k["roadway_type"].isin(["Parking Lot", "Parking Garage"]).astype(float)
+k["company"] = np.where(k["reporting_entity"] == "waymo llc", "Waymo", "other")
+k["parking"] = k["roadway_type"].isin(["parking lot", "parking garage"]).astype(float)
 k.loc[k["roadway_type"].isna(), "parking"] = np.nan  # one record with unknown road type
-k["vru"] = k["crash_with"] == "Vulnerable road user"
+k["vru"] = k["crash_with"] == "vulnerable road user"
 k["sv2"], k["cp2"] = k["n_sv_contact"] >= 2, k["n_cp_contact"] >= 2
 k["stopped"] = k["speed_mph"] == 0
-cars = k[k["crash_with"] == "Light vehicle"]
+cars = k[k["crash_with"] == "light vehicle"]
 MIN_INJ = 5  # strata with fewer injuries are shown but not interpreted
 
 

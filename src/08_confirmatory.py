@@ -128,16 +128,16 @@ def mean_test(name, data, col, block=None):
     results.append(row)
 
 
-cars = k[k["crash_with"] == "Light vehicle"]
+cars = k[k["crash_with"] == "light vehicle"]
 road = k[k["roadway_type"].notna()].copy()
-ROAD_GROUPS = {"Parking Lot": "Parking", "Parking Garage": "Parking", "Street": "Street/other",
-               "Traffic Circle": "Street/other", "Unpaved Road": "Street/other"}  # fixed by meaning before testing
+ROAD_GROUPS = {"parking lot": "Parking", "parking garage": "Parking", "street": "Street/other",
+               "traffic circle": "Street/other", "unpaved road": "Street/other"}  # fixed by meaning before testing
 road["road_group"] = road["roadway_type"].replace(ROAD_GROUPS)
 band = lambda s: s.clip(upper=2)  # contact areas as an ordinal 0, 1, 2+
 
 # 1-2. Crash partner: omnibus over 5 groups, then the planned follow-up
 chi_square_groups("injury share differs between the 5 crash partner groups", k, "crash_with")
-two_groups("vulnerable road user against other partners", k, k["crash_with"] == "Vulnerable road user")
+two_groups("vulnerable road user against other partners", k, k["crash_with"] == "vulnerable road user")
 # 3-4. Road type: omnibus over 4 road groups, then the follow-up
 chi_square_groups("injury share differs between the 4 road groups", road, "road_group")
 two_groups("parking (lot or garage) against other roads", road, road["road_group"] == "Parking")

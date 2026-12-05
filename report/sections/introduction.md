@@ -34,8 +34,9 @@ injury, so the outcome is imbalanced. The candidate predictors (independent vari
 are in \tref{tbl:vars}, with their NHTSA definitions [3]. The course allows at most five
 categorical variables; we use five, and record the operator as present or not. We keep
 weather because the sensors of a self-driving car may react to rain or fog differently
-from a human driver. We dropped Within ODD (whether the car was within its *operational
-design domain*, the conditions it is built for), which is almost constant.
+from a human driver. Within ODD (whether the car was within its *operational design
+domain*, the conditions it is built for) is almost constant, and the month mixes season
+with period; we checked both in the exploratory analysis before deciding to keep them.
 
 | Variable | Type | Meaning |
 |:---------|:-----|:--------|
