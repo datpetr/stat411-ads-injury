@@ -163,6 +163,18 @@ ADS contact 0.42. The model-year effect may come from the company.
 Decision (student, 5 Dec): Within ODD and month dropped from the build and all later steps.
 C3 next.
 
+Notes for later (student, 5 Dec):
+- **Join rare levels into groups during the analysis** (not in the EDA, which shows every
+  level): road type (garage, traffic circle, unpaved: 10 records), movement (8 levels below
+  30 records, 78 records), company (15 companies below 30; e.g. Waymo / Zoox / other), weather
+  (other adverse: 3), contact counts (3+ areas). Decide per step (tests, model) and keep the
+  grouping the same afterwards.
+- **Candidates to drop later, weak link with injury in C2** (association with injury in the
+  C2 matrix): speed 0.00, hour 0.03, operator present 0.04 (Fisher p = 0.09), weather 0.05
+  (p = 0.34), movement 0.09 (p = 0.44), company 0.09 (p = 0.70). Not dropped now: a weak
+  crude link can hide a link inside strata (C3, Simpson's paradox) or in the model with other
+  predictors; decide after C3 and the feature selection (step 6).
+
 ## 4. First look (from the script run on 5 Dec, to be shown again in order)
 
 Only to show that the scripts work on the new table; the student goes through them in

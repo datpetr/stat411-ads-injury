@@ -526,3 +526,4 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   - New numbers: 479 identical rows over 13 kept columns; real gaps 131 of 19,184 predictor cells (0.7%); created gaps 5.0% of all cells; Little's test on the 5 numeric predictors (real gaps) chi-square 153.3, df 11.
   - Report: introduction (why both are dropped, Table I), data cleaning and missing-data paragraphs updated; the Within-ODD confidentiality paragraph removed. Old EDA and imputation paragraphs (month row, 15 Within ODD answers) wait for the rewrite after step 3/4.
   - C1 and C2 scripts are kept as the evidence; their outputs are from the data before the drop.
+- Committed `3418500` (drop). Student notes, recorded in [eda_plan.md](planning/eda_plan.md): join rare levels into groups later in the analysis; mark weakly linked variables (speed, hour, operator, weather, movement, company) as candidates to drop after C3 and feature selection.
