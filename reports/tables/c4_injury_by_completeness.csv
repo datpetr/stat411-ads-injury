@@ -1,0 +1,5 @@
+records,n,injured,rate,ci_low,ci_high
+complete,773,88,0.1138,0.0933,0.1382
+any gap,943,90,0.0954,0.0783,0.1159
+a real gap,117,0,0.0,0.0,0.0318
+only created gaps,826,90,0.109,0.0895,0.132

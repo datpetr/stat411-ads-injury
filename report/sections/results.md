@@ -21,24 +21,22 @@ straight), which we corrected from the narrative. Some road types and movements 
 
 ## Missing Data Analysis
 
-After cleaning, few values were missing: 131 of 19,184 predictor values (0.7%) in the 11
-predictors, and the injury status of 28 records. The gaps were in the partner's
-contact areas (119, only "Unknown" ticked; 111 of them with an unknown partner), the ADS
-vehicle's contact areas (10), road type (1) and movement (1); crash partner, company,
-weather, operator, speed, model year and hour had none.
+In the analysed data each of the 11 predictors has 122 missing values (7.0% of 1,744
+records), and the injury status is unknown for 28 records. Only 784 records (45%) are
+complete; 659 miss one value, 230 two, 61 three and 10 four, so dropping incomplete records
+is not an option. Gaps do not occur together (largest phi between missing flags 0.06).
 
-Because the course asks for 5 to 10% missing data, we then removed known values of the 11
-predictors completely at random until each predictor had 7% missing (122 of 1,744): 1,211
-values in all, almost none for the partner's contact areas, which already had 119 gaps
-(seed 411). The true values were kept to score the imputation. Now 7.0% of the predictor
-values (5.0% of all values) are missing, and 960 records (55%) have at least one gap, so
-dropping incomplete records is not an option. As intended, the created gaps are not linked
-to injury, the company or the hidden value (2 of 47 checks at p < 0.05, about the 2.4
-expected by chance; Little's test p = 0.97).
-
-The real gaps are not random: the missing partner contact areas almost all belong to an
-unknown partner, and Little's test on the five numeric predictors rejects missing completely
-at random (chi-square 153.3, df 11, p < 0.0001).
+Of 132 tests of a missing flag against an observed variable, 13 have p < 0.05, against
+6.6 expected by chance. Seven of them concern the partner's contact areas: their gaps sit
+almost all in crashes with an "other/unknown" partner (101 of 131, Cramér's V 0.82), where
+only "Unknown" was ticked, and so they are also linked to speed, movement, road type,
+company and injury. These gaps are not MCAR, but they are explained by an observed variable
+(missing at random given the crash partner), so the imputation must use the partner. The
+other six links are weak (V or |r| from 0.05 to 0.16), about what chance gives, so the gaps
+of the other ten predictors look MCAR. Little's test on the five numeric predictors rejects
+MCAR for them together (chi-square 178.7, df 66, p < 0.0001), driven by the partner's
+contact areas. Records with a gap are injured about as often as complete ones (9.5% against
+11.4%, p = 0.21).
 
 The 28 unknown injury statuses are not random either: they are more common for Zoox (9 of 93)
 than for Waymo (18 of 1,441). In a logistic regression, their odds are higher for Zoox (odds

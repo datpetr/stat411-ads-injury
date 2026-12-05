@@ -199,6 +199,23 @@ Notes for later (student, 5 Dec):
   all below 2.2 (largest: partner contact areas 2.01, operator 1.64). No predictor must go for
   collinearity; partner and partner contact areas overlap most.
 
+**C4 (done 5 Dec, `src/eda_c4_missingness.py` on the gaps file and the mask; tables `c4_*.csv`;
+figures in `reports/figures/c4_missingness/`).** Real and created gaps kept apart.
+- Amount: every predictor 122 missing (7.0%); real gaps only in partner contact areas (119),
+  ADS contact areas (10), road (1), movement (1); injury 28. Per record: 784 complete (45%),
+  659 one gap, 230 two, 61 three, 10 four. 773 complete records with known injury.
+- Pattern: gaps do not occur together (largest phi between missing flags 0.06).
+- Gap against observed values: 13 of 132 tests at p < 0.05 (6.6 expected). 7 are the real
+  gaps of partner contact areas: crash partner (V 0.82; 101 of 131 "other/unknown" partners
+  are missing), speed, movement, road, company, ADS contact areas and injury (V 0.09).
+  The other 6 are weak (0.05-0.16) flags of created gaps, about what chance gives.
+- Outcome: complete records 11.4% injured, records with any gap 9.5% (p = 0.21); records with
+  a real gap 0 of 117 injured (they are mostly "other/unknown" partners, 1% injured anyway).
+- For step 4: the created gaps behave as MCAR; the real partner-contact gaps are not MCAR but
+  are explained by the observed partner (MAR given the partner), so the imputation model must
+  use the crash partner (and speed, movement); dropping incomplete records would lose 55% of
+  them.
+
 ## 4. First look (from the script run on 5 Dec, to be shown again in order)
 
 Only to show that the scripts work on the new table; the student goes through them in

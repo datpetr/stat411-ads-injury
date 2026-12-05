@@ -1,0 +1,133 @@
+missing_in,against,n,strength,p_value,test,real_gaps,created_gaps
+crash_with,roadway_type,1622,0.0419,0.7351,permutation,0,122
+crash_with,sv_movement,1622,0.0804,0.5837,permutation,0,122
+crash_with,reporting_entity,1622,0.1011,0.4933,permutation,0,122
+crash_with,weather,1622,0.0451,0.4973,permutation,0,122
+crash_with,operator_present,1622,0.0358,0.1493,chi-square,0,122
+crash_with,speed_mph,1622,0.0132,0.5065,Welch t,0,122
+crash_with,model_year,1622,0.0388,0.0764,Welch t,0,122
+crash_with,hour,1622,0.0246,0.3292,Welch t,0,122
+crash_with,n_sv_contact,1622,0.0032,0.8803,Welch t,0,122
+crash_with,n_cp_contact,1622,0.0049,0.8319,Welch t,0,122
+crash_with,injury,1716,0.034,0.1593,chi-square,0,122
+crash_with,inc_year,1744,0.0001,0.9978,Welch t,0,122
+roadway_type,crash_with,1622,0.058,0.243,chi-square,1,121
+roadway_type,sv_movement,1622,0.0824,0.5252,permutation,1,121
+roadway_type,reporting_entity,1622,0.0861,0.6417,permutation,1,121
+roadway_type,weather,1622,0.054,0.3118,permutation,1,121
+roadway_type,operator_present,1622,0.0395,0.112,chi-square,1,121
+roadway_type,speed_mph,1622,0.0051,0.8137,Welch t,1,121
+roadway_type,model_year,1622,0.0109,0.5895,Welch t,1,121
+roadway_type,hour,1622,0.0159,0.4946,Welch t,1,121
+roadway_type,n_sv_contact,1622,0.0041,0.8542,Welch t,1,121
+roadway_type,n_cp_contact,1622,0.0058,0.8232,Welch t,1,121
+roadway_type,injury,1716,0.0252,0.2974,chi-square,1,121
+roadway_type,inc_year,1744,0.0288,0.2134,Welch t,1,121
+sv_movement,crash_with,1622,0.0585,0.2349,chi-square,1,121
+sv_movement,roadway_type,1622,0.0475,0.6022,permutation,1,121
+sv_movement,reporting_entity,1622,0.1001,0.4863,permutation,1,121
+sv_movement,weather,1622,0.0474,0.4598,permutation,1,121
+sv_movement,operator_present,1622,0.0147,0.5541,chi-square,1,121
+sv_movement,speed_mph,1622,0.0336,0.2424,Welch t,1,121
+sv_movement,model_year,1622,0.0066,0.7517,Welch t,1,121
+sv_movement,hour,1622,0.018,0.4849,Welch t,1,121
+sv_movement,n_sv_contact,1622,0.0462,0.0005,Welch t,1,121
+sv_movement,n_cp_contact,1622,0.0601,0.0145,Welch t,1,121
+sv_movement,injury,1716,0.0258,0.2845,chi-square,1,121
+sv_movement,inc_year,1744,0.0049,0.8393,Welch t,1,121
+reporting_entity,crash_with,1622,0.057,0.2598,chi-square,0,122
+reporting_entity,roadway_type,1622,0.0881,0.1179,permutation,0,122
+reporting_entity,sv_movement,1622,0.1382,0.0195,permutation,0,122
+reporting_entity,weather,1622,0.0577,0.2389,permutation,0,122
+reporting_entity,operator_present,1622,0.0323,0.1939,chi-square,0,122
+reporting_entity,speed_mph,1622,0.0271,0.1812,Welch t,0,122
+reporting_entity,model_year,1622,0.0212,0.3662,Welch t,0,122
+reporting_entity,hour,1622,0.0211,0.3852,Welch t,0,122
+reporting_entity,n_sv_contact,1622,0.0027,0.9006,Welch t,0,122
+reporting_entity,n_cp_contact,1622,0.014,0.6083,Welch t,0,122
+reporting_entity,injury,1716,0.0155,0.5215,chi-square,0,122
+reporting_entity,inc_year,1744,0.0144,0.5414,Welch t,0,122
+weather,crash_with,1622,0.0574,0.2538,chi-square,0,122
+weather,roadway_type,1622,0.0829,0.1429,permutation,0,122
+weather,sv_movement,1622,0.0691,0.8036,permutation,0,122
+weather,reporting_entity,1622,0.0533,0.9895,permutation,0,122
+weather,operator_present,1622,0.0113,0.6476,chi-square,0,122
+weather,speed_mph,1622,0.0017,0.9434,Welch t,0,122
+weather,model_year,1622,0.0165,0.5186,Welch t,0,122
+weather,hour,1622,0.0117,0.63,Welch t,0,122
+weather,n_sv_contact,1622,0.0054,0.8005,Welch t,0,122
+weather,n_cp_contact,1622,0.0313,0.2286,Welch t,0,122
+weather,injury,1716,0.0041,0.8638,chi-square,0,122
+weather,inc_year,1744,0.0287,0.2489,Welch t,0,122
+operator_present,crash_with,1622,0.0619,0.1839,chi-square,0,122
+operator_present,roadway_type,1622,0.1022,0.0535,permutation,0,122
+operator_present,sv_movement,1622,0.0599,0.914,permutation,0,122
+operator_present,reporting_entity,1622,0.0674,0.8841,permutation,0,122
+operator_present,weather,1622,0.0323,0.7536,permutation,0,122
+operator_present,speed_mph,1622,0.0087,0.6928,Welch t,0,122
+operator_present,model_year,1622,0.0233,0.298,Welch t,0,122
+operator_present,hour,1622,0.0592,0.0086,Welch t,0,122
+operator_present,n_sv_contact,1622,0.0556,0.0,Welch t,0,122
+operator_present,n_cp_contact,1622,0.0019,0.9425,Welch t,0,122
+operator_present,injury,1716,0.0183,0.4489,chi-square,0,122
+operator_present,inc_year,1744,0.0095,0.6962,Welch t,0,122
+speed_mph,crash_with,1622,0.0142,0.9881,chi-square,0,122
+speed_mph,roadway_type,1622,0.0474,0.5872,permutation,0,122
+speed_mph,sv_movement,1622,0.0956,0.3003,permutation,0,122
+speed_mph,reporting_entity,1622,0.1064,0.4218,permutation,0,122
+speed_mph,weather,1622,0.0411,0.6062,permutation,0,122
+speed_mph,operator_present,1622,0.0179,0.4711,chi-square,0,122
+speed_mph,model_year,1622,0.0041,0.8674,Welch t,0,122
+speed_mph,hour,1622,0.0429,0.1082,Welch t,0,122
+speed_mph,n_sv_contact,1622,0.0184,0.4073,Welch t,0,122
+speed_mph,n_cp_contact,1622,0.0219,0.2892,Welch t,0,122
+speed_mph,injury,1716,0.019,0.4301,chi-square,0,122
+speed_mph,inc_year,1744,0.0191,0.4381,Welch t,0,122
+model_year,crash_with,1622,0.0494,0.4126,chi-square,0,122
+model_year,roadway_type,1622,0.0566,0.3708,permutation,0,122
+model_year,sv_movement,1622,0.0645,0.8821,permutation,0,122
+model_year,reporting_entity,1622,0.1565,0.04,permutation,0,122
+model_year,weather,1622,0.0469,0.4683,permutation,0,122
+model_year,operator_present,1622,0.0353,0.1557,chi-square,0,122
+model_year,speed_mph,1622,0.0088,0.6827,Welch t,0,122
+model_year,hour,1622,0.007,0.7715,Welch t,0,122
+model_year,n_sv_contact,1622,0.0112,0.6273,Welch t,0,122
+model_year,n_cp_contact,1622,0.0116,0.6627,Welch t,0,122
+model_year,injury,1716,0.0407,0.092,chi-square,0,122
+model_year,inc_year,1744,0.0191,0.4381,Welch t,0,122
+hour,crash_with,1622,0.0525,0.3456,chi-square,0,122
+hour,roadway_type,1622,0.0555,0.4163,permutation,0,122
+hour,sv_movement,1622,0.0696,0.7971,permutation,0,122
+hour,reporting_entity,1622,0.139,0.098,permutation,0,122
+hour,weather,1622,0.0458,0.4823,permutation,0,122
+hour,operator_present,1622,0.0356,0.1519,chi-square,0,122
+hour,speed_mph,1622,0.0341,0.2045,Welch t,0,122
+hour,model_year,1622,0.0045,0.862,Welch t,0,122
+hour,n_sv_contact,1622,0.015,0.5725,Welch t,0,122
+hour,n_cp_contact,1622,0.0061,0.7857,Welch t,0,122
+hour,injury,1716,0.0041,0.8646,chi-square,0,122
+hour,inc_year,1744,0.0049,0.8393,Welch t,0,122
+n_sv_contact,crash_with,1622,0.0362,0.7135,chi-square,10,112
+n_sv_contact,roadway_type,1622,0.0524,0.4743,permutation,10,112
+n_sv_contact,sv_movement,1622,0.0766,0.6587,permutation,10,112
+n_sv_contact,reporting_entity,1622,0.0883,0.6052,permutation,10,112
+n_sv_contact,weather,1622,0.0386,0.6177,permutation,10,112
+n_sv_contact,operator_present,1622,0.0264,0.2871,chi-square,10,112
+n_sv_contact,speed_mph,1622,0.0024,0.9262,Welch t,10,112
+n_sv_contact,model_year,1622,0.0082,0.7667,Welch t,10,112
+n_sv_contact,hour,1622,0.0083,0.7553,Welch t,10,112
+n_sv_contact,n_cp_contact,1622,0.0124,0.6447,Welch t,10,112
+n_sv_contact,injury,1716,0.0369,0.1266,chi-square,10,112
+n_sv_contact,inc_year,1744,0.0001,0.9978,Welch t,10,112
+n_cp_contact,crash_with,1622,0.8207,0.0,chi-square,119,3
+n_cp_contact,roadway_type,1622,0.2287,0.0005,permutation,119,3
+n_cp_contact,sv_movement,1622,0.287,0.0005,permutation,119,3
+n_cp_contact,reporting_entity,1622,0.1776,0.0035,permutation,119,3
+n_cp_contact,weather,1622,0.0531,0.3323,permutation,119,3
+n_cp_contact,operator_present,1622,0.0364,0.1422,chi-square,119,3
+n_cp_contact,speed_mph,1622,0.2774,0.0,Welch t,119,3
+n_cp_contact,model_year,1622,0.0449,0.0909,Welch t,119,3
+n_cp_contact,hour,1622,0.0001,0.9962,Welch t,119,3
+n_cp_contact,n_sv_contact,1622,0.0777,0.0273,Welch t,119,3
+n_cp_contact,injury,1716,0.092,0.0001,chi-square,119,3
+n_cp_contact,inc_year,1744,0.0143,0.5593,Welch t,119,3
