@@ -1,0 +1,122 @@
+# Step 3: EDA plan (for the student to order)
+
+Written 5 December 2026, after the tidy step was applied (commit `3044daa`). Nothing here
+has been run yet as part of step 3. The student chooses the order and the parts; each part is
+then run, shown and discussed before the next.
+
+Data: `data/processed/sgo_ads_clean_current.csv`, 1,744 records (one ADS vehicle in one
+crash), 16 columns. Unknown injury (28) is left out only where the outcome is needed (1,716).
+
+## 1. Data section: all variables
+
+| # | Column | Role | Type | Values (count) | Missing | Notes |
+|---|---|---|---|---|---|---|
+| 1 | `report_id` | ID | - | 1,744 unique | 0 | never a predictor |
+| 2 | `injury` | **outcome** | binary | no 1,538, yes 178 (10.4%) | 28 | any involved person, confirmed or claimed; imbalanced |
+| 3 | `crash_with` | predictor | nominal, 5 levels | light vehicle 1,205, heavy vehicle 222, other/unknown 144, fixed object/animal 126, vulnerable road user 47 | 0 | NHTSA "Crash With", grouped in cleaning |
+| 4 | `roadway_type` | predictor | nominal, 7 levels | street 1,200, intersection 343, parking lot 146, highway/freeway 44, parking garage 5, traffic circle 4, unpaved road 1 | 1 | 3 rare levels (< 10) |
+| 5 | `sv_movement` | predictor | nominal, 14 levels | stopped 751, proceeding straight 603, parked 132, left turn 77, right turn 48, changing lanes 40, backing 27, passing 25, other 13, lane/road departure 11, parking maneuver 8, entering traffic 4, merging 3, U-turn 1 | 1 | "prior to" the crash; 6 levels below 15 |
+| 6 | `reporting_entity` (company) | predictor / confounder | nominal, 20 levels | waymo 1,441 (83%), zoox 93, avride 89, tesla 43, may mobility 21, motional 15, 14 others | 0 | one company dominates |
+| 7 | `weather` | predictor | ordinal-like, 5 levels | clear 1,272, cloudy 237, partly cloudy 171, rain 61, other adverse 3 | 0 | most severe ticked condition |
+| 8 | `operator_present` | predictor | binary | no 1,463, yes 281 | 0 | safety driver or remote operator |
+| 9 | `within_odd` | **to decide** | binary | yes 1,727, no 2 | 15 | 15 hidden by the company (Nuro); almost constant |
+| 10 | `speed_mph` | predictor | numeric (discrete) | 0 to 65, median 0; 893 zeros (51%) | 0 | "at the time of" the crash; skew 2.45 |
+| 11 | `model_year` | predictor | numeric | 2017 to 2027, median 2024 | 0 | skew -2.13; 1,355 are 2024 |
+| 12 | `hour` | predictor | numeric, circular | 0 to 23, median 13 | 0 | 23 h is next to 0 h |
+| 13 | `inc_month` | **to decide** | numeric, circular | 1 to 12 | 0 | Jan-Mar only 2026, Nov-Dec only 2025 |
+| 14 | `n_sv_contact` | predictor | count | 1 to 6, median 1 | 10 | skew 6.35; 1,640 are 1 |
+| 15 | `n_cp_contact` | predictor | count | 0 to 3, median 1; 154 zeros | 119 | 0 = partner has no vehicle body; 111 of the missing have partner "other/unknown" |
+| 16 | `inc_year` | helper | 2 levels | 2025 572, 2026 1,172 | 0 | for vehicle age and as a stratum; not a predictor |
+
+Count: 1 outcome, 11 candidate predictors (5 nominal: partner, road, movement, company,
+weather; 1 binary: operator; 3 numeric: speed, model year, hour; 2 counts: contact areas),
+2 to decide, 1 ID, 1 helper. Real missing predictor values: 146 cells (0.6% of 13 x 1,744).
+
+## 2. What EDA is usual for a binary outcome (following guideline part C)
+
+Guideline C: EDA comes **before imputation, to understand the missingness mechanism**;
+univariate; bivariate/multivariate (correlation matrices and scatter plots for continuous
+variables; chi-square, odds ratios, Cramér's V for categorical ones); high-quality plots
+(mosaic, box plots with jitter, interactive if possible).
+
+The outcome is binary, so "related to the target" means: **does the injury share change
+across the levels of a category, or along a number?** Correlation with a 0/1 outcome says
+little; injury rates, odds ratios and plots of the rate do the work.
+
+### C1. Univariate (one variable at a time)
+
+| Variable type | Usual tools | What we look for | Our variables |
+|---|---|---|---|
+| Binary outcome | counts, share with 95% interval | imbalance (minority share) | injury: 10.4% yes |
+| Categorical | frequency table, bar chart | rare levels, one dominant level, almost constant | partner, road, movement, company, weather, operator, Within ODD |
+| Numeric / count | mean, sd, median, quartiles, min-max, skewness, zero share; histogram, box plot, Q-Q plot | shape (skew, many zeros, several peaks), outliers (IQR rule), impossible values | speed, model year, hour, month, two contact counts |
+
+### C2. Bivariate: each predictor against injury
+
+| Predictor type | Usual tools | What we look for |
+|---|---|---|
+| Categorical | 2 x k table, injury rate per level with Wilson interval, chi-square (Fisher or permutation if expected counts < 5), Cramér's V (phi for 2 x 2), odds ratio with 95% interval against a reference level; mosaic plot | which levels have a higher or lower injury share, and how strong the link is |
+| Ordered categorical or count (weather severity, contact areas) | same, plus gamma or Somers' d | a trend: more areas, more injuries? |
+| Numeric | box plot with jitter by injury; summaries by injury; injury rate per band (with interval); **empirical logit plot** (log-odds of injury per band against the band's mean) | a difference in level or spread; whether the link is straight on the log-odds scale (needed by logistic regression in step 7) |
+
+### C3. Bivariate/multivariate: predictors against each other
+
+| Pair type | Usual tools | Why |
+|---|---|---|
+| Numeric - numeric | correlation matrix (Pearson and Spearman, Spearman for skewed data), scatter plots with jitter (discrete values) | redundancy, collinearity |
+| Categorical - categorical | Cramér's V matrix, cross tables, mosaic plot | redundancy (e.g. company and operator) |
+| Numeric - categorical | box plots by group, correlation ratio (eta) | e.g. speed by movement, contact areas by partner |
+| Three-way (multivariate) | injury rate of one predictor **within** levels of another (company, year, partner) | confounding, interaction, Simpson's paradox |
+
+### C4. Missingness (why EDA comes before imputation)
+
+| Usual tools | What it tells |
+|---|---|
+| missing count and percent per variable; per record | how much and where |
+| missingness pattern matrix / heat map; which gaps occur together | one cause behind several gaps? |
+| missing indicator (1 = missing) against every observed variable: rates by category (chi-square, Cramér's V), box plots of numbers by missing / not missing | if missingness depends on observed variables: **not MCAR, possibly MAR** |
+| missing indicator against injury | whether dropping incomplete rows would bias the outcome |
+
+Little's test and the MCAR/MAR/MNAR decision follow in step 4, from this evidence.
+
+### C5. Visualization
+
+Mosaic plots (partner x injury), box plots with jitter (speed, hour by injury), bar charts
+of injury rate with intervals, correlation heat maps, missingness heat map. Interactive:
+an HTML version of the main plots (plotly) if wanted; static PDF/PNG for the report.
+
+## 3. Questions for the student before starting
+
+1. **Order** of C1 to C5 (suggestion: C1 -> C4 -> C2 -> C3, with plots C5 made inside each).
+   Missingness early, because the guideline puts it at the centre of the EDA.
+2. **Gaps:** the guideline says EDA before imputation *to understand the missingness
+   mechanism*. If the created 5-10% gaps should be part of what the EDA studies, step 2b
+   comes first; otherwise the EDA sees only the 146 real gaps.
+3. **Rare levels:** threshold for "rare" in C1 (suggestion: fewer than 30 records).
+4. **Within ODD and month:** decided after C1 and C2.
+5. **Interactive plots:** yes (HTML files next to the notebook) or static only.
+
+## Results so far
+
+Order chosen by the student (5 Dec): gaps first (step 2b), then C1.
+
+**C1 (done 5 Dec, `src/eda_c1_univariate.py` on the gaps file; tables `c1_*.csv`, figures
+`c1_categorical`, `c1_numeric`, `c1_qq`).** Rare = fewer than 30 records.
+Rerun after the gaps were changed to "7% per predictor" (each predictor 122 missing).
+- Injury: 178 of 1,716 (10.4%, 95% CI 9.0 to 11.9%); 8.6 no per yes; 28 unknown.
+- Rare levels: road type 3 (10 records: garage, traffic circle, unpaved), movement 8 (78),
+  company 15 of 19 visible (73; one 1-record company is hidden by a gap), weather 1 (other
+  adverse, 3), Within ODD 1 ("no", 2).
+- Dominant levels: Within ODD yes 99.9%, operator no 84.0%, Waymo 82.7%, weather clear 72.6%.
+- Speed: 51% zeros, skew 2.45, long right tail (max 65); model year: 77% are 2024, IQR = 0;
+  hour: two peaks (night 0-2 h, afternoon), low at 3-5 h, wraps around midnight; month:
+  roughly flat, peak in September; contact counts: almost all 1.
+- The IQR rule flags 370 model years and 89/196 contact counts only because the IQR is 0
+  (q1 = q3); they are real values, not outliers.
+
+## 4. First look (from the script run on 5 Dec, to be shown again in order)
+
+Only to show that the scripts work on the new table; the student goes through them in
+order. Against injury: crash partner p < 0.001 (V 0.24); road type p = 0.02 (V 0.09);
+movement p = 0.20; weather p = 0.47; operator present p = 0.18; Within ODD p = 0.63 (2 "no");
+month Spearman 0.02.

@@ -1,0 +1,1745 @@
+report_id,inc_year,reporting_entity,injury,crash_with,roadway_type,sv_movement,weather,operator_present,within_odd,speed_mph,model_year,hour,inc_month,n_sv_contact,n_cp_contact
+13781-11375,2025,"tesla, inc.",yes,light vehicle,intersection,making right turn,partly cloudy,no,yes,2.0,,15.0,7,1.0,1.0
+13781-11459,2025,"tesla, inc.",yes,fixed object/animal,street,"other, see narrative",clear,no,yes,8.0,2026.0,12.0,7,1.0,0.0
+13781-11507,2025,"tesla, inc.",no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2026.0,3.0,7,1.0,1.0
+13781-11687,2025,"tesla, inc.",no,fixed object/animal,parking lot,making left turn,partly cloudy,no,yes,6.0,2026.0,1.0,9,1.0,0.0
+13781-11784,2025,,no,light vehicle,intersection,proceeding straight,clear,no,yes,6.0,2026.0,,9,1.0,1.0
+13781-11786,2025,"tesla, inc.",no,vulnerable road user,street,stopped,clear,,yes,0.0,2026.0,,9,1.0,0.0
+13781-11787,2025,"tesla, inc.",no,fixed object/animal,intersection,,partly cloudy,no,yes,27.0,2026.0,13.0,9,1.0,0.0
+13781-11986,2025,"tesla, inc.",no,,street,proceeding straight,partly cloudy,no,yes,18.0,,1.0,10,1.0,1.0
+13781-13237,2025,"tesla, inc.",no,other/unknown,street,stopped,clear,no,yes,0.0,2026.0,22.0,11,2.0,1.0
+13781-13644,2026,"tesla, inc.",no,heavy vehicle,street,proceeding straight,cloudy,no,yes,4.0,2026.0,14.0,1,1.0,1.0
+13781-13645,2026,,no,fixed object/animal,parking lot,backing,cloudy,no,yes,1.0,2026.0,16.0,1,1.0,0.0
+13781-13646,2026,"tesla, inc.",no,fixed object/animal,parking lot,backing,clear,no,yes,2.0,2026.0,2.0,1,1.0,0.0
+13781-13647,2025,,no,fixed object/animal,street,,clear,no,yes,17.0,2026.0,22.0,12,1.0,0.0
+13781-13648,2026,"tesla, inc.",no,heavy vehicle,,stopped,clear,no,yes,0.0,2026.0,,1,2.0,1.0
+13781-14043,2026,,no,fixed object/animal,street,lane / road departure,clear,no,yes,9.0,2026.0,3.0,1,2.0,0.0
+13781-14630,2026,"tesla, inc.",no,light vehicle,street,stopped,clear,yes,yes,0.0,2026.0,12.0,3,1.0,1.0
+13781-14631,2026,"tesla, inc.",no,light vehicle,street,stopped,partly cloudy,yes,yes,0.0,2026.0,12.0,3,1.0,1.0
+13781-15017,2026,"tesla, inc.",no,light vehicle,street,stopped,cloudy,,yes,0.0,2026.0,13.0,4,1.0,1.0
+13781-15342,2026,"tesla, inc.",no,,parking lot,stopped,,no,yes,0.0,,14.0,6,1.0,1.0
+13781-15395,2026,"tesla, inc.",no,,street,proceeding straight,clear,yes,yes,2.0,2026.0,14.0,5,,0.0
+13781-15399,2026,"tesla, inc.",no,fixed object/animal,parking lot,making right turn,partly cloudy,,yes,5.0,2026.0,14.0,5,,0.0
+13781-15400,2026,"tesla, inc.",no,heavy vehicle,street,stopped,cloudy,no,yes,,2026.0,14.0,5,1.0,1.0
+13781-15808,2026,"tesla, inc.",no,light vehicle,street,stopped,clear,no,yes,,2026.0,20.0,6,1.0,1.0
+13781-15809,2026,"tesla, inc.",no,light vehicle,intersection,stopped,cloudy,no,yes,0.0,2026.0,15.0,6,1.0,1.0
+13781-16255,2026,"tesla, inc.",no,,,proceeding straight,,no,yes,1.0,2026.0,22.0,7,1.0,0.0
+13781-16256,2026,"tesla, inc.",no,,parking lot,proceeding straight,partly cloudy,no,yes,1.0,2026.0,23.0,7,2.0,0.0
+13781-16294,2026,,no,light vehicle,intersection,stopped,partly cloudy,no,yes,0.0,2026.0,19.0,7,1.0,1.0
+13781-16671,2026,"tesla, inc.",no,fixed object/animal,parking lot,making left turn,partly cloudy,no,yes,3.0,2026.0,14.0,8,1.0,0.0
+13781-16672,2026,"tesla, inc.",no,fixed object/animal,parking lot,proceeding straight,clear,,yes,,2026.0,12.0,8,1.0,0.0
+13781-16673,2026,"tesla, inc.",no,light vehicle,,proceeding straight,clear,no,yes,3.0,2026.0,1.0,8,1.0,1.0
+13781-16674,2026,"tesla, inc.",no,fixed object/animal,parking lot,making right turn,partly cloudy,no,yes,4.0,2026.0,22.0,8,2.0,0.0
+13781-16675,2026,"tesla, inc.",no,fixed object/animal,street,making left turn,partly cloudy,no,yes,1.0,2026.0,20.0,8,1.0,0.0
+13781-16676,2026,"tesla, inc.",no,light vehicle,intersection,stopped,partly cloudy,no,yes,0.0,2026.0,17.0,8,,1.0
+13781-16677,2026,"tesla, inc.",no,fixed object/animal,street,making left turn,clear,no,yes,1.0,2026.0,22.0,8,1.0,0.0
+13781-16678,2026,"tesla, inc.",no,light vehicle,,proceeding straight,clear,yes,yes,1.0,2026.0,,8,1.0,1.0
+13781-16679,2026,"tesla, inc.",no,fixed object/animal,parking lot,proceeding straight,clear,yes,yes,1.0,2026.0,14.0,8,1.0,0.0
+13781-16733,2026,,no,light vehicle,parking lot,stopped,partly cloudy,no,yes,0.0,2026.0,23.0,9,1.0,1.0
+13781-16941,2026,,no,light vehicle,street,stopped,clear,no,yes,,2026.0,18.0,9,1.0,1.0
+13781-17015,2026,"tesla, inc.",yes,fixed object/animal,street,proceeding straight,clear,no,yes,29.0,2026.0,20.0,9,1.0,0.0
+13781-17178,2026,"tesla, inc.",no,fixed object/animal,parking lot,proceeding straight,partly cloudy,no,yes,3.0,2026.0,23.0,9,1.0,0.0
+13781-17179,2026,"tesla, inc.",no,light vehicle,street,stopped,clear,no,yes,0.0,2026.0,14.0,9,1.0,1.0
+13781-17191,2026,"tesla, inc.",no,fixed object/animal,parking lot,making right turn,clear,no,yes,2.0,,16.0,9,1.0,0.0
+13781-17193,2026,"tesla, inc.",no,,parking lot,parked,,no,yes,0.0,2026.0,22.0,8,1.0,1.0
+30270-11146,2025,waymo llc,no,other/unknown,street,proceeding straight,partly cloudy,no,yes,31.0,2024.0,13.0,6,2.0,
+30270-11160,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,,6,1.0,1.0
+30270-11161,2025,waymo llc,no,other/unknown,parking lot,backing,clear,no,yes,2.0,2021.0,5.0,6,1.0,
+30270-11162,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,16.0,6,1.0,1.0
+30270-11163,2025,waymo llc,no,light vehicle,,parked,clear,no,yes,0.0,2024.0,15.0,6,1.0,1.0
+30270-11167,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2021.0,15.0,6,1.0,1.0
+30270-11170,2025,waymo llc,no,light vehicle,street,,clear,no,yes,0.0,2024.0,9.0,6,1.0,1.0
+30270-11171,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,,2024.0,7.0,6,1.0,1.0
+30270-11172,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,22.0,2024.0,19.0,6,1.0,1.0
+30270-11173,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,21.0,6,2.0,2.0
+30270-11174,2025,waymo llc,no,fixed object/animal,parking lot,proceeding straight,clear,no,yes,10.0,2024.0,8.0,6,1.0,0.0
+30270-11175,2025,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2021.0,13.0,6,1.0,1.0
+30270-11177,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2021.0,12.0,6,1.0,1.0
+30270-11189,2025,,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,9.0,6,1.0,1.0
+30270-11190,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,2.0,6,1.0,1.0
+30270-11192,2025,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,14.0,6,1.0,1.0
+30270-11193,2025,waymo llc,no,fixed object/animal,parking lot,proceeding straight,clear,no,yes,2.0,2024.0,2.0,6,1.0,0.0
+30270-11194,2025,waymo llc,no,light vehicle,,stopped,,no,yes,0.0,,16.0,6,1.0,1.0
+30270-11195,2025,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,6.0,2021.0,18.0,6,1.0,
+30270-11196,2025,waymo llc,no,light vehicle,street,proceeding straight,cloudy,no,yes,9.0,2021.0,7.0,6,1.0,1.0
+30270-11204,2025,waymo llc,no,,parking lot,stopped,clear,no,yes,0.0,2021.0,5.0,6,1.0,1.0
+30270-11205,2025,waymo llc,yes,vulnerable road user,intersection,parked,clear,,yes,0.0,2024.0,22.0,6,1.0,0.0
+30270-11206,2025,waymo llc,no,other/unknown,intersection,proceeding straight,clear,no,yes,21.0,2021.0,23.0,6,1.0,
+30270-11207,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,17.0,6,1.0,1.0
+30270-11208,2025,waymo llc,no,,intersection,stopped,clear,no,yes,0.0,2024.0,21.0,6,1.0,1.0
+30270-11209,2025,waymo llc,no,fixed object/animal,parking lot,proceeding straight,clear,no,yes,,2024.0,,6,1.0,0.0
+30270-11210,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,,15.0,6,1.0,1.0
+30270-11212,2025,waymo llc,yes,light vehicle,street,stopped,clear,,yes,0.0,2024.0,,6,1.0,1.0
+30270-11213,2025,waymo llc,no,heavy vehicle,street,parked,clear,no,yes,0.0,,11.0,6,1.0,1.0
+30270-11214,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,,yes,15.0,2024.0,,6,1.0,1.0
+30270-11215,2025,waymo llc,no,light vehicle,street,passing,clear,yes,yes,4.0,2024.0,21.0,6,1.0,1.0
+30270-11216,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,16.0,6,1.0,1.0
+30270-11217,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,yes,yes,1.0,2024.0,17.0,6,1.0,1.0
+30270-11218,2025,waymo llc,no,heavy vehicle,intersection,parked,cloudy,,yes,0.0,2024.0,18.0,6,1.0,1.0
+30270-11219,2025,waymo llc,yes,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,12.0,6,1.0,1.0
+30270-11220,2025,waymo llc,no,other/unknown,,proceeding straight,clear,no,yes,23.0,,23.0,6,2.0,
+30270-11221,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,8.0,2024.0,16.0,6,1.0,1.0
+30270-11224,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,6.0,2024.0,17.0,6,2.0,1.0
+30270-11225,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,21.0,2024.0,13.0,6,1.0,1.0
+30270-11238,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,22.0,6,1.0,1.0
+30270-11239,2025,waymo llc,no,other/unknown,parking lot,proceeding straight,clear,no,yes,7.0,2024.0,0.0,6,1.0,
+30270-11244,2025,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,8.0,2024.0,,6,1.0,1.0
+30270-11245,2025,waymo llc,yes,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,18.0,6,,1.0
+30270-11246,2025,waymo llc,no,light vehicle,intersection,making left turn,cloudy,no,yes,10.0,,18.0,6,1.0,1.0
+30270-11247,2025,waymo llc,no,heavy vehicle,,stopped,cloudy,no,yes,0.0,2024.0,18.0,6,1.0,1.0
+30270-11249,2025,,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,11.0,6,1.0,1.0
+30270-11250,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,22.0,6,1.0,1.0
+30270-11273,2025,waymo llc,yes,heavy vehicle,street,stopped,clear,no,yes,0.0,,16.0,7,1.0,1.0
+30270-11275,2025,waymo llc,no,other/unknown,street,proceeding straight,,no,yes,39.0,2024.0,23.0,6,2.0,
+30270-11276,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,23.0,6,1.0,1.0
+30270-11279,2025,waymo llc,no,light vehicle,street,proceeding straight,cloudy,no,yes,1.0,2024.0,18.0,7,1.0,1.0
+30270-11280,2025,,yes,light vehicle,intersection,stopped,clear,no,yes,0.0,2021.0,21.0,7,1.0,1.0
+30270-11281,2025,,no,heavy vehicle,street,parked,clear,no,yes,0.0,2024.0,22.0,7,1.0,1.0
+30270-11282,2025,waymo llc,no,heavy vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,14.0,7,1.0,1.0
+30270-11284,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,8.0,7,1.0,1.0
+30270-11291,2025,waymo llc,no,heavy vehicle,intersection,proceeding straight,partly cloudy,no,yes,5.0,2024.0,9.0,6,1.0,1.0
+30270-11295,2025,waymo llc,no,fixed object/animal,parking lot,proceeding straight,clear,no,yes,1.0,2024.0,13.0,6,1.0,0.0
+30270-11297,2025,waymo llc,no,other/unknown,parking lot,proceeding straight,cloudy,no,yes,5.0,2024.0,7.0,4,2.0,
+30270-11298,2025,waymo llc,no,,street,,clear,no,yes,0.0,2024.0,11.0,6,1.0,1.0
+30270-11302,2025,waymo llc,no,light vehicle,intersection,making left turn,clear,no,yes,11.0,2024.0,13.0,7,1.0,1.0
+30270-11323,2025,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,16.0,2024.0,14.0,7,1.0,1.0
+30270-11327,2025,waymo llc,yes,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,1.0,7,1.0,1.0
+30270-11328,2025,waymo llc,yes,heavy vehicle,intersection,stopped,cloudy,no,yes,,2024.0,9.0,7,1.0,1.0
+30270-11329,2025,waymo llc,no,heavy vehicle,street,parked,cloudy,no,yes,0.0,2024.0,18.0,7,1.0,1.0
+30270-11330,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,1.0,7,1.0,1.0
+30270-11333,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,11.0,7,1.0,1.0
+30270-11334,2025,waymo llc,no,fixed object/animal,street,making u-turn,rain,no,yes,4.0,2024.0,23.0,7,1.0,0.0
+30270-11344,2025,waymo llc,no,heavy vehicle,street,parked,clear,no,yes,0.0,2024.0,22.0,7,1.0,1.0
+30270-11358,2025,waymo llc,no,,street,stopped,cloudy,no,yes,0.0,2024.0,11.0,7,1.0,1.0
+30270-11360,2025,waymo llc,no,,street,proceeding straight,cloudy,no,yes,,,19.0,7,1.0,1.0
+30270-11361,2025,waymo llc,,other/unknown,street,proceeding straight,clear,,yes,4.0,2021.0,18.0,7,1.0,
+30270-11362,2025,waymo llc,no,light vehicle,intersection,stopped,cloudy,no,yes,0.0,2024.0,6.0,7,1.0,1.0
+30270-11365,2025,waymo llc,no,light vehicle,intersection,stopped,cloudy,no,yes,0.0,2024.0,9.0,7,1.0,1.0
+30270-11370,2025,waymo llc,no,light vehicle,street,,clear,no,yes,1.0,2024.0,19.0,7,1.0,1.0
+30270-11371,2025,waymo llc,no,light vehicle,intersection,making right turn,,no,yes,1.0,2024.0,12.0,7,1.0,1.0
+30270-11372,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,2.0,2024.0,3.0,7,1.0,1.0
+30270-11373,2025,waymo llc,no,heavy vehicle,street,parked,clear,no,yes,0.0,2024.0,16.0,7,1.0,1.0
+30270-11374,2025,waymo llc,no,light vehicle,intersection,stopped,cloudy,no,yes,0.0,2024.0,2.0,7,1.0,1.0
+30270-11378,2025,waymo llc,no,,street,stopped,cloudy,no,yes,0.0,2024.0,16.0,7,1.0,1.0
+30270-11379,2025,waymo llc,no,fixed object/animal,parking lot,proceeding straight,,no,yes,7.0,2021.0,0.0,7,2.0,0.0
+30270-11381,2025,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,22.0,2024.0,1.0,7,1.0,1.0
+30270-11383,2025,waymo llc,no,light vehicle,street,proceeding straight,cloudy,no,yes,,2024.0,10.0,7,1.0,1.0
+30270-11384,2025,waymo llc,no,light vehicle,intersection,stopped,,,yes,0.0,2024.0,10.0,7,1.0,1.0
+30270-11400,2025,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,9.0,7,1.0,1.0
+30270-11401,2025,,no,light vehicle,street,,clear,no,yes,0.0,2024.0,16.0,7,1.0,1.0
+30270-11402,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,12.0,7,1.0,1.0
+30270-11403,2025,waymo llc,yes,light vehicle,,making left turn,clear,yes,yes,25.0,2021.0,13.0,7,1.0,1.0
+30270-11404,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,12.0,7,1.0,1.0
+30270-11412,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,23.0,7,1.0,1.0
+30270-11413,2025,waymo llc,no,heavy vehicle,street,parked,,no,yes,0.0,2024.0,9.0,7,1.0,1.0
+30270-11414,2025,waymo llc,no,light vehicle,street,stopped,clear,,yes,0.0,2024.0,7.0,7,1.0,1.0
+30270-11415,2025,waymo llc,no,light vehicle,intersection,stopped,cloudy,no,yes,0.0,2024.0,,7,1.0,1.0
+30270-11417,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,12.0,2024.0,,7,1.0,1.0
+30270-11418,2025,waymo llc,no,light vehicle,,stopped,cloudy,no,yes,0.0,2024.0,9.0,7,,1.0
+30270-11419,2025,waymo llc,no,fixed object/animal,parking lot,proceeding straight,clear,yes,yes,,,19.0,7,1.0,0.0
+30270-11420,2025,waymo llc,no,heavy vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,14.0,7,1.0,1.0
+30270-11421,2025,waymo llc,no,light vehicle,intersection,stopped,partly cloudy,no,yes,0.0,2024.0,15.0,7,1.0,1.0
+30270-11422,2025,waymo llc,no,other/unknown,street,proceeding straight,cloudy,no,yes,7.0,2024.0,19.0,7,1.0,
+30270-11424,2025,waymo llc,no,light vehicle,,proceeding straight,clear,no,yes,5.0,2024.0,13.0,7,1.0,1.0
+30270-11426,2025,waymo llc,no,other/unknown,parking lot,proceeding straight,clear,no,yes,5.0,2024.0,11.0,7,1.0,
+30270-11428,2025,waymo llc,no,light vehicle,,,clear,no,yes,0.0,2021.0,22.0,7,,1.0
+30270-11430,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,18.0,7,1.0,1.0
+30270-11432,2025,waymo llc,no,heavy vehicle,parking lot,making right turn,clear,no,yes,,2024.0,10.0,7,1.0,1.0
+30270-11433,2025,waymo llc,yes,heavy vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,2.0,8,1.0,1.0
+30270-11450,2025,waymo llc,yes,light vehicle,street,parked,cloudy,no,yes,0.0,2024.0,6.0,8,2.0,2.0
+30270-11451,2025,waymo llc,no,heavy vehicle,street,proceeding straight,clear,no,yes,3.0,2024.0,11.0,7,1.0,1.0
+30270-11452,2025,,yes,vulnerable road user,intersection,stopped,clear,no,yes,0.0,2024.0,22.0,7,1.0,0.0
+30270-11455,2025,waymo llc,no,light vehicle,intersection,stopped,cloudy,no,yes,0.0,2024.0,14.0,7,1.0,1.0
+30270-11456,2025,,no,vulnerable road user,,parked,clear,,yes,0.0,2024.0,16.0,8,1.0,1.0
+30270-11467,2025,waymo llc,no,fixed object/animal,parking lot,proceeding straight,clear,no,yes,2.0,,4.0,7,1.0,0.0
+30270-11468,2025,waymo llc,no,,intersection,stopped,cloudy,no,yes,,,8.0,7,1.0,1.0
+30270-11469,2025,waymo llc,no,heavy vehicle,intersection,making left turn,clear,no,yes,0.0,2024.0,9.0,8,,1.0
+30270-11472,2025,waymo llc,no,light vehicle,intersection,stopped,,yes,yes,0.0,2024.0,16.0,7,1.0,1.0
+30270-11474,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,8.0,8,1.0,1.0
+30270-11475,2025,waymo llc,yes,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,3.0,8,1.0,1.0
+30270-11476,2025,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,24.0,2024.0,22.0,8,1.0,1.0
+30270-11488,2025,,yes,,street,stopped,clear,no,yes,0.0,,16.0,8,1.0,1.0
+30270-11490,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2021.0,11.0,8,1.0,1.0
+30270-11495,2025,waymo llc,no,heavy vehicle,street,parked,clear,no,yes,,2024.0,0.0,8,,1.0
+30270-11496,2025,waymo llc,yes,,street,stopped,clear,no,yes,0.0,2024.0,13.0,8,1.0,1.0
+30270-11498,2025,waymo llc,no,light vehicle,parking lot,parked,clear,no,yes,0.0,2024.0,12.0,8,1.0,1.0
+30270-11499,2025,waymo llc,no,fixed object/animal,intersection,proceeding straight,cloudy,yes,yes,12.0,2021.0,11.0,8,1.0,0.0
+30270-11500,2025,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,13.0,2024.0,,8,1.0,
+30270-11501,2025,waymo llc,no,light vehicle,street,proceeding straight,cloudy,no,yes,7.0,2021.0,,8,1.0,1.0
+30270-11502,2025,waymo llc,no,light vehicle,parking lot,parked,,no,yes,,2021.0,1.0,8,1.0,1.0
+30270-11508,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,11.0,8,1.0,1.0
+30270-11516,2025,waymo llc,no,heavy vehicle,intersection,proceeding straight,cloudy,no,yes,13.0,,7.0,8,1.0,1.0
+30270-11518,2025,waymo llc,no,fixed object/animal,parking lot,proceeding straight,clear,yes,yes,9.0,2024.0,16.0,8,1.0,0.0
+30270-11522,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,2.0,8,1.0,1.0
+30270-11523,2025,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,17.0,8,,1.0
+30270-11525,2025,waymo llc,no,heavy vehicle,,stopped,clear,no,yes,0.0,2024.0,2.0,8,1.0,1.0
+30270-11542,2025,waymo llc,no,,street,stopped,clear,no,yes,0.0,2024.0,11.0,8,1.0,1.0
+30270-11543,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,18.0,8,1.0,2.0
+30270-11544,2025,waymo llc,no,light vehicle,intersection,,clear,no,yes,,2024.0,0.0,8,1.0,1.0
+30270-11545,2025,waymo llc,no,light vehicle,,proceeding straight,clear,no,yes,15.0,,17.0,8,1.0,1.0
+30270-11546,2025,waymo llc,no,fixed object/animal,street,proceeding straight,rain,no,yes,29.0,2024.0,20.0,8,1.0,0.0
+30270-11547,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,9.0,8,1.0,1.0
+30270-11548,2025,waymo llc,no,fixed object/animal,street,,clear,,yes,2.0,2024.0,12.0,8,1.0,0.0
+30270-11550,2025,waymo llc,no,light vehicle,street,stopped,clear,yes,yes,0.0,2021.0,10.0,8,1.0,1.0
+30270-11561,2025,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,18.0,2024.0,0.0,8,1.0,
+30270-11564,2025,waymo llc,no,light vehicle,,,clear,,yes,0.0,2024.0,10.0,8,1.0,1.0
+30270-11565,2025,waymo llc,no,other/unknown,intersection,stopped,partly cloudy,no,yes,0.0,,15.0,8,1.0,1.0
+30270-11567,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,18.0,8,1.0,1.0
+30270-11569,2025,waymo llc,no,light vehicle,parking lot,proceeding straight,clear,no,yes,5.0,2024.0,6.0,8,1.0,1.0
+30270-11571,2025,waymo llc,no,other/unknown,street,proceeding straight,rain,no,yes,,2024.0,22.0,8,3.0,
+30270-11573,2025,waymo llc,yes,light vehicle,street,parked,cloudy,no,yes,0.0,2024.0,19.0,8,1.0,1.0
+30270-11588,2025,waymo llc,no,light vehicle,intersection,stopped,,no,yes,0.0,2024.0,10.0,8,1.0,1.0
+30270-11589,2025,waymo llc,no,,intersection,,clear,no,yes,0.0,2024.0,2.0,8,1.0,1.0
+30270-11590,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,12.0,8,1.0,1.0
+30270-11591,2025,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,22.0,2024.0,11.0,8,1.0,
+30270-11594,2025,waymo llc,no,fixed object/animal,street,proceeding straight,clear,no,yes,2.0,2024.0,13.0,8,1.0,0.0
+30270-11596,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,,20.0,8,1.0,1.0
+30270-11605,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,17.0,8,1.0,1.0
+30270-11607,2025,waymo llc,no,light vehicle,street,entering traffic,cloudy,no,yes,,2024.0,19.0,8,1.0,1.0
+30270-11608,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,2.0,2024.0,1.0,9,1.0,1.0
+30270-11609,2025,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,19.0,9,1.0,1.0
+30270-11611,2025,waymo llc,no,light vehicle,street,changing lanes,,no,yes,2.0,2024.0,12.0,8,1.0,1.0
+30270-11612,2025,waymo llc,no,light vehicle,intersection,making left turn,clear,no,yes,,2024.0,18.0,9,2.0,1.0
+30270-11618,2025,waymo llc,no,heavy vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,14.0,9,,1.0
+30270-11621,2025,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,32.0,2024.0,21.0,8,1.0,1.0
+30270-11622,2025,waymo llc,no,light vehicle,intersection,,clear,,yes,0.0,2024.0,21.0,8,1.0,1.0
+30270-11623,2025,waymo llc,no,light vehicle,street,changing lanes,cloudy,no,yes,8.0,2024.0,17.0,9,1.0,1.0
+30270-11625,2025,waymo llc,no,vulnerable road user,street,proceeding straight,clear,no,yes,1.0,2024.0,23.0,9,1.0,1.0
+30270-11627,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,19.0,9,1.0,1.0
+30270-11629,2025,,no,other/unknown,parking lot,proceeding straight,clear,no,yes,,2024.0,15.0,9,1.0,
+30270-11637,2025,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,20.0,2024.0,18.0,9,1.0,1.0
+30270-11664,2025,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,2.0,2024.0,20.0,9,1.0,1.0
+30270-11671,2025,waymo llc,no,,street,parking maneuver,clear,no,yes,3.0,2024.0,22.0,8,1.0,1.0
+30270-11672,2025,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,25.0,2024.0,0.0,9,2.0,
+30270-11673,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,15.0,8,1.0,1.0
+30270-11689,2025,waymo llc,yes,fixed object/animal,,proceeding straight,clear,yes,yes,11.0,,16.0,9,1.0,0.0
+30270-11692,2025,waymo llc,no,light vehicle,street,backing,clear,no,yes,3.0,2024.0,18.0,9,1.0,1.0
+30270-11695,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,20.0,9,1.0,1.0
+30270-11698,2025,waymo llc,no,fixed object/animal,street,proceeding straight,clear,no,yes,16.0,2024.0,2.0,9,1.0,0.0
+30270-11701,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,,2024.0,17.0,9,1.0,1.0
+30270-11702,2025,waymo llc,no,light vehicle,intersection,stopped,,no,yes,0.0,2024.0,7.0,9,1.0,1.0
+30270-11713,2025,waymo llc,yes,vulnerable road user,street,making right turn,clear,,yes,8.0,2024.0,1.0,9,1.0,2.0
+30270-11715,2025,waymo llc,no,heavy vehicle,parking lot,stopped,clear,no,yes,0.0,2021.0,,9,1.0,1.0
+30270-11716,2025,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2024.0,8.0,9,1.0,1.0
+30270-11717,2025,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,3.0,2024.0,2.0,9,1.0,1.0
+30270-11718,2025,waymo llc,no,light vehicle,intersection,,cloudy,no,yes,17.0,2024.0,11.0,9,1.0,1.0
+30270-11724,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,,23.0,9,1.0,1.0
+30270-11738,2025,waymo llc,yes,vulnerable road user,street,,clear,no,yes,0.0,2024.0,23.0,9,,1.0
+30270-11739,2025,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,3.0,2024.0,5.0,9,1.0,1.0
+30270-11742,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,12.0,2024.0,10.0,9,1.0,1.0
+30270-11753,2025,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2024.0,0.0,9,1.0,1.0
+30270-11755,2025,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,9.0,9,1.0,1.0
+30270-11756,2025,waymo llc,no,heavy vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,15.0,9,1.0,1.0
+30270-11758,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2021.0,9.0,9,1.0,1.0
+30270-11759,2025,,no,light vehicle,street,changing lanes,clear,no,yes,,2024.0,16.0,9,1.0,1.0
+30270-11760,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,21.0,2024.0,21.0,9,1.0,1.0
+30270-11761,2025,waymo llc,no,heavy vehicle,street,,clear,,yes,0.0,2024.0,19.0,9,1.0,1.0
+30270-11762,2025,waymo llc,no,light vehicle,,making left turn,clear,,yes,29.0,2024.0,12.0,9,1.0,1.0
+30270-11763,2025,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2024.0,0.0,9,1.0,1.0
+30270-11765,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,23.0,8,1.0,1.0
+30270-11766,2025,waymo llc,no,,parking lot,proceeding straight,clear,no,yes,9.0,2024.0,22.0,9,2.0,
+30270-11768,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,,14.0,9,1.0,1.0
+30270-11769,2025,,no,light vehicle,street,proceeding straight,clear,no,yes,12.0,2024.0,17.0,9,1.0,1.0
+30270-11771,2025,,no,heavy vehicle,street,entering traffic,cloudy,no,yes,2.0,2024.0,10.0,9,1.0,1.0
+30270-11789,2025,waymo llc,yes,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,,9,1.0,1.0
+30270-11790,2025,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,,9,1.0,1.0
+30270-11791,2025,waymo llc,yes,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,,9,1.0,1.0
+30270-11792,2025,waymo llc,no,light vehicle,,proceeding straight,clear,no,yes,17.0,2024.0,8.0,9,1.0,1.0
+30270-11794,2025,waymo llc,yes,light vehicle,,proceeding straight,clear,no,yes,19.0,2024.0,2.0,9,1.0,1.0
+30270-11795,2025,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,32.0,2024.0,0.0,9,,1.0
+30270-11802,2025,waymo llc,no,other/unknown,intersection,proceeding straight,rain,no,yes,13.0,2021.0,15.0,9,2.0,
+30270-11805,2025,waymo llc,no,fixed object/animal,,proceeding straight,clear,no,yes,8.0,2024.0,10.0,9,,0.0
+30270-11806,2025,waymo llc,yes,vulnerable road user,street,proceeding straight,clear,,yes,19.0,2024.0,14.0,9,1.0,0.0
+30270-11821,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,4.0,9,1.0,1.0
+30270-11831,2025,,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,15.0,9,1.0,1.0
+30270-11836,2025,waymo llc,no,heavy vehicle,street,passing,clear,,yes,1.0,2024.0,16.0,10,1.0,1.0
+30270-11837,2025,waymo llc,no,,street,stopped,clear,no,yes,0.0,2024.0,17.0,10,1.0,1.0
+30270-11838,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,9.0,10,1.0,1.0
+30270-11839,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,,2024.0,,9,1.0,1.0
+30270-11840,2025,waymo llc,,fixed object/animal,street,proceeding straight,clear,no,yes,26.0,2024.0,23.0,9,1.0,0.0
+30270-11841,2025,waymo llc,yes,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,9.0,10,1.0,1.0
+30270-11842,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,18.0,10,1.0,1.0
+30270-11849,2025,waymo llc,,light vehicle,street,parked,clear,no,yes,0.0,2024.0,22.0,10,1.0,1.0
+30270-11850,2025,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,1.0,2024.0,8.0,9,1.0,1.0
+30270-11851,2025,waymo llc,no,light vehicle,street,,clear,no,yes,0.0,2024.0,10.0,9,1.0,1.0
+30270-11852,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,14.0,9,1.0,1.0
+30270-11853,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,13.0,9,1.0,1.0
+30270-11855,2025,waymo llc,no,other/unknown,street,stopped,clear,no,yes,0.0,2024.0,2.0,10,1.0,1.0
+30270-11858,2025,waymo llc,no,light vehicle,intersection,stopped,,no,yes,0.0,2024.0,7.0,10,1.0,1.0
+30270-11859,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,31.0,2024.0,2.0,10,2.0,1.0
+30270-11860,2025,waymo llc,no,,street,stopped,,no,yes,0.0,2024.0,16.0,10,1.0,1.0
+30270-11861,2025,waymo llc,yes,light vehicle,street,proceeding straight,cloudy,no,yes,18.0,2024.0,13.0,10,1.0,1.0
+30270-11863,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,7.0,10,1.0,1.0
+30270-11864,2025,waymo llc,yes,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,20.0,10,1.0,1.0
+30270-11865,2025,waymo llc,no,heavy vehicle,parking lot,stopped,cloudy,no,yes,0.0,2024.0,15.0,10,1.0,1.0
+30270-11868,2025,waymo llc,yes,light vehicle,street,proceeding straight,cloudy,,yes,9.0,2021.0,15.0,10,1.0,1.0
+30270-11874,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,2.0,2024.0,16.0,10,1.0,1.0
+30270-11882,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,2.0,10,1.0,1.0
+30270-11883,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,18.0,10,,1.0
+30270-11884,2025,waymo llc,no,light vehicle,,proceeding straight,clear,no,yes,25.0,2024.0,22.0,10,1.0,1.0
+30270-11886,2025,waymo llc,no,light vehicle,intersection,,,yes,yes,2.0,2024.0,16.0,10,1.0,1.0
+30270-11887,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,7.0,2021.0,23.0,10,1.0,1.0
+30270-11888,2025,waymo llc,no,,parking lot,proceeding straight,,no,yes,5.0,2024.0,12.0,10,1.0,0.0
+30270-11889,2025,waymo llc,no,other/unknown,highway / freeway,,partly cloudy,yes,yes,47.0,2024.0,9.0,10,1.0,
+30270-11892,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,28.0,2024.0,,10,1.0,1.0
+30270-11904,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,22.0,10,1.0,1.0
+30270-11905,2025,waymo llc,no,heavy vehicle,parking lot,stopped,clear,no,yes,0.0,2024.0,18.0,10,1.0,1.0
+30270-11906,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,15.0,10,1.0,1.0
+30270-11907,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,24.0,2024.0,13.0,10,1.0,1.0
+30270-11908,2025,waymo llc,yes,light vehicle,intersection,proceeding straight,clear,,yes,36.0,2021.0,9.0,10,1.0,1.0
+30270-11924,2025,waymo llc,no,heavy vehicle,street,parked,clear,no,yes,0.0,2024.0,,10,1.0,1.0
+30270-11925,2025,waymo llc,no,,street,stopped,clear,,yes,0.0,2024.0,0.0,10,,1.0
+30270-11926,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,,7.0,10,,1.0
+30270-11928,2025,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,,2024.0,14.0,10,1.0,1.0
+30270-11929,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,7.0,10,1.0,1.0
+30270-11930,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,17.0,10,1.0,1.0
+30270-11931,2025,waymo llc,no,other/unknown,street,parked,partly cloudy,no,yes,,2021.0,16.0,10,1.0,1.0
+30270-11932,2025,waymo llc,no,light vehicle,parking lot,stopped,clear,no,yes,,2024.0,11.0,10,1.0,1.0
+30270-11933,2025,waymo llc,no,light vehicle,street,,,no,yes,40.0,,,10,1.0,1.0
+30270-11936,2025,waymo llc,no,light vehicle,intersection,,clear,no,yes,0.0,2024.0,22.0,10,1.0,1.0
+30270-11940,2025,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,6.0,2024.0,12.0,10,1.0,1.0
+30270-11949,2025,waymo llc,no,light vehicle,street,,cloudy,no,yes,0.0,2024.0,7.0,10,1.0,1.0
+30270-11951,2025,waymo llc,no,fixed object/animal,parking lot,proceeding straight,clear,no,yes,9.0,2024.0,17.0,10,1.0,0.0
+30270-11952,2025,waymo llc,no,light vehicle,street,backing,clear,yes,yes,1.0,2025.0,23.0,10,,1.0
+30270-11953,2025,waymo llc,no,light vehicle,street,proceeding straight,,no,yes,14.0,2024.0,12.0,10,1.0,1.0
+30270-11954,2025,,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,14.0,10,1.0,1.0
+30270-11955,2025,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,9.0,10,1.0,1.0
+30270-11956,2025,,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,13.0,10,1.0,1.0
+30270-11957,2025,waymo llc,no,heavy vehicle,street,stopped,,no,yes,0.0,2024.0,18.0,10,1.0,1.0
+30270-11958,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,7.0,10,1.0,1.0
+30270-11960,2025,waymo llc,no,light vehicle,,stopped,clear,no,yes,0.0,2024.0,17.0,10,1.0,1.0
+30270-11962,2025,waymo llc,no,light vehicle,street,proceeding straight,cloudy,no,yes,2.0,2024.0,8.0,10,1.0,1.0
+30270-11987,2025,waymo llc,no,light vehicle,,stopped,clear,no,yes,0.0,2024.0,10.0,10,1.0,1.0
+30270-11988,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,11.0,10,1.0,1.0
+30270-11991,2025,waymo llc,no,light vehicle,street,changing lanes,cloudy,,yes,1.0,2024.0,17.0,10,1.0,1.0
+30270-11992,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,9.0,10,1.0,1.0
+30270-11994,2025,waymo llc,no,light vehicle,parking lot,parked,clear,no,yes,0.0,2024.0,12.0,10,1.0,1.0
+30270-11995,2025,waymo llc,no,light vehicle,intersection,making right turn,clear,no,yes,4.0,2024.0,22.0,10,1.0,1.0
+30270-11996,2025,waymo llc,no,other/unknown,street,proceeding straight,rain,no,yes,20.0,2024.0,0.0,10,3.0,
+30270-11997,2025,waymo llc,,other/unknown,,stopped,rain,no,yes,0.0,2024.0,9.0,10,,
+30270-11998,2025,waymo llc,no,,intersection,proceeding straight,clear,no,yes,1.0,2024.0,10.0,10,1.0,1.0
+30270-11999,2025,waymo llc,no,other/unknown,intersection,,clear,no,yes,20.0,2024.0,9.0,10,1.0,
+30270-12000,2025,,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,6.0,10,1.0,1.0
+30270-12007,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,16.0,10,1.0,1.0
+30270-12008,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,,0.0,10,1.0,1.0
+30270-12011,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,,10.0,10,1.0,1.0
+30270-12012,2025,waymo llc,yes,light vehicle,street,proceeding straight,,no,yes,1.0,2024.0,6.0,10,1.0,1.0
+30270-12013,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,9.0,10,1.0,1.0
+30270-12018,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,13.0,10,1.0,1.0
+30270-12019,2025,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,18.0,10,1.0,1.0
+30270-12035,2025,waymo llc,no,fixed object/animal,street,proceeding straight,clear,no,yes,5.0,2024.0,21.0,10,1.0,0.0
+30270-12042,2025,waymo llc,no,heavy vehicle,intersection,stopped,cloudy,no,yes,0.0,2024.0,11.0,10,1.0,1.0
+30270-12044,2025,waymo llc,no,other/unknown,,proceeding straight,clear,no,yes,4.0,2024.0,15.0,10,1.0,
+30270-12045,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,2.0,2024.0,17.0,10,1.0,1.0
+30270-12046,2025,waymo llc,no,other/unknown,parking lot,making left turn,cloudy,no,yes,5.0,,,10,1.0,
+30270-12047,2025,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,1.0,2024.0,3.0,11,1.0,1.0
+30270-12048,2025,waymo llc,yes,light vehicle,intersection,proceeding straight,,no,yes,17.0,,11.0,11,1.0,1.0
+30270-12049,2025,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,8.0,11,1.0,1.0
+30270-12050,2025,waymo llc,yes,vulnerable road user,street,,clear,no,yes,11.0,2024.0,16.0,10,1.0,0.0
+30270-12051,2025,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,25.0,2024.0,2.0,11,1.0,1.0
+30270-12052,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,0.0,10,1.0,1.0
+30270-12053,2025,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,6.0,10,1.0,1.0
+30270-12054,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,11.0,11,1.0,1.0
+30270-12055,2025,waymo llc,no,,street,stopped,clear,no,yes,0.0,2024.0,,11,1.0,1.0
+30270-12056,2025,waymo llc,no,vulnerable road user,street,proceeding straight,clear,no,yes,2.0,2024.0,15.0,11,,1.0
+30270-12059,2025,waymo llc,no,other/unknown,street,stopped,clear,no,yes,0.0,2024.0,9.0,10,1.0,1.0
+30270-12060,2025,waymo llc,no,,street,stopped,clear,no,yes,0.0,2024.0,22.0,11,1.0,1.0
+30270-12061,2025,waymo llc,no,,,proceeding straight,clear,,yes,1.0,,10.0,11,1.0,1.0
+30270-12062,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,1.0,2024.0,9.0,10,1.0,1.0
+30270-12063,2025,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,16.0,10,1.0,1.0
+30270-12070,2025,waymo llc,no,fixed object/animal,street,proceeding straight,clear,no,yes,,2024.0,23.0,10,1.0,0.0
+30270-13023,2025,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,11.0,2024.0,10.0,11,,1.0
+30270-13024,2025,waymo llc,no,light vehicle,parking lot,proceeding straight,clear,no,yes,5.0,2024.0,10.0,11,1.0,1.0
+30270-13025,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,1.0,2024.0,23.0,10,1.0,1.0
+30270-13026,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,,yes,2.0,2024.0,13.0,10,,1.0
+30270-13028,2025,waymo llc,no,,,stopped,clear,no,yes,0.0,2024.0,22.0,10,1.0,1.0
+30270-13053,2025,waymo llc,yes,light vehicle,parking lot,stopped,,no,yes,0.0,2024.0,15.0,10,1.0,1.0
+30270-13054,2025,waymo llc,no,light vehicle,intersection,proceeding straight,cloudy,no,yes,2.0,2024.0,13.0,11,1.0,1.0
+30270-13055,2025,waymo llc,no,light vehicle,intersection,proceeding straight,cloudy,,yes,14.0,2024.0,10.0,11,1.0,1.0
+30270-13056,2025,waymo llc,,other/unknown,street,stopped,clear,no,yes,0.0,2021.0,20.0,10,,
+30270-13058,2025,waymo llc,no,light vehicle,street,changing lanes,clear,no,yes,25.0,2024.0,15.0,11,1.0,1.0
+30270-13060,2025,waymo llc,yes,light vehicle,intersection,,clear,no,yes,0.0,2024.0,0.0,11,1.0,1.0
+30270-13062,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,14.0,11,1.0,1.0
+30270-13063,2025,waymo llc,yes,light vehicle,intersection,stopped,cloudy,no,yes,0.0,2024.0,6.0,11,,1.0
+30270-13064,2025,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,16.0,2024.0,,11,1.0,1.0
+30270-13065,2025,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,1.0,11,1.0,1.0
+30270-13066,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2021.0,16.0,11,1.0,1.0
+30270-13067,2025,waymo llc,no,light vehicle,street,proceeding straight,cloudy,no,yes,10.0,2024.0,8.0,11,1.0,1.0
+30270-13068,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,17.0,11,1.0,1.0
+30270-13079,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,,2024.0,4.0,11,,1.0
+30270-13080,2025,waymo llc,no,heavy vehicle,street,parked,clear,no,yes,0.0,2024.0,17.0,11,1.0,1.0
+30270-13081,2025,waymo llc,no,light vehicle,street,,clear,,yes,21.0,2024.0,20.0,11,1.0,1.0
+30270-13082,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,,2024.0,16.0,11,1.0,1.0
+30270-13084,2025,waymo llc,no,light vehicle,street,proceeding straight,,,yes,2.0,2021.0,23.0,11,1.0,1.0
+30270-13085,2025,waymo llc,no,light vehicle,intersection,proceeding straight,,no,yes,33.0,2024.0,8.0,11,1.0,1.0
+30270-13088,2025,waymo llc,no,light vehicle,intersection,,clear,no,yes,2.0,2024.0,19.0,11,1.0,1.0
+30270-13089,2025,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,11.0,11,1.0,1.0
+30270-13090,2025,waymo llc,no,other/unknown,street,,rain,no,yes,1.0,2024.0,4.0,11,1.0,
+30270-13091,2025,waymo llc,no,other/unknown,street,proceeding straight,cloudy,no,yes,0.0,,11.0,11,1.0,
+30270-13092,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,21.0,11,1.0,1.0
+30270-13093,2025,waymo llc,no,other/unknown,street,proceeding straight,clear,yes,yes,9.0,,,11,1.0,
+30270-13095,2025,waymo llc,no,other/unknown,street,proceeding straight,partly cloudy,no,yes,30.0,2024.0,15.0,11,1.0,
+30270-13096,2025,waymo llc,no,other/unknown,street,proceeding straight,cloudy,no,yes,30.0,2024.0,11.0,11,,
+30270-13099,2025,waymo llc,no,light vehicle,intersection,stopped,,no,yes,,2024.0,3.0,11,,1.0
+30270-13100,2025,waymo llc,yes,light vehicle,street,stopped,rain,no,yes,0.0,2024.0,10.0,11,1.0,1.0
+30270-13102,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,9.0,2024.0,1.0,11,1.0,1.0
+30270-13126,2025,waymo llc,no,heavy vehicle,street,stopped,rain,no,yes,0.0,2024.0,7.0,11,1.0,1.0
+30270-13127,2025,waymo llc,no,heavy vehicle,parking lot,stopped,clear,no,yes,0.0,2024.0,23.0,11,1.0,1.0
+30270-13128,2025,waymo llc,no,light vehicle,street,parked,clear,,yes,0.0,2024.0,1.0,11,1.0,1.0
+30270-13129,2025,waymo llc,no,light vehicle,intersection,stopped,,no,yes,0.0,2024.0,1.0,11,1.0,1.0
+30270-13130,2025,,no,light vehicle,intersection,stopped,rain,no,yes,,2024.0,,11,,1.0
+30270-13133,2025,waymo llc,no,heavy vehicle,intersection,proceeding straight,cloudy,no,yes,1.0,2024.0,15.0,11,1.0,1.0
+30270-13135,2025,waymo llc,no,heavy vehicle,parking lot,stopped,clear,no,yes,0.0,2024.0,19.0,11,1.0,
+30270-13137,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,21.0,11,1.0,1.0
+30270-13144,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,,2024.0,6.0,11,1.0,1.0
+30270-13148,2025,waymo llc,no,light vehicle,intersection,,clear,no,yes,0.0,2024.0,3.0,11,1.0,1.0
+30270-13155,2025,waymo llc,no,heavy vehicle,street,parked,rain,no,yes,0.0,2024.0,21.0,11,1.0,1.0
+30270-13159,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,7.0,11,1.0,1.0
+30270-13160,2025,waymo llc,no,other/unknown,parking lot,proceeding straight,clear,no,yes,8.0,,16.0,11,,
+30270-13161,2025,waymo llc,yes,vulnerable road user,,proceeding straight,clear,no,yes,4.0,2024.0,0.0,11,1.0,0.0
+30270-13162,2025,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,,,12.0,11,,1.0
+30270-13163,2025,waymo llc,no,,street,stopped,cloudy,no,yes,0.0,2024.0,17.0,11,1.0,1.0
+30270-13164,2025,waymo llc,no,light vehicle,parking lot,parked,clear,no,yes,,,0.0,11,1.0,1.0
+30270-13165,2025,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2021.0,15.0,11,1.0,1.0
+30270-13167,2025,waymo llc,,light vehicle,street,proceeding straight,rain,no,yes,2.0,2024.0,16.0,11,1.0,1.0
+30270-13189,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,23.0,11,1.0,1.0
+30270-13190,2025,waymo llc,yes,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,12.0,11,,1.0
+30270-13192,2025,waymo llc,yes,light vehicle,street,,cloudy,no,yes,0.0,2024.0,17.0,11,1.0,1.0
+30270-13193,2025,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,39.0,2024.0,22.0,11,1.0,
+30270-13194,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,1.0,11,1.0,1.0
+30270-13195,2025,waymo llc,yes,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,22.0,11,1.0,1.0
+30270-13196,2025,waymo llc,no,,street,proceeding straight,clear,no,yes,20.0,2024.0,20.0,11,1.0,1.0
+30270-13197,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,0.0,11,1.0,1.0
+30270-13198,2025,,,,intersection,stopped,clear,no,yes,0.0,2021.0,10.0,11,1.0,1.0
+30270-13199,2025,waymo llc,no,light vehicle,intersection,stopped,rain,no,yes,0.0,2024.0,2.0,11,1.0,1.0
+30270-13201,2025,waymo llc,no,other/unknown,street,stopped,,no,yes,0.0,,6.0,11,1.0,1.0
+30270-13202,2025,waymo llc,no,light vehicle,parking lot,passing,clear,no,yes,7.0,2024.0,21.0,11,1.0,1.0
+30270-13204,2025,waymo llc,no,light vehicle,intersection,stopped,clear,,yes,0.0,,,11,1.0,1.0
+30270-13205,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,21.0,11,1.0,1.0
+30270-13206,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,8.0,11,1.0,1.0
+30270-13235,2025,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,,2024.0,10.0,11,1.0,1.0
+30270-13236,2025,,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,0.0,11,1.0,1.0
+30270-13238,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,12.0,11,1.0,1.0
+30270-13239,2025,waymo llc,no,light vehicle,street,making left turn,clear,no,yes,1.0,2024.0,,11,1.0,1.0
+30270-13240,2025,,no,light vehicle,street,proceeding straight,,,yes,23.0,2024.0,15.0,11,1.0,1.0
+30270-13241,2025,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,16.0,11,1.0,1.0
+30270-13242,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,17.0,11,1.0,1.0
+30270-13243,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,16.0,11,1.0,1.0
+30270-13244,2025,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,19.0,11,1.0,1.0
+30270-13246,2025,waymo llc,no,fixed object/animal,parking lot,backing,clear,no,yes,1.0,2024.0,9.0,11,1.0,0.0
+30270-13247,2025,waymo llc,no,,street,stopped,partly cloudy,no,yes,0.0,2024.0,,11,1.0,1.0
+30270-13250,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,15.0,11,1.0,1.0
+30270-13251,2025,waymo llc,no,light vehicle,street,proceeding straight,,no,yes,2.0,2024.0,10.0,11,1.0,1.0
+30270-13252,2025,waymo llc,no,fixed object/animal,intersection,making right turn,,yes,yes,13.0,2024.0,18.0,11,1.0,0.0
+30270-13254,2025,waymo llc,no,heavy vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,11.0,11,1.0,1.0
+30270-13255,2025,waymo llc,no,light vehicle,intersection,passing,clear,no,yes,4.0,2024.0,23.0,11,1.0,1.0
+30270-13256,2025,,no,fixed object/animal,street,proceeding straight,partly cloudy,no,yes,12.0,2024.0,13.0,11,1.0,0.0
+30270-13267,2025,waymo llc,no,other/unknown,parking lot,proceeding straight,cloudy,no,yes,6.0,,7.0,12,1.0,1.0
+30270-13268,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,,yes,24.0,2021.0,17.0,11,1.0,1.0
+30270-13269,2025,waymo llc,no,,intersection,making left turn,clear,,yes,15.0,2024.0,11.0,11,1.0,1.0
+30270-13270,2025,waymo llc,no,fixed object/animal,street,proceeding straight,clear,no,yes,20.0,2024.0,20.0,11,1.0,0.0
+30270-13274,2025,waymo llc,no,,street,stopped,clear,no,yes,0.0,2024.0,12.0,11,1.0,1.0
+30270-13275,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,23.0,11,1.0,1.0
+30270-13276,2025,waymo llc,no,light vehicle,,proceeding straight,clear,no,yes,13.0,2024.0,10.0,11,1.0,1.0
+30270-13277,2025,waymo llc,no,other/unknown,street,,cloudy,no,yes,0.0,2024.0,9.0,12,1.0,1.0
+30270-13278,2025,waymo llc,no,heavy vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,9.0,12,1.0,1.0
+30270-13279,2025,waymo llc,no,,street,stopped,clear,,yes,0.0,2024.0,,12,1.0,1.0
+30270-13287,2025,waymo llc,yes,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,16.0,12,1.0,1.0
+30270-13300,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,6.0,12,1.0,1.0
+30270-13301,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,0.0,12,1.0,1.0
+30270-13302,2025,waymo llc,no,other/unknown,street,stopped,clear,no,yes,0.0,2024.0,2.0,12,1.0,1.0
+30270-13303,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,18.0,12,1.0,1.0
+30270-13307,2025,waymo llc,no,light vehicle,intersection,,clear,no,yes,9.0,2024.0,19.0,12,1.0,1.0
+30270-13308,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,35.0,2024.0,22.0,12,1.0,1.0
+30270-13309,2025,,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,2.0,12,1.0,1.0
+30270-13310,2025,waymo llc,no,light vehicle,street,proceeding straight,cloudy,no,yes,23.0,2024.0,17.0,11,1.0,1.0
+30270-13311,2025,waymo llc,no,light vehicle,parking lot,stopped,partly cloudy,no,yes,0.0,2024.0,15.0,11,1.0,1.0
+30270-13312,2025,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,12.0,11,1.0,1.0
+30270-13320,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,10.0,12,1.0,1.0
+30270-13321,2025,waymo llc,no,vulnerable road user,street,parked,clear,no,yes,0.0,2024.0,19.0,12,1.0,1.0
+30270-13322,2025,waymo llc,no,,intersection,stopped,clear,no,yes,0.0,2024.0,16.0,12,1.0,1.0
+30270-13323,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,,12,,1.0
+30270-13324,2025,,no,heavy vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,12.0,12,1.0,1.0
+30270-13325,2025,waymo llc,no,other/unknown,,making left turn,clear,no,yes,9.0,,,12,1.0,
+30270-13326,2025,waymo llc,no,light vehicle,street,parked,partly cloudy,no,yes,0.0,2024.0,14.0,12,1.0,1.0
+30270-13327,2025,waymo llc,no,heavy vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,8.0,12,1.0,1.0
+30270-13328,2025,waymo llc,no,,street,making right turn,clear,no,yes,7.0,2024.0,23.0,12,1.0,1.0
+30270-13331,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,0.0,12,1.0,1.0
+30270-13340,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,,19.0,12,,1.0
+30270-13361,2025,waymo llc,no,heavy vehicle,intersection,stopped,clear,,yes,0.0,2024.0,15.0,12,1.0,1.0
+30270-13363,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,,2024.0,0.0,12,1.0,1.0
+30270-13364,2025,waymo llc,no,light vehicle,intersection,stopped,cloudy,no,yes,0.0,2024.0,10.0,12,1.0,1.0
+30270-13365,2025,waymo llc,no,light vehicle,,stopped,clear,no,yes,0.0,2024.0,,12,1.0,1.0
+30270-13369,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,2.0,2024.0,9.0,12,1.0,1.0
+30270-13370,2025,waymo llc,yes,light vehicle,street,proceeding straight,,no,yes,34.0,2024.0,1.0,12,1.0,1.0
+30270-13371,2025,waymo llc,no,light vehicle,intersection,proceeding straight,cloudy,no,yes,3.0,2024.0,8.0,12,1.0,1.0
+30270-13372,2025,,yes,light vehicle,,changing lanes,clear,no,yes,9.0,2024.0,13.0,12,1.0,1.0
+30270-13373,2025,waymo llc,no,light vehicle,street,proceeding straight,clear,,yes,22.0,2024.0,12.0,11,1.0,1.0
+30270-13378,2025,waymo llc,yes,vulnerable road user,intersection,stopped,clear,yes,yes,,,8.0,12,1.0,0.0
+30270-13379,2025,waymo llc,no,light vehicle,street,,clear,,yes,1.0,2024.0,18.0,12,1.0,1.0
+30270-13384,2025,,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,2.0,12,1.0,1.0
+30270-13388,2025,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,10.0,12,1.0,1.0
+30270-13395,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,8.0,12,1.0,1.0
+30270-13396,2025,waymo llc,no,light vehicle,intersection,making right turn,clear,no,yes,2.0,2024.0,15.0,12,1.0,1.0
+30270-13397,2025,waymo llc,no,light vehicle,street,stopped,,yes,yes,0.0,2024.0,16.0,12,1.0,1.0
+30270-13399,2025,waymo llc,no,light vehicle,,,clear,no,yes,0.0,2024.0,0.0,12,1.0,1.0
+30270-13400,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,18.0,12,1.0,1.0
+30270-13401,2025,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2024.0,15.0,12,1.0,1.0
+30270-13402,2025,waymo llc,no,light vehicle,intersection,stopped,,no,yes,0.0,2024.0,21.0,12,1.0,1.0
+30270-13403,2025,waymo llc,no,light vehicle,intersection,making left turn,clear,no,yes,13.0,2024.0,3.0,12,,1.0
+30270-13405,2025,waymo llc,no,light vehicle,intersection,making right turn,clear,no,yes,,2024.0,12.0,12,1.0,1.0
+30270-13407,2025,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,7.0,12,1.0,1.0
+30270-13408,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,,12,,1.0
+30270-13409,2025,waymo llc,no,light vehicle,intersection,making left turn,,no,yes,20.0,2024.0,15.0,12,1.0,1.0
+30270-13410,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,2.0,12,1.0,1.0
+30270-13416,2025,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,9.0,12,1.0,1.0
+30270-13420,2025,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,,2024.0,23.0,12,1.0,1.0
+30270-13442,2025,waymo llc,no,,intersection,stopped,clear,,yes,0.0,2024.0,23.0,12,1.0,1.0
+30270-13443,2025,waymo llc,no,fixed object/animal,street,proceeding straight,clear,no,yes,10.0,,8.0,12,1.0,0.0
+30270-13444,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,15.0,12,1.0,1.0
+30270-13445,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,18.0,12,1.0,1.0
+30270-13447,2025,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,7.0,2024.0,5.0,12,1.0,
+30270-13448,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,12.0,12,1.0,1.0
+30270-13449,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,15.0,12,1.0,1.0
+30270-13450,2025,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,6.0,12,1.0,1.0
+30270-13451,2025,waymo llc,no,light vehicle,street,stopped,rain,no,yes,0.0,2021.0,15.0,12,1.0,1.0
+30270-13452,2025,waymo llc,no,heavy vehicle,parking lot,stopped,partly cloudy,no,yes,0.0,2024.0,12.0,12,1.0,1.0
+30270-13453,2025,waymo llc,no,heavy vehicle,street,stopped,,no,yes,0.0,2024.0,15.0,12,1.0,1.0
+30270-13454,2025,waymo llc,no,other/unknown,street,making right turn,clear,no,yes,3.0,2024.0,17.0,12,1.0,1.0
+30270-13467,2025,waymo llc,no,other/unknown,parking lot,proceeding straight,partly cloudy,no,yes,9.0,2024.0,13.0,12,1.0,
+30270-13471,2025,waymo llc,no,light vehicle,highway / freeway,proceeding straight,clear,yes,yes,56.0,2024.0,4.0,12,1.0,1.0
+30270-13484,2025,waymo llc,no,light vehicle,intersection,proceeding straight,cloudy,no,yes,22.0,2024.0,17.0,12,1.0,1.0
+30270-13485,2025,waymo llc,no,,parking lot,proceeding straight,clear,no,yes,10.0,2024.0,14.0,12,1.0,0.0
+30270-13486,2025,waymo llc,no,light vehicle,,stopped,clear,no,yes,0.0,2024.0,14.0,12,1.0,1.0
+30270-13487,2025,waymo llc,no,fixed object/animal,parking lot,proceeding straight,,no,yes,10.0,,15.0,12,1.0,0.0
+30270-13488,2025,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,22.0,2024.0,22.0,12,1.0,1.0
+30270-13489,2025,waymo llc,no,heavy vehicle,parking lot,backing,partly cloudy,no,yes,1.0,2024.0,13.0,12,1.0,1.0
+30270-13490,2025,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,9.0,2024.0,22.0,12,1.0,1.0
+30270-13491,2025,waymo llc,yes,light vehicle,street,parked,clear,no,yes,0.0,,21.0,12,1.0,1.0
+30270-13495,2025,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,1.0,12,1.0,1.0
+30270-13506,2025,waymo llc,no,,intersection,proceeding straight,clear,no,yes,25.0,2024.0,4.0,12,1.0,
+30270-13507,2025,,no,heavy vehicle,street,stopped,clear,,yes,0.0,2021.0,5.0,12,1.0,1.0
+30270-13508,2025,waymo llc,no,heavy vehicle,street,stopped,clear,yes,yes,0.0,2024.0,2.0,12,1.0,1.0
+30270-13509,2025,waymo llc,no,fixed object/animal,street,proceeding straight,rain,no,yes,18.0,2024.0,4.0,12,1.0,0.0
+30270-13510,2025,waymo llc,no,light vehicle,street,changing lanes,rain,no,yes,15.0,2021.0,7.0,12,,1.0
+30270-13511,2025,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,13.0,12,1.0,1.0
+30270-13512,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,12.0,12,1.0,1.0
+30270-13513,2025,waymo llc,no,heavy vehicle,parking lot,stopped,clear,no,yes,,2024.0,10.0,12,1.0,1.0
+30270-13514,2025,waymo llc,no,fixed object/animal,street,proceeding straight,clear,no,yes,25.0,2021.0,8.0,12,1.0,0.0
+30270-13515,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,0.0,12,1.0,1.0
+30270-13538,2025,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,0.0,12,1.0,1.0
+30270-13539,2025,waymo llc,no,other/unknown,intersection,stopped,cloudy,no,yes,,2024.0,13.0,12,1.0,1.0
+30270-13540,2025,waymo llc,no,light vehicle,parking lot,stopped,rain,no,yes,,2024.0,,12,1.0,1.0
+30270-13541,2025,waymo llc,no,light vehicle,street,stopped,rain,no,yes,0.0,2024.0,18.0,12,,1.0
+30270-13542,2025,waymo llc,no,heavy vehicle,parking lot,stopped,clear,no,yes,0.0,2024.0,3.0,12,1.0,1.0
+30270-13543,2026,waymo llc,yes,light vehicle,street,stopped,rain,no,yes,0.0,2024.0,1.0,1,,1.0
+30270-13544,2026,waymo llc,no,light vehicle,parking lot,stopped,clear,no,yes,,2024.0,2.0,1,1.0,1.0
+30270-13545,2026,,yes,light vehicle,street,stopped,clear,no,yes,,2024.0,4.0,1,1.0,1.0
+30270-13546,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,28.0,2024.0,16.0,1,1.0,1.0
+30270-13547,2026,waymo llc,no,light vehicle,intersection,stopped,rain,no,yes,0.0,2024.0,2.0,1,1.0,1.0
+30270-13548,2025,waymo llc,no,heavy vehicle,intersection,,cloudy,no,yes,12.0,2024.0,10.0,12,1.0,1.0
+30270-13549,2025,waymo llc,no,light vehicle,intersection,,clear,no,yes,0.0,2024.0,17.0,12,1.0,1.0
+30270-13550,2026,waymo llc,yes,light vehicle,street,,rain,no,yes,0.0,2024.0,19.0,1,1.0,1.0
+30270-13551,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,yes,yes,5.0,2024.0,4.0,1,1.0,1.0
+30270-13552,2026,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,20.0,2024.0,5.0,1,1.0,
+30270-13554,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,11.0,12,1.0,1.0
+30270-13556,2026,waymo llc,no,light vehicle,,stopped,cloudy,no,yes,0.0,2024.0,16.0,1,1.0,1.0
+30270-13557,2025,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,,12,1.0,1.0
+30270-13558,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,2.0,2024.0,19.0,1,1.0,1.0
+30270-13559,2026,waymo llc,no,fixed object/animal,parking lot,proceeding straight,clear,,yes,5.0,2024.0,0.0,1,1.0,0.0
+30270-13560,2026,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,16.0,1,,1.0
+30270-13561,2026,waymo llc,no,light vehicle,street,parking maneuver,rain,no,yes,1.0,,0.0,1,1.0,1.0
+30270-13564,2025,waymo llc,no,vulnerable road user,intersection,stopped,clear,no,yes,0.0,2024.0,14.0,12,1.0,0.0
+30270-13565,2026,waymo llc,no,other/unknown,highway / freeway,,cloudy,no,yes,65.0,2021.0,7.0,1,1.0,
+30270-13571,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,18.0,1,1.0,1.0
+30270-13573,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,7.0,1,,1.0
+30270-13575,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,4.0,2024.0,20.0,1,1.0,1.0
+30270-13578,2026,waymo llc,no,light vehicle,,backing,clear,no,yes,2.0,2024.0,14.0,1,1.0,1.0
+30270-13581,2026,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,,2024.0,13.0,1,1.0,1.0
+30270-13582,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,11.0,2024.0,18.0,1,1.0,1.0
+30270-13583,2026,waymo llc,no,fixed object/animal,,proceeding straight,clear,no,yes,10.0,2024.0,22.0,1,,0.0
+30270-13585,2026,,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,20.0,1,1.0,1.0
+30270-13586,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,17.0,2024.0,1.0,1,1.0,1.0
+30270-13587,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,1.0,,0.0,1,,1.0
+30270-13604,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,9.0,2024.0,1.0,1,1.0,1.0
+30270-13605,2026,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,16.0,1,,1.0
+30270-13606,2026,,no,light vehicle,parking lot,parked,clear,,yes,0.0,2024.0,12.0,1,1.0,1.0
+30270-13607,2026,waymo llc,no,,street,proceeding straight,clear,no,yes,20.0,2024.0,2.0,1,1.0,
+30270-13610,2026,waymo llc,no,light vehicle,intersection,stopped,partly cloudy,no,yes,0.0,2024.0,11.0,1,1.0,1.0
+30270-13611,2026,,no,light vehicle,,parked,clear,no,yes,0.0,2024.0,18.0,1,1.0,1.0
+30270-13623,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,10.0,1,1.0,1.0
+30270-13636,2026,waymo llc,no,heavy vehicle,street,parked,rain,no,yes,0.0,2024.0,9.0,1,1.0,1.0
+30270-13638,2026,waymo llc,no,light vehicle,street,,rain,no,yes,14.0,2024.0,10.0,1,1.0,1.0
+30270-13639,2026,waymo llc,no,light vehicle,street,lane / road departure,clear,no,yes,5.0,2024.0,23.0,1,1.0,1.0
+30270-13641,2026,,no,,street,stopped,,no,yes,0.0,2021.0,19.0,1,,1.0
+30270-13642,2026,waymo llc,no,other/unknown,parking lot,stopped,clear,no,yes,0.0,2024.0,15.0,1,1.0,1.0
+30270-13643,2026,waymo llc,no,light vehicle,street,backing,clear,yes,yes,2.0,2025.0,,1,1.0,1.0
+30270-13650,2026,waymo llc,no,vulnerable road user,intersection,proceeding straight,clear,no,yes,14.0,2024.0,1.0,1,1.0,1.0
+30270-13652,2026,waymo llc,no,light vehicle,intersection,stopped,clear,yes,yes,0.0,,20.0,1,1.0,1.0
+30270-13653,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,23.0,1,,1.0
+30270-13654,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,9.0,1,1.0,1.0
+30270-13656,2026,waymo llc,yes,light vehicle,street,making left turn,clear,no,yes,6.0,2024.0,0.0,1,1.0,1.0
+30270-13657,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,5.0,1,,1.0
+30270-13658,2026,waymo llc,no,light vehicle,intersection,making left turn,clear,no,yes,17.0,2024.0,19.0,1,1.0,1.0
+30270-13663,2026,waymo llc,no,fixed object/animal,highway / freeway,,clear,yes,yes,49.0,2024.0,3.0,1,1.0,0.0
+30270-13664,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,18.0,1,1.0,1.0
+30270-13665,2026,waymo llc,no,,,proceeding straight,clear,no,yes,12.0,2024.0,17.0,1,1.0,
+30270-13682,2026,waymo llc,no,heavy vehicle,parking lot,stopped,,no,yes,0.0,2024.0,9.0,1,1.0,1.0
+30270-13688,2026,,no,light vehicle,parking lot,parked,,no,yes,0.0,2024.0,17.0,1,1.0,1.0
+30270-13762,2026,waymo llc,no,light vehicle,street,passing,clear,no,yes,6.0,2024.0,7.0,1,1.0,1.0
+30270-13763,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,14.0,1,1.0,1.0
+30270-13764,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,,1,1.0,1.0
+30270-13765,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,3.0,,2.0,1,1.0,1.0
+30270-13766,2026,waymo llc,yes,light vehicle,street,stopped,,no,yes,0.0,2024.0,11.0,1,1.0,1.0
+30270-13769,2026,waymo llc,no,,street,proceeding straight,clear,no,yes,,2024.0,11.0,1,1.0,1.0
+30270-13770,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,23.0,1,1.0,1.0
+30270-13778,2026,waymo llc,no,fixed object/animal,parking lot,making left turn,clear,no,yes,,2024.0,20.0,1,1.0,0.0
+30270-13783,2026,waymo llc,no,light vehicle,intersection,,clear,no,yes,10.0,2024.0,0.0,1,1.0,1.0
+30270-13785,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,18.0,1,1.0,1.0
+30270-13786,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,,1,,1.0
+30270-13794,2026,,no,other/unknown,street,stopped,clear,no,yes,0.0,2024.0,13.0,1,1.0,1.0
+30270-13795,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,17.0,1,1.0,1.0
+30270-13799,2026,waymo llc,no,,street,stopped,clear,no,yes,0.0,2024.0,23.0,1,1.0,1.0
+30270-13807,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,2.0,,5.0,1,1.0,1.0
+30270-13809,2026,waymo llc,yes,light vehicle,intersection,proceeding straight,clear,no,yes,33.0,2024.0,21.0,1,1.0,1.0
+30270-13810,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,1.0,2024.0,7.0,1,1.0,1.0
+30270-13811,2026,waymo llc,no,light vehicle,,stopped,clear,no,yes,0.0,2021.0,16.0,1,1.0,1.0
+30270-13812,2026,waymo llc,no,light vehicle,street,"other, see narrative",clear,yes,yes,1.0,2021.0,14.0,1,1.0,1.0
+30270-13816,2026,waymo llc,no,light vehicle,street,parking maneuver,clear,yes,yes,6.0,2025.0,13.0,1,1.0,1.0
+30270-13817,2026,,,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,3.0,1,1.0,1.0
+30270-13820,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,no,yes,15.0,2024.0,14.0,1,1.0,1.0
+30270-13840,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,21.0,1,1.0,1.0
+30270-13841,2026,waymo llc,no,,street,stopped,cloudy,no,yes,0.0,,6.0,1,1.0,1.0
+30270-13843,2026,waymo llc,no,other/unknown,parking lot,,cloudy,no,yes,9.0,2024.0,15.0,1,1.0,
+30270-13844,2026,waymo llc,no,heavy vehicle,intersection,stopped,cloudy,no,yes,0.0,2024.0,7.0,1,1.0,1.0
+30270-13845,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,,2024.0,11.0,1,1.0,1.0
+30270-13846,2026,waymo llc,no,light vehicle,street,making left turn,partly cloudy,no,yes,22.0,2024.0,,1,1.0,1.0
+30270-13847,2026,waymo llc,no,heavy vehicle,street,stopped,,no,yes,0.0,2024.0,15.0,1,1.0,1.0
+30270-13848,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,18.0,1,,1.0
+30270-13850,2026,waymo llc,yes,vulnerable road user,street,proceeding straight,clear,no,yes,6.0,2024.0,,1,,0.0
+30270-13852,2026,,yes,,street,making right turn,cloudy,no,yes,3.0,2024.0,14.0,1,1.0,1.0
+30270-13854,2026,waymo llc,no,light vehicle,street,"other, see narrative",clear,yes,yes,1.0,,17.0,1,1.0,1.0
+30270-13859,2026,waymo llc,no,heavy vehicle,street,parked,clear,no,yes,0.0,2024.0,7.0,1,1.0,1.0
+30270-13860,2026,waymo llc,no,light vehicle,street,proceeding straight,rain,no,yes,3.0,2024.0,19.0,1,1.0,1.0
+30270-13861,2026,waymo llc,no,light vehicle,street,"other, see narrative",clear,yes,yes,12.0,2025.0,11.0,1,2.0,1.0
+30270-13869,2026,,no,,street,backing,clear,yes,yes,3.0,2025.0,6.0,1,1.0,1.0
+30270-13877,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,19.0,1,1.0,1.0
+30270-13881,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,1.0,2024.0,22.0,1,,1.0
+30270-13903,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,13.0,1,1.0,1.0
+30270-13905,2026,waymo llc,no,light vehicle,intersection,making left turn,clear,no,yes,1.0,2024.0,19.0,1,1.0,1.0
+30270-13914,2026,waymo llc,no,light vehicle,street,,clear,no,yes,0.0,2024.0,22.0,1,1.0,1.0
+30270-13925,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,14.0,1,1.0,1.0
+30270-13927,2026,,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,10.0,1,1.0,1.0
+30270-13947,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,18.0,1,1.0,1.0
+30270-13948,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,9.0,1,1.0,1.0
+30270-13949,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,0.0,2,1.0,1.0
+30270-13954,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,16.0,1,1.0,1.0
+30270-13955,2026,waymo llc,,light vehicle,highway / freeway,changing lanes,clear,no,yes,56.0,2024.0,7.0,2,1.0,1.0
+30270-13956,2026,waymo llc,no,light vehicle,street,stopped,clear,,yes,0.0,2024.0,21.0,2,1.0,1.0
+30270-13957,2026,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,15.0,2,1.0,1.0
+30270-13958,2026,waymo llc,no,light vehicle,,proceeding straight,partly cloudy,no,yes,9.0,2024.0,11.0,1,1.0,1.0
+30270-13973,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,23.0,2024.0,14.0,1,1.0,1.0
+30270-13975,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,12.0,2024.0,17.0,2,1.0,1.0
+30270-13976,2026,waymo llc,no,light vehicle,intersection,stopped,cloudy,no,yes,0.0,2021.0,7.0,2,1.0,1.0
+30270-13977,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,9.0,2,1.0,1.0
+30270-13978,2026,waymo llc,no,light vehicle,street,,clear,no,yes,0.0,2024.0,7.0,2,1.0,1.0
+30270-13979,2026,waymo llc,no,light vehicle,street,,clear,no,yes,0.0,2024.0,21.0,1,1.0,1.0
+30270-13980,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,0.0,2024.0,10.0,2,1.0,1.0
+30270-13981,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,,2,1.0,1.0
+30270-13982,2026,waymo llc,no,,street,proceeding straight,clear,no,yes,20.0,2024.0,,2,,
+30270-13983,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,10.0,2024.0,0.0,2,1.0,1.0
+30270-13985,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2021.0,,2,1.0,1.0
+30270-13998,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,7.0,2024.0,14.0,2,1.0,1.0
+30270-13999,2026,waymo llc,no,heavy vehicle,street,,clear,no,yes,7.0,2021.0,7.0,2,1.0,1.0
+30270-14000,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,1.0,2024.0,20.0,2,1.0,1.0
+30270-14001,2026,waymo llc,yes,light vehicle,street,stopped,clear,,yes,0.0,2024.0,22.0,2,1.0,1.0
+30270-14002,2026,,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,4.0,2,1.0,1.0
+30270-14003,2026,waymo llc,yes,light vehicle,street,parked,clear,,yes,0.0,2024.0,23.0,2,1.0,1.0
+30270-14004,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,10.0,2,1.0,1.0
+30270-14005,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,10.0,2,1.0,1.0
+30270-14006,2026,waymo llc,no,heavy vehicle,street,,clear,no,yes,0.0,2024.0,14.0,2,1.0,1.0
+30270-14007,2026,waymo llc,no,,street,stopped,clear,no,yes,0.0,2024.0,22.0,2,1.0,1.0
+30270-14008,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,3.0,2,1.0,1.0
+30270-14009,2026,waymo llc,no,light vehicle,,making left turn,clear,,yes,9.0,2024.0,9.0,2,1.0,1.0
+30270-14011,2026,waymo llc,no,light vehicle,intersection,proceeding straight,cloudy,no,yes,17.0,2024.0,21.0,2,1.0,1.0
+30270-14012,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,1.0,2,1.0,1.0
+30270-14024,2026,waymo llc,no,fixed object/animal,,,rain,no,yes,3.0,2024.0,18.0,2,1.0,0.0
+30270-14025,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,6.0,1,1.0,1.0
+30270-14027,2026,waymo llc,no,light vehicle,street,stopped,rain,,yes,0.0,2024.0,18.0,2,1.0,1.0
+30270-14029,2026,waymo llc,no,other/unknown,street,proceeding straight,cloudy,no,yes,28.0,2024.0,15.0,2,1.0,
+30270-14044,2026,waymo llc,no,light vehicle,street,,clear,no,yes,3.0,2024.0,17.0,2,1.0,1.0
+30270-14045,2026,waymo llc,no,heavy vehicle,street,stopped,,no,yes,0.0,2024.0,13.0,2,1.0,1.0
+30270-14046,2026,waymo llc,no,heavy vehicle,street,stopped,cloudy,,yes,0.0,2025.0,20.0,2,1.0,1.0
+30270-14047,2026,waymo llc,no,other/unknown,street,stopped,cloudy,no,yes,0.0,2024.0,19.0,2,1.0,1.0
+30270-14048,2026,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,,0.0,2,,1.0
+30270-14073,2026,waymo llc,no,heavy vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,11.0,2,1.0,1.0
+30270-14074,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,,2,1.0,1.0
+30270-14075,2026,waymo llc,yes,light vehicle,intersection,parked,,no,yes,0.0,2021.0,2.0,2,1.0,1.0
+30270-14076,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,16.0,2024.0,12.0,2,1.0,1.0
+30270-14077,2026,waymo llc,no,light vehicle,street,stopped,rain,no,yes,0.0,2021.0,16.0,2,1.0,1.0
+30270-14078,2026,waymo llc,no,,intersection,making left turn,clear,,yes,1.0,2024.0,12.0,2,1.0,1.0
+30270-14079,2026,waymo llc,no,light vehicle,street,proceeding straight,rain,no,yes,20.0,2024.0,20.0,2,1.0,1.0
+30270-14080,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,14.0,2024.0,14.0,2,1.0,1.0
+30270-14081,2026,waymo llc,no,light vehicle,street,stopped,rain,no,yes,0.0,2024.0,23.0,2,1.0,1.0
+30270-14091,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,21.0,2,1.0,1.0
+30270-14093,2026,waymo llc,yes,light vehicle,street,stopped,clear,,yes,0.0,2024.0,21.0,2,1.0,1.0
+30270-14096,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,32.0,,22.0,2,1.0,
+30270-14097,2026,waymo llc,no,light vehicle,intersection,stopped,cloudy,no,yes,0.0,2024.0,13.0,2,1.0,1.0
+30270-14098,2026,waymo llc,no,light vehicle,intersection,proceeding straight,rain,no,yes,1.0,2024.0,18.0,2,1.0,1.0
+30270-14099,2026,waymo llc,no,light vehicle,,stopped,cloudy,no,yes,0.0,2024.0,13.0,2,1.0,1.0
+30270-14118,2026,waymo llc,no,other/unknown,street,stopped,partly cloudy,no,yes,0.0,2024.0,14.0,2,1.0,1.0
+30270-14119,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,43.0,2024.0,22.0,2,1.0,1.0
+30270-14140,2026,waymo llc,no,,street,parked,clear,no,yes,0.0,2024.0,22.0,2,1.0,1.0
+30270-14141,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,18.0,2,,1.0
+30270-14143,2026,waymo llc,no,light vehicle,street,stopped,rain,no,yes,0.0,2024.0,19.0,2,1.0,1.0
+30270-14144,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,,2,1.0,1.0
+30270-14146,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,18.0,2024.0,2.0,2,1.0,1.0
+30270-14149,2026,waymo llc,no,light vehicle,intersection,stopped,,no,yes,,2024.0,,2,1.0,1.0
+30270-14151,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,16.0,2024.0,2.0,2,1.0,1.0
+30270-14153,2026,waymo llc,no,light vehicle,intersection,stopped,clear,yes,yes,0.0,2025.0,2.0,2,1.0,1.0
+30270-14168,2026,waymo llc,no,light vehicle,street,,rain,,yes,0.0,2024.0,21.0,2,1.0,1.0
+30270-14169,2026,waymo llc,no,light vehicle,,changing lanes,cloudy,no,yes,11.0,2024.0,14.0,2,1.0,1.0
+30270-14171,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,,12.0,2,1.0,1.0
+30270-14172,2026,waymo llc,no,fixed object/animal,parking lot,proceeding straight,,no,yes,2.0,2024.0,21.0,2,1.0,0.0
+30270-14173,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,35.0,2024.0,13.0,2,1.0,1.0
+30270-14174,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,12.0,2,1.0,1.0
+30270-14175,2026,,no,light vehicle,parking lot,stopped,clear,no,yes,0.0,2024.0,19.0,2,1.0,1.0
+30270-14195,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,13.0,2,1.0,1.0
+30270-14196,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,7.0,2024.0,23.0,3,1.0,1.0
+30270-14197,2026,waymo llc,no,light vehicle,,stopped,clear,yes,yes,0.0,2024.0,2.0,3,2.0,1.0
+30270-14198,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,3.0,2,1.0,1.0
+30270-14199,2026,waymo llc,no,heavy vehicle,intersection,making right turn,clear,,yes,4.0,2024.0,13.0,2,1.0,1.0
+30270-14201,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,13.0,2,1.0,1.0
+30270-14204,2026,waymo llc,no,light vehicle,street,proceeding straight,cloudy,no,yes,4.0,2024.0,6.0,3,1.0,1.0
+30270-14220,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,,2024.0,,3,1.0,1.0
+30270-14225,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,2.0,2,1.0,1.0
+30270-14227,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,no,yes,12.0,2024.0,,3,1.0,1.0
+30270-14231,2026,,no,light vehicle,intersection,proceeding straight,clear,no,yes,23.0,2024.0,20.0,3,1.0,1.0
+30270-14232,2026,waymo llc,yes,vulnerable road user,street,stopped,clear,no,yes,0.0,2024.0,17.0,3,1.0,0.0
+30270-14233,2026,waymo llc,no,light vehicle,,parked,cloudy,no,yes,0.0,2024.0,8.0,3,1.0,1.0
+30270-14234,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,20.0,3,1.0,1.0
+30270-14237,2026,waymo llc,no,,street,stopped,partly cloudy,no,yes,0.0,2024.0,8.0,3,1.0,1.0
+30270-14239,2026,waymo llc,no,light vehicle,,proceeding straight,clear,no,yes,2.0,2024.0,9.0,3,1.0,1.0
+30270-14240,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,15.0,3,1.0,1.0
+30270-14243,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,16.0,2024.0,0.0,2,1.0,1.0
+30270-14244,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,3.0,3,1.0,1.0
+30270-14246,2026,waymo llc,yes,light vehicle,,stopped,clear,no,yes,0.0,2024.0,5.0,3,1.0,1.0
+30270-14265,2026,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,22.0,3,1.0,1.0
+30270-14266,2026,waymo llc,no,light vehicle,street,stopped,,no,yes,,2024.0,9.0,3,1.0,1.0
+30270-14267,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,18.0,3,1.0,1.0
+30270-14268,2026,waymo llc,no,light vehicle,street,stopped,rain,no,yes,0.0,2024.0,11.0,3,1.0,1.0
+30270-14269,2026,waymo llc,no,light vehicle,,proceeding straight,,,yes,12.0,2024.0,16.0,3,1.0,1.0
+30270-14270,2026,waymo llc,no,,parking lot,parked,clear,no,yes,0.0,2024.0,13.0,3,1.0,1.0
+30270-14271,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,6.0,3,1.0,1.0
+30270-14272,2026,waymo llc,no,light vehicle,street,parked,partly cloudy,no,yes,0.0,2024.0,15.0,3,1.0,1.0
+30270-14274,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,19.0,,1.0,3,,1.0
+30270-14287,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,5.0,2024.0,21.0,3,1.0,1.0
+30270-14289,2026,waymo llc,no,light vehicle,street,proceeding straight,,no,yes,14.0,2024.0,6.0,3,1.0,1.0
+30270-14290,2026,waymo llc,no,heavy vehicle,street,changing lanes,clear,no,yes,,,,3,1.0,1.0
+30270-14294,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,16.0,3,,1.0
+30270-14295,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,12.0,3,1.0,1.0
+30270-14296,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,39.0,2024.0,23.0,3,1.0,1.0
+30270-14297,2026,waymo llc,no,light vehicle,intersection,making left turn,clear,no,yes,19.0,,20.0,3,1.0,1.0
+30270-14298,2026,,no,,street,proceeding straight,clear,no,yes,28.0,2024.0,2.0,3,1.0,1.0
+30270-14299,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,10.0,3,1.0,1.0
+30270-14300,2026,waymo llc,no,heavy vehicle,street,stopped,partly cloudy,no,yes,0.0,2021.0,13.0,3,1.0,1.0
+30270-14301,2026,,no,light vehicle,street,changing lanes,clear,no,yes,4.0,2024.0,12.0,3,1.0,1.0
+30270-14304,2026,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2024.0,10.0,2,1.0,1.0
+30270-14305,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,2.0,2024.0,22.0,3,1.0,1.0
+30270-14310,2026,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,,13.0,3,1.0,1.0
+30270-14313,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,9.0,3,1.0,1.0
+30270-14329,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,19.0,3,1.0,1.0
+30270-14330,2026,waymo llc,yes,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,13.0,3,1.0,1.0
+30270-14331,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,no,yes,30.0,2024.0,9.0,3,1.0,1.0
+30270-14332,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,18.0,3,1.0,1.0
+30270-14333,2026,waymo llc,no,light vehicle,street,,clear,no,yes,0.0,2024.0,4.0,3,2.0,1.0
+30270-14334,2026,waymo llc,no,light vehicle,parking lot,proceeding straight,clear,no,yes,3.0,2024.0,9.0,3,1.0,1.0
+30270-14335,2026,waymo llc,no,,street,passing,clear,no,yes,3.0,2024.0,6.0,3,1.0,1.0
+30270-14336,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,22.0,3,1.0,1.0
+30270-14337,2026,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2024.0,17.0,3,1.0,1.0
+30270-14343,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2021.0,13.0,3,,1.0
+30270-14344,2026,waymo llc,no,,street,,clear,no,yes,18.0,2024.0,5.0,3,1.0,0.0
+30270-14345,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,no,yes,33.0,2024.0,9.0,3,1.0,1.0
+30270-14346,2026,waymo llc,no,,street,passing,partly cloudy,no,yes,12.0,2024.0,15.0,3,1.0,1.0
+30270-14348,2026,,no,light vehicle,street,proceeding straight,clear,no,yes,22.0,2024.0,15.0,3,1.0,1.0
+30270-14349,2026,waymo llc,no,light vehicle,street,,clear,,yes,14.0,2024.0,8.0,3,1.0,1.0
+30270-14350,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,,21.0,3,1.0,1.0
+30270-14351,2026,waymo llc,no,light vehicle,street,passing,clear,no,yes,5.0,,22.0,3,1.0,1.0
+30270-14352,2026,waymo llc,no,heavy vehicle,street,,clear,no,yes,,2024.0,13.0,3,1.0,1.0
+30270-14354,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,23.0,3,1.0,1.0
+30270-14355,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,1.0,2024.0,12.0,3,1.0,1.0
+30270-14383,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,5.0,3,1.0,1.0
+30270-14384,2026,waymo llc,no,fixed object/animal,parking lot,making left turn,clear,,yes,9.0,2024.0,7.0,3,1.0,0.0
+30270-14385,2026,waymo llc,no,fixed object/animal,parking lot,proceeding straight,clear,no,yes,6.0,2024.0,6.0,3,2.0,0.0
+30270-14387,2026,waymo llc,no,other/unknown,,stopped,clear,no,yes,0.0,2024.0,13.0,3,1.0,1.0
+30270-14389,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,4.0,2024.0,7.0,3,1.0,1.0
+30270-14390,2026,waymo llc,no,light vehicle,street,stopped,clear,,yes,0.0,2024.0,22.0,3,1.0,1.0
+30270-14391,2026,waymo llc,no,light vehicle,street,,clear,no,yes,0.0,2025.0,11.0,3,1.0,1.0
+30270-14420,2026,waymo llc,no,heavy vehicle,parking lot,stopped,clear,no,yes,,2024.0,7.0,3,1.0,1.0
+30270-14421,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,14.0,3,1.0,1.0
+30270-14422,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,20.0,2024.0,22.0,3,1.0,1.0
+30270-14423,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,,2024.0,22.0,3,2.0,1.0
+30270-14424,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,12.0,2024.0,3.0,3,1.0,1.0
+30270-14425,2026,waymo llc,no,other/unknown,street,stopped,clear,no,yes,0.0,2024.0,20.0,3,,1.0
+30270-14426,2026,waymo llc,no,heavy vehicle,street,passing,clear,no,yes,1.0,2024.0,7.0,3,1.0,1.0
+30270-14438,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,no,yes,1.0,2021.0,10.0,3,1.0,1.0
+30270-14439,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2025.0,7.0,3,1.0,1.0
+30270-14440,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,13.0,2024.0,7.0,3,1.0,1.0
+30270-14441,2026,waymo llc,no,,street,proceeding straight,clear,no,yes,9.0,2024.0,21.0,3,1.0,
+30270-14449,2026,,no,,street,proceeding straight,clear,no,yes,40.0,2024.0,12.0,3,1.0,1.0
+30270-14450,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,,8.0,3,1.0,1.0
+30270-14453,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,1.0,2024.0,,3,1.0,1.0
+30270-14454,2026,waymo llc,no,,,changing lanes,clear,no,yes,7.0,2024.0,20.0,3,1.0,1.0
+30270-14455,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,5.0,2024.0,2.0,3,1.0,1.0
+30270-14456,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,20.0,3,1.0,1.0
+30270-14457,2026,waymo llc,no,heavy vehicle,highway / freeway,changing lanes,partly cloudy,yes,yes,2.0,2024.0,17.0,3,1.0,1.0
+30270-14476,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,17.0,3,1.0,1.0
+30270-14477,2026,waymo llc,no,heavy vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,17.0,3,1.0,1.0
+30270-14478,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,4.0,2024.0,7.0,3,1.0,1.0
+30270-14479,2026,waymo llc,no,other/unknown,street,proceeding straight,partly cloudy,no,yes,13.0,2024.0,9.0,3,1.0,
+30270-14480,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,,11.0,3,1.0,1.0
+30270-14481,2026,waymo llc,yes,light vehicle,street,proceeding straight,,no,yes,1.0,2024.0,20.0,3,1.0,1.0
+30270-14482,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,14.0,3,1.0,1.0
+30270-14483,2026,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,,,3,1.0,1.0
+30270-14484,2026,waymo llc,no,,street,stopped,partly cloudy,no,yes,0.0,2024.0,17.0,3,2.0,1.0
+30270-14485,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,35.0,2024.0,20.0,3,1.0,1.0
+30270-14486,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,22.0,3,1.0,1.0
+30270-14488,2026,waymo llc,no,light vehicle,,stopped,clear,no,yes,0.0,2024.0,23.0,3,1.0,1.0
+30270-14490,2026,waymo llc,no,other/unknown,,proceeding straight,cloudy,no,yes,10.0,,7.0,3,1.0,
+30270-14491,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,16.0,2021.0,16.0,3,1.0,1.0
+30270-14492,2026,waymo llc,no,light vehicle,highway / freeway,proceeding straight,clear,no,yes,3.0,2024.0,1.0,3,1.0,1.0
+30270-14493,2026,waymo llc,no,light vehicle,street,,clear,no,yes,0.0,2024.0,1.0,3,1.0,1.0
+30270-14494,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,1.0,2024.0,19.0,3,1.0,1.0
+30270-14495,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,38.0,2024.0,20.0,3,,1.0
+30270-14496,2026,waymo llc,no,light vehicle,street,proceeding straight,cloudy,,yes,3.0,2024.0,17.0,3,1.0,1.0
+30270-14497,2026,waymo llc,yes,,street,proceeding straight,,yes,yes,17.0,2021.0,12.0,3,1.0,1.0
+30270-14498,2026,waymo llc,no,light vehicle,street,proceeding straight,,,yes,4.0,2024.0,18.0,3,1.0,1.0
+30270-14505,2026,waymo llc,no,light vehicle,,proceeding straight,cloudy,no,yes,35.0,2024.0,7.0,3,1.0,1.0
+30270-14506,2026,waymo llc,no,light vehicle,street,making right turn,clear,no,yes,3.0,2024.0,3.0,3,1.0,1.0
+30270-14507,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,11.0,3,1.0,1.0
+30270-14510,2026,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,,3,1.0,1.0
+30270-14511,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,17.0,3,1.0,1.0
+30270-14512,2026,,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,5.0,3,1.0,1.0
+30270-14513,2026,waymo llc,no,heavy vehicle,street,proceeding straight,partly cloudy,no,yes,15.0,2024.0,16.0,4,1.0,1.0
+30270-14514,2026,waymo llc,no,fixed object/animal,street,lane / road departure,clear,no,yes,20.0,2024.0,15.0,3,1.0,0.0
+30270-14516,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,6.0,4,1.0,1.0
+30270-14520,2026,,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,23.0,4,1.0,1.0
+30270-14537,2026,,no,heavy vehicle,street,,clear,no,yes,12.0,2024.0,8.0,4,1.0,1.0
+30270-14556,2026,waymo llc,no,light vehicle,street,changing lanes,partly cloudy,no,yes,11.0,2024.0,14.0,4,1.0,1.0
+30270-14557,2026,waymo llc,no,light vehicle,intersection,making left turn,clear,no,yes,10.0,2024.0,2.0,4,1.0,1.0
+30270-14558,2026,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2024.0,11.0,3,1.0,1.0
+30270-14559,2026,waymo llc,no,light vehicle,street,proceeding straight,cloudy,no,yes,2.0,2024.0,7.0,4,1.0,1.0
+30270-14560,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,,6.0,4,1.0,1.0
+30270-14563,2026,waymo llc,no,light vehicle,street,,partly cloudy,no,yes,0.0,2021.0,11.0,4,1.0,1.0
+30270-14565,2026,waymo llc,no,light vehicle,,proceeding straight,clear,no,yes,26.0,2024.0,7.0,4,1.0,1.0
+30270-14566,2026,waymo llc,no,light vehicle,intersection,making left turn,clear,no,yes,17.0,2024.0,22.0,3,,1.0
+30270-14575,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,8.0,4,1.0,1.0
+30270-14576,2026,waymo llc,no,,street,proceeding straight,clear,,yes,2.0,2024.0,16.0,4,1.0,1.0
+30270-14577,2026,waymo llc,no,light vehicle,street,backing,clear,no,yes,1.0,,19.0,3,1.0,1.0
+30270-14578,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,12.0,4,1.0,1.0
+30270-14579,2026,waymo llc,no,,street,stopped,clear,no,yes,0.0,2024.0,18.0,4,1.0,1.0
+30270-14580,2026,,no,fixed object/animal,street,proceeding straight,clear,no,yes,10.0,2024.0,20.0,4,1.0,0.0
+30270-14581,2026,waymo llc,no,light vehicle,street,proceeding straight,,no,yes,25.0,2024.0,19.0,4,1.0,1.0
+30270-14582,2026,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2021.0,15.0,4,1.0,1.0
+30270-14583,2026,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,15.0,,12.0,4,1.0,
+30270-14584,2026,,no,light vehicle,intersection,proceeding straight,,yes,yes,,2021.0,2.0,4,1.0,1.0
+30270-14585,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,12.0,4,,1.0
+30270-14586,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,4.0,2024.0,11.0,4,1.0,1.0
+30270-14587,2026,waymo llc,no,,street,stopped,,no,yes,0.0,,11.0,4,1.0,1.0
+30270-14617,2026,waymo llc,no,light vehicle,,stopped,clear,no,yes,0.0,2024.0,23.0,4,1.0,1.0
+30270-14618,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,2.0,2024.0,21.0,4,4.0,3.0
+30270-14619,2026,waymo llc,yes,light vehicle,street,proceeding straight,cloudy,no,yes,1.0,2024.0,14.0,4,1.0,1.0
+30270-14620,2026,,no,heavy vehicle,street,,clear,no,yes,0.0,2024.0,10.0,4,1.0,1.0
+30270-14621,2026,waymo llc,no,light vehicle,intersection,making left turn,clear,no,yes,1.0,2024.0,21.0,4,1.0,1.0
+30270-14623,2026,waymo llc,no,light vehicle,street,,clear,no,yes,4.0,2024.0,16.0,4,1.0,1.0
+30270-14625,2026,waymo llc,yes,light vehicle,street,proceeding straight,cloudy,no,yes,4.0,2024.0,19.0,3,1.0,1.0
+30270-14626,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,5.0,2024.0,1.0,4,1.0,1.0
+30270-14627,2026,waymo llc,yes,light vehicle,street,,,,yes,1.0,2024.0,8.0,4,1.0,1.0
+30270-14628,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,1.0,2024.0,21.0,4,1.0,1.0
+30270-14629,2026,waymo llc,no,other/unknown,highway / freeway,proceeding straight,clear,no,yes,63.0,2024.0,18.0,4,1.0,
+30270-14640,2026,waymo llc,no,light vehicle,highway / freeway,proceeding straight,cloudy,no,yes,35.0,2024.0,8.0,4,1.0,1.0
+30270-14644,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,18.0,2024.0,3.0,4,1.0,1.0
+30270-14645,2026,waymo llc,no,light vehicle,intersection,,cloudy,no,yes,19.0,2024.0,15.0,4,1.0,1.0
+30270-14660,2026,waymo llc,yes,light vehicle,street,parked,clear,no,yes,0.0,2024.0,23.0,4,1.0,1.0
+30270-14661,2026,waymo llc,no,other/unknown,street,proceeding straight,partly cloudy,no,yes,5.0,2024.0,10.0,4,1.0,
+30270-14666,2026,waymo llc,no,,parking lot,,cloudy,no,yes,8.0,2024.0,14.0,4,,
+30270-14667,2026,waymo llc,no,light vehicle,street,stopped,clear,,yes,0.0,2024.0,17.0,4,1.0,1.0
+30270-14701,2026,waymo llc,yes,light vehicle,intersection,proceeding straight,partly cloudy,no,yes,15.0,2024.0,11.0,4,1.0,1.0
+30270-14702,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,yes,yes,5.0,2025.0,23.0,4,2.0,1.0
+30270-14704,2026,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,2.0,4,,1.0
+30270-14705,2026,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,35.0,2024.0,,4,,
+30270-14706,2026,waymo llc,no,light vehicle,street,stopped,rain,no,yes,,2024.0,0.0,4,1.0,1.0
+30270-14707,2026,waymo llc,no,light vehicle,,proceeding straight,clear,,yes,12.0,2025.0,21.0,4,1.0,1.0
+30270-14708,2026,waymo llc,no,light vehicle,,,clear,no,yes,0.0,2024.0,,4,1.0,1.0
+30270-14709,2026,waymo llc,no,light vehicle,street,making left turn,clear,no,yes,1.0,2024.0,23.0,4,1.0,1.0
+30270-14710,2026,waymo llc,no,light vehicle,street,parked,,no,yes,0.0,2024.0,11.0,4,1.0,1.0
+30270-14711,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,10.0,4,1.0,1.0
+30270-14712,2026,waymo llc,no,light vehicle,street,stopped,rain,no,yes,0.0,2024.0,,4,1.0,1.0
+30270-14713,2026,waymo llc,no,,street,stopped,partly cloudy,no,yes,,2024.0,18.0,4,1.0,1.0
+30270-14714,2026,waymo llc,no,heavy vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,10.0,4,1.0,1.0
+30270-14715,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,2.0,2024.0,13.0,4,1.0,1.0
+30270-14716,2026,waymo llc,no,light vehicle,street,changing lanes,cloudy,no,yes,3.0,2024.0,15.0,4,1.0,1.0
+30270-14717,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,22.0,4,1.0,1.0
+30270-14733,2026,waymo llc,no,other/unknown,parking lot,making left turn,partly cloudy,no,yes,8.0,2024.0,16.0,4,1.0,
+30270-14734,2026,waymo llc,no,light vehicle,street,stopped,rain,no,yes,0.0,2024.0,20.0,4,1.0,1.0
+30270-14735,2026,waymo llc,no,light vehicle,parking lot,proceeding straight,rain,no,yes,2.0,2024.0,19.0,4,1.0,1.0
+30270-14736,2026,waymo llc,no,light vehicle,street,,clear,,yes,18.0,2024.0,3.0,4,1.0,1.0
+30270-14737,2026,waymo llc,no,light vehicle,highway / freeway,stopped,clear,no,yes,0.0,2024.0,15.0,4,1.0,1.0
+30270-14738,2026,waymo llc,no,light vehicle,parking lot,parked,clear,no,yes,0.0,2024.0,2.0,4,1.0,1.0
+30270-14773,2026,,no,light vehicle,intersection,making left turn,clear,no,yes,17.0,2024.0,,4,1.0,1.0
+30270-14803,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,,20.0,4,1.0,1.0
+30270-14804,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,27.0,,15.0,4,2.0,1.0
+30270-14805,2026,waymo llc,yes,vulnerable road user,street,stopped,clear,,yes,0.0,2024.0,20.0,4,1.0,1.0
+30270-14806,2026,,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,21.0,4,1.0,1.0
+30270-14807,2026,waymo llc,no,other/unknown,parking lot,making left turn,cloudy,no,yes,9.0,,12.0,4,1.0,
+30270-14809,2026,waymo llc,no,heavy vehicle,street,parked,clear,no,yes,0.0,2024.0,14.0,4,1.0,1.0
+30270-14810,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,11.0,4,1.0,1.0
+30270-14811,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,14.0,4,1.0,1.0
+30270-14826,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,5.0,4,1.0,1.0
+30270-14827,2026,waymo llc,no,heavy vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,12.0,4,1.0,1.0
+30270-14828,2026,waymo llc,no,fixed object/animal,street,proceeding straight,clear,no,yes,6.0,2024.0,12.0,4,1.0,0.0
+30270-14829,2026,waymo llc,yes,light vehicle,street,parked,clear,no,yes,0.0,2024.0,21.0,4,1.0,1.0
+30270-14831,2026,waymo llc,no,other/unknown,street,proceeding straight,clear,,yes,19.0,2024.0,21.0,4,1.0,
+30270-14832,2026,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,1.0,4,1.0,1.0
+30270-14833,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,0.0,4,1.0,1.0
+30270-14834,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,9.0,2024.0,21.0,4,1.0,1.0
+30270-14844,2026,waymo llc,no,light vehicle,street,,partly cloudy,no,yes,,,15.0,4,1.0,1.0
+30270-14845,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,,4,1.0,1.0
+30270-14846,2026,waymo llc,no,light vehicle,highway / freeway,proceeding straight,clear,no,yes,65.0,2024.0,10.0,4,1.0,1.0
+30270-14847,2026,waymo llc,no,,intersection,proceeding straight,clear,no,yes,18.0,2024.0,15.0,4,1.0,1.0
+30270-14848,2026,waymo llc,no,heavy vehicle,street,parked,clear,no,yes,0.0,2024.0,,4,1.0,1.0
+30270-14849,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,3.0,4,1.0,1.0
+30270-14850,2026,waymo llc,no,heavy vehicle,intersection,backing,clear,,yes,1.0,2024.0,5.0,4,1.0,1.0
+30270-14856,2026,waymo llc,no,heavy vehicle,street,stopped,cloudy,,yes,0.0,2024.0,18.0,4,1.0,1.0
+30270-14882,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,12.0,4,1.0,1.0
+30270-14887,2026,waymo llc,no,,intersection,proceeding straight,clear,,yes,9.0,,21.0,4,1.0,
+30270-14888,2026,waymo llc,yes,light vehicle,intersection,making left turn,clear,no,yes,11.0,2024.0,21.0,4,2.0,1.0
+30270-14889,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,,,4,1.0,1.0
+30270-14890,2026,waymo llc,no,light vehicle,street,passing,clear,no,yes,7.0,2024.0,21.0,5,1.0,1.0
+30270-14891,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,,4,1.0,1.0
+30270-14893,2026,waymo llc,no,light vehicle,intersection,stopped,cloudy,no,yes,0.0,2024.0,15.0,4,1.0,1.0
+30270-14894,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,2.0,5,1.0,1.0
+30270-14895,2026,waymo llc,no,light vehicle,street,,cloudy,no,yes,0.0,2024.0,23.0,4,1.0,1.0
+30270-14896,2026,waymo llc,no,light vehicle,,stopped,cloudy,no,yes,0.0,2024.0,4.0,4,1.0,1.0
+30270-14897,2026,waymo llc,no,,intersection,stopped,clear,no,yes,0.0,2024.0,14.0,4,1.0,1.0
+30270-14901,2026,waymo llc,no,fixed object/animal,traffic circle,proceeding straight,clear,no,yes,14.0,2024.0,6.0,4,,0.0
+30270-14903,2026,,no,light vehicle,,stopped,partly cloudy,no,yes,0.0,2024.0,15.0,4,1.0,1.0
+30270-14905,2026,waymo llc,no,light vehicle,street,proceeding straight,,no,yes,1.0,2024.0,8.0,4,1.0,1.0
+30270-14907,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,1.0,2024.0,16.0,4,1.0,1.0
+30270-14908,2026,waymo llc,no,light vehicle,street,parked,,no,yes,0.0,2024.0,21.0,5,1.0,1.0
+30270-14927,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,no,yes,7.0,2024.0,14.0,5,1.0,1.0
+30270-14928,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,1.0,4,1.0,1.0
+30270-14929,2026,waymo llc,no,light vehicle,street,changing lanes,clear,no,yes,25.0,2024.0,,4,1.0,1.0
+30270-14930,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,1.0,2024.0,17.0,4,1.0,1.0
+30270-14931,2026,waymo llc,no,,street,parked,clear,no,yes,0.0,2024.0,20.0,4,1.0,1.0
+30270-14932,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,15.0,4,1.0,1.0
+30270-14933,2026,waymo llc,no,other/unknown,intersection,,,no,yes,36.0,2024.0,,4,1.0,
+30270-14934,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,0.0,4,,1.0
+30270-14935,2026,waymo llc,no,,street,proceeding straight,,no,yes,21.0,2024.0,8.0,4,,1.0
+30270-14936,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,7.0,4,1.0,1.0
+30270-14937,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,0.0,4,1.0,1.0
+30270-14939,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,2.0,,15.0,5,1.0,1.0
+30270-14940,2026,waymo llc,no,heavy vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,15.0,4,1.0,1.0
+30270-14941,2026,,no,fixed object/animal,traffic circle,making left turn,clear,yes,yes,21.0,2025.0,11.0,4,1.0,0.0
+30270-14942,2026,waymo llc,no,other/unknown,parking lot,making right turn,,no,yes,7.0,2024.0,11.0,5,1.0,
+30270-14943,2026,waymo llc,no,other/unknown,,proceeding straight,,no,yes,32.0,2024.0,23.0,4,1.0,
+30270-14944,2026,waymo llc,no,,,proceeding straight,clear,no,yes,2.0,2024.0,16.0,4,1.0,1.0
+30270-14945,2026,,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,12.0,5,1.0,1.0
+30270-14976,2026,waymo llc,no,fixed object/animal,street,proceeding straight,clear,no,yes,17.0,2024.0,21.0,5,1.0,0.0
+30270-14977,2026,waymo llc,no,light vehicle,,proceeding straight,cloudy,no,yes,8.0,2024.0,10.0,5,1.0,1.0
+30270-14978,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,38.0,2024.0,14.0,5,1.0,1.0
+30270-14979,2026,waymo llc,no,light vehicle,intersection,proceeding straight,partly cloudy,yes,yes,6.0,2021.0,15.0,5,,1.0
+30270-14980,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,,yes,,,3.0,5,1.0,2.0
+30270-14981,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,21.0,5,,1.0
+30270-14982,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,0.0,5,1.0,1.0
+30270-14984,2026,waymo llc,no,light vehicle,intersection,making right turn,clear,no,yes,13.0,2024.0,12.0,5,1.0,1.0
+30270-14986,2026,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,20.0,5,2.0,2.0
+30270-14987,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,5.0,5,1.0,1.0
+30270-14988,2026,,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,23.0,5,1.0,1.0
+30270-14989,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,16.0,5,1.0,1.0
+30270-14992,2026,waymo llc,no,light vehicle,street,making right turn,clear,no,yes,3.0,2024.0,7.0,5,1.0,1.0
+30270-15002,2026,waymo llc,no,fixed object/animal,intersection,proceeding straight,clear,,yes,28.0,2024.0,13.0,5,1.0,0.0
+30270-15009,2026,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2024.0,22.0,5,1.0,1.0
+30270-15011,2026,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,9.0,5,1.0,1.0
+30270-15012,2026,waymo llc,no,light vehicle,parking lot,proceeding straight,,,yes,10.0,2024.0,19.0,5,1.0,1.0
+30270-15013,2026,waymo llc,no,light vehicle,,making left turn,partly cloudy,no,yes,10.0,2024.0,10.0,5,1.0,1.0
+30270-15014,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,2.0,2024.0,22.0,5,1.0,1.0
+30270-15015,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,19.0,5,1.0,1.0
+30270-15020,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,,18.0,5,1.0,1.0
+30270-15021,2026,waymo llc,no,heavy vehicle,street,parked,clear,no,yes,0.0,2024.0,12.0,5,1.0,1.0
+30270-15022,2026,waymo llc,,light vehicle,,making right turn,partly cloudy,no,yes,2.0,2024.0,12.0,5,1.0,1.0
+30270-15023,2026,waymo llc,no,,intersection,stopped,clear,no,yes,0.0,2024.0,18.0,5,1.0,1.0
+30270-15024,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,no,yes,3.0,2024.0,15.0,5,1.0,1.0
+30270-15025,2026,waymo llc,no,heavy vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,20.0,5,1.0,1.0
+30270-15029,2026,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,2.0,2024.0,0.0,5,1.0,
+30270-15030,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,16.0,5,1.0,1.0
+30270-15067,2026,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2024.0,5.0,5,1.0,1.0
+30270-15068,2026,waymo llc,no,light vehicle,parking lot,stopped,cloudy,no,yes,0.0,2024.0,2.0,5,1.0,1.0
+30270-15069,2026,waymo llc,no,vulnerable road user,,proceeding straight,partly cloudy,no,yes,4.0,2024.0,15.0,5,1.0,1.0
+30270-15070,2026,waymo llc,yes,light vehicle,street,lane / road departure,cloudy,yes,yes,20.0,2025.0,6.0,5,1.0,1.0
+30270-15071,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,8.0,2024.0,10.0,5,1.0,1.0
+30270-15073,2026,waymo llc,no,,intersection,stopped,partly cloudy,no,yes,,2024.0,14.0,5,1.0,1.0
+30270-15075,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,18.0,5,1.0,1.0
+30270-15076,2026,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,20.0,2024.0,22.0,5,1.0,
+30270-15095,2026,waymo llc,no,light vehicle,street,,partly cloudy,no,yes,1.0,2024.0,15.0,5,1.0,1.0
+30270-15096,2026,,,light vehicle,street,proceeding straight,clear,no,yes,3.0,2024.0,23.0,5,1.0,1.0
+30270-15097,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,23.0,5,1.0,1.0
+30270-15098,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,16.0,5,1.0,1.0
+30270-15101,2026,waymo llc,no,,,,clear,no,yes,9.0,2024.0,12.0,5,1.0,
+30270-15102,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,1.0,2024.0,,5,1.0,1.0
+30270-15104,2026,waymo llc,no,light vehicle,,proceeding straight,clear,no,yes,28.0,2024.0,22.0,5,1.0,1.0
+30270-15105,2026,waymo llc,yes,light vehicle,street,,clear,no,yes,0.0,2024.0,23.0,5,,1.0
+30270-15106,2026,waymo llc,no,light vehicle,street,stopped,clear,,yes,0.0,2024.0,22.0,5,1.0,1.0
+30270-15157,2026,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,45.0,2024.0,,5,1.0,
+30270-15158,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,,8.0,5,1.0,1.0
+30270-15159,2026,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,7.0,5,1.0,1.0
+30270-15160,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,7.0,5,,1.0
+30270-15172,2026,,no,heavy vehicle,street,parked,cloudy,no,yes,,2024.0,14.0,5,1.0,1.0
+30270-15173,2026,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,15.0,5,1.0,1.0
+30270-15174,2026,waymo llc,yes,,,proceeding straight,clear,no,yes,22.0,,15.0,5,1.0,1.0
+30270-15175,2026,waymo llc,no,,street,parked,clear,,yes,0.0,2024.0,2.0,5,1.0,1.0
+30270-15176,2026,waymo llc,no,light vehicle,street,proceeding straight,cloudy,no,yes,32.0,2024.0,16.0,5,1.0,1.0
+30270-15177,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,2.0,,14.0,5,1.0,1.0
+30270-15178,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,15.0,5,1.0,1.0
+30270-15179,2026,waymo llc,no,vulnerable road user,intersection,stopped,clear,no,yes,0.0,2024.0,16.0,5,1.0,1.0
+30270-15190,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,19.0,5,1.0,1.0
+30270-15191,2026,,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,21.0,5,,1.0
+30270-15192,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,,yes,1.0,2024.0,17.0,5,1.0,3.0
+30270-15193,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,,2021.0,1.0,5,1.0,1.0
+30270-15194,2026,waymo llc,no,other/unknown,street,,partly cloudy,no,yes,0.0,2024.0,17.0,5,1.0,1.0
+30270-15195,2026,,no,light vehicle,street,proceeding straight,clear,no,yes,23.0,2024.0,12.0,5,1.0,1.0
+30270-15238,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,,21.0,5,1.0,1.0
+30270-15240,2026,waymo llc,no,light vehicle,street,changing lanes,partly cloudy,no,yes,4.0,2024.0,13.0,5,1.0,1.0
+30270-15243,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,11.0,2024.0,15.0,5,1.0,1.0
+30270-15244,2026,waymo llc,no,vulnerable road user,,proceeding straight,cloudy,no,yes,12.0,2024.0,11.0,5,1.0,0.0
+30270-15245,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,0.0,5,1.0,1.0
+30270-15246,2026,waymo llc,yes,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,11.0,5,1.0,2.0
+30270-15248,2026,waymo llc,no,other/unknown,parking lot,making left turn,clear,no,yes,10.0,2024.0,20.0,5,1.0,
+30270-15249,2026,waymo llc,no,fixed object/animal,street,proceeding straight,clear,no,yes,48.0,2024.0,1.0,5,2.0,0.0
+30270-15250,2026,waymo llc,no,other/unknown,street,stopped,clear,no,yes,0.0,2024.0,1.0,5,1.0,1.0
+30270-15251,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,,5,1.0,1.0
+30270-15252,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,14.0,2024.0,2.0,5,1.0,1.0
+30270-15253,2026,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,13.0,5,1.0,1.0
+30270-15254,2026,waymo llc,no,other/unknown,,making left turn,,no,yes,9.0,2024.0,12.0,5,1.0,
+30270-15255,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,3.0,2024.0,0.0,5,1.0,1.0
+30270-15256,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,21.0,5,1.0,1.0
+30270-15257,2026,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,19.0,2024.0,15.0,5,2.0,
+30270-15259,2026,,no,light vehicle,street,stopped,cloudy,,yes,,2024.0,16.0,5,1.0,1.0
+30270-15260,2026,waymo llc,no,light vehicle,street,parked,rain,no,yes,0.0,2024.0,23.0,5,1.0,1.0
+30270-15261,2026,waymo llc,no,light vehicle,street,,clear,no,yes,0.0,2024.0,14.0,5,1.0,1.0
+30270-15262,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,12.0,5,,1.0
+30270-15263,2026,waymo llc,no,light vehicle,,stopped,partly cloudy,no,yes,,,15.0,5,1.0,1.0
+30270-15285,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,22.0,5,1.0,1.0
+30270-15287,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,16.0,5,1.0,1.0
+30270-15289,2026,waymo llc,no,light vehicle,traffic circle,stopped,,no,yes,0.0,2024.0,0.0,5,1.0,1.0
+30270-15290,2026,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,26.0,2024.0,,5,1.0,
+30270-15291,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,12.0,5,1.0,1.0
+30270-15292,2026,waymo llc,no,light vehicle,street,proceeding straight,cloudy,no,yes,1.0,2024.0,16.0,5,,1.0
+30270-15296,2026,,no,heavy vehicle,parking lot,making right turn,partly cloudy,no,yes,5.0,2024.0,17.0,6,1.0,1.0
+30270-15298,2026,waymo llc,no,heavy vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,12.0,5,1.0,1.0
+30270-15299,2026,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,9.0,5,1.0,1.0
+30270-15300,2026,waymo llc,no,heavy vehicle,street,,clear,no,yes,0.0,,,4,1.0,1.0
+30270-15301,2026,waymo llc,,vulnerable road user,street,stopped,clear,no,yes,0.0,,13.0,6,1.0,2.0
+30270-15302,2026,waymo llc,no,heavy vehicle,highway / freeway,stopped,clear,yes,yes,0.0,2021.0,20.0,5,1.0,1.0
+30270-15307,2026,,no,light vehicle,parking lot,stopped,clear,no,yes,0.0,2024.0,12.0,5,1.0,1.0
+30270-15344,2026,waymo llc,no,heavy vehicle,street,proceeding straight,clear,no,yes,3.0,2024.0,14.0,6,1.0,1.0
+30270-15346,2026,waymo llc,no,light vehicle,,backing,cloudy,no,yes,5.0,2024.0,20.0,6,2.0,2.0
+30270-15347,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,13.0,6,1.0,1.0
+30270-15348,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,,6,,1.0
+30270-15349,2026,,no,light vehicle,parking lot,parked,cloudy,no,yes,0.0,2024.0,8.0,6,1.0,1.0
+30270-15350,2026,waymo llc,no,light vehicle,street,passing,clear,no,yes,6.0,2024.0,10.0,6,1.0,1.0
+30270-15352,2026,waymo llc,no,,street,stopped,cloudy,no,yes,0.0,2024.0,4.0,6,1.0,1.0
+30270-15353,2026,,no,light vehicle,street,making left turn,clear,no,yes,2.0,2024.0,1.0,6,1.0,1.0
+30270-15356,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,32.0,2024.0,15.0,6,1.0,1.0
+30270-15358,2026,waymo llc,no,,street,proceeding straight,clear,,yes,11.0,2024.0,13.0,6,1.0,1.0
+30270-15360,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,15.0,6,1.0,1.0
+30270-15362,2026,,no,other/unknown,street,making right turn,cloudy,no,yes,8.0,2024.0,13.0,6,1.0,
+30270-15365,2026,waymo llc,no,,,stopped,clear,no,yes,0.0,2024.0,11.0,6,1.0,1.0
+30270-15374,2026,waymo llc,no,heavy vehicle,,stopped,clear,no,yes,0.0,2024.0,6.0,6,1.0,1.0
+30270-15392,2026,waymo llc,no,light vehicle,street,parked,cloudy,no,yes,0.0,2024.0,2.0,6,1.0,1.0
+30270-15393,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,16.0,6,1.0,1.0
+30270-15396,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,,yes,0.0,2024.0,9.0,6,1.0,1.0
+30270-15397,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,20.0,6,1.0,1.0
+30270-15398,2026,waymo llc,no,light vehicle,street,parked,,no,yes,0.0,2024.0,8.0,6,1.0,1.0
+30270-15401,2026,waymo llc,no,vulnerable road user,street,proceeding straight,cloudy,,yes,,2024.0,12.0,6,1.0,0.0
+30270-15403,2026,waymo llc,no,fixed object/animal,,proceeding straight,clear,no,yes,16.0,2024.0,23.0,6,1.0,0.0
+30270-15425,2026,waymo llc,no,other/unknown,parking lot,making left turn,clear,no,yes,8.0,2024.0,5.0,6,1.0,
+30270-15468,2026,waymo llc,,light vehicle,street,stopped,,no,yes,2.0,2024.0,14.0,6,1.0,1.0
+30270-15469,2026,,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,20.0,6,1.0,1.0
+30270-15470,2026,waymo llc,no,,intersection,stopped,clear,no,yes,0.0,2024.0,2.0,6,1.0,1.0
+30270-15471,2026,waymo llc,yes,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,11.0,6,1.0,1.0
+30270-15472,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,17.0,6,1.0,1.0
+30270-15473,2026,waymo llc,no,light vehicle,parking lot,stopped,cloudy,no,yes,0.0,2024.0,9.0,6,1.0,1.0
+30270-15474,2026,waymo llc,no,heavy vehicle,street,stopped,,no,yes,0.0,2024.0,14.0,6,1.0,1.0
+30270-15482,2026,waymo llc,no,light vehicle,street,proceeding straight,,no,yes,6.0,2024.0,3.0,6,1.0,1.0
+30270-15483,2026,waymo llc,no,light vehicle,street,parked,partly cloudy,no,yes,0.0,2024.0,6.0,6,1.0,1.0
+30270-15484,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,no,yes,,2024.0,16.0,6,1.0,1.0
+30270-15494,2026,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,22.0,6,1.0,1.0
+30270-15497,2026,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2024.0,23.0,6,1.0,2.0
+30270-15498,2026,waymo llc,no,light vehicle,street,making left turn,clear,no,yes,19.0,2024.0,11.0,6,1.0,1.0
+30270-15500,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,8.0,6,1.0,1.0
+30270-15502,2026,waymo llc,no,light vehicle,,stopped,clear,no,yes,0.0,2024.0,9.0,6,1.0,1.0
+30270-15503,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,12.0,6,1.0,1.0
+30270-15504,2026,waymo llc,yes,light vehicle,highway / freeway,proceeding straight,cloudy,yes,yes,1.0,2021.0,19.0,6,1.0,1.0
+30270-15505,2026,waymo llc,no,fixed object/animal,parking lot,proceeding straight,clear,no,yes,2.0,2024.0,9.0,6,1.0,0.0
+30270-15507,2026,waymo llc,no,light vehicle,street,stopped,clear,,yes,0.0,2025.0,15.0,6,1.0,1.0
+30270-15508,2026,waymo llc,no,light vehicle,street,,cloudy,no,yes,5.0,2024.0,19.0,6,1.0,1.0
+30270-15509,2026,waymo llc,no,light vehicle,,parked,partly cloudy,no,yes,0.0,2024.0,18.0,6,1.0,1.0
+30270-15510,2026,waymo llc,no,other/unknown,street,,clear,no,yes,34.0,2024.0,23.0,6,1.0,
+30270-15511,2026,waymo llc,no,heavy vehicle,street,proceeding straight,clear,no,yes,12.0,2024.0,12.0,6,1.0,1.0
+30270-15534,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,no,yes,17.0,2024.0,14.0,6,1.0,1.0
+30270-15535,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,2.0,6,1.0,1.0
+30270-15536,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,5.0,2025.0,5.0,6,1.0,1.0
+30270-15545,2026,waymo llc,no,other/unknown,parking lot,proceeding straight,cloudy,no,yes,10.0,2024.0,13.0,6,1.0,
+30270-15546,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,18.0,6,1.0,1.0
+30270-15547,2026,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,,2.0,6,1.0,1.0
+30270-15549,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,,yes,27.0,2024.0,21.0,6,1.0,1.0
+30270-15550,2026,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2024.0,13.0,6,1.0,1.0
+30270-15551,2026,waymo llc,no,other/unknown,street,stopped,,no,yes,0.0,2024.0,17.0,6,1.0,1.0
+30270-15552,2026,waymo llc,no,light vehicle,street,backing,cloudy,no,yes,3.0,2024.0,20.0,6,1.0,1.0
+30270-15553,2026,waymo llc,no,other/unknown,street,proceeding straight,partly cloudy,no,yes,,2024.0,,6,1.0,
+30270-15557,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,,,6,1.0,1.0
+30270-15558,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,1.0,2024.0,23.0,6,1.0,1.0
+30270-15559,2026,,no,,street,stopped,cloudy,no,yes,0.0,,12.0,6,1.0,1.0
+30270-15560,2026,waymo llc,no,light vehicle,parking lot,parked,clear,no,yes,0.0,2024.0,21.0,6,,1.0
+30270-15576,2026,waymo llc,no,heavy vehicle,street,changing lanes,clear,no,yes,7.0,2024.0,7.0,6,1.0,1.0
+30270-15577,2026,waymo llc,no,other/unknown,intersection,making left turn,clear,yes,yes,11.0,2021.0,23.0,6,1.0,
+30270-15580,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,44.0,2024.0,22.0,6,1.0,1.0
+30270-15582,2026,waymo llc,no,heavy vehicle,,stopped,partly cloudy,no,yes,0.0,2024.0,14.0,6,1.0,1.0
+30270-15583,2026,waymo llc,no,heavy vehicle,street,stopped,,no,yes,0.0,2024.0,18.0,6,1.0,1.0
+30270-15584,2026,,no,heavy vehicle,intersection,changing lanes,clear,no,yes,4.0,2024.0,12.0,6,1.0,1.0
+30270-15585,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,8.0,6,1.0,1.0
+30270-15586,2026,waymo llc,no,light vehicle,street,,clear,no,yes,0.0,2024.0,20.0,6,1.0,1.0
+30270-15590,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,0.0,6,1.0,1.0
+30270-15592,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,6.0,2024.0,13.0,6,1.0,1.0
+30270-15593,2026,waymo llc,yes,light vehicle,,stopped,rain,no,yes,0.0,2024.0,20.0,6,1.0,1.0
+30270-15594,2026,waymo llc,yes,vulnerable road user,street,stopped,clear,yes,yes,0.0,2025.0,22.0,6,1.0,0.0
+30270-15629,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,21.0,6,1.0,1.0
+30270-15631,2026,waymo llc,no,light vehicle,,,clear,no,yes,0.0,2024.0,17.0,6,1.0,1.0
+30270-15633,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,4.0,6,1.0,1.0
+30270-15634,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,,6,1.0,1.0
+30270-15635,2026,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,10.0,2024.0,11.0,6,1.0,
+30270-15636,2026,waymo llc,,vulnerable road user,,proceeding straight,clear,no,yes,6.0,2024.0,,6,1.0,0.0
+30270-15637,2026,waymo llc,no,light vehicle,street,changing lanes,clear,no,yes,5.0,2024.0,10.0,6,1.0,1.0
+30270-15639,2026,waymo llc,no,light vehicle,street,parked,rain,no,yes,0.0,2024.0,0.0,6,1.0,1.0
+30270-15640,2026,,no,other/unknown,parking lot,making left turn,clear,no,yes,9.0,2024.0,6.0,6,1.0,
+30270-15641,2026,waymo llc,no,heavy vehicle,intersection,proceeding straight,clear,no,yes,26.0,2024.0,4.0,6,1.0,1.0
+30270-15642,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,24.0,2024.0,19.0,6,1.0,1.0
+30270-15653,2026,waymo llc,no,light vehicle,parking lot,stopped,partly cloudy,no,yes,0.0,2024.0,17.0,6,1.0,1.0
+30270-15658,2026,waymo llc,no,heavy vehicle,parking lot,stopped,clear,,yes,0.0,2024.0,7.0,6,1.0,1.0
+30270-15659,2026,waymo llc,no,light vehicle,,stopped,clear,no,yes,0.0,2024.0,22.0,6,1.0,2.0
+30270-15660,2026,waymo llc,no,light vehicle,parking lot,stopped,clear,no,yes,0.0,2024.0,15.0,6,1.0,1.0
+30270-15661,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,12.0,6,1.0,1.0
+30270-15662,2026,waymo llc,no,light vehicle,street,,clear,no,yes,0.0,2024.0,,6,1.0,
+30270-15663,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,8.0,6,1.0,1.0
+30270-15664,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,3.0,2024.0,,6,1.0,1.0
+30270-15665,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,21.0,6,1.0,1.0
+30270-15666,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,yes,yes,3.0,2025.0,22.0,6,1.0,1.0
+30270-15667,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,yes,yes,5.0,2024.0,10.0,7,1.0,1.0
+30270-15668,2026,,no,light vehicle,street,proceeding straight,,no,yes,3.0,2024.0,23.0,6,1.0,1.0
+30270-15669,2026,waymo llc,,light vehicle,street,proceeding straight,clear,no,yes,,2021.0,1.0,7,,1.0
+30270-15670,2026,waymo llc,no,fixed object/animal,parking lot,,clear,no,yes,1.0,2024.0,9.0,6,1.0,0.0
+30270-15671,2026,waymo llc,no,fixed object/animal,parking lot,proceeding straight,partly cloudy,no,yes,2.0,2024.0,16.0,6,,0.0
+30270-15672,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,21.0,6,1.0,1.0
+30270-15673,2026,waymo llc,no,light vehicle,street,proceeding straight,,no,yes,21.0,2024.0,7.0,6,1.0,1.0
+30270-15674,2026,,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,0.0,6,1.0,1.0
+30270-15675,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,19.0,,21.0,6,1.0,1.0
+30270-15709,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,17.0,2024.0,16.0,7,1.0,1.0
+30270-15710,2026,waymo llc,no,fixed object/animal,parking lot,proceeding straight,clear,no,yes,2.0,,19.0,6,1.0,0.0
+30270-15718,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,15.0,7,1.0,1.0
+30270-15720,2026,waymo llc,no,heavy vehicle,,,clear,no,yes,0.0,2024.0,,7,1.0,1.0
+30270-15723,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,21.0,7,,1.0
+30270-15725,2026,waymo llc,no,light vehicle,,parked,clear,no,yes,0.0,2024.0,,7,1.0,1.0
+30270-15726,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,no,yes,14.0,2024.0,17.0,7,1.0,1.0
+30270-15728,2026,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2024.0,2.0,7,1.0,1.0
+30270-15729,2026,waymo llc,no,,street,parking maneuver,clear,no,yes,3.0,2024.0,1.0,7,1.0,1.0
+30270-15744,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,33.0,2024.0,22.0,6,1.0,1.0
+30270-15780,2026,waymo llc,no,light vehicle,street,,rain,no,yes,26.0,2024.0,21.0,6,1.0,1.0
+30270-15782,2026,,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,8.0,6,1.0,1.0
+30270-15785,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,16.0,2024.0,2.0,7,1.0,1.0
+30270-15786,2026,,no,heavy vehicle,street,proceeding straight,clear,,yes,1.0,2024.0,18.0,7,1.0,1.0
+30270-15788,2026,,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,23.0,7,1.0,1.0
+30270-15810,2026,waymo llc,no,fixed object/animal,highway / freeway,proceeding straight,cloudy,yes,yes,63.0,2025.0,7.0,7,1.0,0.0
+30270-15812,2026,waymo llc,no,other/unknown,,proceeding straight,partly cloudy,no,yes,10.0,2024.0,8.0,7,1.0,
+30270-15813,2026,waymo llc,no,,parking lot,stopped,clear,no,yes,0.0,2024.0,0.0,7,1.0,1.0
+30270-15818,2026,,no,light vehicle,intersection,proceeding straight,clear,yes,yes,7.0,,23.0,6,1.0,1.0
+30270-15828,2026,waymo llc,no,light vehicle,street,parked,cloudy,no,yes,,2024.0,17.0,7,1.0,1.0
+30270-15829,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,22.0,2024.0,4.0,7,1.0,1.0
+30270-15830,2026,waymo llc,yes,vulnerable road user,street,stopped,clear,no,yes,0.0,2024.0,20.0,7,1.0,0.0
+30270-15831,2026,waymo llc,no,light vehicle,intersection,making right turn,clear,no,yes,11.0,2024.0,21.0,7,,1.0
+30270-15832,2026,waymo llc,yes,light vehicle,,stopped,cloudy,,yes,0.0,2024.0,,7,1.0,2.0
+30270-15836,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,29.0,2024.0,19.0,7,1.0,1.0
+30270-15889,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,,9.0,7,1.0,1.0
+30270-15890,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,13.0,2024.0,,7,1.0,1.0
+30270-15892,2026,waymo llc,no,light vehicle,,stopped,clear,no,yes,,2025.0,8.0,7,1.0,1.0
+30270-15893,2026,waymo llc,no,light vehicle,parking lot,stopped,,no,yes,0.0,2024.0,16.0,7,1.0,1.0
+30270-15894,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,1.0,2024.0,9.0,7,1.0,1.0
+30270-15895,2026,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,11.0,7,1.0,1.0
+30270-15896,2026,waymo llc,yes,,street,proceeding straight,,no,yes,14.0,2025.0,9.0,7,2.0,3.0
+30270-15897,2026,waymo llc,no,,street,stopped,clear,no,yes,,2024.0,21.0,7,,1.0
+30270-15898,2026,waymo llc,no,light vehicle,street,proceeding straight,,no,yes,16.0,2024.0,22.0,7,1.0,1.0
+30270-15899,2026,,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,17.0,7,1.0,1.0
+30270-15900,2026,waymo llc,no,heavy vehicle,street,backing,clear,no,yes,,2024.0,9.0,7,1.0,1.0
+30270-15901,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,23.0,2024.0,,7,1.0,1.0
+30270-15906,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,no,yes,20.0,2024.0,15.0,7,1.0,1.0
+30270-15909,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,15.0,2024.0,1.0,7,1.0,1.0
+30270-15925,2026,waymo llc,yes,,street,proceeding straight,clear,no,yes,5.0,2024.0,,7,1.0,1.0
+30270-15927,2026,waymo llc,no,light vehicle,street,proceeding straight,cloudy,no,yes,4.0,2024.0,,7,1.0,1.0
+30270-15930,2026,waymo llc,no,light vehicle,,proceeding straight,cloudy,no,yes,20.0,2024.0,,7,2.0,1.0
+30270-15931,2026,waymo llc,no,heavy vehicle,,parked,clear,no,yes,0.0,2024.0,,7,1.0,1.0
+30270-15932,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,9.0,7,1.0,1.0
+30270-15933,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,3.0,7,1.0,1.0
+30270-15934,2026,waymo llc,no,fixed object/animal,parking lot,making left turn,rain,no,yes,4.0,2024.0,16.0,7,1.0,0.0
+30270-15938,2026,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,0.0,7,1.0,1.0
+30270-15939,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,15.0,7,1.0,1.0
+30270-15984,2026,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,10.0,7,,1.0
+30270-15985,2026,waymo llc,no,,street,stopped,clear,no,yes,0.0,2024.0,18.0,7,1.0,1.0
+30270-15986,2026,waymo llc,no,,street,stopped,clear,no,yes,0.0,2021.0,19.0,7,1.0,1.0
+30270-15987,2026,waymo llc,no,heavy vehicle,street,parked,clear,no,yes,0.0,2024.0,7.0,7,,1.0
+30270-15988,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,1.0,7,1.0,1.0
+30270-15989,2026,waymo llc,no,light vehicle,,proceeding straight,,no,yes,40.0,2025.0,0.0,7,1.0,1.0
+30270-15990,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,17.0,7,1.0,1.0
+30270-15991,2026,waymo llc,no,heavy vehicle,street,parked,cloudy,no,yes,0.0,2024.0,18.0,7,1.0,1.0
+30270-15992,2026,waymo llc,no,heavy vehicle,street,proceeding straight,clear,no,yes,4.0,2024.0,17.0,7,1.0,1.0
+30270-15993,2026,waymo llc,no,other/unknown,street,proceeding straight,cloudy,no,yes,29.0,2024.0,13.0,7,1.0,
+30270-15994,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,,2024.0,12.0,7,,1.0
+30270-15996,2026,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,,20.0,7,,1.0
+30270-15997,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,1.0,,22.0,7,1.0,1.0
+30270-16000,2026,waymo llc,no,vulnerable road user,intersection,stopped,clear,no,yes,0.0,2024.0,0.0,7,1.0,0.0
+30270-16001,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2021.0,19.0,7,1.0,1.0
+30270-16020,2026,waymo llc,no,heavy vehicle,street,parked,clear,no,yes,0.0,2024.0,15.0,7,1.0,1.0
+30270-16021,2026,waymo llc,yes,light vehicle,highway / freeway,proceeding straight,clear,yes,yes,53.0,,6.0,7,1.0,1.0
+30270-16022,2026,waymo llc,no,light vehicle,,proceeding straight,clear,no,yes,3.0,2024.0,19.0,7,,1.0
+30270-16023,2026,waymo llc,yes,heavy vehicle,street,changing lanes,clear,no,yes,0.0,2024.0,12.0,7,1.0,1.0
+30270-16024,2026,waymo llc,no,heavy vehicle,parking lot,passing,partly cloudy,no,yes,3.0,2024.0,14.0,7,1.0,1.0
+30270-16025,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,,2024.0,11.0,7,1.0,1.0
+30270-16028,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,20.0,2024.0,5.0,7,2.0,1.0
+30270-16032,2026,waymo llc,no,heavy vehicle,intersection,stopped,clear,no,yes,0.0,2021.0,13.0,7,1.0,1.0
+30270-16033,2026,waymo llc,no,light vehicle,street,proceeding straight,cloudy,,yes,23.0,2024.0,6.0,7,1.0,1.0
+30270-16034,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,16.0,7,1.0,1.0
+30270-16035,2026,waymo llc,no,light vehicle,parking lot,making right turn,clear,no,yes,3.0,2024.0,9.0,7,1.0,1.0
+30270-16036,2026,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2024.0,12.0,7,1.0,1.0
+30270-16038,2026,waymo llc,no,light vehicle,street,passing,clear,,yes,5.0,2025.0,19.0,7,1.0,1.0
+30270-16039,2026,waymo llc,no,light vehicle,street,,clear,no,yes,24.0,2024.0,,7,1.0,1.0
+30270-16050,2026,waymo llc,no,light vehicle,street,changing lanes,clear,no,yes,25.0,2024.0,16.0,7,1.0,1.0
+30270-16080,2026,waymo llc,no,light vehicle,street,parked,cloudy,no,yes,0.0,2024.0,11.0,7,,2.0
+30270-16081,2026,waymo llc,no,,intersection,stopped,clear,no,yes,0.0,2024.0,0.0,7,1.0,1.0
+30270-16082,2026,waymo llc,no,light vehicle,intersection,,clear,no,yes,,2024.0,4.0,8,1.0,1.0
+30270-16083,2026,,no,light vehicle,street,passing,clear,no,yes,4.0,2024.0,19.0,7,1.0,1.0
+30270-16084,2026,waymo llc,no,,street,parked,clear,no,yes,0.0,2026.0,12.0,7,1.0,1.0
+30270-16085,2026,waymo llc,no,light vehicle,street,passing,clear,no,yes,16.0,2024.0,16.0,7,1.0,1.0
+30270-16090,2026,waymo llc,no,fixed object/animal,parking lot,,clear,no,yes,9.0,2024.0,,7,1.0,0.0
+30270-16091,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,9.0,7,1.0,1.0
+30270-16093,2026,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,20.0,8,1.0,1.0
+30270-16097,2026,waymo llc,no,fixed object/animal,street,proceeding straight,clear,yes,yes,5.0,2021.0,0.0,8,1.0,0.0
+30270-16110,2026,waymo llc,no,light vehicle,street,,clear,no,yes,0.0,2024.0,1.0,7,1.0,1.0
+30270-16111,2026,waymo llc,no,fixed object/animal,street,proceeding straight,partly cloudy,yes,yes,5.0,2025.0,15.0,7,1.0,0.0
+30270-16112,2026,waymo llc,no,other/unknown,,proceeding straight,other adverse,no,yes,45.0,2024.0,18.0,7,2.0,
+30270-16114,2026,waymo llc,no,fixed object/animal,street,proceeding straight,clear,yes,yes,23.0,2025.0,21.0,7,1.0,0.0
+30270-16115,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,yes,yes,5.0,2025.0,13.0,7,1.0,1.0
+30270-16117,2026,waymo llc,no,heavy vehicle,intersection,making right turn,clear,no,yes,4.0,2024.0,11.0,8,1.0,1.0
+30270-16123,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,,9.0,8,1.0,1.0
+30270-16124,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,4.0,8,1.0,1.0
+30270-16132,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,16.0,8,1.0,1.0
+30270-16133,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,17.0,8,1.0,1.0
+30270-16162,2026,waymo llc,no,light vehicle,intersection,proceeding straight,partly cloudy,yes,yes,23.0,2025.0,11.0,7,1.0,1.0
+30270-16164,2026,waymo llc,no,light vehicle,,stopped,clear,no,yes,0.0,,12.0,7,1.0,1.0
+30270-16165,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,11.0,7,1.0,1.0
+30270-16166,2026,,no,light vehicle,street,,clear,no,yes,6.0,2024.0,0.0,7,1.0,1.0
+30270-16167,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,15.0,2024.0,19.0,7,1.0,1.0
+30270-16168,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,9.0,7,1.0,1.0
+30270-16171,2026,waymo llc,no,fixed object/animal,parking lot,backing,clear,no,yes,3.0,,16.0,8,1.0,0.0
+30270-16172,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,14.0,8,1.0,1.0
+30270-16174,2026,waymo llc,no,light vehicle,street,passing,cloudy,no,yes,12.0,2024.0,13.0,8,1.0,1.0
+30270-16196,2026,waymo llc,yes,vulnerable road user,street,proceeding straight,clear,no,yes,5.0,2024.0,23.0,8,1.0,0.0
+30270-16199,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,3.0,2024.0,6.0,8,1.0,1.0
+30270-16201,2026,waymo llc,no,other/unknown,unpaved road,proceeding straight,clear,,yes,15.0,2025.0,9.0,7,1.0,
+30270-16202,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,0.0,8,1.0,1.0
+30270-16203,2026,waymo llc,no,fixed object/animal,street,proceeding straight,cloudy,no,yes,22.0,2024.0,8.0,8,1.0,0.0
+30270-16205,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,7.0,2024.0,1.0,7,1.0,1.0
+30270-16207,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,,13.0,8,1.0,1.0
+30270-16208,2026,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,,8,1.0,1.0
+30270-16209,2026,waymo llc,no,light vehicle,intersection,proceeding straight,,no,yes,9.0,2024.0,4.0,8,1.0,1.0
+30270-16210,2026,waymo llc,no,light vehicle,street,"other, see narrative",cloudy,no,yes,3.0,2024.0,17.0,8,1.0,1.0
+30270-16258,2026,waymo llc,no,light vehicle,street,passing,cloudy,no,yes,11.0,2024.0,17.0,8,1.0,1.0
+30270-16259,2026,waymo llc,no,other/unknown,street,proceeding straight,clear,yes,yes,16.0,2025.0,2.0,7,1.0,
+30270-16260,2026,waymo llc,no,heavy vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,14.0,8,1.0,1.0
+30270-16261,2026,waymo llc,yes,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,17.0,8,2.0,1.0
+30270-16262,2026,waymo llc,no,fixed object/animal,street,proceeding straight,clear,no,yes,2.0,2024.0,8.0,8,1.0,0.0
+30270-16271,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,,yes,23.0,2024.0,15.0,8,1.0,1.0
+30270-16276,2026,waymo llc,no,other/unknown,street,stopped,partly cloudy,,yes,0.0,2024.0,14.0,8,1.0,1.0
+30270-16277,2026,waymo llc,no,,intersection,,clear,yes,yes,15.0,2026.0,15.0,8,1.0,1.0
+30270-16278,2026,,,light vehicle,street,entering traffic,clear,no,yes,3.0,2024.0,22.0,8,1.0,3.0
+30270-16286,2026,waymo llc,no,fixed object/animal,parking lot,backing,clear,no,yes,3.0,2024.0,,8,2.0,0.0
+30270-16287,2026,waymo llc,no,fixed object/animal,parking lot,making left turn,clear,no,yes,9.0,2024.0,6.0,8,1.0,0.0
+30270-16291,2026,,no,light vehicle,intersection,making left turn,clear,no,yes,2.0,2024.0,13.0,8,1.0,1.0
+30270-16293,2026,waymo llc,no,light vehicle,street,,cloudy,no,yes,15.0,2024.0,8.0,8,1.0,1.0
+30270-16298,2026,waymo llc,yes,,street,stopped,rain,no,yes,,2024.0,23.0,8,1.0,1.0
+30270-16299,2026,waymo llc,no,light vehicle,intersection,proceeding straight,cloudy,,yes,1.0,2024.0,9.0,8,1.0,1.0
+30270-16300,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,5.0,8,,2.0
+30270-16325,2026,waymo llc,yes,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,16.0,8,1.0,2.0
+30270-16342,2026,waymo llc,no,fixed object/animal,parking lot,proceeding straight,clear,no,yes,8.0,2024.0,10.0,8,1.0,0.0
+30270-16344,2026,,no,light vehicle,street,proceeding straight,clear,yes,yes,13.0,2021.0,2.0,8,1.0,1.0
+30270-16345,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,22.0,8,1.0,2.0
+30270-16346,2026,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,,2024.0,1.0,8,1.0,1.0
+30270-16347,2026,waymo llc,no,fixed object/animal,parking lot,,,no,yes,3.0,2024.0,10.0,8,1.0,0.0
+30270-16348,2026,waymo llc,no,other/unknown,parking lot,backing,clear,no,yes,2.0,2024.0,5.0,8,1.0,
+30270-16349,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,10.0,8,1.0,1.0
+30270-16350,2026,waymo llc,no,fixed object/animal,parking garage,proceeding straight,clear,no,yes,,2024.0,3.0,8,1.0,0.0
+30270-16351,2026,waymo llc,no,light vehicle,,stopped,partly cloudy,no,yes,0.0,2024.0,5.0,8,1.0,1.0
+30270-16352,2026,waymo llc,no,fixed object/animal,parking lot,backing,clear,no,yes,3.0,2024.0,20.0,8,1.0,0.0
+30270-16353,2026,waymo llc,no,,parking lot,proceeding straight,clear,no,yes,4.0,2024.0,0.0,8,1.0,0.0
+30270-16355,2026,waymo llc,no,,street,stopped,clear,no,yes,,2024.0,11.0,8,1.0,1.0
+30270-16356,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,13.0,2024.0,22.0,8,1.0,1.0
+30270-16358,2026,waymo llc,no,light vehicle,intersection,stopped,,,yes,0.0,2024.0,17.0,8,1.0,1.0
+30270-16360,2026,,no,fixed object/animal,street,making left turn,clear,no,yes,9.0,2024.0,13.0,8,1.0,0.0
+30270-16361,2026,,no,heavy vehicle,street,stopped,clear,,yes,0.0,2024.0,16.0,8,1.0,1.0
+30270-16362,2026,waymo llc,no,light vehicle,street,,clear,no,yes,0.0,2024.0,17.0,8,1.0,1.0
+30270-16364,2026,waymo llc,no,heavy vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,11.0,8,1.0,1.0
+30270-16365,2026,waymo llc,no,light vehicle,parking lot,parking maneuver,clear,no,yes,1.0,2024.0,16.0,8,1.0,1.0
+30270-16366,2026,waymo llc,no,other/unknown,parking lot,backing,clear,no,yes,1.0,2024.0,10.0,8,1.0,
+30270-16372,2026,waymo llc,no,light vehicle,street,passing,clear,no,yes,4.0,2024.0,,8,1.0,1.0
+30270-16373,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,no,yes,41.0,2024.0,17.0,8,1.0,1.0
+30270-16374,2026,waymo llc,no,heavy vehicle,,parked,cloudy,,yes,0.0,2024.0,19.0,8,1.0,1.0
+30270-16375,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,18.0,8,1.0,1.0
+30270-16395,2026,waymo llc,no,fixed object/animal,parking lot,,clear,no,yes,3.0,2024.0,1.0,8,1.0,0.0
+30270-16396,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2021.0,13.0,8,1.0,1.0
+30270-16397,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,14.0,8,1.0,1.0
+30270-16398,2026,waymo llc,yes,light vehicle,intersection,proceeding straight,clear,no,yes,33.0,2024.0,15.0,8,1.0,1.0
+30270-16399,2026,waymo llc,yes,light vehicle,street,stopped,clear,,yes,,2024.0,13.0,8,1.0,1.0
+30270-16404,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,2.0,2024.0,0.0,8,1.0,1.0
+30270-16406,2026,waymo llc,no,,,proceeding straight,clear,no,yes,1.0,2024.0,15.0,8,1.0,1.0
+30270-16409,2026,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,16.0,8,1.0,1.0
+30270-16410,2026,waymo llc,no,light vehicle,intersection,stopped,partly cloudy,,yes,0.0,2021.0,18.0,8,1.0,1.0
+30270-16448,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,,2024.0,16.0,8,1.0,1.0
+30270-16449,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,,8,1.0,1.0
+30270-16452,2026,waymo llc,yes,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2025.0,14.0,8,1.0,2.0
+30270-16453,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,2.0,2024.0,14.0,8,1.0,1.0
+30270-16454,2026,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,27.0,2024.0,,8,2.0,
+30270-16456,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,0.0,8,1.0,1.0
+30270-16458,2026,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2026.0,,8,1.0,1.0
+30270-16461,2026,waymo llc,no,other/unknown,parking lot,making left turn,partly cloudy,no,yes,8.0,2024.0,13.0,8,1.0,
+30270-16463,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,22.0,8,1.0,1.0
+30270-16464,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,19.0,8,1.0,1.0
+30270-16486,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,23.0,8,,1.0
+30270-16489,2026,waymo llc,no,,,stopped,cloudy,no,yes,0.0,2024.0,15.0,8,1.0,1.0
+30270-16490,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,4.0,2024.0,20.0,8,1.0,1.0
+30270-16491,2026,waymo llc,no,light vehicle,street,,partly cloudy,no,yes,1.0,2024.0,14.0,9,1.0,1.0
+30270-16493,2026,,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,12.0,8,,1.0
+30270-16496,2026,waymo llc,no,light vehicle,,stopped,,no,yes,0.0,2024.0,15.0,8,1.0,1.0
+30270-16497,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,9.0,9,,1.0
+30270-16498,2026,waymo llc,no,light vehicle,parking lot,stopped,partly cloudy,no,yes,0.0,,12.0,8,1.0,1.0
+30270-16500,2026,waymo llc,no,,street,lane / road departure,cloudy,yes,yes,5.0,2025.0,8.0,9,1.0,1.0
+30270-16548,2026,waymo llc,no,vulnerable road user,highway / freeway,proceeding straight,clear,no,yes,56.0,2024.0,23.0,9,1.0,1.0
+30270-16551,2026,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,20.0,9,1.0,1.0
+30270-16552,2026,waymo llc,yes,fixed object/animal,highway / freeway,lane / road departure,clear,yes,yes,23.0,2021.0,20.0,9,1.0,0.0
+30270-16553,2026,waymo llc,no,light vehicle,street,stopped,,yes,yes,0.0,2025.0,23.0,8,1.0,2.0
+30270-16554,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,45.0,2024.0,,9,1.0,1.0
+30270-16555,2026,waymo llc,no,,street,proceeding straight,clear,no,yes,3.0,2025.0,2.0,8,1.0,1.0
+30270-16556,2026,,yes,light vehicle,street,stopped,,yes,yes,0.0,2025.0,21.0,8,1.0,1.0
+30270-16577,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,14.0,9,1.0,1.0
+30270-16579,2026,,no,light vehicle,street,proceeding straight,cloudy,yes,yes,6.0,2025.0,9.0,9,1.0,1.0
+30270-16581,2026,waymo llc,no,light vehicle,,,cloudy,no,yes,1.0,2024.0,6.0,8,1.0,1.0
+30270-16592,2026,waymo llc,no,fixed object/animal,parking lot,proceeding straight,clear,no,yes,,2024.0,12.0,8,1.0,0.0
+30270-16603,2026,waymo llc,no,other/unknown,highway / freeway,proceeding straight,clear,yes,yes,65.0,2024.0,9.0,8,1.0,
+30270-16644,2026,,no,,street,proceeding straight,clear,,yes,3.0,2026.0,7.0,8,2.0,0.0
+30270-16645,2026,waymo llc,no,,street,proceeding straight,clear,no,yes,13.0,2024.0,9.0,8,1.0,1.0
+30270-16646,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,yes,yes,10.0,2025.0,17.0,8,1.0,1.0
+30270-16647,2026,waymo llc,no,light vehicle,street,,cloudy,no,yes,,2024.0,17.0,8,1.0,1.0
+30270-16649,2026,waymo llc,no,light vehicle,intersection,proceeding straight,partly cloudy,no,yes,18.0,2024.0,11.0,9,1.0,1.0
+30270-16650,2026,waymo llc,no,other/unknown,,stopped,partly cloudy,no,yes,0.0,,,9,1.0,1.0
+30270-16651,2026,waymo llc,no,light vehicle,highway / freeway,stopped,clear,yes,yes,0.0,2026.0,17.0,9,1.0,1.0
+30270-16652,2026,waymo llc,no,other/unknown,parking lot,,clear,no,yes,8.0,2024.0,14.0,9,1.0,
+30270-16653,2026,,no,heavy vehicle,street,stopped,cloudy,yes,yes,0.0,2024.0,12.0,9,,1.0
+30270-16654,2026,waymo llc,no,other/unknown,parking lot,making left turn,clear,no,yes,8.0,2024.0,22.0,9,1.0,
+30270-16655,2026,waymo llc,no,other/unknown,parking lot,proceeding straight,clear,no,yes,9.0,2024.0,18.0,9,1.0,
+30270-16658,2026,waymo llc,no,light vehicle,street,,clear,no,yes,21.0,2024.0,0.0,9,1.0,1.0
+30270-16659,2026,waymo llc,no,light vehicle,,"other, see narrative",clear,no,yes,8.0,,15.0,9,1.0,1.0
+30270-16660,2026,waymo llc,no,light vehicle,intersection,proceeding straight,clear,no,yes,23.0,2024.0,0.0,9,1.0,1.0
+30270-16661,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2026.0,0.0,9,1.0,1.0
+30270-16663,2026,waymo llc,yes,light vehicle,intersection,proceeding straight,clear,no,yes,18.0,2025.0,,9,1.0,1.0
+30270-16670,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,3.0,2024.0,22.0,9,2.0,1.0
+30270-16702,2026,waymo llc,no,vulnerable road user,parking lot,backing,clear,no,yes,3.0,2024.0,5.0,8,1.0,1.0
+30270-16703,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,13.0,9,1.0,1.0
+30270-16708,2026,waymo llc,yes,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,17.0,9,,2.0
+30270-16711,2026,waymo llc,no,other/unknown,street,parking maneuver,cloudy,no,yes,2.0,2026.0,13.0,9,1.0,
+30270-16712,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2025.0,16.0,9,1.0,1.0
+30270-16715,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,2.0,2024.0,14.0,9,1.0,1.0
+30270-16716,2026,waymo llc,no,heavy vehicle,street,making right turn,cloudy,no,yes,3.0,2024.0,7.0,9,,1.0
+30270-16729,2026,waymo llc,no,light vehicle,intersection,,clear,no,yes,0.0,2024.0,2.0,9,1.0,1.0
+30270-16730,2026,waymo llc,no,other/unknown,,making right turn,clear,no,yes,2.0,2024.0,12.0,9,1.0,
+30270-16732,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,no,yes,1.0,2024.0,15.0,9,1.0,1.0
+30270-16736,2026,waymo llc,,light vehicle,street,,clear,no,yes,0.0,2026.0,22.0,9,1.0,1.0
+30270-16737,2026,,no,heavy vehicle,street,,cloudy,no,yes,0.0,2024.0,17.0,9,1.0,1.0
+30270-16761,2026,waymo llc,yes,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,9.0,9,1.0,1.0
+30270-16762,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,0.0,9,1.0,1.0
+30270-16763,2026,waymo llc,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,9.0,9,1.0,1.0
+30270-16764,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2026.0,23.0,9,,1.0
+30270-16778,2026,,no,fixed object/animal,highway / freeway,proceeding straight,other adverse,yes,yes,49.0,2025.0,2.0,9,1.0,0.0
+30270-16779,2026,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,2.0,9,1.0,1.0
+30270-16780,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,,yes,0.0,2024.0,17.0,9,1.0,1.0
+30270-16782,2026,waymo llc,no,light vehicle,,stopped,cloudy,no,yes,0.0,2026.0,7.0,9,1.0,1.0
+30270-16783,2026,waymo llc,no,light vehicle,highway / freeway,proceeding straight,cloudy,no,yes,53.0,2024.0,,9,,1.0
+30270-16793,2026,waymo llc,no,light vehicle,intersection,proceeding straight,partly cloudy,no,yes,23.0,2024.0,,9,1.0,1.0
+30270-16803,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,,yes,0.0,2024.0,8.0,9,1.0,2.0
+30270-16812,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,17.0,9,1.0,1.0
+30270-16813,2026,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,11.0,9,1.0,1.0
+30270-16814,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,2.0,9,1.0,1.0
+30270-16815,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,8.0,9,1.0,1.0
+30270-16816,2026,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,3.0,9,1.0,1.0
+30270-16817,2026,waymo llc,yes,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,,9,1.0,1.0
+30270-16818,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,no,yes,1.0,2026.0,15.0,9,1.0,1.0
+30270-16820,2026,waymo llc,no,,street,,clear,no,yes,0.0,2025.0,22.0,9,1.0,1.0
+30270-16821,2026,waymo llc,no,light vehicle,street,parked,partly cloudy,no,yes,0.0,2024.0,11.0,9,,1.0
+30270-16823,2026,,no,light vehicle,street,parked,cloudy,no,yes,0.0,2024.0,18.0,9,1.0,1.0
+30270-16826,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,21.0,2024.0,1.0,9,1.0,1.0
+30270-16828,2026,waymo llc,no,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,19.0,9,1.0,1.0
+30270-16830,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,,2024.0,8.0,9,1.0,1.0
+30270-16831,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,,2024.0,16.0,9,1.0,1.0
+30270-16836,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,22.0,9,1.0,1.0
+30270-16837,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,16.0,9,1.0,1.0
+30270-16861,2026,waymo llc,no,fixed object/animal,parking lot,proceeding straight,partly cloudy,no,yes,3.0,2024.0,12.0,9,1.0,0.0
+30270-16863,2026,waymo llc,no,heavy vehicle,intersection,stopped,partly cloudy,no,yes,0.0,2024.0,11.0,9,1.0,1.0
+30270-16864,2026,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,6.0,9,1.0,1.0
+30270-16865,2026,waymo llc,no,light vehicle,intersection,,cloudy,yes,yes,20.0,2026.0,7.0,9,1.0,1.0
+30270-16867,2026,waymo llc,no,fixed object/animal,parking lot,proceeding straight,partly cloudy,no,yes,1.0,2024.0,9.0,9,1.0,0.0
+30270-16888,2026,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2026.0,18.0,9,1.0,1.0
+30270-16889,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,22.0,9,1.0,1.0
+30270-16891,2026,waymo llc,no,light vehicle,intersection,stopped,partly cloudy,no,yes,0.0,2026.0,8.0,9,1.0,1.0
+30270-16892,2026,,no,other/unknown,street,proceeding straight,clear,no,yes,29.0,2024.0,6.0,9,2.0,
+30270-16893,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,3.0,2024.0,18.0,8,1.0,1.0
+30270-16894,2026,waymo llc,no,light vehicle,street,proceeding straight,partly cloudy,no,yes,10.0,,15.0,9,1.0,1.0
+30270-16895,2026,waymo llc,no,heavy vehicle,street,passing,clear,no,yes,3.0,2024.0,13.0,9,1.0,1.0
+30270-16896,2026,waymo llc,no,other/unknown,intersection,proceeding straight,clear,no,yes,33.0,2024.0,5.0,9,,1.0
+30270-16897,2026,waymo llc,no,heavy vehicle,intersection,making right turn,cloudy,no,yes,5.0,2024.0,11.0,9,1.0,1.0
+30270-16898,2026,waymo llc,no,,street,proceeding straight,clear,no,yes,25.0,2024.0,23.0,9,1.0,0.0
+30270-16899,2026,waymo llc,yes,light vehicle,street,parked,clear,no,yes,,2024.0,21.0,9,1.0,1.0
+30270-16902,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,15.0,9,1.0,1.0
+30270-16903,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,18.0,9,1.0,1.0
+30270-16905,2026,waymo llc,yes,light vehicle,street,making left turn,clear,no,yes,2.0,2024.0,10.0,9,,1.0
+30270-16906,2026,waymo llc,no,heavy vehicle,,stopped,clear,,yes,0.0,2024.0,20.0,9,1.0,1.0
+30270-16908,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,0.0,9,1.0,1.0
+30270-16909,2026,,no,light vehicle,street,proceeding straight,clear,no,yes,18.0,2024.0,23.0,9,,1.0
+30270-16910,2026,waymo llc,no,vulnerable road user,intersection,stopped,,no,yes,0.0,2021.0,13.0,9,1.0,1.0
+30270-16911,2026,,no,other/unknown,street,parked,partly cloudy,no,yes,0.0,2024.0,,9,1.0,1.0
+30270-16912,2026,waymo llc,yes,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,18.0,9,1.0,1.0
+30270-16913,2026,,no,light vehicle,traffic circle,proceeding straight,cloudy,no,yes,6.0,2024.0,14.0,9,1.0,1.0
+30270-16914,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,,yes,29.0,2024.0,22.0,9,1.0,1.0
+30270-16915,2026,waymo llc,yes,light vehicle,street,stopped,,no,yes,0.0,2024.0,22.0,9,1.0,1.0
+30270-16918,2026,,no,light vehicle,street,changing lanes,cloudy,no,yes,1.0,2026.0,16.0,9,1.0,1.0
+30270-16920,2026,waymo llc,no,other/unknown,street,proceeding straight,cloudy,yes,yes,11.0,2026.0,13.0,9,1.0,
+30270-16921,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,20.0,9,1.0,1.0
+30270-16932,2026,waymo llc,,other/unknown,highway / freeway,proceeding straight,clear,no,yes,5.0,2024.0,19.0,8,,
+30270-16933,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,2024.0,15.0,9,1.0,1.0
+30270-16937,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,3.0,2024.0,14.0,9,1.0,1.0
+30270-16940,2026,waymo llc,no,other/unknown,,making left turn,clear,no,yes,7.0,2024.0,,9,1.0,
+30270-16943,2026,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2024.0,11.0,9,1.0,1.0
+30270-16944,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,12.0,9,1.0,1.0
+30270-16945,2026,waymo llc,no,light vehicle,highway / freeway,,clear,no,yes,,2026.0,10.0,9,1.0,1.0
+30270-16946,2026,waymo llc,no,light vehicle,street,parked,clear,no,yes,0.0,,5.0,9,1.0,1.0
+30270-16947,2026,waymo llc,no,light vehicle,intersection,proceeding straight,partly cloudy,,yes,29.0,2024.0,12.0,9,1.0,1.0
+30270-16948,2026,,no,heavy vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,12.0,9,1.0,1.0
+30270-16949,2026,waymo llc,yes,vulnerable road user,street,proceeding straight,clear,no,yes,25.0,,15.0,9,1.0,0.0
+30270-16952,2026,waymo llc,yes,fixed object/animal,street,lane / road departure,clear,yes,yes,10.0,2026.0,23.0,9,1.0,0.0
+30270-16954,2026,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,,2024.0,0.0,9,1.0,1.0
+30270-16955,2026,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,4.0,9,1.0,1.0
+30270-16958,2026,waymo llc,no,fixed object/animal,,proceeding straight,clear,no,yes,9.0,2024.0,2.0,9,1.0,0.0
+30270-16959,2026,waymo llc,no,light vehicle,highway / freeway,proceeding straight,clear,yes,yes,59.0,2026.0,23.0,9,1.0,1.0
+30270-16960,2026,waymo llc,no,,intersection,stopped,clear,no,yes,0.0,2026.0,18.0,9,1.0,1.0
+30270-16961,2026,waymo llc,no,light vehicle,street,"other, see narrative",cloudy,,yes,1.0,2024.0,8.0,9,1.0,1.0
+30270-16979,2026,waymo llc,no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,6.0,10,1.0,1.0
+30270-16980,2026,waymo llc,yes,light vehicle,street,stopped,partly cloudy,no,yes,0.0,2024.0,12.0,10,1.0,1.0
+30270-16982,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,,2024.0,21.0,9,1.0,1.0
+30270-16983,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,,19.0,9,1.0,1.0
+30270-16984,2026,waymo llc,no,light vehicle,intersection,,partly cloudy,no,yes,0.0,2024.0,10.0,9,1.0,1.0
+30270-17027,2026,waymo llc,yes,light vehicle,street,proceeding straight,clear,no,yes,19.0,2024.0,19.0,9,1.0,1.0
+30270-17028,2026,waymo llc,no,light vehicle,street,stopped,clear,,yes,0.0,2024.0,19.0,10,1.0,1.0
+30270-17029,2026,waymo llc,yes,light vehicle,intersection,passing,clear,no,yes,7.0,2025.0,,10,1.0,1.0
+30270-17030,2026,waymo llc,no,,intersection,stopped,partly cloudy,no,yes,0.0,2024.0,14.0,10,1.0,1.0
+30270-17031,2026,waymo llc,no,heavy vehicle,parking garage,stopped,clear,no,yes,0.0,2024.0,,9,1.0,1.0
+30270-17032,2026,waymo llc,no,other/unknown,intersection,making left turn,,no,yes,8.0,2024.0,12.0,10,1.0,
+30270-17033,2026,waymo llc,no,light vehicle,intersection,stopped,cloudy,no,yes,0.0,2024.0,17.0,10,1.0,1.0
+30270-17035,2026,waymo llc,no,fixed object/animal,street,proceeding straight,clear,no,yes,17.0,2025.0,,10,1.0,0.0
+30270-17041,2026,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2025.0,2.0,9,1.0,1.0
+30270-17043,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,10.0,9,1.0,1.0
+30270-17044,2026,waymo llc,no,light vehicle,street,stopped,,no,yes,0.0,2024.0,13.0,9,1.0,1.0
+30270-17046,2026,waymo llc,no,,intersection,stopped,clear,no,yes,0.0,2024.0,16.0,9,1.0,1.0
+30270-17047,2026,waymo llc,no,light vehicle,,proceeding straight,clear,no,yes,1.0,2024.0,,9,1.0,2.0
+30270-17048,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,2.0,2024.0,8.0,9,1.0,1.0
+30270-17062,2026,waymo llc,no,heavy vehicle,street,,clear,no,yes,0.0,2024.0,8.0,10,1.0,1.0
+30270-17065,2026,,no,other/unknown,parking lot,making left turn,clear,no,yes,6.0,2024.0,21.0,10,1.0,
+30270-17066,2026,waymo llc,yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,6.0,10,1.0,1.0
+30270-17130,2026,waymo llc,yes,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,1.0,10,1.0,1.0
+30270-17131,2026,waymo llc,no,light vehicle,intersection,stopped,clear,no,yes,0.0,2026.0,2.0,10,,1.0
+30270-17133,2026,waymo llc,no,fixed object/animal,street,proceeding straight,partly cloudy,no,yes,19.0,2024.0,13.0,9,1.0,0.0
+30270-17134,2026,waymo llc,no,other/unknown,street,proceeding straight,clear,no,yes,,2024.0,1.0,10,1.0,
+30270-17136,2026,waymo llc,no,light vehicle,intersection,making left turn,clear,no,yes,5.0,2026.0,23.0,9,1.0,1.0
+30270-17137,2026,waymo llc,no,light vehicle,street,stopped,cloudy,,yes,0.0,2024.0,12.0,9,1.0,1.0
+30270-17138,2026,waymo llc,no,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,14.0,9,1.0,1.0
+30270-17139,2026,waymo llc,no,fixed object/animal,parking lot,making left turn,clear,no,yes,4.0,2024.0,6.0,10,1.0,0.0
+30270-17153,2026,waymo llc,no,fixed object/animal,highway / freeway,proceeding straight,clear,no,yes,60.0,2024.0,0.0,9,1.0,0.0
+30270-17155,2026,waymo llc,no,other/unknown,street,proceeding straight,clear,,yes,4.0,2024.0,8.0,9,1.0,
+30270-17162,2026,waymo llc,no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,16.0,10,1.0,1.0
+30270-17167,2026,waymo llc,yes,vulnerable road user,street,stopped,clear,no,yes,0.0,2024.0,22.0,9,1.0,0.0
+30270-17169,2026,waymo llc,no,light vehicle,street,proceeding straight,clear,no,yes,9.0,2024.0,12.0,10,1.0,1.0
+30270-17175,2026,waymo llc,no,other/unknown,street,proceeding straight,partly cloudy,no,yes,18.0,2024.0,10.0,9,1.0,
+30291-11324,2025,nuro,no,other/unknown,street,proceeding straight,clear,yes,,13.0,2022.0,12.0,6,1.0,1.0
+30291-11458,2025,nuro,no,light vehicle,intersection,making left turn,clear,yes,,3.0,2022.0,,7,1.0,1.0
+30291-11595,2025,nuro,no,,intersection,stopped,clear,,,0.0,2022.0,,8,1.0,1.0
+30291-13950,2026,nuro,no,light vehicle,intersection,proceeding straight,,yes,,4.0,2022.0,19.0,1,1.0,1.0
+30291-14538,2026,nuro,no,vulnerable road user,street,proceeding straight,clear,yes,,19.0,2022.0,11.0,4,1.0,
+30291-16241,2026,nuro,no,light vehicle,street,,rain,yes,,1.0,2022.0,13.0,7,1.0,1.0
+30291-16243,2026,nuro,no,light vehicle,street,stopped,clear,yes,,0.0,2022.0,9.0,7,1.0,1.0
+30291-17071,2026,nuro,no,light vehicle,intersection,stopped,clear,yes,,0.0,2026.0,18.0,9,1.0,1.0
+30330-16576,2026,"torc robotics, inc.",no,light vehicle,intersection,making left turn,partly cloudy,yes,,11.0,,16.0,8,1.0,1.0
+30410-11770,2025,motional,no,light vehicle,intersection,making left turn,,yes,yes,5.0,2024.0,15.0,9,,1.0
+30410-11857,2025,motional,no,light vehicle,,"other, see narrative",clear,yes,yes,12.0,2024.0,14.0,10,1.0,1.0
+30410-12017,2025,motional,no,other/unknown,intersection,stopped,clear,yes,,0.0,2024.0,14.0,10,1.0,1.0
+30410-13069,2025,,no,light vehicle,intersection,proceeding straight,cloudy,yes,yes,12.0,2024.0,14.0,11,,1.0
+30410-14092,2026,motional,no,light vehicle,,stopped,clear,yes,yes,0.0,,9.0,2,1.0,1.0
+30410-14170,2026,motional,no,other/unknown,street,proceeding straight,,yes,yes,,2024.0,3.0,2,1.0,
+30410-14238,2026,motional,no,light vehicle,street,proceeding straight,clear,yes,yes,25.0,2024.0,23.0,2,1.0,1.0
+30410-14562,2026,motional,no,fixed object/animal,street,proceeding straight,clear,yes,yes,23.0,2025.0,16.0,4,1.0,0.0
+30410-15247,2026,motional,no,light vehicle,street,changing lanes,clear,yes,yes,2.0,2024.0,15.0,5,1.0,1.0
+30410-15591,2026,motional,no,light vehicle,street,changing lanes,clear,yes,yes,0.0,2024.0,14.0,6,1.0,1.0
+30410-15730,2026,motional,no,heavy vehicle,street,,clear,yes,yes,1.0,2024.0,19.0,7,1.0,1.0
+30410-16264,2026,motional,yes,light vehicle,street,stopped,rain,yes,yes,5.0,2024.0,14.0,8,1.0,1.0
+30410-16407,2026,motional,no,fixed object/animal,street,,clear,yes,yes,4.0,2024.0,12.0,8,1.0,0.0
+30410-16557,2026,motional,yes,vulnerable road user,intersection,making right turn,clear,yes,yes,9.0,2024.0,23.0,9,1.0,0.0
+30410-16824,2026,motional,no,fixed object/animal,parking lot,,clear,yes,yes,5.0,2024.0,8.0,9,1.0,0.0
+30413-11487,2025,may mobility,no,light vehicle,intersection,proceeding straight,clear,yes,yes,20.0,2024.0,14.0,7,1.0,1.0
+30413-11489,2025,may mobility,no,,street,making right turn,clear,yes,yes,18.0,2024.0,9.0,7,,0.0
+30413-11593,2025,may mobility,yes,light vehicle,intersection,proceeding straight,clear,yes,yes,13.0,2024.0,11.0,8,1.0,1.0
+30413-11669,2025,may mobility,no,light vehicle,intersection,proceeding straight,clear,yes,yes,13.0,2023.0,18.0,8,,1.0
+30413-13083,2025,may mobility,no,fixed object/animal,street,parking maneuver,clear,yes,yes,25.0,2023.0,11.0,11,1.0,0.0
+30413-13248,2025,may mobility,no,light vehicle,intersection,stopped,,yes,yes,1.0,2024.0,15.0,11,1.0,1.0
+30413-13249,2025,may mobility,no,fixed object/animal,parking lot,proceeding straight,rain,yes,yes,5.0,2023.0,11.0,11,2.0,0.0
+30413-13468,2025,may mobility,no,light vehicle,intersection,making right turn,clear,yes,yes,2.0,2024.0,11.0,12,1.0,1.0
+30413-13469,2025,may mobility,no,light vehicle,intersection,making right turn,clear,yes,yes,4.0,2023.0,19.0,12,1.0,1.0
+30413-13470,2025,may mobility,no,light vehicle,street,proceeding straight,cloudy,yes,yes,5.0,,11.0,12,1.0,1.0
+30413-13853,2026,may mobility,yes,fixed object/animal,street,,cloudy,yes,yes,29.0,2024.0,7.0,1,1.0,0.0
+30413-14624,2026,may mobility,no,light vehicle,,making right turn,cloudy,yes,yes,6.0,2023.0,10.0,3,1.0,1.0
+30413-14938,2026,may mobility,yes,other/unknown,intersection,proceeding straight,clear,yes,yes,21.0,2024.0,13.0,4,2.0,2.0
+30413-15019,2026,may mobility,no,light vehicle,street,stopped,clear,yes,yes,0.0,2024.0,18.0,4,1.0,1.0
+30413-15463,2026,may mobility,no,other/unknown,street,proceeding straight,clear,yes,yes,33.0,2024.0,16.0,5,1.0,
+30413-15464,2026,may mobility,no,other/unknown,street,proceeding straight,clear,yes,yes,,2023.0,16.0,5,1.0,
+30413-16218,2026,may mobility,no,light vehicle,street,proceeding straight,clear,yes,yes,0.0,2024.0,14.0,7,1.0,1.0
+30413-16238,2026,may mobility,no,light vehicle,street,stopped,clear,yes,yes,0.0,2023.0,13.0,7,2.0,2.0
+30413-16664,2026,may mobility,no,light vehicle,intersection,stopped,clear,yes,yes,,2024.0,14.0,8,2.0,1.0
+30413-16665,2026,may mobility,yes,light vehicle,intersection,,clear,yes,yes,0.0,2023.0,15.0,8,2.0,1.0
+30413-17168,2026,,no,light vehicle,street,changing lanes,clear,yes,yes,14.0,,13.0,9,2.0,2.0
+30451-15790,2026,gatik ai inc.,no,heavy vehicle,street,proceeding straight,clear,yes,yes,23.0,2025.0,22.0,6,1.0,1.0
+30451-16656,2026,gatik ai inc.,no,fixed object/animal,street,proceeding straight,clear,yes,yes,37.0,2025.0,4.0,8,1.0,0.0
+30451-16657,2026,gatik ai inc.,no,fixed object/animal,street,proceeding straight,clear,yes,yes,20.0,,1.0,8,1.0,0.0
+30451-17156,2026,gatik ai inc.,no,,street,,clear,yes,yes,,2025.0,21.0,9,1.0,1.0
+30490-11294,2025,"beep, inc.",no,light vehicle,,proceeding straight,clear,yes,yes,20.0,2024.0,7.0,6,1.0,1.0
+30490-11693,2025,"beep, inc.",no,fixed object/animal,street,lane / road departure,clear,yes,yes,,2022.0,12.0,8,1.0,0.0
+30490-13120,2025,,no,light vehicle,street,proceeding straight,clear,yes,yes,20.0,2024.0,15.0,11,1.0,1.0
+30490-14064,2026,"beep, inc.",no,light vehicle,street,proceeding straight,clear,yes,yes,13.0,2025.0,10.0,1,1.0,1.0
+30530-11597,2025,,no,heavy vehicle,highway / freeway,merging,cloudy,yes,yes,7.0,2024.0,10.0,8,1.0,1.0
+30530-11895,2025,"aurora operations, inc.",no,other/unknown,highway / freeway,proceeding straight,clear,,yes,35.0,2024.0,12.0,9,1.0,
+30530-13119,2025,"aurora operations, inc.",no,fixed object/animal,street,proceeding straight,partly cloudy,yes,no,7.0,2024.0,13.0,10,1.0,0.0
+30530-14071,2026,"aurora operations, inc.",no,other/unknown,highway / freeway,proceeding straight,cloudy,yes,yes,55.0,2024.0,17.0,1,1.0,
+30530-15027,2026,"aurora operations, inc.",no,other/unknown,highway / freeway,proceeding straight,clear,yes,yes,59.0,2024.0,14.0,4,1.0,1.0
+30530-15781,2026,"aurora operations, inc.",no,,intersection,proceeding straight,clear,yes,yes,27.0,2026.0,5.0,7,1.0,1.0
+30530-16220,2026,"aurora operations, inc.",no,other/unknown,highway / freeway,proceeding straight,clear,yes,yes,65.0,2023.0,23.0,7,1.0,
+30530-16297,2026,"aurora operations, inc.",yes,heavy vehicle,street,proceeding straight,clear,yes,yes,34.0,2024.0,11.0,8,1.0,2.0
+30610-11166,2025,"zoox, inc.",no,light vehicle,street,stopped,clear,yes,yes,0.0,2019.0,15.0,6,3.0,3.0
+30610-11331,2025,"zoox, inc.",no,light vehicle,street,proceeding straight,clear,yes,yes,9.0,2019.0,23.0,6,1.0,1.0
+30610-11405,2025,"zoox, inc.",yes,light vehicle,intersection,making left turn,clear,yes,yes,16.0,2019.0,23.0,7,,3.0
+30610-11497,2025,"zoox, inc.",no,light vehicle,street,proceeding straight,clear,,yes,0.0,2026.0,18.0,8,1.0,1.0
+30610-11513,2025,"zoox, inc.",no,vulnerable road user,intersection,,clear,no,yes,0.0,2024.0,15.0,7,1.0,0.0
+30610-11514,2025,"zoox, inc.",,fixed object/animal,street,proceeding straight,clear,yes,yes,13.0,2019.0,18.0,7,2.0,0.0
+30610-11515,2025,"zoox, inc.",yes,light vehicle,street,stopped,clear,yes,yes,0.0,2017.0,17.0,7,3.0,3.0
+30610-11563,2025,"zoox, inc.",no,light vehicle,street,stopped,clear,,yes,0.0,2026.0,15.0,8,1.0,1.0
+30610-11587,2025,"zoox, inc.",no,,street,proceeding straight,clear,no,yes,11.0,2024.0,16.0,8,2.0,2.0
+30610-11696,2025,,no,light vehicle,street,proceeding straight,clear,yes,yes,10.0,,9.0,8,2.0,3.0
+30610-11752,2025,,no,light vehicle,street,stopped,clear,yes,yes,0.0,2024.0,22.0,9,1.0,1.0
+30610-11847,2025,"zoox, inc.",no,light vehicle,,proceeding straight,clear,no,yes,30.0,2024.0,23.0,10,2.0,1.0
+30610-11856,2025,"zoox, inc.",no,heavy vehicle,street,stopped,clear,no,yes,0.0,2024.0,12.0,10,2.0,2.0
+30610-11902,2025,"zoox, inc.",no,heavy vehicle,intersection,proceeding straight,clear,no,yes,1.0,2026.0,10.0,9,2.0,1.0
+30610-11903,2025,"zoox, inc.",yes,vulnerable road user,intersection,making right turn,cloudy,yes,yes,,2017.0,14.0,9,1.0,0.0
+30610-11990,2025,"zoox, inc.",no,light vehicle,street,proceeding straight,clear,yes,yes,14.0,2019.0,8.0,10,1.0,1.0
+30610-13121,2025,"zoox, inc.",yes,light vehicle,intersection,making left turn,cloudy,yes,yes,0.0,2019.0,8.0,10,2.0,1.0
+30610-13122,2025,"zoox, inc.",no,light vehicle,street,stopped,clear,yes,yes,0.0,2019.0,15.0,10,1.0,1.0
+30610-13123,2025,"zoox, inc.",no,light vehicle,street,making right turn,clear,no,yes,0.0,2026.0,17.0,10,1.0,1.0
+30610-13376,2025,"zoox, inc.",no,light vehicle,street,stopped,clear,no,yes,0.0,2026.0,,11,2.0,2.0
+30610-13377,2025,,,vulnerable road user,intersection,proceeding straight,clear,yes,yes,1.0,2019.0,13.0,11,1.0,1.0
+30610-13660,2025,"zoox, inc.",no,light vehicle,intersection,proceeding straight,clear,no,yes,1.0,2026.0,16.0,12,1.0,1.0
+30610-13661,2025,"zoox, inc.",no,light vehicle,street,stopped,,no,yes,1.0,2026.0,17.0,12,2.0,2.0
+30610-13662,2026,"zoox, inc.",no,heavy vehicle,street,stopped,clear,no,yes,0.0,2026.0,13.0,1,2.0,2.0
+30610-13818,2026,"zoox, inc.",,light vehicle,street,proceeding straight,clear,no,yes,15.0,2026.0,13.0,1,1.0,1.0
+30610-14026,2026,"zoox, inc.",no,light vehicle,street,proceeding straight,clear,no,yes,9.0,2026.0,13.0,2,1.0,1.0
+30610-14090,2026,"zoox, inc.",yes,light vehicle,street,proceeding straight,clear,yes,yes,16.0,2019.0,9.0,1,2.0,1.0
+30610-14152,2026,"zoox, inc.",no,light vehicle,street,stopped,rain,yes,yes,0.0,2019.0,10.0,2,3.0,3.0
+30610-14167,2026,"zoox, inc.",yes,light vehicle,street,changing lanes,clear,yes,yes,17.0,2019.0,21.0,2,3.0,3.0
+30610-14263,2026,"zoox, inc.",no,heavy vehicle,street,making left turn,clear,no,yes,5.0,2024.0,0.0,3,1.0,1.0
+30610-14264,2026,"zoox, inc.",no,heavy vehicle,street,,clear,yes,yes,2.0,,6.0,3,,1.0
+30610-14339,2026,"zoox, inc.",no,vulnerable road user,intersection,making right turn,clear,no,yes,1.0,2026.0,14.0,2,1.0,0.0
+30610-14340,2026,"zoox, inc.",no,light vehicle,street,stopped,clear,,yes,0.0,2026.0,23.0,2,1.0,1.0
+30610-14341,2026,"zoox, inc.",,light vehicle,intersection,proceeding straight,clear,no,yes,7.0,2024.0,21.0,2,1.0,1.0
+30610-14342,2026,"zoox, inc.",no,light vehicle,street,proceeding straight,,no,yes,25.0,2026.0,10.0,3,2.0,1.0
+30610-14366,2026,"zoox, inc.",no,light vehicle,parking lot,proceeding straight,clear,no,yes,5.0,2026.0,15.0,3,1.0,2.0
+30610-14388,2026,"zoox, inc.",no,,street,changing lanes,clear,,yes,0.0,2026.0,14.0,3,1.0,1.0
+30610-14419,2026,"zoox, inc.",no,light vehicle,street,stopped,clear,no,yes,0.0,2026.0,19.0,3,1.0,1.0
+30610-14519,2026,"zoox, inc.",no,light vehicle,intersection,stopped,clear,no,yes,0.0,2026.0,15.0,3,2.0,2.0
+30610-14554,2026,"zoox, inc.",,heavy vehicle,street,proceeding straight,clear,yes,yes,17.0,2019.0,11.0,3,1.0,1.0
+30610-14656,2026,"zoox, inc.",no,light vehicle,street,proceeding straight,clear,no,yes,21.0,2026.0,,4,1.0,1.0
+30610-14662,2026,"zoox, inc.",no,light vehicle,street,stopped,clear,no,yes,0.0,2026.0,22.0,3,,1.0
+30610-14663,2026,"zoox, inc.",no,light vehicle,,stopped,clear,yes,yes,0.0,2019.0,21.0,3,1.0,3.0
+30610-14664,2026,"zoox, inc.",no,light vehicle,street,stopped,clear,no,yes,0.0,2026.0,18.0,3,1.0,1.0
+30610-14665,2026,"zoox, inc.",no,light vehicle,street,stopped,clear,yes,yes,0.0,,21.0,3,3.0,1.0
+30610-14732,2026,"zoox, inc.",no,heavy vehicle,street,stopped,clear,no,yes,0.0,2026.0,14.0,4,3.0,1.0
+30610-15018,2026,"zoox, inc.",no,light vehicle,intersection,,cloudy,,yes,8.0,2026.0,23.0,5,1.0,2.0
+30610-15062,2026,"zoox, inc.",yes,light vehicle,street,stopped,clear,no,yes,0.0,2026.0,18.0,4,3.0,3.0
+30610-15063,2026,"zoox, inc.",no,light vehicle,street,stopped,clear,yes,yes,0.0,2019.0,18.0,4,1.0,2.0
+30610-15064,2026,"zoox, inc.",yes,light vehicle,street,stopped,clear,no,yes,0.0,2024.0,0.0,4,1.0,1.0
+30610-15065,2026,"zoox, inc.",no,light vehicle,street,stopped,clear,no,yes,0.0,2026.0,1.0,4,2.0,1.0
+30610-15295,2026,,,light vehicle,street,proceeding straight,,no,yes,3.0,2026.0,14.0,5,2.0,3.0
+30610-15465,2026,"zoox, inc.",no,light vehicle,intersection,making left turn,cloudy,yes,yes,7.0,2019.0,,6,,1.0
+30610-15480,2026,"zoox, inc.",no,light vehicle,street,proceeding straight,clear,yes,yes,1.0,2019.0,13.0,5,1.0,1.0
+30610-15481,2026,"zoox, inc.",no,light vehicle,street,proceeding straight,cloudy,yes,yes,10.0,2019.0,19.0,5,1.0,1.0
+30610-15540,2026,"zoox, inc.",no,light vehicle,street,proceeding straight,clear,no,yes,25.0,2026.0,21.0,6,3.0,1.0
+30610-15541,2026,"zoox, inc.",yes,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,,6,3.0,2.0
+30610-15628,2026,"zoox, inc.",no,light vehicle,street,making left turn,clear,no,yes,1.0,2026.0,13.0,6,1.0,1.0
+30610-15638,2026,"zoox, inc.",no,light vehicle,street,proceeding straight,rain,yes,yes,3.0,2017.0,8.0,6,2.0,3.0
+30610-15707,2026,"zoox, inc.",,vulnerable road user,intersection,proceeding straight,clear,no,yes,0.0,2026.0,9.0,6,1.0,0.0
+30610-15722,2026,"zoox, inc.",no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,9.0,7,,3.0
+30610-15822,2026,"zoox, inc.",no,vulnerable road user,street,proceeding straight,other adverse,no,yes,4.0,2024.0,,6,2.0,0.0
+30610-15826,2026,"zoox, inc.",no,light vehicle,street,making right turn,clear,no,yes,0.0,2026.0,22.0,6,2.0,2.0
+30610-15827,2026,"zoox, inc.",no,light vehicle,street,changing lanes,partly cloudy,yes,yes,9.0,2019.0,11.0,6,1.0,1.0
+30610-16265,2026,"zoox, inc.",no,light vehicle,intersection,stopped,cloudy,yes,yes,0.0,2019.0,15.0,7,2.0,1.0
+30610-16272,2026,"zoox, inc.",no,other/unknown,highway / freeway,proceeding straight,clear,yes,yes,40.0,2017.0,,7,2.0,
+30610-16273,2026,"zoox, inc.",no,light vehicle,street,stopped,clear,no,yes,0.0,2026.0,22.0,7,1.0,1.0
+30610-16274,2026,"zoox, inc.",no,fixed object/animal,street,backing,clear,yes,yes,3.0,2019.0,8.0,7,1.0,0.0
+30610-16275,2026,"zoox, inc.",no,fixed object/animal,street,,clear,no,yes,10.0,2024.0,,7,1.0,0.0
+30610-16450,2026,"zoox, inc.",no,,street,proceeding straight,clear,,yes,9.0,2024.0,12.0,8,1.0,1.0
+30610-16451,2026,"zoox, inc.",,light vehicle,intersection,stopped,clear,no,yes,0.0,2024.0,10.0,8,3.0,3.0
+30610-16575,2026,"zoox, inc.",no,heavy vehicle,street,stopped,cloudy,yes,yes,0.0,2019.0,12.0,8,3.0,3.0
+30610-16648,2026,"zoox, inc.",no,light vehicle,street,proceeding straight,partly cloudy,yes,yes,19.0,2019.0,17.0,9,2.0,2.0
+30610-16696,2026,"zoox, inc.",yes,light vehicle,street,stopped,partly cloudy,yes,yes,0.0,2019.0,20.0,8,2.0,3.0
+30610-16698,2026,"zoox, inc.",yes,fixed object/animal,parking garage,proceeding straight,,yes,yes,4.0,2019.0,9.0,8,1.0,0.0
+30610-16699,2026,"zoox, inc.",no,light vehicle,street,stopped,cloudy,no,yes,0.0,2024.0,17.0,8,1.0,1.0
+30610-16700,2026,"zoox, inc.",no,,street,stopped,clear,no,yes,0.0,2026.0,,8,1.0,2.0
+30610-16701,2026,"zoox, inc.",no,light vehicle,intersection,stopped,,no,yes,0.0,2026.0,13.0,8,2.0,2.0
+30610-16714,2026,"zoox, inc.",no,light vehicle,intersection,making right turn,clear,no,yes,0.0,2026.0,11.0,9,1.0,2.0
+30610-16774,2026,"zoox, inc.",no,,,proceeding straight,clear,no,yes,7.0,2026.0,12.0,9,2.0,1.0
+30610-16885,2026,"zoox, inc.",no,light vehicle,,stopped,cloudy,no,yes,0.0,2026.0,10.0,9,1.0,1.0
+30610-16953,2026,"zoox, inc.",,light vehicle,intersection,proceeding straight,clear,no,yes,2.0,2027.0,8.0,9,2.0,2.0
+30610-17172,2026,"zoox, inc.",no,light vehicle,street,proceeding straight,clear,no,yes,28.0,2024.0,0.0,10,1.0,1.0
+30610-17182,2026,"zoox, inc.",no,light vehicle,street,stopped,cloudy,no,yes,0.0,2026.0,10.0,9,1.0,1.0
+30610-17183,2026,"zoox, inc.",no,other/unknown,street,proceeding straight,clear,no,yes,1.0,2026.0,13.0,9,2.0,1.0
+30610-17186,2026,"zoox, inc.",no,light vehicle,parking garage,stopped,clear,no,yes,0.0,2024.0,21.0,9,1.0,1.0
+30610-17187,2026,"zoox, inc.",no,light vehicle,parking garage,stopped,clear,no,yes,0.0,2026.0,19.0,9,1.0,1.0
+30610-17188,2026,"zoox, inc.",no,light vehicle,street,parked,clear,no,yes,0.0,2026.0,13.0,9,1.0,1.0
+30610-17189,2026,"zoox, inc.",no,,,proceeding straight,clear,no,yes,10.0,2024.0,,9,1.0,1.0
+30610-17190,2026,"zoox, inc.",no,light vehicle,street,stopped,clear,,yes,0.0,,20.0,9,1.0,1.0
+30610-17192,2026,"zoox, inc.",no,light vehicle,street,parked,clear,no,yes,0.0,2026.0,14.0,9,1.0,1.0
+30610-17194,2026,"zoox, inc.",no,vulnerable road user,street,stopped,clear,no,yes,0.0,2026.0,22.0,9,1.0,1.0
+30610-17196,2026,"zoox, inc.",no,light vehicle,street,stopped,,no,yes,0.0,2026.0,18.0,9,1.0,1.0
+30634-14991,2026,plusai inc,,other/unknown,highway / freeway,,clear,yes,,64.0,2020.0,3.0,4,,
+30634-16662,2026,plusai inc,no,other/unknown,highway / freeway,proceeding straight,clear,yes,,55.0,2025.0,13.0,8,1.0,
+30792-14655,2026,weride corp,no,light vehicle,street,stopped,clear,yes,yes,0.0,,11.0,3,1.0,1.0
+31101-11278,2025,avride inc.,no,light vehicle,intersection,stopped,clear,yes,yes,0.0,2023.0,9.0,6,1.0,1.0
+31101-13139,2025,avride inc.,no,light vehicle,street,proceeding straight,,yes,yes,30.0,2025.0,8.0,9,1.0,1.0
+31101-13154,2025,avride inc.,no,light vehicle,intersection,stopped,clear,yes,no,0.0,2025.0,9.0,10,1.0,1.0
+31101-13438,2025,avride inc.,no,light vehicle,street,proceeding straight,clear,yes,yes,15.0,2023.0,21.0,11,1.0,1.0
+31101-13439,2025,avride inc.,no,light vehicle,street,proceeding straight,,yes,yes,30.0,2025.0,21.0,11,1.0,
+31101-13440,2025,,no,,intersection,proceeding straight,rain,yes,yes,20.0,2025.0,18.0,11,1.0,1.0
+31101-13441,2025,avride inc.,no,light vehicle,intersection,,,yes,yes,0.0,2022.0,15.0,11,1.0,1.0
+31101-13612,2025,avride inc.,no,light vehicle,street,proceeding straight,clear,yes,yes,14.0,2025.0,17.0,12,2.0,1.0
+31101-13615,2025,avride inc.,no,light vehicle,street,,clear,yes,yes,16.0,,19.0,12,1.0,2.0
+31101-13616,2025,avride inc.,no,light vehicle,street,,clear,yes,yes,20.0,2025.0,11.0,12,1.0,1.0
+31101-13619,2025,avride inc.,no,light vehicle,street,"other, see narrative",clear,yes,yes,12.0,2023.0,7.0,12,1.0,1.0
+31101-13620,2025,avride inc.,no,light vehicle,street,proceeding straight,clear,yes,yes,,2025.0,19.0,12,,
+31101-13621,2025,avride inc.,no,fixed object/animal,street,proceeding straight,clear,,yes,17.0,2025.0,11.0,12,1.0,0.0
+31101-13624,2025,avride inc.,no,heavy vehicle,street,changing lanes,clear,yes,yes,7.0,2025.0,11.0,12,1.0,
+31101-13625,2025,avride inc.,no,heavy vehicle,street,proceeding straight,clear,yes,yes,4.0,2023.0,7.0,12,1.0,1.0
+31101-13626,2025,,no,light vehicle,street,stopped,clear,yes,yes,0.0,2025.0,10.0,12,,
+31101-13627,2025,avride inc.,no,light vehicle,highway / freeway,merging,clear,yes,yes,0.0,2023.0,6.0,12,1.0,1.0
+31101-13761,2026,avride inc.,no,light vehicle,street,proceeding straight,clear,yes,yes,30.0,2025.0,14.0,1,1.0,1.0
+31101-13952,2026,avride inc.,yes,light vehicle,street,proceeding straight,clear,yes,yes,25.0,2025.0,16.0,1,,1.0
+31101-14065,2026,avride inc.,no,light vehicle,street,proceeding straight,clear,yes,yes,25.0,2025.0,21.0,2,1.0,1.0
+31101-14066,2026,avride inc.,no,light vehicle,street,proceeding straight,clear,yes,yes,3.0,2025.0,18.0,1,1.0,1.0
+31101-14068,2026,avride inc.,no,fixed object/animal,street,proceeding straight,clear,yes,yes,27.0,2025.0,11.0,1,1.0,0.0
+31101-14069,2026,avride inc.,no,light vehicle,street,making left turn,clear,yes,yes,16.0,2025.0,14.0,1,1.0,1.0
+31101-14070,2026,,no,light vehicle,street,proceeding straight,clear,yes,yes,7.0,,8.0,1,1.0,1.0
+31101-14142,2026,avride inc.,no,light vehicle,street,backing,clear,yes,yes,1.0,2025.0,21.0,2,1.0,1.0
+31101-14147,2026,avride inc.,no,light vehicle,street,making left turn,clear,yes,yes,14.0,2025.0,7.0,2,1.0,1.0
+31101-14148,2026,avride inc.,no,light vehicle,street,proceeding straight,clear,yes,yes,30.0,2025.0,9.0,2,1.0,1.0
+31101-14150,2026,avride inc.,no,light vehicle,street,changing lanes,clear,yes,yes,2.0,2025.0,16.0,2,1.0,1.0
+31101-14166,2026,,no,light vehicle,street,proceeding straight,clear,yes,yes,3.0,2025.0,7.0,2,1.0,1.0
+31101-14200,2026,avride inc.,no,light vehicle,street,,clear,yes,yes,5.0,2025.0,12.0,3,1.0,1.0
+31101-14202,2026,avride inc.,no,light vehicle,street,stopped,clear,yes,yes,0.0,2025.0,18.0,2,1.0,2.0
+31101-14203,2026,avride inc.,no,light vehicle,street,backing,clear,yes,yes,2.0,2025.0,8.0,3,1.0,
+31101-14235,2026,avride inc.,no,light vehicle,street,proceeding straight,,yes,yes,20.0,2025.0,,2,1.0,1.0
+31101-14236,2026,,no,light vehicle,intersection,stopped,clear,,yes,0.0,2025.0,15.0,2,1.0,1.0
+31101-14286,2026,avride inc.,no,light vehicle,street,proceeding straight,clear,yes,yes,22.0,2026.0,8.0,3,1.0,1.0
+31101-14328,2026,avride inc.,no,light vehicle,street,proceeding straight,clear,,yes,27.0,,13.0,3,1.0,1.0
+31101-14418,2026,avride inc.,no,light vehicle,intersection,stopped,clear,yes,yes,0.0,2025.0,14.0,3,1.0,1.0
+31101-14509,2026,avride inc.,no,light vehicle,street,proceeding straight,clear,,yes,19.0,2025.0,12.0,3,1.0,1.0
+31101-14518,2026,avride inc.,no,light vehicle,intersection,making left turn,clear,yes,yes,11.0,2025.0,17.0,3,1.0,1.0
+31101-14647,2026,avride inc.,no,other/unknown,street,proceeding straight,,yes,yes,29.0,2025.0,15.0,3,1.0,
+31101-14649,2026,avride inc.,no,light vehicle,street,stopped,clear,yes,yes,0.0,2026.0,13.0,3,,
+31101-14650,2026,avride inc.,no,,street,proceeding straight,clear,yes,yes,23.0,,15.0,3,1.0,
+31101-14651,2026,avride inc.,no,light vehicle,intersection,proceeding straight,clear,yes,yes,22.0,2025.0,22.0,3,1.0,1.0
+31101-14652,2026,avride inc.,no,other/unknown,intersection,making left turn,clear,,yes,13.0,2025.0,10.0,3,,
+31101-14653,2026,avride inc.,no,light vehicle,street,proceeding straight,partly cloudy,,yes,24.0,2025.0,13.0,3,1.0,1.0
+31101-14654,2026,avride inc.,no,fixed object/animal,street,,clear,yes,yes,15.0,2026.0,8.0,3,,0.0
+31101-14813,2026,avride inc.,no,light vehicle,street,proceeding straight,clear,yes,yes,29.0,2025.0,22.0,4,1.0,1.0
+31101-14815,2026,avride inc.,no,light vehicle,street,stopped,rain,yes,yes,0.0,2025.0,,4,1.0,1.0
+31101-14818,2026,avride inc.,no,light vehicle,street,changing lanes,clear,yes,yes,11.0,2026.0,13.0,4,1.0,1.0
+31101-14871,2026,avride inc.,no,light vehicle,street,stopped,rain,yes,yes,0.0,2025.0,15.0,4,1.0,1.0
+31101-14898,2026,avride inc.,no,light vehicle,street,proceeding straight,clear,yes,yes,,,8.0,5,1.0,1.0
+31101-14899,2026,avride inc.,no,light vehicle,highway / freeway,stopped,rain,yes,yes,,2025.0,,4,1.0,1.0
+31101-14909,2026,avride inc.,no,light vehicle,parking lot,,clear,yes,yes,0.0,2026.0,17.0,4,1.0,1.0
+31101-14923,2026,avride inc.,no,light vehicle,parking lot,"other, see narrative",rain,yes,yes,6.0,2025.0,12.0,4,1.0,1.0
+31101-14924,2026,avride inc.,no,vulnerable road user,intersection,stopped,rain,yes,yes,0.0,2025.0,14.0,4,1.0,0.0
+31101-14925,2026,avride inc.,no,light vehicle,street,proceeding straight,clear,,yes,23.0,2025.0,12.0,4,1.0,1.0
+31101-14926,2026,avride inc.,no,light vehicle,street,proceeding straight,rain,yes,yes,18.0,2025.0,7.0,4,1.0,1.0
+31101-14974,2026,avride inc.,no,light vehicle,street,proceeding straight,clear,yes,yes,17.0,2026.0,17.0,5,1.0,1.0
+31101-15016,2026,,no,light vehicle,street,stopped,clear,yes,yes,1.0,2025.0,21.0,4,,1.0
+31101-15093,2026,avride inc.,no,fixed object/animal,,proceeding straight,clear,yes,yes,10.0,2025.0,14.0,5,1.0,0.0
+31101-15099,2026,avride inc.,no,light vehicle,,changing lanes,clear,yes,yes,7.0,2026.0,15.0,5,1.0,1.0
+31101-15100,2026,avride inc.,no,light vehicle,street,merging,rain,yes,yes,0.0,2025.0,12.0,5,1.0,
+31101-15148,2026,avride inc.,no,light vehicle,intersection,proceeding straight,rain,,yes,11.0,2025.0,21.0,5,1.0,1.0
+31101-15189,2026,avride inc.,no,light vehicle,intersection,proceeding straight,clear,,yes,26.0,2025.0,14.0,5,1.0,1.0
+31101-15391,2026,avride inc.,no,light vehicle,street,proceeding straight,clear,yes,yes,15.0,2026.0,14.0,6,1.0,1.0
+31101-15475,2026,avride inc.,no,light vehicle,intersection,proceeding straight,clear,yes,yes,9.0,2026.0,10.0,6,1.0,1.0
+31101-15477,2026,avride inc.,no,light vehicle,street,proceeding straight,partly cloudy,yes,yes,4.0,2026.0,14.0,6,1.0,1.0
+31101-15501,2026,avride inc.,no,light vehicle,intersection,proceeding straight,clear,yes,yes,21.0,2025.0,15.0,6,,1.0
+31101-15554,2026,avride inc.,no,light vehicle,intersection,stopped,clear,yes,yes,0.0,2026.0,14.0,6,1.0,1.0
+31101-15555,2026,avride inc.,no,light vehicle,intersection,making right turn,,yes,yes,2.0,2026.0,7.0,6,1.0,1.0
+31101-15578,2026,avride inc.,no,light vehicle,parking lot,proceeding straight,clear,yes,yes,4.0,2026.0,22.0,6,,1.0
+31101-15587,2026,avride inc.,no,light vehicle,intersection,making left turn,clear,yes,yes,,2026.0,7.0,6,1.0,1.0
+31101-15850,2026,avride inc.,yes,vulnerable road user,intersection,proceeding straight,clear,yes,yes,14.0,2026.0,11.0,7,,0.0
+31101-16016,2026,avride inc.,no,,street,proceeding straight,clear,yes,yes,16.0,2026.0,22.0,7,1.0,1.0
+31101-16018,2026,avride inc.,no,light vehicle,parking lot,proceeding straight,clear,yes,yes,4.0,2026.0,21.0,7,1.0,1.0
+31101-16037,2026,avride inc.,yes,vulnerable road user,street,proceeding straight,clear,yes,yes,11.0,,11.0,7,1.0,0.0
+31101-16194,2026,avride inc.,no,light vehicle,intersection,proceeding straight,clear,yes,yes,,2026.0,13.0,7,1.0,1.0
+31101-16195,2026,avride inc.,no,light vehicle,street,proceeding straight,clear,yes,yes,15.0,2026.0,9.0,7,1.0,1.0
+31101-16197,2026,,no,light vehicle,street,proceeding straight,clear,yes,yes,8.0,2026.0,12.0,7,1.0,1.0
+31101-16263,2026,avride inc.,no,light vehicle,intersection,changing lanes,clear,yes,yes,,2026.0,21.0,8,1.0,1.0
+31101-16494,2026,avride inc.,no,light vehicle,intersection,stopped,clear,yes,yes,0.0,2026.0,7.0,8,1.0,1.0
+31101-16495,2026,avride inc.,no,light vehicle,intersection,making left turn,clear,yes,yes,3.0,2026.0,18.0,9,1.0,1.0
+31101-16636,2026,avride inc.,no,light vehicle,intersection,stopped,clear,yes,yes,0.0,2026.0,15.0,9,1.0,1.0
+31101-16904,2026,avride inc.,no,light vehicle,street,proceeding straight,clear,yes,yes,39.0,2026.0,21.0,9,,1.0
+31101-17073,2026,avride inc.,no,light vehicle,intersection,stopped,clear,yes,yes,3.0,2026.0,,9,1.0,1.0
+31101-17074,2026,avride inc.,no,light vehicle,intersection,stopped,clear,yes,yes,0.0,2026.0,5.0,9,,1.0
+31101-17078,2026,avride inc.,yes,light vehicle,intersection,stopped,clear,yes,yes,0.0,2026.0,15.0,9,1.0,1.0
+31101-17079,2026,avride inc.,no,heavy vehicle,street,changing lanes,,yes,yes,11.0,2025.0,5.0,9,1.0,1.0
+31101-17080,2026,avride inc.,no,light vehicle,street,proceeding straight,clear,yes,yes,1.0,2026.0,18.0,9,1.0,1.0
+33475-11343,2025,oxbotica,no,light vehicle,intersection,proceeding straight,clear,yes,yes,11.0,2024.0,7.0,6,1.0,1.0
+33504-16549,2026,waabi,yes,heavy vehicle,highway / freeway,proceeding straight,clear,yes,yes,,,,8,1.0,1.0
+33504-16695,2026,waabi,no,light vehicle,highway / freeway,proceeding straight,clear,yes,yes,57.0,2026.0,8.0,8,1.0,1.0
+34952-11803,2025,stack av,no,,highway / freeway,proceeding straight,clear,yes,,28.0,2025.0,,9,1.0,1.0
+34952-14990,2026,stack av,no,heavy vehicle,highway / freeway,proceeding straight,clear,yes,,60.0,2025.0,14.0,4,1.0,1.0
+34952-16883,2026,stack av,no,heavy vehicle,highway / freeway,proceeding straight,clear,yes,yes,65.0,2025.0,1.0,9,1.0,1.0
+34966-17064,2026,bot auto,no,other/unknown,highway / freeway,proceeding straight,partly cloudy,yes,yes,61.0,2025.0,1.0,9,1.0,1.0
+34970-11835,2025,,yes,light vehicle,street,proceeding straight,clear,yes,yes,15.0,2024.0,12.0,8,2.0,1.0
+35021-16268,2026,moia america llc,no,light vehicle,street,lane / road departure,clear,yes,yes,19.0,2023.0,10.0,7,2.0,1.0
+35021-16400,2026,moia america llc,no,fixed object/animal,parking lot,making left turn,clear,yes,yes,9.0,,11.0,3,1.0,0.0
+35021-16401,2026,moia america llc,no,fixed object/animal,parking lot,making left turn,clear,yes,yes,10.0,2023.0,12.0,4,1.0,0.0
+35021-16402,2026,moia america llc,no,fixed object/animal,intersection,making right turn,partly cloudy,yes,yes,11.0,2023.0,18.0,4,1.0,0.0
+35021-16694,2026,moia america llc,no,fixed object/animal,,making right turn,clear,yes,yes,7.0,2023.0,13.0,8,1.0,0.0
+669-11335,2025,hyundai motor america,no,light vehicle,intersection,"other, see narrative",clear,yes,,0.0,2024.0,,6,1.0,1.0

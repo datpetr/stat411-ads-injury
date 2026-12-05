@@ -1,0 +1,55 @@
+variable,level,records,pct_of_known,rare
+crash_with,light vehicle,1122,69.17,False
+crash_with,heavy vehicle,208,12.82,False
+crash_with,other/unknown,131,8.08,False
+crash_with,fixed object/animal,116,7.15,False
+crash_with,vulnerable road user,45,2.77,False
+roadway_type,street,1121,69.11,False
+roadway_type,intersection,315,19.42,False
+roadway_type,parking lot,135,8.32,False
+roadway_type,highway / freeway,41,2.53,False
+roadway_type,parking garage,5,0.31,True
+roadway_type,traffic circle,4,0.25,True
+roadway_type,unpaved road,1,0.06,True
+sv_movement,stopped,706,43.53,False
+sv_movement,proceeding straight,568,35.02,False
+sv_movement,parked,124,7.64,False
+sv_movement,making left turn,70,4.32,False
+sv_movement,making right turn,41,2.53,False
+sv_movement,changing lanes,35,2.16,False
+sv_movement,backing,24,1.48,True
+sv_movement,passing,20,1.23,True
+sv_movement,"other, see narrative",11,0.68,True
+sv_movement,lane / road departure,9,0.55,True
+sv_movement,parking maneuver,7,0.43,True
+sv_movement,entering traffic,3,0.18,True
+sv_movement,merging,3,0.18,True
+sv_movement,making u-turn,1,0.06,True
+reporting_entity,waymo llc,1342,82.74,False
+reporting_entity,"zoox, inc.",89,5.49,False
+reporting_entity,avride inc.,82,5.06,False
+reporting_entity,"tesla, inc.",36,2.22,False
+reporting_entity,may mobility,20,1.23,True
+reporting_entity,motional,14,0.86,True
+reporting_entity,nuro,8,0.49,True
+reporting_entity,"aurora operations, inc.",7,0.43,True
+reporting_entity,moia america llc,5,0.31,True
+reporting_entity,gatik ai inc.,4,0.25,True
+reporting_entity,"beep, inc.",3,0.18,True
+reporting_entity,stack av,3,0.18,True
+reporting_entity,plusai inc,2,0.12,True
+reporting_entity,waabi,2,0.12,True
+reporting_entity,"torc robotics, inc.",1,0.06,True
+reporting_entity,weride corp,1,0.06,True
+reporting_entity,oxbotica,1,0.06,True
+reporting_entity,bot auto,1,0.06,True
+reporting_entity,hyundai motor america,1,0.06,True
+weather,clear,1178,72.63,False
+weather,cloudy,225,13.87,False
+weather,partly cloudy,158,9.74,False
+weather,rain,58,3.58,False
+weather,other adverse,3,0.18,True
+operator_present,no,1362,83.97,False
+operator_present,yes,260,16.03,False
+within_odd,yes,1727,99.88,False
+within_odd,no,2,0.12,True

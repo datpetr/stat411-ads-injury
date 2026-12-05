@@ -1,0 +1,48 @@
+created_gap_in,against,test,p_value,effect
+crash_with,injury,chi-square,0.1593,0.034
+crash_with,crash_with (own true value),"chi-square, permutation p",0.7686,0.0322
+crash_with,operator_present,"chi-square, permutation p",0.1649,0.0346
+crash_with,reporting_entity,"chi-square, permutation p",0.6102,0.0887
+roadway_type,injury,chi-square,0.3107,0.0245
+roadway_type,crash_with,"chi-square, permutation p",0.2194,0.0575
+roadway_type,operator_present,"chi-square, permutation p",0.1089,0.0399
+roadway_type,reporting_entity,"chi-square, permutation p",0.7236,0.0792
+roadway_type,roadway_type (own true value),"chi-square, permutation p",0.9055,0.0326
+sv_movement,injury,chi-square,0.2974,0.0252
+sv_movement,crash_with,"chi-square, permutation p",0.2704,0.055
+sv_movement,operator_present,"chi-square, permutation p",0.8951,0.0035
+sv_movement,reporting_entity,"chi-square, permutation p",0.5147,0.0959
+sv_movement,sv_movement (own true value),"chi-square, permutation p",0.0855,0.1144
+reporting_entity,injury,chi-square,0.5215,0.0155
+reporting_entity,crash_with,"chi-square, permutation p",0.2629,0.0543
+reporting_entity,operator_present,"chi-square, permutation p",0.2079,0.0327
+reporting_entity,reporting_entity (own true value),"chi-square, permutation p",0.2689,0.1194
+weather,injury,chi-square,0.8638,0.0041
+weather,crash_with,"chi-square, permutation p",0.2959,0.0529
+weather,operator_present,"chi-square, permutation p",1.0,0.0021
+weather,reporting_entity,"chi-square, permutation p",0.9895,0.0489
+weather,weather (own true value),"chi-square, permutation p",0.6292,0.037
+operator_present,injury,chi-square,0.4489,0.0183
+operator_present,crash_with,"chi-square, permutation p",0.2699,0.0539
+operator_present,operator_present (own true value),"chi-square, permutation p",0.7831,0.0082
+operator_present,reporting_entity,"chi-square, permutation p",0.9225,0.064
+speed_mph,injury,chi-square,0.4301,0.019
+speed_mph,crash_with,"chi-square, permutation p",0.9395,0.0208
+speed_mph,operator_present,"chi-square, permutation p",0.4963,0.0162
+speed_mph,reporting_entity,"chi-square, permutation p",0.4698,0.1012
+speed_mph,speed_mph (own true value),Welch t,0.0407,-2.0644
+model_year,injury,chi-square,0.092,0.0407
+model_year,crash_with,"chi-square, permutation p",0.2269,0.0569
+model_year,operator_present,"chi-square, permutation p",0.2069,0.0327
+model_year,reporting_entity,"chi-square, permutation p",0.0485,0.1502
+model_year,model_year (own true value),Welch t,0.2341,-1.1951
+hour,injury,chi-square,0.8646,0.0041
+hour,crash_with,"chi-square, permutation p",0.2984,0.0526
+hour,operator_present,"chi-square, permutation p",0.1594,0.0346
+hour,reporting_entity,"chi-square, permutation p",0.1104,0.138
+hour,hour (own true value),Welch t,0.7592,0.3071
+n_sv_contact,injury,chi-square,0.0774,0.0426
+n_sv_contact,crash_with,"chi-square, permutation p",0.908,0.0244
+n_sv_contact,operator_present,"chi-square, permutation p",1.0,0.0019
+n_sv_contact,reporting_entity,"chi-square, permutation p",0.9795,0.0517
+n_sv_contact,n_sv_contact (own true value),Welch t,0.7545,0.3134

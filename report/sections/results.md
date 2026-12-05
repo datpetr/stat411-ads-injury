@@ -22,8 +22,22 @@ movements are very rare. Weather is always reported: clear 1,272, cloudy 237, pa
 
 ## Missing Data Analysis
 
-Only 17 predictor values are missing: Within ODD 15, road type 1 and movement 1; speed,
-model year and hour have none. All 15 missing Within ODD values are answers that the company
+After cleaning, few values were missing: 146 of 22,672 predictor values (0.6%) in the 13
+candidate columns, and the injury status of 28 records. The gaps were in the partner's
+contact areas (119, only "Unknown" ticked; 111 of them with an unknown partner), Within ODD
+(15), the ADS vehicle's contact areas (10), road type (1) and movement (1); crash partner,
+company, weather, operator, speed, model year, hour and month had none.
+
+Because the course asks for 5 to 10% missing data, we then removed known values of the 11
+predictors completely at random until each predictor had 7% missing (122 of 1,744): 1,211
+values in all, almost none for the partner's contact areas, which already had 119 gaps
+(seed 411). The true values were kept to score the imputation. Now 7.0% of the predictor
+values (5.3% of all values) are missing, and 960 records (55%) have at least one gap, so
+dropping incomplete records is not an option. As intended, the created gaps are not linked
+to injury, the company or the hidden value (2 of 47 checks at p < 0.05, about the 2.4
+expected by chance; Little's test p = 0.97).
+
+All 15 missing Within ODD values are answers that the company
 asked NHTSA to keep confidential: all 8 Nuro reports, none of the 1,441 Waymo reports. The
 missing share clearly depends on the company (permutation test: chi-square 1,556.4,
 p = 0.0001, V = 0.95), and Little's test rejects missing completely at random (chi-square

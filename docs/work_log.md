@@ -493,3 +493,17 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   - Checked against the old table: nothing else changed.
 - Updated the scripts that compare labels or use the old columns; scripts 01 to 13 run. Scripts 14 to 22 wait for step 4, because the imputed file still has missing contact counts.
 - Tidy checks after the change: 145 identical rows (was 193), 9 "stopped" records above 0 mph (was 11). Report (Results, Introduction) updated.
+- Committed `3044daa`. EDA plan written ([eda_plan.md](planning/eda_plan.md)), following guideline C for a binary outcome (C1 univariate, C2 against injury, C3 between predictors, C4 missingness, C5 plots).
+- Step 2b, created gaps (student: gaps first, then C1). `src/02b_create_gaps.py`:
+  - one lottery over the known cells of the 11 predictors, 7%, seed 411, so the gaps are MCAR by design;
+  - 1,334 cells; 7.64% of all predictor cells now missing; 987 records with a gap;
+  - Within ODD and month not touched, because they may be dropped;
+  - checks: 4 of 52 at p < 0.05 (2.6 expected), none after Holm; Little's test p = 0.42;
+  - mask file with the true values, for scoring imputation in step 4.
+- Report: Methods and Results (Missing Data) now state the 146 real gaps (0.6%) and the created ones.
+- The student asked whether this is too much. Guideline: "5-10% of the data". The first version reached 7.6% of predictor cells, but 12.8% in partner contact areas and 57% of records with a gap.
+  - Student chose option 1: top up each predictor to 7% in total.
+  - 1,211 cells created; 7.0% of predictor cells, 5.3% of all cells; 960 records (55%) with a gap.
+  - Checks: 2 of 47 at p < 0.05; Little's test p = 0.97.
+  - Report and C1 rerun. Open: ask the instructor whether the rule means cells or records.
+- C1 univariate on the gaps file (`src/eda_c1_univariate.py`): outcome share, level counts with rare levels (< 30), numeric summaries, histograms with jittered box plots, Q-Q plots. Results in [eda_plan.md](planning/eda_plan.md).

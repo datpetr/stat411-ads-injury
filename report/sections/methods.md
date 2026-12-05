@@ -16,7 +16,12 @@ using NHTSA's definitions [3].
 
 ## Missing Data Analysis
 
-We compared the share of missing values between companies with a permutation test (10,000
+The cleaned data had only 0.6% missing predictor values, so, as the course asks, we removed
+known values of the 11 predictors completely at random (MCAR) until each predictor had 7%
+missing: within a column every known value had the same chance, whatever its value or
+record (seed 411). We kept the true
+values to score the imputation, and checked that the created gaps are not linked to injury,
+the company or the hidden value. We compared the share of missing values between companies with a permutation test (10,000
 shuffles, fixed seed) and Cramér's V, and used Little's test of missing completely at
 random as supporting evidence, because it assumes normal data. A logistic regression showed
 what is linked to a missing injury status.

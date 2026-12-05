@@ -1,0 +1,12 @@
+column,real_missing,created,total_missing,created_pct_of_observed,total_pct
+crash_with,0,122,122,7.0,7.0
+roadway_type,1,121,122,6.94,7.0
+sv_movement,1,121,122,6.94,7.0
+reporting_entity,0,122,122,7.0,7.0
+weather,0,122,122,7.0,7.0
+operator_present,0,122,122,7.0,7.0
+speed_mph,0,122,122,7.0,7.0
+model_year,0,122,122,7.0,7.0
+hour,0,122,122,7.0,7.0
+n_sv_contact,10,112,122,6.46,7.0
+n_cp_contact,119,3,122,0.18,7.0
