@@ -507,3 +507,11 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   - Checks: 2 of 47 at p < 0.05; Little's test p = 0.97.
   - Report and C1 rerun. Open: ask the instructor whether the rule means cells or records.
 - C1 univariate on the gaps file (`src/eda_c1_univariate.py`): outcome share, level counts with rare levels (< 30), numeric summaries, histograms with jittered box plots, Q-Q plots. Results in [eda_plan.md](planning/eda_plan.md).
+- C1 figures reworked with the student:
+  - no jitter for one variable;
+  - one bar per value for the few-valued numbers;
+  - labels on axes, but none on histogram bars;
+  - violin plots in the usual ggplot style;
+  - four overview figures grouped by meaning and scale;
+  - all saved in `reports/figures/c1_univariate/{overview,variables}/`.
+- Committed `15a970c` (gaps, EDA plan, C1). C1 figures redone at the student's request: one figure per variable (14), every level shown, jittered dots for binary variables and whole-number values.

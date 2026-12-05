@@ -100,8 +100,25 @@ an HTML version of the main plots (plotly) if wanted; static PDF/PNG for the rep
 
 Order chosen by the student (5 Dec): gaps first (step 2b), then C1.
 
-**C1 (done 5 Dec, `src/eda_c1_univariate.py` on the gaps file; tables `c1_*.csv`, figures
-`c1_categorical`, `c1_numeric`, `c1_qq`).** Rare = fewer than 30 records.
+**C1 (done 5 Dec, `src/eda_c1_univariate.py` on the gaps file; tables `c1_*.csv`).** Rare =
+fewer than 30 records. Figures in `reports/figures/c1_univariate/` (student: a subfolder per
+step; later steps get their own folder, and the old flat figures move when their step is
+rerun, since the report still points to them). One per variable in `variables/<column>` (student: no grouped
+panels, every level shown, no "others" bar). Categorical: all levels with counts and
+shares (of all 1,744 records). Standard univariate choices: speed, hour, month (real
+spread): histogram without numbers on the bars (student: too crowded; speed: 0 alone, then
+5 mph bins), Tukey box plot
+(horizontal like the histogram; dots = values beyond 1.5 IQR; median, Q1, Q3, min, max and
+the number of dots in a corner note), normal Q-Q plot. A violin plot was tried and dropped
+(student: the histogram already shows the shape). Model year and the contact counts (few
+whole-number values, IQR 0): one bar per value instead, since a box plot collapses to a
+line. No jitter in C1 (student: it shows nothing for one variable); jitter is for C2/C3,
+where a binary or whole-number axis makes points fall on each other.
+Overview figures (student: grouped by meaning, categorical and numeric scales kept apart):
+in `overview/`: `cat_crash` (injury, crash partner, road type, movement, weather), `cat_vehicle`
+(company, operator present, Within ODD), `num_time` (hour, month: histogram + violin),
+`num_crash_vehicle` (speed: histogram + violin; ADS and partner contact areas, model
+year: one bar per value). The per-variable figures stay for detail.
 Rerun after the gaps were changed to "7% per predictor" (each predictor 122 missing).
 - Injury: 178 of 1,716 (10.4%, 95% CI 9.0 to 11.9%); 8.6 no per yes; 28 unknown.
 - Rare levels: road type 3 (10 records: garage, traffic circle, unpaved), movement 8 (78),

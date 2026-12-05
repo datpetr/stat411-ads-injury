@@ -8,6 +8,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 from eda_tools import wilson
+from matplotlib.ticker import MaxNLocator
 from scipy import stats
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -66,52 +67,137 @@ print("\nspeed above 0:", d["speed_mph"].gt(0).sum(), "records; median",
       round((d["model_year"] == 2024).mean() / d["model_year"].notna().mean(), 3))
 
 # 4. Figures
-plt.rcParams.update({"font.size": 7, "axes.spines.top": False, "axes.spines.right": False})
+plt.rcParams.update({"font.size": 10, "axes.titlesize": 11, "axes.labelsize": 10, "xtick.labelsize": 9,
+                     "ytick.labelsize": 9, "figure.titlesize": 12,  # readable when scaled down
+                     "axes.spines.top": False, "axes.spines.right": False})
+NOTE_SIZE = 8.5  # numbers written inside plots
 
 
-def save(fig, name):
-    fig.savefig(FIG / f"{name}.pdf")
-    fig.savefig(FIG / f"{name}.png", dpi=200)
+OUT_FIG = FIG / "c1_univariate"  # subfolders: overview/ (grouped), variables/ (one per variable)
 
 
-fig, axes = plt.subplots(2, 4, figsize=(9, 5.2))
-for ax, c in zip(axes.flat, ["injury"] + CAT):
+def save(fig, name, sub):
+    (OUT_FIG / sub).mkdir(parents=True, exist_ok=True)
+    fig.savefig(OUT_FIG / sub / f"{name}.pdf")
+    fig.savefig(OUT_FIG / sub / f"{name}.png", dpi=200)
+
+
+FEW = ["model_year", "n_sv_contact", "n_cp_contact"]  # few whole-number values: one bar per value
+SPREAD = [c for c in NUM if c not in FEW]  # speed, hour, month
+
+
+def bar_panel(ax, c):
+    """Records per level: rare levels red, missing grey, count and share written."""
     counts = d[c].value_counts()
-    if len(counts) > 8:  # company, movement: largest 7, rest together
-        counts = pd.concat([counts.iloc[:7], pd.Series({f"{len(counts) - 7} others": counts.iloc[7:].sum()})])
+    if c in FEW:  # keep the numeric order of the values
+        counts = counts.sort_index(ascending=True)
+        counts.index = [f"{v:g}" for v in counts.index]
     counts["missing"] = d[c].isna().sum()
-    colors = [GREY if lv == "missing" else (BLUE if n >= RARE or "others" in str(lv) else "#E45756")
-              for lv, n in counts.items()]
-    ax.barh(range(len(counts))[::-1], counts.to_numpy(), color=colors)
-    ax.set_yticks(range(len(counts))[::-1], [str(lv)[:22] for lv in counts.index], fontsize=6)
-    for i, n in zip(range(len(counts))[::-1], counts.to_numpy()):
-        ax.text(n, i, f" {n}", va="center", fontsize=5.5)
-    ax.set_title(NAMES[c], fontsize=8)
-    ax.set_xlim(0, counts.max() * 1.25)
-fig.suptitle(f"Records per level (red: fewer than {RARE}; grey: missing)", fontsize=8)
-fig.tight_layout()
-save(fig, "c1_categorical")
+    colors = [GREY if lv == "missing" else (BLUE if n >= RARE else "#E45756") for lv, n in counts.items()]
+    pos = np.arange(len(counts))[::-1]
+    ax.barh(pos, counts.to_numpy(), color=colors)
+    ax.set_yticks(pos, [str(lv) for lv in counts.index])
+    for i, n in zip(pos, counts.to_numpy()):
+        ax.text(n, i, f" {n} ({100 * n / len(d):.1f}%)", va="center", fontsize=NOTE_SIZE)
+    ax.set_xlim(0, counts.max() * 1.45)
+    ax.set_xlabel("Records")
+    ax.set_title(NAMES[c])
 
-fig, axes = plt.subplots(2, 6, figsize=(9, 3.6), gridspec_kw={"height_ratios": [3, 1]}, sharex="col")
-rng = np.random.default_rng(411)
-for j, c in enumerate(NUM):
+
+def hist_panel(ax, c):
     v = d[c].dropna().astype(float)
-    bins = np.arange(v.min() - 0.5, v.max() + 1.5) if v.nunique() <= 25 else 30
-    axes[0, j].hist(v, bins=bins, color=BLUE)
-    axes[0, j].set_title(f"{NAMES[c]}\n(missing {d[c].isna().sum()})", fontsize=7)
-    axes[1, j].boxplot(v, orientation="horizontal", widths=0.6, showfliers=False)
-    axes[1, j].scatter(v, 1 + rng.uniform(-0.25, 0.25, len(v)), s=1, alpha=0.15, color=BLUE)
-    axes[1, j].set_yticks([])
-axes[0, 0].set_ylabel("Records")
-fig.tight_layout()
-save(fig, "c1_numeric")
+    if v.nunique() <= 25:  # one bar per whole number
+        bins = np.arange(v.min() - 0.5, v.max() + 1.5)
+    else:  # speed: 0 alone, then 5 mph wide
+        bins = np.concatenate([[-0.5, 0.5], np.arange(5.5, v.max() + 5, 5)])
+    ax.hist(v, bins=bins, color=BLUE, edgecolor="white")
+    ax.set_xlabel(NAMES[c])
+    ax.set_ylabel("Records")
+    ax.set_title(f"{NAMES[c]}: histogram")
+    ax.xaxis.set_major_locator(MaxNLocator(integer=True))
 
-fig, axes = plt.subplots(1, 6, figsize=(9, 1.9))
-for ax, c in zip(axes, NUM):
+
+def box_panel(ax, c):
+    """Tukey box plot, horizontal like the histogram; dots = values beyond 1.5 IQR."""
+    v = d[c].dropna().astype(float)
+    ax.boxplot(v, orientation="horizontal", widths=0.45, patch_artist=True,
+               boxprops={"facecolor": "#A6C8E6", "linewidth": 1},
+               medianprops={"color": "black", "linewidth": 1.8},
+               flierprops={"marker": "o", "markersize": 4, "markerfacecolor": "none", "markeredgecolor": "black"})
+    q1, med, q3 = v.quantile([0.25, 0.5, 0.75])
+    n_out = int(((v < q1 - 1.5 * (q3 - q1)) | (v > q3 + 1.5 * (q3 - q1))).sum())
+    ax.text(0.98, 0.97, f"median {med:g}\nQ1 {q1:g}, Q3 {q3:g}\nmin {v.min():g}, max {v.max():g}\n"
+            f"{n_out} values beyond 1.5 IQR", transform=ax.transAxes, ha="right", va="top", fontsize=NOTE_SIZE)
+    ax.grid(axis="x", color="#E5E5E5", lw=0.6)
+    ax.set_axisbelow(True)
+    ax.set_yticks([])
+    ax.set_ylim(0.6, 1.7)
+    ax.set_xlabel(NAMES[c])
+    ax.set_title(f"{NAMES[c]}: box plot")
+    ax.xaxis.set_major_locator(MaxNLocator(integer=True))
+
+
+def qq_panel(ax, c):
     stats.probplot(d[c].dropna().astype(float), plot=ax)
-    ax.set_title(NAMES[c], fontsize=7)
-    ax.set_xlabel("Normal quantiles", fontsize=6)
-    ax.set_ylabel("")
     ax.get_lines()[0].set_markersize(2)
+    ax.set_title(f"{NAMES[c]}: normal Q-Q plot")
+    ax.set_xlabel("Normal quantiles")
+    ax.set_ylabel(NAMES[c])
+
+
+# One figure per variable
+for c in ["injury"] + CAT + FEW:
+    fig, ax = plt.subplots(figsize=(7, 1.6 + 0.38 * (d[c].nunique() + 1)))
+    bar_panel(ax, c)
+    ax.set_ylabel(NAMES[c])
+    ax.set_title(f"{NAMES[c]}: records per level\n(red: fewer than {RARE} records; grey: missing)")
+    fig.tight_layout()
+    save(fig, c, "variables")
+    plt.close(fig)
+for c in SPREAD:
+    fig, axes = plt.subplots(1, 3, figsize=(14, 4.4))
+    for ax, panel in zip(axes, [hist_panel, box_panel, qq_panel]):
+        panel(ax, c)
+    fig.suptitle(f"{NAMES[c]} (known {d[c].notna().sum()}, missing {d[c].isna().sum()})")
+    fig.tight_layout()
+    save(fig, c, "variables")
+    plt.close(fig)
+
+# Overview figures: grouped by meaning, never mixing categorical and numeric scales
+NOTE = f"red: fewer than {RARE} records; grey: missing"
+GROUPS_CAT = {"cat_crash": ("Categorical: the outcome and the crash situation",
+                            ["injury", "crash_with", "roadway_type", "sv_movement", "weather"]),
+              "cat_vehicle": ("Categorical: company, operator and design domain",
+                                 ["reporting_entity", "operator_present", "within_odd"])}
+for name, (title, cols) in GROUPS_CAT.items():
+    heights = [d[c].nunique() + 2 for c in cols]
+    fig, axes = plt.subplots(len(cols), 1, figsize=(7.5, 0.34 * sum(heights) + 0.9 * len(cols)),
+                             gridspec_kw={"height_ratios": heights})
+    for ax, c in zip(axes, cols):
+        bar_panel(ax, c)
+    fig.suptitle(f"{title}\n({NOTE})")
+    fig.tight_layout(rect=(0, 0, 1, 0.97))  # room for the overall title
+    save(fig, name, "overview")
+    plt.close(fig)
+
+fig, axes = plt.subplots(2, 2, figsize=(12, 8))  # time: hour, month
+for row, c in enumerate(["hour", "inc_month"]):
+    hist_panel(axes[row, 0], c)
+    box_panel(axes[row, 1], c)
+fig.suptitle("Numerical: time of the crash")
 fig.tight_layout()
-save(fig, "c1_qq")
+save(fig, "num_time", "overview")
+plt.close(fig)
+
+fig = plt.figure(figsize=(12, 12))  # crash and vehicle: speed, contact areas, model year
+grid = fig.add_gridspec(3, 2, height_ratios=[1.2, 1, 1.4])
+hist_panel(fig.add_subplot(grid[0, 0]), "speed_mph")
+box_panel(fig.add_subplot(grid[0, 1]), "speed_mph")
+bar_panel(fig.add_subplot(grid[1, 0]), "n_sv_contact")
+bar_panel(fig.add_subplot(grid[1, 1]), "n_cp_contact")
+bar_panel(fig.add_subplot(grid[2, :]), "model_year")
+fig.suptitle(f"Numerical: the crash (speed, contact areas) and the vehicle (model year)\n"
+             f"(bars: one per value; {NOTE})")
+fig.tight_layout()
+save(fig, "num_crash_vehicle", "overview")
+plt.close(fig)
