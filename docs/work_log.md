@@ -454,3 +454,9 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   - The clean data were never affected (`01_build_clean.py` sorts correctly).
   - Updated: the step B conclusion, the step B notebook (re-executed, 0 errors) and the report (Data Cleaning: duplicates found by IDs, 193 identical rows and 8 pairs kept).
   - The report is still 8 pages.
+- 2.3 Scope:
+  - All 1,744 records are ADS reports.
+  - 51 are "Verified Not Engaged": a safety driver took over just before impact.
+  - The student decided to keep them. They belong to NHTSA's reporting population (ADS engaged within 30 s before the crash), and the situation often arose while the ADS was driving. Leaving them out changes no conclusion.
+  - Stated in the report introduction (Data Source).
+  - The report is now 9 pages; the length will be fixed in a later formatting pass, as the student asked.

@@ -16,7 +16,11 @@ We use NHTSA's current file of ADS crash reports [1], downloaded on 26 November 
 crashes from April 2025 to October 2026. Under the current rules [2], a crash is reported
 within five days if it involved a death, a hospital visit, a vulnerable road user, an air
 bag or a towed vehicle, and otherwise monthly only if it caused property damage and met
-further conditions. An injury alone therefore does not make a crash reportable. The older
+further conditions. An injury alone therefore does not make a crash reportable. A crash
+counts if the ADS was engaged at any time from 30 seconds before it [2]; in 51 reports a
+safety driver took over just before impact ("Verified Not Engaged"). We keep them, because
+they belong to this population and the situation often arose while the ADS was driving;
+leaving them out changes no conclusion. The older
 archive file was collected under different rules [4], [5], so we did not use it for the
 main analysis; we used it only to repeat the tests and to check the models.
 

@@ -33,7 +33,7 @@ could be asked in the oral exam.
 |---|---|---|
 | 2.1 | Report versions: keep the latest version of each report | **done 5 Dec.** 1,792 -> 1,745 rows; 47 older versions in the cleaning log; 39 reports had 2 to 5 versions; updates changed the injury status of 7 crashes (5 no to yes). Added to the report (Results, Data Cleaning) |
 | 2.2 | Duplicates: repeated report IDs; one vehicle reported twice; identical rows; same crash, two vehicles | **done 5 Dec.** 0 repeated IDs; 1 vehicle reported by its operator (Motional) and manufacturer (Hyundai), 1,745 -> 1,744; 193 identical rows (83 groups, all Waymo) and 16 same month/time/city rows (8 pairs, different incident IDs) kept. Bug fixed in `02_tidy_checks.py` (read the oldest version of updated reports; 18 -> 16). Added to the report |
-| 2.3 | Scope: ADS engaged; engagement status | all 1,745 name ADS; 51 "Verified Not Engaged" kept (sensitivity check) |
+| 2.3 | Scope: ADS engaged; engagement status | **done 5 Dec.** All 1,744 are ADS (filter removes nothing). Engagement: 1,689 verified engaged, 51 verified not engaged (safety driver took over just before impact; 7 injuries), 2 alleged, 2 unknown. **Student decided: keep all**, because they belong to NHTSA's population (ADS engaged within 30 s before the crash) and the situation often arose while the ADS drove; leaving them out changes no conclusion. Stated in the report introduction (Data Source) |
 | 2.4 | Label inconsistencies: case, punctuation, spelling variants | 0 in all 6 text variables |
 | 2.5 | Impossible values: hour, month, speed, model year, one vehicle with two model years | 0 |
 | 2.6 | Contradictions between fields: speed against movement | 16 flagged and kept (sensitivity check) |
@@ -79,5 +79,11 @@ part B onwards changes.
   the CV folds; it was done once before the split. Fix in step 4.
 - **Uncommitted:** SMOTE-NC correction (report results, step G conclusion), part A
   additions, work log entry.
+- **Report length (formatting pass, later):** 9 pages since the 2.3 sentence in the
+  introduction (two references on page 9). The student wants the procedure first, formatting
+  later. Candidate: the 51-records clause in the conclusion now repeats the introduction.
+- `docs/engagement_and_merging_review.md` still says the sensitivity analysis is not done
+  (done: `11_robustness.py`, `22_not_engaged.py`); the student's check of the 51
+  narratives is still open.
 - Records to update after the walk-through: README (archive use, open issues, AI table),
   docs/README (steps E-G), checklist.
