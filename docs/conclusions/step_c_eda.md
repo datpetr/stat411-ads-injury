@@ -1,113 +1,113 @@
-# Step C conclusion: exploratory data analysis
+# Step C conclusion: exploratory data analysis (C1-C4)
 
-Status: done (2 December 2026), before any imputation. Notebook: `notebooks/step_c_eda.ipynb`. Code: `src/04_eda.py`, `src/eda_tools.py`. Tables: `reports/tables/04_*.csv`. Figures: `reports/figures/04_*`.
+Status: done (5 December 2026), before any imputation, on the data with its gaps
+(`data/processed/sgo_ads_gaps_current.csv`, 1,744 records, 11 predictors).
+Code: `src/eda_c1_univariate.py`, `src/eda_c2_vs_injury.py`, `src/eda_c3_predictors.py`,
+`src/eda_c4_missingness.py`, `src/eda_tools.py`. Tables: `reports/tables/c1_*` to `c4_*`.
+Figures: `reports/figures/c1_univariate/` to `c4_missingness/` (`overview/`, `variables/`).
+Notebooks: `notebooks/01_data_preparation.ipynb` (steps 1-2b), `02_eda_c1_univariate.ipynb` to
+`05_eda_c4_missingness.ipynb`.
+Replaces the first EDA of 2 December (`src/04_eda.py`).
 
 ## Objective
-Describe each variable, and find which ones are linked to injury, so that step D can test the questions and the models can use the right variables.
+Describe each variable, find which ones are linked to injury, how the predictors are linked
+to each other, whether a link changes inside groups (confounding, Simpson's paradox), and
+why values are missing, so that step 4 (imputation), step 5 (tests) and the models use the
+right variables.
 
 ## What was done
-| # | Step | Method | Why |
-|---|---|---|---|
-| 1 | Outcome | Injury share with a Wilson 95% interval. | Shows the class imbalance. |
-| 2 | Categorical variables | Counts and shares. | Finds rare levels. |
-| 3 | Numeric variables | Mean, SD, quartiles, skewness; histograms. | Shows shape and skew. |
-| 4 | Numeric against injury | Group summaries; box plots with jitter. | First look at differences. |
-| 5 | Numeric against numeric | Spearman correlation matrix; scatter plots. | Skewed data and a spike at 0 make Pearson unsuitable. |
-| 6 | Categorical against injury | Injury rate with Wilson interval, chi-square, Cramér's V, odds ratios, mosaic plot. | Course measures of association. |
-| 7 | Possible confounders | Chi-square of company and year against injury; Cramér's V between categorical predictors. | Company concentrates the data. |
-
-Records with unknown injury (28) are left out of every comparison with injury. Records with a missing value of a variable are left out of that variable's test. No value was filled in.
+| Part | Question | Methods |
+|---|---|---|
+| C1 | What does each variable look like? | counts and shares (rare = fewer than 30 records), mean, SD, quartiles, skewness, zero share; bar charts, histograms, box plots, Q-Q plots |
+| C2 | Is it linked to injury? | injury share per level with Wilson interval; chi-square (permutation p if Cochran's rule fails, Fisher for 2 levels); Cramér's V; odds ratios against the most common level; gamma for ordered variables; point-biserial r, logistic fit and empirical logit for numbers; mosaic plot; association matrix |
+| C3 | Are predictors linked to each other? Does a link hold inside groups? | Pearson and Spearman matrices, jittered scatter matrix, Cramér's V and eta matrices; odds ratios within company, year and partner with Mantel-Haenszel and Breslow-Day; generalized VIF |
+| C4 | How much is missing and why? | counts per variable and record, pattern matrix, phi between missing flags, each missing flag against every observed variable (132 tests), injury share by completeness, Little's test |
 
 ## Definitions
-- Skewness: 0 means symmetric, positive means a long right tail.
-- Spearman correlation: the correlation of ranks; it needs no normal data.
-- Chi-square test: compares the observed counts in a table with the counts expected if the two variables were unrelated.
-- Cramér's V: effect size of a chi-square test, from 0 (no link) to 1 (perfect link). For a variable and a yes/no outcome it is the square root of chi-square divided by the number of records.
-- Odds ratio (OR): how many times larger the odds of injury are in one group than in the reference group. 1 means no difference.
-- Wilson interval: a 95% confidence interval for a share that works for small counts.
-- Permutation p-value: the chi-square statistic is recomputed after shuffling injury 10,000 times (seed 411); the p-value is the share of shuffles at least as extreme. It does not need large expected counts.
-- Mosaic plot: column width shows the size of a group, and the colored part of the column shows the share with injury.
-- Jitter: small random shifts of points so that equal values do not hide each other.
+- Cramér's V: strength of the link between two categories, 0 (none) to 1 (perfect).
+- Eta (correlation ratio): how much of a number's spread a category explains, 0 to 1.
+- Odds ratio (OR): odds of injury in one group divided by the odds in the reference group; 1 = no difference.
+- Mantel-Haenszel OR: one odds ratio that combines the strata (e.g. companies); if it differs from the crude OR, the stratum variable confounds the link.
+- Breslow-Day test: are the odds ratios of the strata equal? A small p-value means the effect depends on the stratum (interaction).
+- Simpson's paradox: a link that reverses its direction once the data are split into groups.
+- Empirical logit: log-odds of injury per band; a straight line means the number can enter a logistic model as it is.
+- GVIF^(1/(2df)): collinearity of a predictor with all others; above 2.2 (VIF 5) is a problem.
+- MCAR: missing completely at random; MAR: missing at random given observed variables.
 
-## Results
+## Results and conclusions
 
-### Outcome
-**Observation:** 178 of 1,716 records with known status report an injury.
-**Statistical evidence:** 10.4% (95% interval 9.0% to 11.9%).
-**Conclusion:** Imbalanced classes (about 1 injury to 9 non-injury). Accuracy alone is not useful.
+### C1, each variable
+**Observation:** 178 of 1,716 known outcomes are injuries (10.4%, 95% interval 9.0 to 11.9%); 28 unknown. Waymo has 83% of the records, model year 2024 77%, weather "clear" 73%. Speed is 0 in 50% (skew 2.42). Hour has two peaks (night 0-2 h, afternoon) and a low at 3-5 h. Contact counts are almost always 1. Rare levels (fewer than 30): road type 3, movement 8, company 15, weather 1.
+**Conclusion:** Imbalanced outcome (about 1 injury per 9), so accuracy alone is useless later. Many rare levels need grouping in the analysis. Speed, model year and the counts are far from normal; hour is circular.
 
-### Categorical variables, counts
-**Observation:** Light vehicle as crash partner 69%, street 69%, operator type "None" 83.9%, Waymo 82.6% (1,441 of 1,744). Within ODD: 1,727 Yes, 2 No, 15 missing.
-**Conclusion:** Several levels are tiny (1 unpaved road, 1 "Making U-Turn", 4 "Entering Traffic"). They need grouping. Within ODD carries no information.
+### C2, each predictor against injury
+| Variable | Test | Strength | Main result |
+|---|---|---|---|
+| Crash partner | p < 0.001 | V 0.24 | vulnerable road user 49% injured, OR 6.86 (3.62-12.98); heavy vehicle 0.25; other/unknown 0.06 |
+| Partner contact areas | p = 0.0001 | gamma 0.11 | 2 areas OR 3.89; 0 areas OR 1.79 |
+| ADS contact areas | p = 0.0003 | gamma 0.46 | 2 areas OR 2.29 |
+| Road type | p = 0.032 | V 0.10 | parking lot OR 0.06 (0.01-0.42) |
+| Model year | logistic p = 0.0002 | gamma -0.24 | 2021 or older: 19% injured |
+| Operator present | Fisher p = 0.09 | V 0.04 | OR 1.44 (0.96-2.15) |
+| Hour | linear p = 0.31 | r 0.03 | not linear: night 21-2 h 14.6% vs 9.0% (OR 1.73, p = 0.001) |
+| Weather | p = 0.34 | V 0.05 | only partly cloudy lower (OR 0.49, 0.24-0.99) |
+| Movement | p = 0.44 | V 0.09 | no clear level |
+| Company | p = 0.70 | V 0.09 | Waymo 11%, Zoox 13%, Avride 5% |
+| Speed | logistic p = 0.93 | r 0.00 | flat: 11% at 0 mph, 8-12% elsewhere |
+| Within ODD, month | p = 1.0; r 0.02 | 0.01; 0.02 | dropped on 5 Dec |
 
-### Numeric variables
-**Observation:** Speed is 0 for 51.5% of records, up to 65 mph. 92.6% of model years are 2024 or later. Hour has the fewest records at 3 to 5 am (22 to 30 per hour) and the most from noon to 4 pm (up to 116 at 3 pm). Contact area counts are mostly 1.
-**Statistical evidence:** Skewness: speed 2.43, model year -2.18, ADS contact areas 6.01, partner contact areas 0.10, hour -0.32, month -0.13.
-**Conclusion:** Speed, model year and the ADS contact count are far from normal. Rank-based methods are safer.
+**Conclusion:** The crash partner is the strongest predictor, then the two contact-area counts, road type (parking lots) and model year. Hour matters only as night against day. Speed, weather, movement and company show no crude link.
 
-### Numeric variables against injury
-Each variable is grouped into bands (speed: 0, 1-10, 11-25, over 25 mph; hour: 0-5, 6-11, 12-17, 18-23; model year: 2023 or earlier, 2024, 2025 or later; contact areas: 0-1 and 2 or more for the ADS vehicle, 0, 1 and 2 or more for the partner). Means and medians alone hide the shape, because the variables are skewed or have few distinct values.
+### C3, predictors against each other and within groups
+**Observation:** Strong pairs: company - operator present V 0.78; partner - partner contact areas eta 0.73 (fixed objects always 0); movement - speed 0.63; road - speed 0.51; company - model year 0.41; company - ADS contact 0.42. Numeric correlations all weak (largest Spearman -0.25). GVIF^(1/(2df)) at most 2.01 (partner contact areas).
+**Statistical evidence (strata):**
+- No odds ratio changes direction after splitting by company, year or partner: **no Simpson's paradox**.
+- Stable effects: vulnerable road user (MH 7.25 by company, 6.81 by year), parking lot (0.09), contact areas, model year (1.86 by company).
+- **Confounding:** operator present, crude 1.44 (0.96-2.15), within company 1.98 (1.12-3.49), Waymo alone 2.41. The company hid the effect, because companies with an operator have fewer injuries overall.
+- **Interactions with the partner** (Breslow-Day p < 0.05): operator present (light vehicle 0.93, other partners 4.71); ADS contact 2+ (light vehicle 4.45, other 0.44); partner contact 2+ (4.05 vs 29.4).
+- Model year weakens within Waymo (1.41, 0.65-3.03): partly a company effect.
+**Conclusion:** No collinearity problem, but company and operator carry much the same information; company must stay as an adjustment variable when operator is studied. The partner changes the size of three effects, which the model should allow (interaction terms).
 
-**Observation:** Speed, hour and model year show little pattern: injury rates between 8% and 14%, near the overall 10.4%. The number of contact areas is different: with 2 or more ADS contact areas, 23% of records have an injury (21 of 90), against 10% with 0 or 1; with 2 or more partner contact areas, 36% (20 of 56), against 9% to 10%. Among the 832 moving records the median speed is 9 mph without injury and 11 mph with injury; the median hour is 13 and 14.
-**Statistical evidence:** ADS 2 or more: 23.3% (95% interval 15.8% to 33.1%); partner 2 or more: 35.7% (24.5% to 48.8%). Within crashes with a light vehicle as partner the link remains: 37.0% (20 of 54) against 10.7% for ADS areas, and 35.4% (17 of 48) against 11.0% for partner areas. Model year 2023 or earlier 14.2% (9.2% to 21.3%) against 2025 or later 8.5% (5.6% to 12.6%). Descriptive comparisons, not tests. Means by group: ADS contact areas 1.17 and 1.05, partner 1.02 and 0.87, hour 13.26 and 12.75, speed 6.74 and 6.26, model year 2023.76 and 2024.02.
-**Conclusion:** More than one contact area goes with a clearly higher injury rate, and this is not only an effect of the crash partner. Speed, hour and model year show no clear pattern. Step D tests both.
+### C4, missingness
+**Observation:** Each predictor has 122 missing values (7.0%); 784 records (45%) are complete; gaps do not occur together (phi at most 0.06). 13 of 132 flag tests have p < 0.05 (6.6 expected). 7 concern partner contact areas: their gaps sit in "other/unknown" partners (101 of 131, V 0.82). The other 6 are weak. Records with a gap: 9.5% injured; complete: 11.4% (p = 0.21). The 28 unknown injuries are more common for Zoox, vulnerable road users and higher speed (step 2).
+**Conclusion:** The gaps of 10 predictors look MCAR; the partner-contact gaps are MAR given the partner, so the imputation model must use the partner (and speed, movement). Dropping incomplete records would lose 55%. The unknown outcome is not MCAR; a best/worst case bound (10.2% to 11.8%) is reported.
 
-### Correlations
-**Observation:** Spearman correlations among the numeric variables are small except speed and partner contact areas (-0.36). With injury: ADS contact areas 0.10, partner contact areas 0.08, model year -0.04, hour 0.03, month 0.02, speed 0.00.
-**Statistical evidence:** The largest correlation with injury, 0.10, explains about 1% of the rank variation. It is low because most records have exactly one contact area; the injury link sits in the small group with 2 or more. 264 records have no partner contact area; 87% of them have a fixed-object or other/unknown partner; their mean speed is 13.6 mph against 5.0 mph (medians 9 and 0).
-**Conclusion:** The negative speed link has a simple reason (object crashes at higher speed, no partner contact). No pair has |r| above 0.7, so no multicollinearity problem among the numeric variables.
+## Project questions for step 5 and the models
+1. **Crash partner:** are crashes with vulnerable road users more often injurious (OR about 7), and does this hold after adjusting for the rest? (main question)
+2. **Crash extent:** do more contact areas (ADS 2+, partner 2+) go with more injuries, and does this differ by partner?
+3. **Safety operator:** within a company, are crashes with an operator present more often injurious? (confounding by company; interaction with the partner)
+4. **Vehicle age:** do older model years have more injuries beyond the company?
+5. **Place and time:** are parking lots safer, and is night (21-2 h) riskier? (the night band was chosen after looking at the data, so it must be tested as a new hypothesis, e.g. on the test split or with care in the write-up)
+6. **Speed:** why is the ADS speed not linked to injury? (51% of the ADS vehicles were stopped, i.e. hit by others; the other vehicle's speed is not in the data)
 
-### Crash partner against injury
-**Observation:** Injury rate: vulnerable road user 48.8% (21 of 43), light vehicle 11.9% (142 of 1,189), fixed object or animal 5.6% (7 of 124), heavy vehicle 3.2% (7 of 221), other or unknown 0.7% (1 of 139).
-**Statistical evidence:** Chi-square 100.8, df 4, p < 0.0001, permutation p = 0.0001, Cramér's V = 0.24. Odds ratios against light vehicle: vulnerable road user 7.04 (95% CI 3.77 to 13.12), heavy vehicle 0.24 (0.11 to 0.52), fixed object or animal 0.44 (0.20 to 0.97), other or unknown 0.05 (0.01 to 0.39).
-**Conclusion:** Crash partner is the strongest variable. An association, not a cause.
-
-### Road type, vehicle movement, operator type against injury
-**Observation:** Parking lots: 1.4% (2 of 146), against street 11.2% and intersection 11.6%. Lane or road departure 4 of 11 and backing 0 of 28 are too small to judge. Operator types are near the overall rate.
-**Statistical evidence:** Road type: chi-square 15.1, df 6, p = 0.019, permutation p = 0.042, V = 0.09; parking lot against street OR 0.11 (0.03 to 0.45). Vehicle movement: chi-square 17.1, df 13, p = 0.19, permutation p = 0.21, V = 0.10. Operator type: chi-square 4.7, df 4, p = 0.32, permutation p = 0.25, V = 0.05. For these three variables 40% to 50% of the cells have expected counts below 5.
-**Conclusion:** Road type has a weak link driven by parking lots. Vehicle movement and operator type show no clear link.
-
-### Company, year and links between predictors
-**Observation:** Injury rate is 10.6% for Waymo and 9.2% for others; 11.0% in 2025 and 10.1% in 2026.
-**Statistical evidence:** Company: chi-square 0.51, p = 0.48, V = 0.02. Year: chi-square 0.37, p = 0.54, V = 0.01. Cramér's V between operator type and company is 0.65; among the other categorical variables 0.08 to 0.25.
-**Conclusion:** Company and year are not related to injury, so they do not look like confounders of the main findings. Operator type mostly shows which company reported.
-
-## Hypotheses for step D
-1. Injury share differs by crash partner (chi-square, plus a test of vulnerable road user against others).
-2. Parking lots have a lower injury share than other road types.
-3. Records with 2 or more contact areas (ADS vehicle, partner) have a higher injury share than records with 0 or 1 (chi-square or Fisher test on the bands; also within light-vehicle partners).
-4. Model year is lower in injury crashes (rank test).
-5. Speed and hour do not differ (rank test).
-
-## Decisions for the model
-- Crash partner: keep. Group "Other/unknown" with care, because it almost never has an injury.
-- Road type: group into street, intersection, parking (lot and garage) and other.
-- Vehicle movement: group rare levels (for example stopped or parked, straight, turning, other).
-- Operator type: probably drop; it mostly measures the company.
-- Within ODD: drop.
-- Contact areas: use "2 or more" indicators (or the counts); the link is in the tail.
-- Speed: zero flag plus the positive part; hour and model year: probably weak.
-- Numeric variables: use rank-based or transformed versions.
-- These are proposals; the student decides.
+## Variables: keep, group or drop
+| Variable | Proposal | Reason |
+|---|---|---|
+| Crash partner | keep | strongest link |
+| Partner, ADS contact areas | keep (2+ indicators or counts) | clear trend; the link is in the tail |
+| Road type | keep, grouped (street, intersection, parking, other) | parking lots |
+| Model year | keep (or "2023 or older" flag) | trend, partly company |
+| Operator present | keep with company | hidden effect within company |
+| Company | keep as adjustment, grouped (Waymo, Zoox, other) | confounder of operator; 15 rare companies |
+| Hour | keep only as a night flag | not linear, circular |
+| **Weather** | **drop candidate** | weakest categorical link (V 0.05, p = 0.34), no confounding role; the course allows at most five categorical variables |
+| **Movement** | **drop candidate** (or grouped) | p = 0.44; its information overlaps with speed (eta 0.63) |
+| **Speed** | **drop candidate** | no link (r 0.00); keep only if the feature selection wants it |
+| Within ODD, month | dropped | no link, Within ODD almost constant |
+Final choice after the feature selection (step 6); the student decides.
 
 ## Limitations
-- The comparisons use 178 injury records; small groups (vulnerable road users 43, lane departure 11) have wide intervals.
-- With many small cells the chi-square p-values are rough; permutation p-values were computed as a check.
-- No test here controls for other variables. A link may disappear once variables are combined in a model.
-- Reports are not a random sample of crashes (see the reporting rules), so the links apply to reported crashes only.
-- Interactive plots were not made; the plots are static.
-- 16 records with contradictory speed and movement are included.
-
-## About the figures
-The first versions (a 6-panel box plot, four rate panels on different scales, a mosaic with tiny labels) were hard to read, so they were redesigned (2 December 2026): bands with counts on top and rates below (`04_numeric_bands`), one bar chart of rates with counts on the bars (`04_rates_by_circumstance`), a mosaic with readable labels and a legend, and box plots with jitter only where they are readable (speed above 0 and hour). The redesign also showed the contact-area link, which the box plots had hidden.
+- 178 injuries; small groups (vulnerable road users 41-47) have wide intervals.
+- Many tests: some p-values below 0.05 are expected by chance.
+- Strata use two levels (Waymo/other, 2025/2026, light vehicle/other); finer strata are too small.
+- Reports are not a random sample of crashes, so the links hold for reported crashes only.
+- The night band and other cut points were chosen after looking at the data.
 
 ## Likely oral questions
-1. Why Spearman and not Pearson? Speed and the contact counts are skewed and speed has a spike at 0.
-2. What does Cramér's V = 0.24 mean? A weak to moderate link between crash partner and injury; a chi-square p-value alone does not give size.
-3. What does an odds ratio of 7.04 mean? The odds of injury with a vulnerable road user are 7 times those with a light vehicle.
-4. Why a permutation p-value too? Many cells have expected counts below 5, so the chi-square approximation is rough.
-5. Why is the speed correlation with partner contact areas negative? Crashes with objects have no partner contact and happen at higher speed.
-6. Are company and year confounders? Not here: neither is related to injury.
-7. Why not use within ODD? Only 2 of 1,729 known answers are not "Yes".
-8. Spearman with injury is only 0.10 for contact areas, yet the injury rate is 23% to 36% for 2 or more areas. Why? Most records have one contact area, so ranks barely change; the link is in the small group with 2 or more.
-9. Why group numeric variables into bands? To show the shape and the injury rate directly; box plots are not readable for counts and years. The bands are descriptive; the models use the original variables or indicators.
+1. Is there a Simpson's paradox? No: no odds ratio changes direction within company, year or partner. But the operator effect is hidden by the company (confounding).
+2. Difference between confounding and interaction? Confounding: the crude and adjusted odds ratios differ, the stratum odds ratios agree (operator by company). Interaction: the stratum odds ratios differ from each other (operator by partner, Breslow-Day p < 0.001).
+3. Why does speed show no link? Half the ADS vehicles were stopped and were hit by other vehicles, whose speed is not recorded.
+4. Why keep company although it is not linked to injury? It changes the operator effect from 1.44 to 1.98.
+5. Why is hour useful only as night? The log-odds are high at both ends of the day, which a straight line cannot show.
+6. Are the gaps MCAR? Ten predictors look MCAR; partner contact areas depend on the partner (MAR).
+7. Why not drop incomplete records? Only 45% are complete.
