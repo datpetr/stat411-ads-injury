@@ -460,3 +460,12 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
   - The student decided to keep them. They belong to NHTSA's reporting population (ADS engaged within 30 s before the crash), and the situation often arose while the ADS was driving. Leaving them out changes no conclusion.
   - Stated in the report introduction (Data Source).
   - The report is now 9 pages; the length will be fixed in a later formatting pass, as the student asked.
+- 2.4 Labels:
+  - Every column was listed with all its values. There are no spelling variants (exact check and a >80% similarity check).
+  - Found: contact areas with only "Unknown" ticked were counted as 0 (10 ADS, 119 partner).
+  - The student decided:
+    - "Unknown" contact areas become missing; the true "not applicable" zeros (objects, pedestrians, 154) stay 0;
+    - all labels become lower case, with every script updated;
+    - first responder vehicles stay in other/unknown;
+    - the build gets a check against unmapped crash-partner labels.
+  - Written into the walk-through plan; not applied yet.

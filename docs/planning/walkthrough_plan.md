@@ -34,12 +34,38 @@ could be asked in the oral exam.
 | 2.1 | Report versions: keep the latest version of each report | **done 5 Dec.** 1,792 -> 1,745 rows; 47 older versions in the cleaning log; 39 reports had 2 to 5 versions; updates changed the injury status of 7 crashes (5 no to yes). Added to the report (Results, Data Cleaning) |
 | 2.2 | Duplicates: repeated report IDs; one vehicle reported twice; identical rows; same crash, two vehicles | **done 5 Dec.** 0 repeated IDs; 1 vehicle reported by its operator (Motional) and manufacturer (Hyundai), 1,745 -> 1,744; 193 identical rows (83 groups, all Waymo) and 16 same month/time/city rows (8 pairs, different incident IDs) kept. Bug fixed in `02_tidy_checks.py` (read the oldest version of updated reports; 18 -> 16). Added to the report |
 | 2.3 | Scope: ADS engaged; engagement status | **done 5 Dec.** All 1,744 are ADS (filter removes nothing). Engagement: 1,689 verified engaged, 51 verified not engaged (safety driver took over just before impact; 7 injuries), 2 alleged, 2 unknown. **Student decided: keep all**, because they belong to NHTSA's population (ADS engaged within 30 s before the crash) and the situation often arose while the ADS drove; leaving them out changes no conclusion. Stated in the report introduction (Data Source) |
-| 2.4 | Label inconsistencies: case, punctuation, spelling variants | 0 in all 6 text variables |
+| 2.4 | Label inconsistencies: case, punctuation, spelling variants; every column listed with all its values | **reviewed 5 Dec; changes decided, not yet applied (see "Step 2.4 changes").** 0 spelling variants (exact and >80% similar). Found: "Unknown" contact areas counted as 0 |
 | 2.5 | Impossible values: hour, month, speed, model year, one vehicle with two model years | 0 |
 | 2.6 | Contradictions between fields: speed against movement | 16 flagged and kept (sensitivity check) |
 | 2.7 | Variable building and useless columns: 116 raw columns -> 17; drop constant or near-constant ones; outcome coding | see variable decisions below |
 
 Each subtask: what was checked, how, what was found, the decision, the oral question.
+
+## Step 2.4 changes (decided by the student 5 Dec, to apply before step 2b)
+
+1. **Contact areas "Unknown" -> missing.** The build counts ticked boxes and ignores
+   "Unknown", so a record with only "Unknown" ticked gets 0. Rule: if "Unknown" is ticked
+   and no real area is, the count is missing.
+   - `n_sv_contact`: 10 of the 10 zeros become missing (an ADS vehicle in a crash cannot have
+     0 areas).
+   - `n_cp_contact`: 119 of the 273 zeros become missing (111 with partner "Other/unknown").
+   - The other 154 partner zeros stay 0: fixed objects/animals (126) and vulnerable road
+     users (28) have no vehicle body, so 0 means "not applicable", not unknown. Setting them
+     to missing would make imputation invent areas for poles and pedestrians.
+   - Effect: 129 new real missing values (from 17 to 146 predictor cells, before dropping
+     columns); they go through the missingness analysis and imputation like the others.
+2. **All text labels in lower case**, set in `01_build_clean.py` ("Waymo LLC" -> "waymo
+   llc", "Light vehicle" -> "light vehicle", "None" -> "none"). Every script that compares
+   labels changes in the same edit (`01`, `02`, `03`, `04`, `07`, `08`, `10`, `11`, `13`,
+   `confirm_tests.py`, `feature_tools.py`, about 74 places), and the notebooks. The report
+   keeps normal capitalisation. Check after the change: same counts per level as before.
+3. **First responder vehicles (11) stay in "other/unknown"**: the label does not say
+   whether they are light or heavy vehicles.
+4. **Safety check in the build:** stop with an error if a crash-partner label is not in the
+   mapping (as for injury), instead of putting it silently into "other/unknown".
+
+Checked and kept: speed 0 is real (stopped vehicles); no other numeric column has zeros;
+model year 2027 (1 Zoox record, Sep 2026) is plausible.
 
 ## Step 2b: artificial missingness (design to approve)
 
