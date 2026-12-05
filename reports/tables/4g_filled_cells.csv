@@ -1,0 +1,1343 @@
+report_id,variable,set 1,most common over sets,agreement,median,min,max
+13781-11986,crash_with,light vehicle,light vehicle,0.55,,,
+13781-15342,crash_with,heavy vehicle,light vehicle,0.5,,,
+13781-15395,crash_with,fixed object/animal,fixed object/animal,0.8,,,
+13781-16255,crash_with,fixed object/animal,fixed object/animal,0.9,,,
+13781-16256,crash_with,fixed object/animal,fixed object/animal,0.95,,,
+13781-17193,crash_with,light vehicle,light vehicle,0.7,,,
+30270-11204,crash_with,light vehicle,light vehicle,0.55,,,
+30270-11208,crash_with,light vehicle,light vehicle,0.9,,,
+30270-11298,crash_with,other/unknown,light vehicle,0.5,,,
+30270-11358,crash_with,heavy vehicle,heavy vehicle,0.5,,,
+30270-11360,crash_with,light vehicle,light vehicle,0.9,,,
+30270-11378,crash_with,light vehicle,heavy vehicle,0.55,,,
+30270-11468,crash_with,heavy vehicle,light vehicle,0.65,,,
+30270-11488,crash_with,light vehicle,light vehicle,0.75,,,
+30270-11496,crash_with,heavy vehicle,light vehicle,0.65,,,
+30270-11542,crash_with,light vehicle,light vehicle,0.8,,,
+30270-11589,crash_with,light vehicle,light vehicle,0.95,,,
+30270-11671,crash_with,light vehicle,light vehicle,0.75,,,
+30270-11766,crash_with,light vehicle,other/unknown,0.75,,,
+30270-11837,crash_with,light vehicle,light vehicle,0.8,,,
+30270-11860,crash_with,heavy vehicle,light vehicle,0.75,,,
+30270-11888,crash_with,fixed object/animal,fixed object/animal,1.0,,,
+30270-11925,crash_with,heavy vehicle,light vehicle,0.95,,,
+30270-11998,crash_with,light vehicle,light vehicle,0.7,,,
+30270-12055,crash_with,light vehicle,light vehicle,0.85,,,
+30270-12060,crash_with,light vehicle,light vehicle,0.9,,,
+30270-12061,crash_with,heavy vehicle,light vehicle,0.5,,,
+30270-13028,crash_with,light vehicle,light vehicle,1.0,,,
+30270-13163,crash_with,light vehicle,light vehicle,0.8,,,
+30270-13196,crash_with,light vehicle,light vehicle,0.85,,,
+30270-13198,crash_with,light vehicle,light vehicle,0.7,,,
+30270-13247,crash_with,light vehicle,light vehicle,0.9,,,
+30270-13269,crash_with,light vehicle,light vehicle,0.65,,,
+30270-13274,crash_with,light vehicle,light vehicle,0.75,,,
+30270-13279,crash_with,heavy vehicle,light vehicle,0.55,,,
+30270-13322,crash_with,light vehicle,light vehicle,0.75,,,
+30270-13328,crash_with,light vehicle,light vehicle,0.7,,,
+30270-13442,crash_with,light vehicle,light vehicle,0.9,,,
+30270-13485,crash_with,fixed object/animal,fixed object/animal,0.9,,,
+30270-13506,crash_with,other/unknown,light vehicle,0.85,,,
+30270-13607,crash_with,other/unknown,light vehicle,0.65,,,
+30270-13641,crash_with,light vehicle,light vehicle,0.75,,,
+30270-13665,crash_with,light vehicle,light vehicle,0.7,,,
+30270-13769,crash_with,light vehicle,light vehicle,0.55,,,
+30270-13799,crash_with,light vehicle,light vehicle,0.85,,,
+30270-13841,crash_with,other/unknown,light vehicle,0.6,,,
+30270-13852,crash_with,light vehicle,light vehicle,0.85,,,
+30270-13869,crash_with,heavy vehicle,light vehicle,0.85,,,
+30270-13982,crash_with,light vehicle,light vehicle,0.8,,,
+30270-14007,crash_with,light vehicle,light vehicle,0.85,,,
+30270-14078,crash_with,light vehicle,light vehicle,0.85,,,
+30270-14140,crash_with,light vehicle,light vehicle,0.8,,,
+30270-14237,crash_with,other/unknown,light vehicle,0.7,,,
+30270-14270,crash_with,vulnerable road user,light vehicle,0.55,,,
+30270-14298,crash_with,other/unknown,light vehicle,0.75,,,
+30270-14335,crash_with,light vehicle,light vehicle,0.8,,,
+30270-14344,crash_with,fixed object/animal,fixed object/animal,0.95,,,
+30270-14346,crash_with,light vehicle,light vehicle,0.8,,,
+30270-14441,crash_with,light vehicle,light vehicle,0.6,,,
+30270-14449,crash_with,light vehicle,light vehicle,0.55,,,
+30270-14454,crash_with,heavy vehicle,light vehicle,0.85,,,
+30270-14484,crash_with,light vehicle,light vehicle,0.65,,,
+30270-14497,crash_with,light vehicle,light vehicle,0.7,,,
+30270-14576,crash_with,light vehicle,light vehicle,0.9,,,
+30270-14579,crash_with,light vehicle,light vehicle,0.9,,,
+30270-14587,crash_with,light vehicle,light vehicle,0.75,,,
+30270-14666,crash_with,light vehicle,other/unknown,0.75,,,
+30270-14713,crash_with,light vehicle,light vehicle,0.9,,,
+30270-14847,crash_with,light vehicle,light vehicle,0.95,,,
+30270-14887,crash_with,fixed object/animal,light vehicle,0.8,,,
+30270-14897,crash_with,light vehicle,light vehicle,0.75,,,
+30270-14931,crash_with,light vehicle,light vehicle,0.9,,,
+30270-14935,crash_with,heavy vehicle,light vehicle,0.55,,,
+30270-14944,crash_with,light vehicle,light vehicle,0.75,,,
+30270-15023,crash_with,light vehicle,light vehicle,0.75,,,
+30270-15073,crash_with,light vehicle,light vehicle,0.95,,,
+30270-15101,crash_with,light vehicle,light vehicle,0.7,,,
+30270-15174,crash_with,light vehicle,light vehicle,0.8,,,
+30270-15175,crash_with,light vehicle,light vehicle,0.8,,,
+30270-15352,crash_with,light vehicle,light vehicle,0.7,,,
+30270-15358,crash_with,vulnerable road user,light vehicle,0.65,,,
+30270-15365,crash_with,light vehicle,light vehicle,0.75,,,
+30270-15470,crash_with,light vehicle,light vehicle,0.9,,,
+30270-15559,crash_with,light vehicle,light vehicle,0.55,,,
+30270-15729,crash_with,light vehicle,light vehicle,0.95,,,
+30270-15813,crash_with,light vehicle,light vehicle,0.7,,,
+30270-15896,crash_with,light vehicle,light vehicle,1.0,,,
+30270-15897,crash_with,light vehicle,light vehicle,0.85,,,
+30270-15925,crash_with,light vehicle,light vehicle,0.95,,,
+30270-15985,crash_with,light vehicle,light vehicle,0.55,,,
+30270-15986,crash_with,light vehicle,light vehicle,0.7,,,
+30270-16081,crash_with,light vehicle,light vehicle,0.95,,,
+30270-16084,crash_with,light vehicle,light vehicle,0.75,,,
+30270-16277,crash_with,light vehicle,light vehicle,0.8,,,
+30270-16298,crash_with,light vehicle,light vehicle,0.95,,,
+30270-16353,crash_with,fixed object/animal,fixed object/animal,1.0,,,
+30270-16355,crash_with,light vehicle,light vehicle,0.6,,,
+30270-16406,crash_with,light vehicle,light vehicle,0.65,,,
+30270-16489,crash_with,heavy vehicle,heavy vehicle,0.55,,,
+30270-16500,crash_with,light vehicle,light vehicle,0.7,,,
+30270-16555,crash_with,light vehicle,light vehicle,0.85,,,
+30270-16644,crash_with,fixed object/animal,fixed object/animal,0.8,,,
+30270-16645,crash_with,other/unknown,light vehicle,0.65,,,
+30270-16820,crash_with,light vehicle,light vehicle,0.95,,,
+30270-16898,crash_with,fixed object/animal,fixed object/animal,0.95,,,
+30270-16960,crash_with,light vehicle,light vehicle,0.95,,,
+30270-17030,crash_with,heavy vehicle,light vehicle,0.85,,,
+30270-17046,crash_with,light vehicle,light vehicle,0.75,,,
+30291-11595,crash_with,light vehicle,light vehicle,0.75,,,
+30413-11489,crash_with,fixed object/animal,fixed object/animal,1.0,,,
+30451-17156,crash_with,heavy vehicle,light vehicle,0.75,,,
+30530-15781,crash_with,light vehicle,light vehicle,0.75,,,
+30610-11587,crash_with,light vehicle,light vehicle,0.95,,,
+30610-14388,crash_with,heavy vehicle,light vehicle,0.65,,,
+30610-16450,crash_with,light vehicle,light vehicle,0.85,,,
+30610-16700,crash_with,light vehicle,light vehicle,1.0,,,
+30610-16774,crash_with,light vehicle,light vehicle,0.7,,,
+30610-17189,crash_with,light vehicle,light vehicle,0.85,,,
+31101-13440,crash_with,light vehicle,light vehicle,0.95,,,
+31101-14650,crash_with,light vehicle,light vehicle,0.8,,,
+31101-16016,crash_with,light vehicle,light vehicle,0.95,,,
+34952-11803,crash_with,heavy vehicle,heavy vehicle,0.35,,,
+13781-13648,roadway_type,parking lot,street,0.7,,,
+13781-16255,roadway_type,parking lot,parking lot,0.7,,,
+13781-16673,roadway_type,intersection,street,0.4,,,
+13781-16678,roadway_type,intersection,street,0.55,,,
+30270-11163,roadway_type,street,street,0.9,,,
+30270-11194,roadway_type,street,street,0.65,,,
+30270-11220,roadway_type,street,street,0.9,,,
+30270-11247,roadway_type,street,street,0.75,,,
+30270-11403,roadway_type,intersection,intersection,0.5,,,
+30270-11418,roadway_type,intersection,street,0.55,,,
+30270-11424,roadway_type,intersection,street,0.85,,,
+30270-11428,roadway_type,street,street,0.9,,,
+30270-11456,roadway_type,street,street,0.85,,,
+30270-11525,roadway_type,intersection,street,0.75,,,
+30270-11545,roadway_type,street,street,0.65,,,
+30270-11564,roadway_type,intersection,street,0.65,,,
+30270-11689,roadway_type,street,street,0.8,,,
+30270-11762,roadway_type,intersection,intersection,0.75,,,
+30270-11792,roadway_type,intersection,street,0.7,,,
+30270-11794,roadway_type,intersection,street,0.7,,,
+30270-11805,roadway_type,parking lot,parking lot,0.5,,,
+30270-11884,roadway_type,street,street,0.7,,,
+30270-11960,roadway_type,street,street,0.6,,,
+30270-11987,roadway_type,street,street,0.85,,,
+30270-11997,roadway_type,street,street,0.8,,,
+30270-12044,roadway_type,street,parking lot,0.55,,,
+30270-12061,roadway_type,street,street,0.6,,,
+30270-13028,roadway_type,street,street,0.85,,,
+30270-13161,roadway_type,intersection,street,0.45,,,
+30270-13276,roadway_type,intersection,street,0.75,,,
+30270-13325,roadway_type,parking lot,parking lot,0.65,,,
+30270-13365,roadway_type,street,street,0.75,,,
+30270-13372,roadway_type,street,street,0.95,,,
+30270-13399,roadway_type,street,street,0.6,,,
+30270-13486,roadway_type,intersection,street,0.65,,,
+30270-13556,roadway_type,street,street,0.75,,,
+30270-13578,roadway_type,street,street,0.7,,,
+30270-13583,roadway_type,street,street,0.7,,,
+30270-13611,roadway_type,parking lot,street,0.9,,,
+30270-13665,roadway_type,street,street,0.75,,,
+30270-13811,roadway_type,intersection,street,0.75,,,
+30270-13958,roadway_type,street,street,0.95,,,
+30270-14009,roadway_type,intersection,intersection,0.55,,,
+30270-14024,roadway_type,parking lot,parking lot,0.65,,,
+30270-14099,roadway_type,street,street,0.8,,,
+30270-14169,roadway_type,street,street,0.9,,,
+30270-14197,roadway_type,intersection,street,0.6,,,
+30270-14233,roadway_type,street,street,0.8,,,
+30270-14239,roadway_type,street,street,0.6,,,
+30270-14246,roadway_type,intersection,street,0.8,,,
+30270-14269,roadway_type,street,street,0.9,,,
+30270-14387,roadway_type,street,street,0.65,,,
+30270-14454,roadway_type,street,street,0.9,,,
+30270-14488,roadway_type,intersection,street,0.8,,,
+30270-14490,roadway_type,unpaved road,street,0.8,,,
+30270-14505,roadway_type,street,street,0.6,,,
+30270-14565,roadway_type,street,street,0.65,,,
+30270-14617,roadway_type,street,street,0.85,,,
+30270-14707,roadway_type,street,street,0.8,,,
+30270-14708,roadway_type,street,street,0.8,,,
+30270-14896,roadway_type,intersection,street,0.55,,,
+30270-14903,roadway_type,street,street,0.85,,,
+30270-14943,roadway_type,street,street,0.85,,,
+30270-14944,roadway_type,street,street,0.75,,,
+30270-14977,roadway_type,intersection,street,0.75,,,
+30270-15013,roadway_type,street,intersection,0.55,,,
+30270-15022,roadway_type,street,street,0.45,,,
+30270-15069,roadway_type,street,street,0.75,,,
+30270-15101,roadway_type,street,street,0.4,,,
+30270-15104,roadway_type,street,street,0.8,,,
+30270-15174,roadway_type,street,street,0.55,,,
+30270-15244,roadway_type,parking lot,street,0.45,,,
+30270-15254,roadway_type,parking lot,parking lot,0.65,,,
+30270-15263,roadway_type,street,street,0.8,,,
+30270-15346,roadway_type,street,street,0.85,,,
+30270-15365,roadway_type,street,street,0.7,,,
+30270-15374,roadway_type,street,street,0.85,,,
+30270-15403,roadway_type,street,street,0.75,,,
+30270-15502,roadway_type,intersection,street,0.7,,,
+30270-15509,roadway_type,parking lot,street,0.8,,,
+30270-15582,roadway_type,street,street,0.7,,,
+30270-15593,roadway_type,street,street,0.95,,,
+30270-15631,roadway_type,intersection,street,0.55,,,
+30270-15636,roadway_type,street,street,0.65,,,
+30270-15659,roadway_type,street,street,0.85,,,
+30270-15720,roadway_type,street,street,0.85,,,
+30270-15725,roadway_type,street,street,0.8,,,
+30270-15812,roadway_type,street,street,0.65,,,
+30270-15832,roadway_type,street,street,0.9,,,
+30270-15892,roadway_type,street,street,0.6,,,
+30270-15930,roadway_type,street,street,0.9,,,
+30270-15931,roadway_type,street,street,0.75,,,
+30270-15989,roadway_type,street,street,0.45,,,
+30270-16022,roadway_type,intersection,street,0.75,,,
+30270-16112,roadway_type,highway / freeway,street,0.75,,,
+30270-16164,roadway_type,street,street,0.75,,,
+30270-16351,roadway_type,street,street,0.9,,,
+30270-16374,roadway_type,street,street,0.75,,,
+30270-16406,roadway_type,street,street,0.7,,,
+30270-16489,roadway_type,street,street,0.8,,,
+30270-16496,roadway_type,street,street,0.75,,,
+30270-16581,roadway_type,street,street,0.75,,,
+30270-16650,roadway_type,parking lot,parking lot,0.45,,,
+30270-16659,roadway_type,street,street,0.85,,,
+30270-16730,roadway_type,parking lot,parking lot,0.65,,,
+30270-16782,roadway_type,intersection,street,0.75,,,
+30270-16906,roadway_type,street,street,0.8,,,
+30270-16940,roadway_type,intersection,parking lot,0.45,,,
+30270-16958,roadway_type,street,street,0.5,,,
+30270-17047,roadway_type,street,street,0.7,,,
+30410-11857,roadway_type,intersection,street,0.85,,,
+30410-14092,roadway_type,street,street,0.65,,,
+30413-14624,roadway_type,street,intersection,0.95,,,
+30490-11294,roadway_type,highway / freeway,street,0.7,,,
+30610-11847,roadway_type,street,street,0.7,,,
+30610-14663,roadway_type,intersection,street,0.55,,,
+30610-16774,roadway_type,street,street,0.9,,,
+30610-16885,roadway_type,street,street,0.65,,,
+30610-17189,roadway_type,street,street,0.8,,,
+31101-15093,roadway_type,street,street,0.5,,,
+31101-15099,roadway_type,street,street,0.75,,,
+35021-16694,roadway_type,parking lot,parking lot,0.65,,,
+13781-11787,sv_movement,proceeding straight,proceeding straight,0.75,,,
+13781-13647,sv_movement,proceeding straight,proceeding straight,0.85,,,
+30270-11170,sv_movement,stopped,stopped,0.8,,,
+30270-11298,sv_movement,proceeding straight,stopped,0.75,,,
+30270-11370,sv_movement,stopped,stopped,0.45,,,
+30270-11401,sv_movement,stopped,stopped,0.55,,,
+30270-11428,sv_movement,stopped,stopped,0.55,,,
+30270-11544,sv_movement,stopped,stopped,0.75,,,
+30270-11548,sv_movement,proceeding straight,proceeding straight,0.55,,,
+30270-11564,sv_movement,making left turn,stopped,0.8,,,
+30270-11589,sv_movement,stopped,stopped,0.8,,,
+30270-11622,sv_movement,stopped,stopped,0.8,,,
+30270-11718,sv_movement,proceeding straight,proceeding straight,0.8,,,
+30270-11738,sv_movement,parked,stopped,0.55,,,
+30270-11761,sv_movement,stopped,stopped,0.85,,,
+30270-11851,sv_movement,stopped,stopped,0.85,,,
+30270-11886,sv_movement,stopped,stopped,0.5,,,
+30270-11889,sv_movement,proceeding straight,proceeding straight,1.0,,,
+30270-11933,sv_movement,proceeding straight,proceeding straight,1.0,,,
+30270-11936,sv_movement,stopped,stopped,0.85,,,
+30270-11949,sv_movement,stopped,stopped,0.75,,,
+30270-11999,sv_movement,proceeding straight,proceeding straight,0.65,,,
+30270-12050,sv_movement,proceeding straight,proceeding straight,0.9,,,
+30270-13060,sv_movement,stopped,stopped,0.9,,,
+30270-13081,sv_movement,proceeding straight,proceeding straight,1.0,,,
+30270-13088,sv_movement,stopped,stopped,0.4,,,
+30270-13090,sv_movement,parked,stopped,0.6,,,
+30270-13148,sv_movement,stopped,stopped,0.7,,,
+30270-13192,sv_movement,stopped,stopped,0.9,,,
+30270-13277,sv_movement,stopped,stopped,0.8,,,
+30270-13307,sv_movement,making right turn,making left turn,0.4,,,
+30270-13379,sv_movement,stopped,stopped,0.55,,,
+30270-13399,sv_movement,stopped,stopped,0.8,,,
+30270-13548,sv_movement,making right turn,proceeding straight,0.55,,,
+30270-13549,sv_movement,stopped,stopped,0.8,,,
+30270-13550,sv_movement,parked,stopped,0.7,,,
+30270-13565,sv_movement,proceeding straight,proceeding straight,1.0,,,
+30270-13638,sv_movement,proceeding straight,proceeding straight,0.85,,,
+30270-13663,sv_movement,proceeding straight,proceeding straight,0.95,,,
+30270-13783,sv_movement,proceeding straight,proceeding straight,0.8,,,
+30270-13843,sv_movement,making left turn,proceeding straight,0.5,,,
+30270-13914,sv_movement,stopped,stopped,0.65,,,
+30270-13978,sv_movement,proceeding straight,stopped,0.85,,,
+30270-13979,sv_movement,parked,stopped,0.45,,,
+30270-13999,sv_movement,passing,proceeding straight,0.7,,,
+30270-14006,sv_movement,parked,stopped,0.7,,,
+30270-14024,sv_movement,parking maneuver,proceeding straight,0.4,,,
+30270-14044,sv_movement,proceeding straight,proceeding straight,0.4,,,
+30270-14168,sv_movement,stopped,stopped,0.8,,,
+30270-14333,sv_movement,stopped,stopped,0.85,,,
+30270-14344,sv_movement,proceeding straight,proceeding straight,0.95,,,
+30270-14349,sv_movement,proceeding straight,proceeding straight,0.85,,,
+30270-14352,sv_movement,proceeding straight,stopped,0.5,,,
+30270-14391,sv_movement,stopped,stopped,0.75,,,
+30270-14493,sv_movement,stopped,stopped,0.8,,,
+30270-14537,sv_movement,proceeding straight,proceeding straight,0.95,,,
+30270-14563,sv_movement,stopped,stopped,0.75,,,
+30270-14620,sv_movement,stopped,stopped,0.7,,,
+30270-14623,sv_movement,changing lanes,proceeding straight,0.65,,,
+30270-14627,sv_movement,stopped,stopped,0.7,,,
+30270-14645,sv_movement,proceeding straight,proceeding straight,0.9,,,
+30270-14666,sv_movement,making left turn,proceeding straight,0.6,,,
+30270-14708,sv_movement,stopped,stopped,0.8,,,
+30270-14736,sv_movement,proceeding straight,proceeding straight,1.0,,,
+30270-14844,sv_movement,changing lanes,stopped,0.5,,,
+30270-14895,sv_movement,stopped,stopped,0.65,,,
+30270-14933,sv_movement,proceeding straight,proceeding straight,0.95,,,
+30270-15095,sv_movement,stopped,stopped,0.6,,,
+30270-15101,sv_movement,proceeding straight,proceeding straight,0.6,,,
+30270-15105,sv_movement,stopped,stopped,0.6,,,
+30270-15194,sv_movement,stopped,stopped,0.95,,,
+30270-15261,sv_movement,stopped,stopped,0.8,,,
+30270-15300,sv_movement,parked,stopped,0.7,,,
+30270-15508,sv_movement,proceeding straight,proceeding straight,0.7,,,
+30270-15510,sv_movement,proceeding straight,proceeding straight,0.95,,,
+30270-15586,sv_movement,passing,stopped,0.45,,,
+30270-15631,sv_movement,proceeding straight,stopped,0.8,,,
+30270-15662,sv_movement,stopped,stopped,0.8,,,
+30270-15670,sv_movement,making right turn,proceeding straight,0.4,,,
+30270-15720,sv_movement,stopped,stopped,0.7,,,
+30270-15780,sv_movement,proceeding straight,proceeding straight,0.95,,,
+30270-16039,sv_movement,proceeding straight,proceeding straight,1.0,,,
+30270-16082,sv_movement,parked,proceeding straight,0.45,,,
+30270-16090,sv_movement,proceeding straight,proceeding straight,0.7,,,
+30270-16110,sv_movement,proceeding straight,stopped,0.55,,,
+30270-16166,sv_movement,proceeding straight,proceeding straight,0.95,,,
+30270-16277,sv_movement,proceeding straight,proceeding straight,0.9,,,
+30270-16293,sv_movement,proceeding straight,proceeding straight,0.8,,,
+30270-16347,sv_movement,making right turn,proceeding straight,0.55,,,
+30270-16362,sv_movement,stopped,stopped,0.7,,,
+30270-16395,sv_movement,proceeding straight,proceeding straight,0.65,,,
+30270-16491,sv_movement,proceeding straight,stopped,0.6,,,
+30270-16581,sv_movement,proceeding straight,stopped,0.7,,,
+30270-16647,sv_movement,stopped,stopped,0.6,,,
+30270-16652,sv_movement,making left turn,proceeding straight,0.5,,,
+30270-16658,sv_movement,proceeding straight,proceeding straight,1.0,,,
+30270-16729,sv_movement,stopped,stopped,0.8,,,
+30270-16736,sv_movement,stopped,stopped,0.6,,,
+30270-16737,sv_movement,stopped,stopped,0.8,,,
+30270-16820,sv_movement,parked,stopped,0.55,,,
+30270-16865,sv_movement,proceeding straight,proceeding straight,0.85,,,
+30270-16945,sv_movement,proceeding straight,proceeding straight,0.75,,,
+30270-16984,sv_movement,stopped,stopped,1.0,,,
+30270-17062,sv_movement,stopped,stopped,0.8,,,
+30291-16241,sv_movement,stopped,stopped,0.7,,,
+30410-15730,sv_movement,stopped,stopped,0.75,,,
+30410-16407,sv_movement,proceeding straight,proceeding straight,0.25,,,
+30410-16824,sv_movement,proceeding straight,making left turn,0.3,,,
+30413-13853,sv_movement,proceeding straight,proceeding straight,0.8,,,
+30413-16665,sv_movement,stopped,stopped,0.75,,,
+30451-17156,sv_movement,proceeding straight,proceeding straight,0.75,,,
+30610-11513,sv_movement,making right turn,making right turn,0.4,,,
+30610-14264,sv_movement,parked,stopped,0.4,,,
+30610-15018,sv_movement,entering traffic,proceeding straight,0.4,,,
+30610-16275,sv_movement,proceeding straight,proceeding straight,0.7,,,
+30634-14991,sv_movement,proceeding straight,proceeding straight,1.0,,,
+31101-13441,sv_movement,proceeding straight,stopped,0.8,,,
+31101-13615,sv_movement,proceeding straight,proceeding straight,0.8,,,
+31101-13616,sv_movement,proceeding straight,proceeding straight,0.75,,,
+31101-14200,sv_movement,changing lanes,proceeding straight,0.45,,,
+31101-14654,sv_movement,proceeding straight,proceeding straight,0.9,,,
+31101-14909,sv_movement,stopped,stopped,0.55,,,
+13781-11784,reporting_entity,waymo llc,waymo llc,0.6,,,
+13781-13645,reporting_entity,"tesla, inc.","tesla, inc.",0.85,,,
+13781-13647,reporting_entity,waymo llc,waymo llc,0.55,,,
+13781-14043,reporting_entity,"tesla, inc.",waymo llc,0.55,,,
+13781-16294,reporting_entity,"zoox, inc.",waymo llc,0.55,,,
+13781-16733,reporting_entity,waymo llc,waymo llc,0.6,,,
+13781-16941,reporting_entity,waymo llc,waymo llc,0.75,,,
+30270-11189,reporting_entity,waymo llc,waymo llc,0.8,,,
+30270-11249,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-11280,reporting_entity,waymo llc,waymo llc,0.9,,,
+30270-11281,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-11401,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-11452,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-11456,reporting_entity,waymo llc,waymo llc,0.9,,,
+30270-11488,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-11629,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-11759,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-11769,reporting_entity,waymo llc,waymo llc,0.9,,,
+30270-11771,reporting_entity,waymo llc,waymo llc,0.9,,,
+30270-11831,reporting_entity,waymo llc,waymo llc,0.9,,,
+30270-11954,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-11956,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-12000,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-13130,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-13198,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-13236,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-13240,reporting_entity,waymo llc,waymo llc,0.8,,,
+30270-13256,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-13309,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-13324,reporting_entity,waymo llc,waymo llc,0.85,,,
+30270-13372,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-13384,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-13507,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-13545,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-13585,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-13606,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-13611,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-13641,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-13688,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-13794,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-13817,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-13852,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-13869,reporting_entity,waymo llc,avride inc.,0.4,,,
+30270-13927,reporting_entity,waymo llc,waymo llc,0.9,,,
+30270-14002,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-14175,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-14231,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-14298,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-14301,reporting_entity,waymo llc,waymo llc,0.9,,,
+30270-14348,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-14449,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-14512,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-14520,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-14537,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-14580,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-14584,reporting_entity,waymo llc,waymo llc,0.7,,,
+30270-14620,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-14773,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-14806,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-14903,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-14941,reporting_entity,avride inc.,avride inc.,0.55,,,
+30270-14945,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-14988,reporting_entity,waymo llc,waymo llc,0.9,,,
+30270-15096,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-15172,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-15191,reporting_entity,waymo llc,waymo llc,0.9,,,
+30270-15195,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-15259,reporting_entity,waymo llc,waymo llc,0.9,,,
+30270-15296,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-15307,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-15349,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-15353,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-15362,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-15469,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-15559,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-15584,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-15640,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-15668,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-15674,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-15782,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-15786,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-15788,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-15818,reporting_entity,avride inc.,avride inc.,0.4,,,
+30270-15899,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-16083,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-16166,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-16278,reporting_entity,waymo llc,waymo llc,0.8,,,
+30270-16291,reporting_entity,"zoox, inc.",waymo llc,0.8,,,
+30270-16344,reporting_entity,waymo llc,waymo llc,0.9,,,
+30270-16360,reporting_entity,waymo llc,waymo llc,0.85,,,
+30270-16361,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-16493,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-16556,reporting_entity,waymo llc,waymo llc,0.5,,,
+30270-16579,reporting_entity,avride inc.,waymo llc,0.45,,,
+30270-16644,reporting_entity,gatik ai inc.,"tesla, inc.",0.45,,,
+30270-16653,reporting_entity,waymo llc,waymo llc,0.3,,,
+30270-16737,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-16778,reporting_entity,waymo llc,waymo llc,0.3,,,
+30270-16823,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-16892,reporting_entity,waymo llc,waymo llc,0.85,,,
+30270-16909,reporting_entity,waymo llc,waymo llc,0.95,,,
+30270-16911,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-16913,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-16918,reporting_entity,waymo llc,waymo llc,0.8,,,
+30270-16948,reporting_entity,waymo llc,waymo llc,1.0,,,
+30270-17065,reporting_entity,waymo llc,waymo llc,1.0,,,
+30410-13069,reporting_entity,may mobility,may mobility,0.5,,,
+30413-17168,reporting_entity,"zoox, inc.","zoox, inc.",0.5,,,
+30490-13120,reporting_entity,avride inc.,avride inc.,0.6,,,
+30530-11597,reporting_entity,waymo llc,waymo llc,0.6,,,
+30610-11696,reporting_entity,"zoox, inc.","zoox, inc.",0.8,,,
+30610-11752,reporting_entity,may mobility,waymo llc,0.55,,,
+30610-13377,reporting_entity,nuro,"zoox, inc.",0.55,,,
+30610-15295,reporting_entity,"zoox, inc.","zoox, inc.",0.75,,,
+31101-13440,reporting_entity,avride inc.,avride inc.,0.8,,,
+31101-13626,reporting_entity,motional,avride inc.,0.5,,,
+31101-14070,reporting_entity,avride inc.,avride inc.,0.45,,,
+31101-14166,reporting_entity,avride inc.,avride inc.,0.6,,,
+31101-14236,reporting_entity,waymo llc,waymo llc,0.9,,,
+31101-15016,reporting_entity,"zoox, inc.",avride inc.,0.4,,,
+31101-16197,reporting_entity,avride inc.,avride inc.,0.85,,,
+34970-11835,reporting_entity,avride inc.,may mobility,0.35,,,
+13781-15342,weather,cloudy,partly cloudy,0.6,,,
+13781-16255,weather,clear,clear,0.8,,,
+13781-17193,weather,clear,clear,0.9,,,
+30270-11175,weather,partly cloudy,partly cloudy,0.4,,,
+30270-11194,weather,clear,clear,0.65,,,
+30270-11275,weather,clear,clear,0.95,,,
+30270-11371,weather,clear,clear,0.6,,,
+30270-11379,weather,clear,clear,0.55,,,
+30270-11384,weather,clear,clear,0.55,,,
+30270-11413,weather,clear,clear,0.7,,,
+30270-11472,weather,clear,clear,0.65,,,
+30270-11502,weather,clear,clear,0.8,,,
+30270-11588,weather,cloudy,cloudy,0.45,,,
+30270-11611,weather,rain,clear,0.5,,,
+30270-11702,weather,clear,clear,0.7,,,
+30270-11716,weather,cloudy,clear,0.55,,,
+30270-11753,weather,clear,clear,0.9,,,
+30270-11763,weather,clear,clear,1.0,,,
+30270-11858,weather,cloudy,clear,0.65,,,
+30270-11860,weather,partly cloudy,clear,0.65,,,
+30270-11886,weather,clear,clear,0.6,,,
+30270-11888,weather,clear,clear,0.55,,,
+30270-11933,weather,clear,clear,0.7,,,
+30270-11953,weather,clear,clear,0.6,,,
+30270-11957,weather,partly cloudy,clear,0.55,,,
+30270-12012,weather,clear,clear,0.9,,,
+30270-12048,weather,clear,clear,0.75,,,
+30270-13053,weather,partly cloudy,clear,0.55,,,
+30270-13084,weather,clear,clear,0.6,,,
+30270-13085,weather,partly cloudy,clear,0.7,,,
+30270-13099,weather,cloudy,clear,0.7,,,
+30270-13129,weather,clear,clear,0.95,,,
+30270-13201,weather,cloudy,clear,0.5,,,
+30270-13240,weather,partly cloudy,clear,0.6,,,
+30270-13251,weather,clear,clear,0.65,,,
+30270-13252,weather,clear,clear,0.85,,,
+30270-13370,weather,cloudy,clear,0.9,,,
+30270-13397,weather,clear,clear,0.6,,,
+30270-13401,weather,cloudy,clear,0.5,,,
+30270-13402,weather,clear,clear,0.9,,,
+30270-13409,weather,cloudy,clear,0.65,,,
+30270-13453,weather,clear,clear,0.4,,,
+30270-13487,weather,clear,clear,0.65,,,
+30270-13641,weather,clear,clear,0.7,,,
+30270-13682,weather,clear,clear,0.65,,,
+30270-13688,weather,rain,clear,0.8,,,
+30270-13766,weather,clear,clear,0.6,,,
+30270-13847,weather,clear,clear,0.55,,,
+30270-14045,weather,clear,clear,0.55,,,
+30270-14075,weather,clear,clear,0.95,,,
+30270-14149,weather,cloudy,clear,0.65,,,
+30270-14172,weather,clear,clear,0.75,,,
+30270-14266,weather,clear,clear,0.45,,,
+30270-14269,weather,clear,clear,0.65,,,
+30270-14289,weather,partly cloudy,clear,0.75,,,
+30270-14304,weather,clear,clear,0.6,,,
+30270-14337,weather,cloudy,clear,0.6,,,
+30270-14481,weather,clear,clear,0.9,,,
+30270-14497,weather,clear,clear,0.5,,,
+30270-14498,weather,clear,clear,0.8,,,
+30270-14558,weather,clear,clear,0.75,,,
+30270-14581,weather,clear,clear,0.9,,,
+30270-14584,weather,clear,clear,0.9,,,
+30270-14587,weather,clear,clear,0.6,,,
+30270-14627,weather,clear,clear,0.7,,,
+30270-14710,weather,clear,clear,0.6,,,
+30270-14905,weather,clear,clear,0.65,,,
+30270-14908,weather,clear,clear,0.9,,,
+30270-14933,weather,clear,clear,0.8,,,
+30270-14935,weather,clear,clear,0.85,,,
+30270-14942,weather,clear,partly cloudy,0.4,,,
+30270-14943,weather,clear,clear,0.85,,,
+30270-15009,weather,clear,clear,1.0,,,
+30270-15012,weather,clear,clear,0.8,,,
+30270-15067,weather,clear,clear,0.65,,,
+30270-15254,weather,clear,clear,0.4,,,
+30270-15289,weather,clear,clear,0.7,,,
+30270-15398,weather,clear,clear,0.6,,,
+30270-15468,weather,clear,clear,0.55,,,
+30270-15474,weather,cloudy,clear,0.5,,,
+30270-15482,weather,cloudy,clear,0.7,,,
+30270-15497,weather,clear,clear,0.85,,,
+30270-15550,weather,cloudy,clear,0.45,,,
+30270-15551,weather,clear,clear,0.65,,,
+30270-15583,weather,cloudy,clear,0.65,,,
+30270-15668,weather,clear,clear,0.95,,,
+30270-15673,weather,clear,clear,0.7,,,
+30270-15728,weather,clear,clear,1.0,,,
+30270-15893,weather,cloudy,clear,0.5,,,
+30270-15896,weather,clear,clear,0.45,,,
+30270-15898,weather,clear,clear,0.95,,,
+30270-15989,weather,clear,clear,0.95,,,
+30270-16036,weather,clear,clear,0.55,,,
+30270-16209,weather,clear,clear,0.9,,,
+30270-16347,weather,clear,clear,0.65,,,
+30270-16358,weather,clear,clear,0.75,,,
+30270-16496,weather,clear,clear,0.45,,,
+30270-16553,weather,clear,clear,0.75,,,
+30270-16556,weather,clear,clear,0.9,,,
+30270-16888,weather,clear,clear,0.85,,,
+30270-16910,weather,clear,clear,0.75,,,
+30270-16915,weather,cloudy,clear,0.65,,,
+30270-16943,weather,partly cloudy,clear,0.5,,,
+30270-17032,weather,cloudy,clear,0.65,,,
+30270-17044,weather,cloudy,clear,0.7,,,
+30291-13950,weather,clear,clear,0.8,,,
+30410-11770,weather,clear,clear,0.9,,,
+30410-14170,weather,clear,clear,1.0,,,
+30413-13248,weather,clear,clear,0.75,,,
+30610-13661,weather,cloudy,clear,0.6,,,
+30610-14342,weather,cloudy,clear,0.75,,,
+30610-15295,weather,clear,clear,0.7,,,
+30610-16698,weather,clear,clear,0.95,,,
+30610-16701,weather,cloudy,clear,0.7,,,
+30610-17196,weather,clear,clear,0.95,,,
+31101-13139,weather,clear,clear,0.9,,,
+31101-13439,weather,clear,clear,0.8,,,
+31101-13441,weather,clear,clear,0.8,,,
+31101-14235,weather,clear,clear,0.9,,,
+31101-14647,weather,clear,clear,0.85,,,
+31101-15555,weather,rain,clear,0.85,,,
+31101-17079,weather,clear,clear,0.9,,,
+13781-11786,operator_present,no,no,0.8,,,
+13781-15017,operator_present,no,no,0.8,,,
+13781-15399,operator_present,no,no,0.9,,,
+13781-16672,operator_present,no,no,0.75,,,
+30270-11205,operator_present,no,no,1.0,,,
+30270-11212,operator_present,no,no,1.0,,,
+30270-11214,operator_present,no,no,1.0,,,
+30270-11218,operator_present,no,no,1.0,,,
+30270-11361,operator_present,no,no,0.85,,,
+30270-11384,operator_present,no,no,0.95,,,
+30270-11414,operator_present,no,no,0.95,,,
+30270-11456,operator_present,no,no,0.95,,,
+30270-11548,operator_present,no,no,0.95,,,
+30270-11564,operator_present,no,no,1.0,,,
+30270-11622,operator_present,no,no,1.0,,,
+30270-11713,operator_present,no,no,1.0,,,
+30270-11761,operator_present,no,no,1.0,,,
+30270-11762,operator_present,no,no,0.95,,,
+30270-11806,operator_present,no,no,0.95,,,
+30270-11836,operator_present,no,no,0.95,,,
+30270-11868,operator_present,no,no,0.7,,,
+30270-11908,operator_present,no,no,0.5,,,
+30270-11925,operator_present,no,no,0.95,,,
+30270-11991,operator_present,no,no,1.0,,,
+30270-12061,operator_present,no,no,1.0,,,
+30270-13026,operator_present,no,no,1.0,,,
+30270-13055,operator_present,no,no,0.9,,,
+30270-13081,operator_present,no,no,0.95,,,
+30270-13084,operator_present,no,no,0.7,,,
+30270-13128,operator_present,no,no,1.0,,,
+30270-13204,operator_present,no,no,0.95,,,
+30270-13240,operator_present,no,no,0.8,,,
+30270-13268,operator_present,no,no,0.8,,,
+30270-13269,operator_present,no,no,0.9,,,
+30270-13279,operator_present,no,no,1.0,,,
+30270-13361,operator_present,no,no,1.0,,,
+30270-13373,operator_present,no,no,1.0,,,
+30270-13379,operator_present,no,no,0.95,,,
+30270-13442,operator_present,no,no,0.95,,,
+30270-13507,operator_present,no,no,0.9,,,
+30270-13559,operator_present,no,no,0.9,,,
+30270-13606,operator_present,no,no,0.95,,,
+30270-13956,operator_present,no,no,1.0,,,
+30270-14001,operator_present,no,no,1.0,,,
+30270-14003,operator_present,no,no,1.0,,,
+30270-14009,operator_present,no,no,0.95,,,
+30270-14027,operator_present,no,no,1.0,,,
+30270-14046,operator_present,no,no,1.0,,,
+30270-14078,operator_present,no,no,1.0,,,
+30270-14093,operator_present,no,no,0.95,,,
+30270-14168,operator_present,no,no,1.0,,,
+30270-14199,operator_present,no,no,1.0,,,
+30270-14269,operator_present,no,no,0.9,,,
+30270-14349,operator_present,no,no,0.9,,,
+30270-14384,operator_present,no,no,1.0,,,
+30270-14390,operator_present,no,no,0.95,,,
+30270-14496,operator_present,no,no,0.9,,,
+30270-14498,operator_present,yes,no,0.9,,,
+30270-14576,operator_present,no,no,0.95,,,
+30270-14627,operator_present,no,no,1.0,,,
+30270-14667,operator_present,no,no,1.0,,,
+30270-14707,operator_present,no,no,0.9,,,
+30270-14736,operator_present,no,no,0.95,,,
+30270-14805,operator_present,no,no,1.0,,,
+30270-14831,operator_present,no,no,0.95,,,
+30270-14850,operator_present,no,no,1.0,,,
+30270-14856,operator_present,no,no,0.95,,,
+30270-14887,operator_present,no,no,0.8,,,
+30270-14980,operator_present,no,no,1.0,,,
+30270-15002,operator_present,no,no,0.85,,,
+30270-15012,operator_present,no,no,0.9,,,
+30270-15106,operator_present,no,no,0.95,,,
+30270-15175,operator_present,no,no,0.95,,,
+30270-15192,operator_present,no,no,0.95,,,
+30270-15259,operator_present,no,no,0.95,,,
+30270-15358,operator_present,no,no,0.9,,,
+30270-15396,operator_present,no,no,1.0,,,
+30270-15401,operator_present,no,no,1.0,,,
+30270-15507,operator_present,no,no,0.95,,,
+30270-15549,operator_present,no,no,0.95,,,
+30270-15658,operator_present,no,no,1.0,,,
+30270-15786,operator_present,no,no,0.95,,,
+30270-15832,operator_present,no,no,1.0,,,
+30270-16033,operator_present,no,no,0.9,,,
+30270-16038,operator_present,yes,no,0.85,,,
+30270-16201,operator_present,no,no,0.9,,,
+30270-16271,operator_present,no,no,1.0,,,
+30270-16276,operator_present,no,no,1.0,,,
+30270-16299,operator_present,no,no,0.95,,,
+30270-16358,operator_present,no,no,0.95,,,
+30270-16361,operator_present,no,no,0.9,,,
+30270-16374,operator_present,no,no,1.0,,,
+30270-16399,operator_present,no,no,1.0,,,
+30270-16410,operator_present,no,no,0.75,,,
+30270-16644,operator_present,yes,no,0.55,,,
+30270-16780,operator_present,no,no,0.95,,,
+30270-16803,operator_present,no,no,1.0,,,
+30270-16906,operator_present,no,no,1.0,,,
+30270-16914,operator_present,no,no,0.95,,,
+30270-16947,operator_present,no,no,1.0,,,
+30270-16961,operator_present,no,no,0.95,,,
+30270-17028,operator_present,no,no,1.0,,,
+30270-17137,operator_present,no,no,0.95,,,
+30270-17155,operator_present,no,no,0.9,,,
+30291-11595,operator_present,yes,yes,0.95,,,
+30530-11895,operator_present,yes,yes,0.9,,,
+30610-11497,operator_present,no,no,0.95,,,
+30610-11563,operator_present,yes,no,0.9,,,
+30610-14340,operator_present,no,no,0.9,,,
+30610-14388,operator_present,no,no,0.9,,,
+30610-15018,operator_present,no,no,0.9,,,
+30610-16450,operator_present,yes,no,0.7,,,
+30610-17190,operator_present,yes,no,0.8,,,
+31101-13621,operator_present,yes,yes,1.0,,,
+31101-14236,operator_present,no,no,0.9,,,
+31101-14328,operator_present,yes,yes,0.95,,,
+31101-14509,operator_present,yes,yes,1.0,,,
+31101-14652,operator_present,yes,yes,0.95,,,
+31101-14653,operator_present,yes,yes,1.0,,,
+31101-14925,operator_present,yes,yes,1.0,,,
+31101-15148,operator_present,yes,yes,0.95,,,
+31101-15189,operator_present,yes,yes,0.9,,,
+13781-15400,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+13781-15808,speed_mph,0.0,0.0,0.95,0.0,0.0,3.0
+13781-16672,speed_mph,17.0,3.0,0.25,3.0,0.0,25.0
+13781-16941,speed_mph,0.0,0.0,0.95,0.0,0.0,3.0
+30270-11171,speed_mph,0.0,0.0,0.75,0.0,0.0,5.0
+30270-11209,speed_mph,5.0,2.0,0.35,4.5,0.0,18.0
+30270-11328,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-11360,speed_mph,14.0,1.0,0.2,7.5,0.0,36.0
+30270-11383,speed_mph,2.0,4.0,0.15,6.0,1.0,25.0
+30270-11412,speed_mph,3.0,0.0,0.85,0.0,0.0,7.0
+30270-11419,speed_mph,25.0,5.0,0.15,6.0,0.0,25.0
+30270-11432,speed_mph,0.0,0.0,0.9,0.0,0.0,1.0
+30270-11468,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-11495,speed_mph,0.0,0.0,0.9,0.0,0.0,3.0
+30270-11502,speed_mph,0.0,0.0,0.85,0.0,0.0,3.0
+30270-11544,speed_mph,0.0,0.0,0.7,0.0,0.0,23.0
+30270-11571,speed_mph,23.0,23.0,0.2,23.0,0.0,31.0
+30270-11607,speed_mph,0.0,0.0,0.6,0.0,0.0,7.0
+30270-11612,speed_mph,1.0,1.0,0.2,8.5,0.0,21.0
+30270-11629,speed_mph,1.0,1.0,0.2,5.0,0.0,32.0
+30270-11701,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-11759,speed_mph,4.0,5.0,0.25,5.0,0.0,20.0
+30270-11839,speed_mph,0.0,0.0,0.95,0.0,0.0,7.0
+30270-11928,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-11931,speed_mph,6.0,0.0,0.35,1.5,0.0,9.0
+30270-11932,speed_mph,0.0,0.0,0.95,0.0,0.0,1.0
+30270-11992,speed_mph,0.0,0.0,0.9,0.0,0.0,3.0
+30270-12070,speed_mph,19.0,13.0,0.3,15.0,3.0,33.0
+30270-13079,speed_mph,0.0,0.0,0.9,0.0,0.0,3.0
+30270-13082,speed_mph,0.0,0.0,0.95,0.0,0.0,1.0
+30270-13099,speed_mph,0.0,0.0,0.95,0.0,0.0,1.0
+30270-13130,speed_mph,0.0,0.0,0.95,0.0,0.0,1.0
+30270-13144,speed_mph,0.0,0.0,0.95,0.0,0.0,1.0
+30270-13162,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-13164,speed_mph,0.0,0.0,0.95,0.0,0.0,1.0
+30270-13235,speed_mph,0.0,0.0,0.9,0.0,0.0,3.0
+30270-13363,speed_mph,1.0,1.0,0.2,8.5,1.0,22.0
+30270-13378,speed_mph,0.0,0.0,0.85,0.0,0.0,2.0
+30270-13405,speed_mph,14.0,0.0,0.2,3.0,0.0,25.0
+30270-13408,speed_mph,0.0,0.0,0.9,0.0,0.0,7.0
+30270-13420,speed_mph,20.0,3.0,0.1,9.0,0.0,39.0
+30270-13513,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-13538,speed_mph,0.0,0.0,0.9,0.0,0.0,3.0
+30270-13539,speed_mph,4.0,0.0,0.55,0.0,0.0,6.0
+30270-13540,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-13544,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-13545,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-13581,speed_mph,0.0,0.0,0.9,0.0,0.0,2.0
+30270-13653,speed_mph,0.0,0.0,0.9,0.0,0.0,3.0
+30270-13664,speed_mph,0.0,0.0,0.95,0.0,0.0,2.0
+30270-13769,speed_mph,12.0,16.0,0.15,11.5,0.0,30.0
+30270-13778,speed_mph,6.0,4.0,0.2,4.0,0.0,12.0
+30270-13845,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-13948,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-13954,speed_mph,0.0,0.0,0.95,0.0,0.0,1.0
+30270-14012,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-14149,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-14220,speed_mph,9.0,1.0,0.1,12.5,1.0,28.0
+30270-14266,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-14290,speed_mph,9.0,1.0,0.2,5.5,0.0,22.0
+30270-14352,speed_mph,1.0,0.0,0.65,0.0,0.0,7.0
+30270-14354,speed_mph,0.0,0.0,0.9,0.0,0.0,3.0
+30270-14420,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-14423,speed_mph,4.0,2.0,0.1,10.5,1.0,32.0
+30270-14584,speed_mph,13.0,1.0,0.15,10.5,1.0,32.0
+30270-14706,speed_mph,0.0,0.0,0.95,0.0,0.0,7.0
+30270-14713,speed_mph,0.0,0.0,0.95,0.0,0.0,1.0
+30270-14844,speed_mph,4.0,0.0,0.6,0.0,0.0,22.0
+30270-14894,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-14980,speed_mph,10.0,0.0,0.1,12.0,0.0,30.0
+30270-15073,speed_mph,0.0,0.0,0.9,0.0,0.0,5.0
+30270-15172,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-15193,speed_mph,32.0,5.0,0.1,14.5,3.0,32.0
+30270-15259,speed_mph,0.0,0.0,0.85,0.0,0.0,5.0
+30270-15263,speed_mph,0.0,0.0,0.9,0.0,0.0,1.0
+30270-15347,speed_mph,0.0,0.0,0.95,0.0,0.0,2.0
+30270-15401,speed_mph,3.0,2.0,0.2,4.5,1.0,23.0
+30270-15484,speed_mph,10.0,1.0,0.15,11.5,1.0,32.0
+30270-15503,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-15553,speed_mph,4.0,10.0,0.15,17.5,1.0,30.0
+30270-15633,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-15669,speed_mph,7.0,2.0,0.15,10.0,1.0,36.0
+30270-15828,speed_mph,0.0,0.0,0.9,0.0,0.0,1.0
+30270-15892,speed_mph,0.0,0.0,0.95,0.0,0.0,5.0
+30270-15897,speed_mph,0.0,0.0,0.9,0.0,0.0,3.0
+30270-15900,speed_mph,0.0,0.0,0.75,0.0,0.0,3.0
+30270-15994,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-16025,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-16082,speed_mph,0.0,0.0,0.45,3.0,0.0,38.0
+30270-16124,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-16132,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-16172,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-16298,speed_mph,7.0,0.0,0.8,0.0,0.0,8.0
+30270-16345,speed_mph,0.0,0.0,0.95,0.0,0.0,1.0
+30270-16346,speed_mph,0.0,0.0,0.9,0.0,0.0,5.0
+30270-16350,speed_mph,17.0,3.0,0.1,13.5,0.0,38.0
+30270-16355,speed_mph,0.0,0.0,1.0,0.0,0.0,0.0
+30270-16399,speed_mph,0.0,0.0,0.95,0.0,0.0,3.0
+30270-16448,speed_mph,7.0,1.0,0.15,6.0,1.0,45.0
+30270-16592,speed_mph,1.0,1.0,0.25,8.5,1.0,19.0
+30270-16647,speed_mph,0.0,0.0,0.7,0.0,0.0,15.0
+30270-16764,speed_mph,0.0,0.0,0.9,0.0,0.0,4.0
+30270-16830,speed_mph,0.0,0.0,0.95,0.0,0.0,5.0
+30270-16831,speed_mph,0.0,0.0,0.95,0.0,0.0,1.0
+30270-16899,speed_mph,0.0,0.0,0.85,0.0,0.0,9.0
+30270-16945,speed_mph,23.0,65.0,0.3,56.0,1.0,65.0
+30270-16954,speed_mph,0.0,0.0,0.9,0.0,0.0,5.0
+30270-16982,speed_mph,0.0,0.0,0.95,0.0,0.0,3.0
+30270-17134,speed_mph,25.0,13.0,0.1,20.5,3.0,45.0
+30410-14170,speed_mph,3.0,2.0,0.1,18.0,1.0,39.0
+30413-15464,speed_mph,29.0,13.0,0.2,19.5,1.0,36.0
+30413-16664,speed_mph,13.0,0.0,0.65,0.0,0.0,13.0
+30451-17156,speed_mph,39.0,0.0,0.2,16.5,0.0,59.0
+30490-11693,speed_mph,9.0,4.0,0.15,10.5,0.0,37.0
+30610-11903,speed_mph,0.0,0.0,0.85,0.0,0.0,2.0
+31101-13620,speed_mph,7.0,7.0,0.15,20.5,0.0,45.0
+31101-14898,speed_mph,5.0,25.0,0.15,15.0,3.0,33.0
+31101-14899,speed_mph,37.0,0.0,0.15,23.0,0.0,56.0
+31101-15587,speed_mph,4.0,9.0,0.15,10.0,1.0,40.0
+31101-16194,speed_mph,33.0,9.0,0.15,19.5,1.0,39.0
+31101-16263,speed_mph,1.0,1.0,0.25,7.0,1.0,25.0
+33504-16549,speed_mph,55.0,55.0,0.3,55.0,28.0,65.0
+13781-11375,model_year,2026.0,2026.0,0.95,2026.0,2025.0,2026.0
+13781-11986,model_year,2026.0,2026.0,1.0,2026.0,2026.0,2026.0
+13781-15342,model_year,2026.0,2026.0,0.95,2026.0,2025.0,2026.0
+13781-17191,model_year,2026.0,2026.0,0.95,2026.0,2025.0,2026.0
+30270-11194,model_year,2024.0,2024.0,0.9,2024.0,2021.0,2025.0
+30270-11210,model_year,2024.0,2024.0,0.95,2024.0,2021.0,2024.0
+30270-11213,model_year,2026.0,2024.0,0.85,2024.0,2021.0,2026.0
+30270-11220,model_year,2024.0,2024.0,0.9,2024.0,2021.0,2025.0
+30270-11246,model_year,2024.0,2024.0,0.85,2024.0,2021.0,2026.0
+30270-11273,model_year,2024.0,2024.0,0.85,2024.0,2021.0,2027.0
+30270-11360,model_year,2025.0,2024.0,0.8,2024.0,2024.0,2026.0
+30270-11419,model_year,2021.0,2021.0,0.3,2021.0,2019.0,2026.0
+30270-11467,model_year,2024.0,2024.0,0.85,2024.0,2021.0,2026.0
+30270-11468,model_year,2024.0,2024.0,0.9,2024.0,2021.0,2026.0
+30270-11488,model_year,2024.0,2024.0,0.9,2024.0,2024.0,2026.0
+30270-11516,model_year,2024.0,2024.0,0.95,2024.0,2021.0,2024.0
+30270-11545,model_year,2024.0,2024.0,0.9,2024.0,2021.0,2024.0
+30270-11565,model_year,2024.0,2024.0,0.9,2024.0,2023.0,2026.0
+30270-11596,model_year,2024.0,2024.0,0.95,2024.0,2024.0,2026.0
+30270-11689,model_year,2025.0,2019.0,0.3,2021.0,2017.0,2025.0
+30270-11724,model_year,2024.0,2024.0,0.9,2024.0,2024.0,2026.0
+30270-11768,model_year,2024.0,2024.0,0.85,2024.0,2021.0,2026.0
+30270-11926,model_year,2024.0,2024.0,0.9,2024.0,2021.0,2026.0
+30270-11933,model_year,2024.0,2024.0,0.85,2024.0,2023.0,2026.0
+30270-12008,model_year,2024.0,2024.0,0.9,2024.0,2021.0,2024.0
+30270-12011,model_year,2024.0,2024.0,0.85,2024.0,2021.0,2026.0
+30270-12046,model_year,2024.0,2024.0,0.8,2024.0,2023.0,2026.0
+30270-12048,model_year,2024.0,2024.0,0.95,2024.0,2021.0,2024.0
+30270-12061,model_year,2024.0,2024.0,0.85,2024.0,2024.0,2026.0
+30270-13091,model_year,2024.0,2024.0,0.9,2024.0,2024.0,2026.0
+30270-13093,model_year,2021.0,2021.0,0.4,2021.5,2019.0,2026.0
+30270-13160,model_year,2024.0,2024.0,0.9,2024.0,2023.0,2026.0
+30270-13162,model_year,2024.0,2024.0,1.0,2024.0,2024.0,2024.0
+30270-13164,model_year,2024.0,2024.0,0.85,2024.0,2021.0,2026.0
+30270-13201,model_year,2024.0,2024.0,0.75,2024.0,2021.0,2026.0
+30270-13204,model_year,2024.0,2024.0,0.85,2024.0,2019.0,2026.0
+30270-13267,model_year,2024.0,2024.0,0.75,2024.0,2021.0,2027.0
+30270-13325,model_year,2024.0,2024.0,0.95,2024.0,2021.0,2024.0
+30270-13340,model_year,2024.0,2024.0,0.85,2024.0,2024.0,2026.0
+30270-13378,model_year,2026.0,2021.0,0.25,2023.0,2019.0,2026.0
+30270-13443,model_year,2024.0,2024.0,0.85,2024.0,2024.0,2026.0
+30270-13487,model_year,2024.0,2024.0,1.0,2024.0,2024.0,2024.0
+30270-13491,model_year,2024.0,2024.0,0.95,2024.0,2024.0,2026.0
+30270-13561,model_year,2024.0,2024.0,0.75,2024.0,2021.0,2026.0
+30270-13587,model_year,2024.0,2024.0,0.85,2024.0,2021.0,2026.0
+30270-13652,model_year,2024.0,2024.0,0.5,2024.0,2019.0,2026.0
+30270-13765,model_year,2024.0,2024.0,0.95,2024.0,2024.0,2025.0
+30270-13807,model_year,2024.0,2024.0,0.85,2024.0,2021.0,2026.0
+30270-13841,model_year,2024.0,2024.0,0.7,2024.0,2021.0,2026.0
+30270-13854,model_year,2022.0,2019.0,0.4,2021.0,2017.0,2025.0
+30270-14048,model_year,2024.0,2024.0,1.0,2024.0,2024.0,2024.0
+30270-14096,model_year,2024.0,2024.0,0.9,2024.0,2024.0,2026.0
+30270-14171,model_year,2024.0,2024.0,0.9,2024.0,2024.0,2026.0
+30270-14274,model_year,2024.0,2024.0,0.85,2024.0,2021.0,2026.0
+30270-14290,model_year,2023.0,2024.0,0.75,2024.0,2021.0,2026.0
+30270-14297,model_year,2024.0,2024.0,0.75,2024.0,2021.0,2026.0
+30270-14310,model_year,2024.0,2024.0,0.95,2024.0,2024.0,2025.0
+30270-14350,model_year,2024.0,2024.0,1.0,2024.0,2024.0,2024.0
+30270-14351,model_year,2026.0,2024.0,0.75,2024.0,2023.0,2026.0
+30270-14450,model_year,2024.0,2024.0,1.0,2024.0,2024.0,2024.0
+30270-14480,model_year,2024.0,2024.0,0.9,2024.0,2024.0,2026.0
+30270-14483,model_year,2024.0,2024.0,0.8,2024.0,2021.0,2024.0
+30270-14490,model_year,2025.0,2024.0,0.95,2024.0,2024.0,2025.0
+30270-14560,model_year,2024.0,2024.0,0.95,2024.0,2021.0,2024.0
+30270-14577,model_year,2024.0,2024.0,0.9,2024.0,2024.0,2025.0
+30270-14583,model_year,2024.0,2024.0,1.0,2024.0,2024.0,2024.0
+30270-14587,model_year,2024.0,2024.0,0.85,2024.0,2021.0,2026.0
+30270-14803,model_year,2024.0,2024.0,0.95,2024.0,2021.0,2024.0
+30270-14804,model_year,2024.0,2024.0,0.95,2024.0,2024.0,2025.0
+30270-14807,model_year,2024.0,2024.0,0.9,2024.0,2023.0,2027.0
+30270-14844,model_year,2024.0,2024.0,0.9,2024.0,2021.0,2024.0
+30270-14887,model_year,2024.0,2024.0,0.8,2024.0,2019.0,2026.0
+30270-14889,model_year,2024.0,2024.0,0.8,2024.0,2021.0,2026.0
+30270-14939,model_year,2024.0,2024.0,0.75,2024.0,2021.0,2026.0
+30270-14980,model_year,2024.0,2024.0,0.7,2024.0,2023.0,2026.0
+30270-15020,model_year,2024.0,2024.0,0.9,2024.0,2024.0,2026.0
+30270-15158,model_year,2024.0,2024.0,0.9,2024.0,2024.0,2026.0
+30270-15174,model_year,2024.0,2024.0,0.8,2024.0,2021.0,2026.0
+30270-15177,model_year,2021.0,2024.0,0.85,2024.0,2021.0,2026.0
+30270-15238,model_year,2024.0,2024.0,1.0,2024.0,2024.0,2024.0
+30270-15263,model_year,2024.0,2024.0,0.9,2024.0,2024.0,2026.0
+30270-15300,model_year,2024.0,2024.0,0.9,2024.0,2024.0,2026.0
+30270-15301,model_year,2026.0,2024.0,0.55,2024.0,2021.0,2026.0
+30270-15547,model_year,2024.0,2024.0,0.9,2024.0,2021.0,2025.0
+30270-15557,model_year,2024.0,2024.0,0.75,2024.0,2021.0,2026.0
+30270-15559,model_year,2024.0,2024.0,0.9,2024.0,2021.0,2026.0
+30270-15675,model_year,2021.0,2024.0,0.9,2024.0,2021.0,2026.0
+30270-15710,model_year,2024.0,2024.0,0.9,2024.0,2021.0,2026.0
+30270-15818,model_year,2026.0,2026.0,0.35,2025.0,2021.0,2026.0
+30270-15889,model_year,2024.0,2024.0,0.85,2024.0,2021.0,2026.0
+30270-15996,model_year,2026.0,2024.0,0.85,2024.0,2024.0,2026.0
+30270-15997,model_year,2026.0,2024.0,0.7,2024.0,2021.0,2026.0
+30270-16021,model_year,2026.0,2024.0,0.3,2024.0,2019.0,2026.0
+30270-16123,model_year,2024.0,2024.0,0.85,2024.0,2021.0,2025.0
+30270-16164,model_year,2021.0,2024.0,0.9,2024.0,2021.0,2026.0
+30270-16171,model_year,2024.0,2024.0,0.95,2024.0,2024.0,2026.0
+30270-16207,model_year,2024.0,2024.0,0.9,2024.0,2021.0,2025.0
+30270-16498,model_year,2024.0,2024.0,0.95,2024.0,2024.0,2026.0
+30270-16650,model_year,2024.0,2024.0,0.85,2024.0,2021.0,2025.0
+30270-16659,model_year,2024.0,2024.0,0.75,2024.0,2021.0,2026.0
+30270-16894,model_year,2024.0,2024.0,1.0,2024.0,2024.0,2024.0
+30270-16946,model_year,2024.0,2024.0,0.85,2024.0,2021.0,2024.0
+30270-16949,model_year,2026.0,2024.0,0.75,2024.0,2023.0,2026.0
+30270-16983,model_year,2024.0,2024.0,0.8,2024.0,2022.0,2026.0
+30330-16576,model_year,2026.0,2024.0,0.75,2024.0,2024.0,2026.0
+30410-14092,model_year,2024.0,2024.0,0.8,2024.0,2021.0,2026.0
+30413-13470,model_year,2024.0,2024.0,0.8,2024.0,2021.0,2026.0
+30413-17168,model_year,2022.0,2019.0,0.35,2023.0,2017.0,2026.0
+30451-16657,model_year,2025.0,2025.0,0.6,2025.0,2024.0,2026.0
+30610-11696,model_year,2019.0,2019.0,0.3,2019.0,2017.0,2025.0
+30610-14264,model_year,2025.0,2025.0,0.3,2024.0,2019.0,2026.0
+30610-14665,model_year,2024.0,2024.0,0.4,2024.0,2017.0,2026.0
+30610-17190,model_year,2026.0,2024.0,0.6,2024.0,2021.0,2026.0
+30792-14655,model_year,2026.0,2024.0,0.55,2024.0,2021.0,2026.0
+31101-13615,model_year,2026.0,2025.0,0.45,2025.0,2023.0,2026.0
+31101-14070,model_year,2026.0,2025.0,0.35,2025.0,2019.0,2026.0
+31101-14328,model_year,2025.0,2025.0,0.55,2025.0,2023.0,2026.0
+31101-14650,model_year,2025.0,2025.0,0.65,2025.0,2022.0,2026.0
+31101-14898,model_year,2026.0,2025.0,0.45,2025.0,2023.0,2026.0
+31101-16037,model_year,2026.0,2025.0,0.5,2025.5,2025.0,2026.0
+33504-16549,model_year,2026.0,2026.0,0.65,2026.0,2024.0,2026.0
+35021-16400,model_year,2021.0,2019.0,0.25,2024.0,2019.0,2026.0
+13781-11784,hour,0.0,18.0,0.15,13.5,0.0,23.0
+13781-11786,hour,17.0,22.0,0.2,20.0,10.0,23.0
+13781-13648,hour,20.0,22.0,0.15,16.5,6.0,22.0
+13781-16678,hour,12.0,21.0,0.15,14.0,1.0,23.0
+30270-11160,hour,5.0,5.0,0.15,12.5,5.0,23.0
+30270-11209,hour,0.0,13.0,0.15,12.5,0.0,20.0
+30270-11212,hour,14.0,14.0,0.15,13.5,0.0,22.0
+30270-11214,hour,14.0,12.0,0.2,14.5,2.0,23.0
+30270-11244,hour,18.0,18.0,0.15,14.5,0.0,19.0
+30270-11415,hour,12.0,1.0,0.15,11.5,0.0,23.0
+30270-11417,hour,11.0,11.0,0.15,13.5,0.0,22.0
+30270-11500,hour,2.0,14.0,0.2,13.5,0.0,19.0
+30270-11501,hour,7.0,8.0,0.15,14.0,7.0,23.0
+30270-11715,hour,13.0,13.0,0.25,12.0,6.0,23.0
+30270-11789,hour,19.0,9.0,0.15,11.0,2.0,23.0
+30270-11790,hour,22.0,2.0,0.1,13.0,2.0,23.0
+30270-11791,hour,10.0,10.0,0.15,13.5,0.0,23.0
+30270-11839,hour,18.0,18.0,0.15,12.5,0.0,20.0
+30270-11892,hour,22.0,9.0,0.1,15.5,2.0,23.0
+30270-11924,hour,8.0,1.0,0.1,12.5,0.0,22.0
+30270-11933,hour,10.0,23.0,0.15,11.5,0.0,23.0
+30270-12046,hour,22.0,8.0,0.1,13.0,0.0,23.0
+30270-12055,hour,12.0,11.0,0.15,12.5,2.0,23.0
+30270-13064,hour,7.0,5.0,0.1,12.5,0.0,23.0
+30270-13093,hour,15.0,20.0,0.15,11.5,0.0,21.0
+30270-13130,hour,12.0,10.0,0.25,11.0,1.0,22.0
+30270-13204,hour,18.0,9.0,0.15,12.0,5.0,22.0
+30270-13239,hour,15.0,13.0,0.15,14.0,0.0,23.0
+30270-13247,hour,21.0,13.0,0.35,13.0,0.0,23.0
+30270-13279,hour,13.0,18.0,0.15,15.0,7.0,22.0
+30270-13323,hour,22.0,15.0,0.15,14.5,2.0,22.0
+30270-13325,hour,11.0,2.0,0.1,12.0,0.0,23.0
+30270-13365,hour,21.0,9.0,0.2,15.0,1.0,22.0
+30270-13408,hour,8.0,2.0,0.15,17.5,2.0,23.0
+30270-13540,hour,15.0,15.0,0.25,13.5,0.0,23.0
+30270-13557,hour,22.0,19.0,0.2,15.5,8.0,23.0
+30270-13643,hour,13.0,13.0,0.25,13.0,0.0,21.0
+30270-13764,hour,2.0,8.0,0.1,13.0,0.0,22.0
+30270-13786,hour,2.0,9.0,0.15,14.5,0.0,23.0
+30270-13846,hour,22.0,13.0,0.2,15.5,2.0,23.0
+30270-13850,hour,8.0,7.0,0.1,11.5,0.0,23.0
+30270-13981,hour,15.0,1.0,0.1,13.0,1.0,23.0
+30270-13982,hour,16.0,7.0,0.15,11.5,1.0,21.0
+30270-13985,hour,0.0,0.0,0.15,9.5,0.0,20.0
+30270-14074,hour,15.0,14.0,0.15,13.5,2.0,23.0
+30270-14144,hour,22.0,14.0,0.15,14.0,1.0,23.0
+30270-14149,hour,12.0,15.0,0.15,14.5,1.0,22.0
+30270-14220,hour,2.0,12.0,0.15,14.0,0.0,23.0
+30270-14227,hour,12.0,12.0,0.15,16.0,2.0,23.0
+30270-14290,hour,23.0,20.0,0.15,15.5,0.0,23.0
+30270-14453,hour,2.0,2.0,0.2,11.5,1.0,22.0
+30270-14483,hour,0.0,0.0,0.2,12.5,0.0,23.0
+30270-14510,hour,7.0,15.0,0.2,12.0,0.0,21.0
+30270-14705,hour,12.0,12.0,0.2,12.0,2.0,23.0
+30270-14708,hour,21.0,2.0,0.1,11.0,0.0,23.0
+30270-14712,hour,1.0,2.0,0.1,13.5,1.0,22.0
+30270-14773,hour,21.0,8.0,0.15,13.0,0.0,21.0
+30270-14845,hour,14.0,0.0,0.1,13.0,0.0,23.0
+30270-14848,hour,8.0,12.0,0.15,12.5,0.0,23.0
+30270-14889,hour,22.0,2.0,0.15,15.5,2.0,23.0
+30270-14891,hour,22.0,2.0,0.15,12.5,2.0,23.0
+30270-14929,hour,14.0,16.0,0.2,13.5,4.0,23.0
+30270-14933,hour,7.0,7.0,0.15,13.0,3.0,22.0
+30270-15102,hour,23.0,12.0,0.15,11.5,0.0,23.0
+30270-15157,hour,16.0,15.0,0.15,15.0,1.0,23.0
+30270-15251,hour,1.0,17.0,0.15,12.5,0.0,18.0
+30270-15290,hour,8.0,16.0,0.15,12.5,0.0,22.0
+30270-15300,hour,8.0,11.0,0.15,15.5,8.0,23.0
+30270-15348,hour,12.0,2.0,0.15,14.0,2.0,22.0
+30270-15553,hour,14.0,22.0,0.2,14.0,2.0,23.0
+30270-15557,hour,21.0,2.0,0.15,12.5,2.0,22.0
+30270-15634,hour,21.0,0.0,0.1,9.5,0.0,23.0
+30270-15636,hour,21.0,15.0,0.15,15.0,8.0,22.0
+30270-15662,hour,2.0,15.0,0.25,15.0,2.0,22.0
+30270-15664,hour,1.0,7.0,0.2,8.0,0.0,21.0
+30270-15720,hour,16.0,11.0,0.15,12.0,6.0,23.0
+30270-15725,hour,12.0,12.0,0.1,14.0,0.0,23.0
+30270-15832,hour,19.0,21.0,0.2,17.0,0.0,23.0
+30270-15890,hour,14.0,15.0,0.2,14.0,1.0,22.0
+30270-15901,hour,0.0,18.0,0.15,10.5,0.0,23.0
+30270-15925,hour,19.0,14.0,0.15,14.0,1.0,22.0
+30270-15927,hour,8.0,16.0,0.15,12.5,0.0,23.0
+30270-15930,hour,10.0,10.0,0.15,10.0,0.0,22.0
+30270-15931,hour,14.0,0.0,0.1,13.5,0.0,23.0
+30270-16039,hour,9.0,15.0,0.15,14.5,0.0,22.0
+30270-16090,hour,1.0,12.0,0.15,12.0,1.0,22.0
+30270-16208,hour,7.0,7.0,0.15,8.0,0.0,23.0
+30270-16286,hour,22.0,22.0,0.15,11.5,0.0,22.0
+30270-16372,hour,19.0,1.0,0.1,12.0,0.0,23.0
+30270-16449,hour,14.0,13.0,0.2,13.5,0.0,23.0
+30270-16454,hour,10.0,11.0,0.15,12.5,0.0,22.0
+30270-16458,hour,9.0,16.0,0.15,14.0,2.0,23.0
+30270-16554,hour,15.0,10.0,0.2,15.0,2.0,23.0
+30270-16650,hour,7.0,1.0,0.1,10.5,0.0,23.0
+30270-16663,hour,18.0,12.0,0.15,14.0,0.0,22.0
+30270-16783,hour,7.0,21.0,0.2,15.5,0.0,21.0
+30270-16793,hour,4.0,1.0,0.1,10.5,1.0,22.0
+30270-16817,hour,16.0,11.0,0.15,11.0,0.0,23.0
+30270-16911,hour,2.0,14.0,0.2,13.5,2.0,23.0
+30270-16940,hour,15.0,21.0,0.2,15.5,1.0,21.0
+30270-17029,hour,13.0,1.0,0.15,14.0,1.0,23.0
+30270-17031,hour,15.0,14.0,0.15,12.5,0.0,22.0
+30270-17035,hour,10.0,22.0,0.15,10.0,0.0,22.0
+30270-17047,hour,21.0,13.0,0.15,13.0,0.0,23.0
+30291-11458,hour,1.0,1.0,0.1,9.0,1.0,23.0
+30291-11595,hour,8.0,12.0,0.15,13.0,1.0,21.0
+30610-13376,hour,22.0,21.0,0.2,17.0,1.0,22.0
+30610-14656,hour,23.0,21.0,0.15,16.5,8.0,23.0
+30610-15465,hour,19.0,15.0,0.15,15.0,2.0,23.0
+30610-15541,hour,20.0,14.0,0.2,14.0,1.0,23.0
+30610-15822,hour,22.0,22.0,0.2,14.0,0.0,23.0
+30610-16272,hour,18.0,8.0,0.1,12.5,0.0,23.0
+30610-16275,hour,14.0,14.0,0.25,14.0,3.0,23.0
+30610-16700,hour,10.0,22.0,0.3,16.5,0.0,23.0
+30610-17189,hour,23.0,20.0,0.15,15.0,3.0,23.0
+31101-14235,hour,12.0,14.0,0.3,15.0,0.0,23.0
+31101-14815,hour,9.0,13.0,0.2,13.0,1.0,23.0
+31101-14899,hour,7.0,13.0,0.25,13.0,7.0,23.0
+31101-17073,hour,13.0,13.0,0.15,13.5,1.0,23.0
+33504-16549,hour,7.0,11.0,0.15,8.5,0.0,21.0
+34952-11803,hour,14.0,14.0,0.35,11.5,1.0,17.0
+669-11335,hour,11.0,2.0,0.1,15.5,0.0,23.0
+13781-15395,n_sv_contact,1.0,1.0,0.75,1.0,1.0,2.0
+13781-15399,n_sv_contact,1.0,1.0,0.9,1.0,1.0,2.0
+13781-16676,n_sv_contact,1.0,1.0,0.85,1.0,1.0,2.0
+30270-11245,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-11418,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11428,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-11469,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-11495,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-11523,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11618,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11738,n_sv_contact,1.0,1.0,0.85,1.0,1.0,3.0
+30270-11795,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11805,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11883,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11925,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11926,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11952,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11997,n_sv_contact,2.0,1.0,0.9,1.0,1.0,2.0
+30270-12056,n_sv_contact,1.0,1.0,0.8,1.0,1.0,2.0
+30270-13023,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13026,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13056,n_sv_contact,1.0,1.0,0.9,1.0,1.0,2.0
+30270-13063,n_sv_contact,2.0,1.0,0.85,1.0,1.0,2.0
+30270-13079,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13096,n_sv_contact,1.0,1.0,0.85,1.0,1.0,2.0
+30270-13099,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-13130,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-13160,n_sv_contact,1.0,1.0,0.85,1.0,1.0,2.0
+30270-13162,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13190,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13323,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13340,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13403,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13408,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13510,n_sv_contact,1.0,1.0,0.9,1.0,1.0,2.0
+30270-13541,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-13543,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-13560,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-13573,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13583,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-13587,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13605,n_sv_contact,2.0,1.0,0.95,1.0,1.0,2.0
+30270-13641,n_sv_contact,1.0,1.0,0.8,1.0,1.0,2.0
+30270-13653,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-13657,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13786,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13848,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13850,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13881,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13982,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-14048,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14141,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14274,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14294,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14343,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-14425,n_sv_contact,1.0,1.0,0.85,1.0,1.0,2.0
+30270-14495,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14566,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14585,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14666,n_sv_contact,1.0,1.0,0.9,1.0,1.0,3.0
+30270-14704,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-14705,n_sv_contact,1.0,1.0,0.7,1.0,1.0,3.0
+30270-14901,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14934,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14935,n_sv_contact,1.0,1.0,0.9,1.0,1.0,2.0
+30270-14979,n_sv_contact,1.0,1.0,0.85,1.0,1.0,2.0
+30270-14981,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15105,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-15160,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15191,n_sv_contact,1.0,1.0,0.9,1.0,1.0,2.0
+30270-15262,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15292,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-15348,n_sv_contact,2.0,1.0,0.95,1.0,1.0,2.0
+30270-15560,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15669,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15671,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-15723,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-15831,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15897,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15984,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15987,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15994,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15996,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16022,n_sv_contact,1.0,1.0,0.9,1.0,1.0,2.0
+30270-16080,n_sv_contact,1.0,1.0,0.8,1.0,1.0,3.0
+30270-16300,n_sv_contact,3.0,1.0,0.55,1.0,1.0,3.0
+30270-16486,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16493,n_sv_contact,2.0,1.0,0.95,1.0,1.0,2.0
+30270-16497,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16653,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16708,n_sv_contact,1.0,1.0,0.65,1.0,1.0,2.0
+30270-16716,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-16764,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16783,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16821,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-16896,n_sv_contact,1.0,1.0,0.85,1.0,1.0,2.0
+30270-16905,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16909,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16932,n_sv_contact,1.0,1.0,0.9,1.0,1.0,2.0
+30270-17131,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30410-11770,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30410-13069,n_sv_contact,1.0,1.0,0.85,1.0,1.0,2.0
+30413-11489,n_sv_contact,1.0,1.0,0.9,1.0,1.0,2.0
+30413-11669,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30610-11405,n_sv_contact,3.0,3.0,0.6,3.0,1.0,4.0
+30610-14264,n_sv_contact,1.0,1.0,0.9,1.0,1.0,2.0
+30610-14662,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30610-15465,n_sv_contact,2.0,1.0,0.6,1.0,1.0,2.0
+30610-15722,n_sv_contact,2.0,3.0,0.55,3.0,1.0,4.0
+30634-14991,n_sv_contact,1.0,1.0,0.9,1.0,1.0,2.0
+31101-13620,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+31101-13626,n_sv_contact,1.0,1.0,0.9,1.0,1.0,3.0
+31101-13952,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+31101-14649,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+31101-14652,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+31101-14654,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+31101-15016,n_sv_contact,2.0,1.0,0.9,1.0,1.0,2.0
+31101-15501,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+31101-15578,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+31101-15850,n_sv_contact,1.0,1.0,1.0,1.0,1.0,1.0
+31101-16904,n_sv_contact,1.0,1.0,0.95,1.0,1.0,2.0
+31101-17074,n_sv_contact,2.0,1.0,0.95,1.0,1.0,2.0
+30270-11146,n_cp_contact,1.0,1.0,0.8,1.0,1.0,3.0
+30270-11161,n_cp_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-11195,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11206,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11220,n_cp_contact,2.0,1.0,0.75,1.0,1.0,3.0
+30270-11239,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11275,n_cp_contact,1.0,1.0,0.65,1.0,1.0,3.0
+30270-11297,n_cp_contact,1.0,1.0,0.7,1.0,0.0,3.0
+30270-11361,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11422,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11426,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11500,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11561,n_cp_contact,1.0,1.0,0.95,1.0,0.0,1.0
+30270-11571,n_cp_contact,1.0,1.0,0.5,1.5,1.0,3.0
+30270-11591,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11629,n_cp_contact,1.0,1.0,0.95,1.0,0.0,1.0
+30270-11672,n_cp_contact,1.0,1.0,0.7,1.0,0.0,3.0
+30270-11766,n_cp_contact,1.0,1.0,0.55,1.0,0.0,3.0
+30270-11802,n_cp_contact,2.0,1.0,0.75,1.0,1.0,2.0
+30270-11889,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11996,n_cp_contact,1.0,1.0,0.6,1.0,1.0,3.0
+30270-11997,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-11999,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-12044,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-12046,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13056,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13090,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13091,n_cp_contact,1.0,1.0,0.95,1.0,0.0,1.0
+30270-13093,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13095,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13096,n_cp_contact,1.0,1.0,0.95,1.0,0.0,1.0
+30270-13135,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13160,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13193,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13325,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13447,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13467,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13506,n_cp_contact,1.0,1.0,0.95,1.0,0.0,1.0
+30270-13552,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13565,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-13607,n_cp_contact,1.0,1.0,0.9,1.0,0.0,1.0
+30270-13665,n_cp_contact,1.0,1.0,0.8,1.0,0.0,1.0
+30270-13843,n_cp_contact,1.0,1.0,0.95,1.0,0.0,1.0
+30270-13982,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14029,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14096,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14441,n_cp_contact,1.0,1.0,0.6,1.0,0.0,2.0
+30270-14479,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14490,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14583,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14629,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14661,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14666,n_cp_contact,1.0,1.0,0.85,1.0,0.0,3.0
+30270-14705,n_cp_contact,1.0,1.0,0.9,1.0,1.0,3.0
+30270-14733,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14807,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-14831,n_cp_contact,2.0,1.0,0.95,1.0,1.0,2.0
+30270-14887,n_cp_contact,0.0,1.0,0.9,1.0,0.0,1.0
+30270-14933,n_cp_contact,1.0,1.0,0.95,1.0,0.0,1.0
+30270-14942,n_cp_contact,2.0,1.0,0.95,1.0,1.0,2.0
+30270-14943,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15029,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15076,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15101,n_cp_contact,1.0,1.0,0.95,1.0,0.0,1.0
+30270-15157,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15248,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15254,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15257,n_cp_contact,1.0,1.0,0.7,1.0,1.0,3.0
+30270-15290,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15362,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15425,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15510,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15545,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15553,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15577,n_cp_contact,1.0,1.0,0.95,1.0,1.0,2.0
+30270-15635,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15640,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15662,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15812,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-15993,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16112,n_cp_contact,1.0,1.0,0.9,1.0,0.0,1.0
+30270-16201,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16259,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16348,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16366,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16454,n_cp_contact,3.0,1.0,0.65,1.0,1.0,3.0
+30270-16461,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16603,n_cp_contact,1.0,1.0,0.95,1.0,0.0,1.0
+30270-16652,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16654,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16655,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16711,n_cp_contact,1.0,1.0,0.95,1.0,0.0,1.0
+30270-16730,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16892,n_cp_contact,1.0,1.0,0.75,1.0,1.0,3.0
+30270-16920,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-16932,n_cp_contact,1.0,1.0,0.95,1.0,0.0,1.0
+30270-16940,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-17032,n_cp_contact,1.0,1.0,0.95,1.0,0.0,1.0
+30270-17065,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-17134,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-17155,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30270-17175,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30291-14538,n_cp_contact,0.0,0.0,0.7,0.0,0.0,1.0
+30410-14170,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+30413-15463,n_cp_contact,1.0,1.0,0.95,1.0,0.0,1.0
+30413-15464,n_cp_contact,1.0,1.0,0.95,1.0,0.0,1.0
+30530-11895,n_cp_contact,1.0,1.0,0.9,1.0,1.0,3.0
+30530-14071,n_cp_contact,1.0,1.0,0.7,1.0,0.0,3.0
+30530-16220,n_cp_contact,1.0,1.0,0.85,1.0,1.0,3.0
+30610-16272,n_cp_contact,3.0,2.0,0.35,2.0,1.0,3.0
+30634-14991,n_cp_contact,1.0,1.0,0.75,1.0,1.0,3.0
+30634-16662,n_cp_contact,1.0,1.0,0.7,1.0,0.0,3.0
+31101-13439,n_cp_contact,1.0,1.0,0.95,1.0,1.0,2.0
+31101-13620,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+31101-13624,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+31101-13626,n_cp_contact,1.0,1.0,0.9,1.0,1.0,3.0
+31101-14203,n_cp_contact,1.0,1.0,0.95,1.0,1.0,2.0
+31101-14647,n_cp_contact,1.0,1.0,0.95,1.0,0.0,1.0
+31101-14649,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+31101-14650,n_cp_contact,1.0,1.0,0.9,1.0,0.0,1.0
+31101-14652,n_cp_contact,1.0,1.0,1.0,1.0,1.0,1.0
+31101-15100,n_cp_contact,1.0,1.0,0.9,1.0,0.0,1.0
