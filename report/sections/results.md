@@ -10,10 +10,13 @@ by its operator and its manufacturer). Duplicates were found by NHTSA's crash an
 not by values: 193 records with identical answers and 8 pairs at the same month, time and
 city have different IDs, so they are separate crashes and were kept. Injury status is known for 1,716 records, and 178 of them (10.4%) report
 an injury, so the data are *imbalanced*. We found no repeated IDs, impossible values or label
-variants. 16 records have a speed that contradicts the movement (11 "Stopped" at 1 to 27 mph,
+variants. Two codings were wrong and are corrected: 129 contact-area counts were 0 although
+the areas were only marked "Unknown" (now missing), and 18 vehicles had age -1 because a
+model year is sold the autumn before (now 0). 16 records have a speed that contradicts the movement (11 "Stopped" at 1 to 27 mph,
 5 "Proceeding Straight" at 0 mph); we kept them, and leaving them out changes no test
-result. Within ODD is almost constant (1,727 "Yes", 2 not), and some road types, movements
-and operator types are very rare. We left the weather variables out for now.
+result. Within ODD is almost constant (1,727 "Yes", 2 not), and some road types and
+movements are very rare. Weather is always reported: clear 1,272, cloudy 237, partly cloudy
+171, rain 61 and other adverse conditions 3.
 
 ## Missing Data Analysis
 

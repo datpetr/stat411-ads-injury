@@ -469,3 +469,12 @@ Code (Claude Sonnet 5.5); "student" is the author of the project.
     - first responder vehicles stay in other/unknown;
     - the build gets a check against unmapped crash-partner labels.
   - Written into the walk-through plan; not applied yet.
+- 2.5 Impossible values: none, checked by range and by logic against related fields.
+  - Decided: vehicle age -1 (18 records) is set to 0, in step 6.
+- Variable dictionary written: [variables.md](variables.md), with the official NHTSA definitions.
+  - It showed that movement is "prior to" the crash and speed "at the time of" it, which matters for 2.6.
+  - It also showed that injury means any involved person, confirmed or alleged.
+- Weather: the student decided to keep it, as one standardized column (`weather`, the most severe ticked condition).
+- Operator type becomes binary "operator present", so the categorical variables stay at 5.
+- No encoding before step 6.
+- Report rewritten for these decisions: introduction (Table I), Methods and Results (Data Cleaning). The numbers that depend on the build rerun are unchanged for now. The report is 9 pages.

@@ -35,7 +35,7 @@ could be asked in the oral exam.
 | 2.2 | Duplicates: repeated report IDs; one vehicle reported twice; identical rows; same crash, two vehicles | **done 5 Dec.** 0 repeated IDs; 1 vehicle reported by its operator (Motional) and manufacturer (Hyundai), 1,745 -> 1,744; 193 identical rows (83 groups, all Waymo) and 16 same month/time/city rows (8 pairs, different incident IDs) kept. Bug fixed in `02_tidy_checks.py` (read the oldest version of updated reports; 18 -> 16). Added to the report |
 | 2.3 | Scope: ADS engaged; engagement status | **done 5 Dec.** All 1,744 are ADS (filter removes nothing). Engagement: 1,689 verified engaged, 51 verified not engaged (safety driver took over just before impact; 7 injuries), 2 alleged, 2 unknown. **Student decided: keep all**, because they belong to NHTSA's population (ADS engaged within 30 s before the crash) and the situation often arose while the ADS drove; leaving them out changes no conclusion. Stated in the report introduction (Data Source) |
 | 2.4 | Label inconsistencies: case, punctuation, spelling variants; every column listed with all its values | **reviewed 5 Dec; changes decided, not yet applied (see "Step 2.4 changes").** 0 spelling variants (exact and >80% similar). Found: "Unknown" contact areas counted as 0 |
-| 2.5 | Impossible values: hour, month, speed, model year, one vehicle with two model years | 0 |
+| 2.5 | Impossible values: hour, month, speed, model year, one vehicle with two model years; logic checks for every column | **reviewed 5 Dec.** No impossible values. Decided: vehicle age (crash year - model year) is -1 for 18 records (model year sold the autumn before) -> **set to 0** ("new, under one year"), in step 6 (`feature_tools.build_features`); `model_year` itself stays unchanged |
 | 2.6 | Contradictions between fields: speed against movement | 16 flagged and kept (sensitivity check) |
 | 2.7 | Variable building and useless columns: 116 raw columns -> 17; drop constant or near-constant ones; outcome coding | see variable decisions below |
 
@@ -61,7 +61,20 @@ Each subtask: what was checked, how, what was found, the decision, the oral ques
    keeps normal capitalisation. Check after the change: same counts per level as before.
 3. **First responder vehicles (11) stay in "other/unknown"**: the label does not say
    whether they are light or heavy vehicles.
-4. **Safety check in the build:** stop with an error if a crash-partner label is not in the
+4. **Weather kept as one standardized column** (student, 5 Dec: self-driving sensors may
+   behave differently in rain or fog). `weather` replaces `n_weather` in the build: one value
+   per record from the 11 tick boxes [61-71], the most severe condition winning when two are
+   ticked. Values: clear 1,272 (incl. 5 structure-indoor), partly cloudy 171, cloudy 237,
+   rain 61 (incl. 11 cloudy + rain), other adverse 3 (fog/smoke/haze 2, severe wind + dust
+   storm 1). No missing values. Grouping (likely clear / cloudy / adverse) in step 6, checked
+   in the EDA.
+6. **Operator type becomes binary `operator_present`** ("yes" 281 / "no" 1,463), in the clean
+   table (student, 5 Dec). The categorical variables stay at the guideline's maximum of 5:
+   crash partner, road type, movement, company, weather.
+7. **No encoding before step 6.** Cleaning only standardizes labels; categories stay as text
+   through the EDA, imputation and tests. Dummy coding (reference level = most common level
+   in the training data) happens in the model pipelines, fitted inside each CV fold.
+5. **Safety check in the build:** stop with an error if a crash-partner label is not in the
    mapping (as for injury), instead of putting it silently into "other/unknown".
 
 Checked and kept: speed 0 is real (stopped vehicles); no other numeric column has zeros;
@@ -105,6 +118,10 @@ part B onwards changes.
   the CV folds; it was done once before the split. Fix in step 4.
 - **Uncommitted:** SMOTE-NC correction (report results, step G conclusion), part A
   additions, work log entry.
+- **Report written ahead of the data (5 Dec):** the introduction (Table I: weather,
+  operator present), Methods and Results "Data Cleaning" describe the decided 2.4/2.5
+  changes; the build has not been rerun yet, so Missing Data, EDA, tests and models still
+  show the old numbers until the rerun after step 2b.
 - **Report length (formatting pass, later):** 9 pages since the 2.3 sentence in the
   introduction (two references on page 9). The student wants the procedure first, formatting
   later. Candidate: the 51-records clause in the conclusion now repeats the introduction.

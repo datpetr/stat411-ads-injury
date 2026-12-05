@@ -27,23 +27,25 @@ main analysis; we used it only to repeat the tests and to check the models.
 ## Variables
 
 Each record is one ADS vehicle in one crash. The outcome (dependent variable) is
-**injury**, based on the most serious injury *claimed* in the report [3]: "yes" for minor
-to fatal injuries, "no" for no injury or property damage only; an unknown status is
-missing. About one crash in ten reports an injury, so the outcome is imbalanced. The
-candidate predictors (independent variables) are in \tref{tbl:vars}; the
-course allows at most five categorical variables, and we use five. ODD
-(*operational design domain*) means the conditions in which the system is designed to
-work; Within ODD was later dropped because it is almost constant.
+**injury** of any involved person, based on the most serious injury confirmed *or
+claimed* in the report [3]: "yes" for minor to fatal injuries, "no" for no injury or
+property damage only; an unknown status is missing. About one crash in ten reports an
+injury, so the outcome is imbalanced. The candidate predictors (independent variables)
+are in \tref{tbl:vars}, with their NHTSA definitions [3]. The course allows at most five
+categorical variables; we use five, and record the operator as present or not. We keep
+weather because the sensors of a self-driving car may react to rain or fog differently
+from a human driver. We dropped Within ODD (whether the car was within its *operational
+design domain*, the conditions it is built for), which is almost constant.
 
 | Variable | Type | Meaning |
 |:---------|:-----|:--------|
-| Crash partner | cat. | What the ADS vehicle collided with |
+| Crash partner | cat. | What the ADS vehicle hit |
 | Road type | cat. | Type of road |
-| Movement | cat. | What the ADS vehicle was doing |
-| Operator type | cat. | Who operated or supervised it |
+| Movement | cat. | What it did before the crash |
 | Company | cat. | Company that sent the report |
-| Within ODD | cat. | Within its design conditions? |
-| Speed | num. | Speed in miles per hour |
+| Weather | cat. | Most severe condition reported |
+| Operator present | binary | Safety driver or remote operator |
+| Speed | num. | Speed at the crash (mph) |
 | Model year | num. | Model year of the vehicle |
 | Hour, month | num. | Time of the crash |
 | Contact areas | count | Areas hit, ADS vehicle or partner |

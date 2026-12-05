@@ -7,8 +7,12 @@ report, reports that name ADS as the engaged system, and one record per crash ID
 ID, and wrote every removed record into a cleaning log. Injury is "no" for no injury or
 property damage only, and "yes" for minor to fatal injuries; an unknown level is missing.
 Blank, unknown and hidden (redacted) predictor answers are missing, except that an unknown
-crash partner forms its own group. We checked for repeated reports, label variants,
-impossible values and contradicting answers.
+crash partner forms its own group; a contact-area count is missing when only "Unknown" is
+ticked, and 0 when the partner has no vehicle body (objects, pedestrians). Weather becomes
+one variable, the most severe of the ticked conditions. All labels are in lower case, and
+categories stay as text until the models. We found duplicates by NHTSA's crash and vehicle
+IDs, and checked label variants, impossible values and each field against related ones,
+using NHTSA's definitions [3].
 
 ## Missing Data Analysis
 
