@@ -1,0 +1,19 @@
+pair,measure,before,after,change
+Crash partner - Injury,Cramer's V,0.24,0.233,-0.007
+Road type - Injury,Cramer's V,0.098,0.097,-0.001
+ADS movement - Injury,Cramer's V,0.044,0.043,-0.001
+Company - Injury,Cramer's V,0.037,0.036,-0.001
+Weather - Injury,Cramer's V,0.051,0.053,0.002
+Operator present - Injury,Cramer's V,0.044,0.035,-0.01
+Speed (mph) - Injury,point-biserial r,0.002,0.009,0.007
+Model year - Injury,point-biserial r,-0.095,-0.085,0.01
+Hour - Injury,point-biserial r,0.026,0.019,-0.007
+ADS contact areas - Injury,point-biserial r,0.112,0.108,-0.003
+Partner contact areas - Injury,point-biserial r,0.065,0.057,-0.008
+Company - Operator present,Cramer's V,0.717,0.707,-0.011
+Crash partner - Partner contact areas,eta,0.728,0.733,0.005
+ADS movement - Speed (mph),eta,0.627,0.633,0.006
+Road type - Speed (mph),eta,0.457,0.434,-0.024
+Company - Model year,eta,0.282,0.306,0.023
+Company - ADS contact areas,eta,0.411,0.4,-0.011
+Crash partner - Road type,Cramer's V,0.262,0.259,-0.004

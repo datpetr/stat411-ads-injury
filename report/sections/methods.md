@@ -22,7 +22,9 @@ the missing flag of each predictor against every observed variable and injury:
 chi-square (a permutation p-value with 2,000 shuffles when expected counts are small) with
 Cramér's V for categories, Welch's t-test for numbers. With many tests, we compare the
 number of p-values below 0.05 with the number expected by chance. Little's test of missing
-completely at random serves as supporting evidence, because it assumes normal data. A
+completely at random (MCAR) was run on the whole data set (categories as 0/1 columns, rare
+levels joined) and then on subsets to find which variable causes a rejection; it serves as
+supporting evidence, because it assumes normal data and cannot tell MAR from MNAR. A
 logistic regression showed what is linked to a missing injury status.
 
 ## Exploratory Analysis
@@ -34,11 +36,26 @@ ratios with 95% intervals, with a permutation p-value where expected counts were
 
 ## Imputation
 
-We compared the most common value, k-nearest neighbours (k = 5) and logistic regression,
-using the other predictors but never the outcome. With only 17 missing values, we hid 10%
-of the known values 30 times and counted the correct guesses. We compared the category
-shares and the chi-square tests before and after filling in. In modelling, the method is
-refitted inside each cross-validation fold.
+Because MCAR was rejected, we used multiple imputation by chained equations (MICE) [8],
+which is valid under missing at random (MAR) and handles categories and numbers together.
+Each variable with gaps is predicted from all the others in turn, for 10 cycles: categories
+by a logistic model, with the value drawn from the predicted probabilities, and numbers by
+predictive mean matching (the observed value of one of the 5 closest records), so counts
+stay whole and skewed variables stay skewed. Each model is refitted on a bootstrap sample,
+and 20 completed data sets are made, so the uncertainty of the filled values is kept.
+Injury is used as a predictor, but its 28 unknown values are left out of every analysis.
+A fixed object has no contact areas, so its partner contact count is set to 0. We checked
+convergence with trace plots, compared each predictor before and after imputation
+(chi-square for categories, Kolmogorov-Smirnov for numbers, per imputed set), reran the
+main association measures, and masked known values to see how well they are recovered.
+Results over the 20 sets are combined by Rubin's rules [9].
+
+MAR cannot be tested against missing not at random (MNAR), so we ran a sensitivity
+analysis with delta adjustment: one logistic model of injury was refitted with the
+imputed partner contact areas shifted by -1 and +1 or all set to 0 or 2, and with the odds
+of injury for the 28 unknown outcomes multiplied by 0.5 to 10 or all set to yes or no.
+For the prediction models the imputation is refitted on the training data without the
+outcome.
 
 ## Confirmatory Analysis
 

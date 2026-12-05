@@ -5,7 +5,8 @@ Status: done (5 December 2026), after the EDA (C1-C4). Replaces the version of 2
 Data: `data/processed/sgo_ads_gaps_current.csv` (1,744 records, 11 predictors, each 122 missing
 = 7.0%; 28 unknown injuries).
 Code: `src/step4a_little_test.py`, `src/step4b_mice.py`, `src/step4c_diagnostics.py`,
-`src/step4d_sensitivity.py`, `src/step4e_final_imputed.py`.
+`src/step4d_sensitivity.py`, `src/step4e_final_imputed.py`, `src/step4f_before_after.py`.
+Notebook: `notebooks/06_step4_imputation.ipynb`.
 Tables: `reports/tables/4a_*`, `4b_*`, `4c_*`, `4d_*`. Figures: `reports/figures/step4_imputation/`.
 Imputed data: `data/processed/mice_mar_current.csv` (20 sets), `sgo_ads_imputed_current.csv` (set 1).
 
@@ -32,6 +33,7 @@ the mechanism changes the conclusions.
 | 3 | Diagnostics | Trace plot; observed against imputed values (chi-square or KS per imputed set, median p); accuracy on known values that were masked | Convergence and plausibility of the filled values |
 | 4 | Sensitivity | One logistic model of injury, pooled by Rubin's rules, under 13 scenarios: complete cases; MAR; partner contact areas -1, +1, all missing 0, all missing 2; unknown injury odds x 0.5, 2, 4, 10, all yes, all no | MNAR cannot be tested, so we check whether it would change the answer |
 | 5 | Final table | Imputed set 1 with a flag `<variable>_imputed` per filled cell | Feature and model steps need one table |
+| 6 | Before and after | Each whole column before (known values) and after imputation (known + filled): shares, mean, SD, quartiles, skewness; chi-square or KS per imputed set; EDA links (Cramér's V, eta, point-biserial r, injury share per level) rerun | Guideline: the distribution after imputation must be very similar; the EDA results must still hold |
 
 ## Results
 
@@ -60,6 +62,11 @@ the mechanism changes the conclusions.
 | Night (21-2 h) | 1.5 | 1.47 (p = 0.04) | 1.43 - 1.49, p 0.04 - 0.06 |
 Injury rate 10% to 12% across the scenarios.
 **Conclusion:** No conclusion changes when the gaps are assumed MNAR instead of MAR, even in the extreme cases. **So the empty cells can be treated as MAR and imputed with MICE.** Dropping incomplete records (773 left) would change the results more than any MNAR scenario.
+
+### Before and after imputation
+**Observation:** The distributions and the EDA links stay practically the same; no empty predictor cell is left (only the 28 unknown injuries, on purpose).
+**Statistical evidence:** Largest change of a category share 0.26 percentage points (movement "stopped" 43.5% to 43.3%); speed mean 6.49 to 6.39, SD 11.1 in both, zeros 50.3% to 51.1%; model year, hour and the counts unchanged to two decimals; every test median p at least 0.94. Links: crash partner - injury V 0.240 to 0.233, company - operator 0.717 to 0.707, partner - partner contact areas eta 0.728 to 0.733, largest change 0.024 (road type - speed); vulnerable road users injured 48.8% to 47.6%, parking lots 0.7% in both.
+**Conclusion:** The distribution after imputation is very similar to before, as the guideline requires, and the EDA conclusions (C2, C3) hold on the imputed data. The imputation neither creates nor removes links.
 
 ## Why MICE
 1. **MCAR is rejected**, so complete-case analysis can be biased, and it would also drop 55% of the records.

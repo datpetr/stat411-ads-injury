@@ -33,9 +33,11 @@ only "Unknown" was ticked, and so they are also linked to speed, movement, road 
 company and injury. These gaps are not MCAR, but they are explained by an observed variable
 (missing at random given the crash partner), so the imputation must use the partner. The
 other six links are weak (V or |r| from 0.05 to 0.16), about what chance gives, so the gaps
-of the other ten predictors look MCAR. Little's test on the five numeric predictors rejects
-MCAR for them together (chi-square 178.7, df 66, p < 0.0001), driven by the partner's
-contact areas. Records with a gap are injured about as often as complete ones (9.5% against
+of the other ten predictors look MCAR. Little's test on the whole data set rejects MCAR
+(chi-square 3,360.6, df 2,438, p < 0.0001). Without the partner's contact areas and injury
+it does not (1,416.7, df 1,504, p = 0.95), and the contact areas with the crash partner alone
+reject it strongly (827.9, df 5, p < 0.0001), so the rejection comes from these gaps, which
+are MAR given the partner. Records with a gap are injured about as often as complete ones (9.5% against
 11.4%, p = 0.21).
 
 The 28 unknown injury statuses are not random either: they are more common for Zoox (9 of 93)
@@ -96,12 +98,24 @@ other companies (10.6% and 9.2%), but operator type mostly reflects the company 
 
 ## Imputation
 
-Logistic regression recovered the most hidden values: 74% for road type and 72% for
-movement, against 69% and 65% for k-NN and 68% and 43% for the most common value. It filled
-in one road type (street), one movement (proceeding straight) and the 15 Within ODD answers
-("Yes", an assumption, because the companies hid them). Every category share changed by less
-than 0.04 percentage points, so the distributions are practically unchanged, and so were the
-chi-square tests (road type 15.13 and 15.12, movement 17.12 and 17.12).
+MICE filled all 1,342 missing predictor values. The trace plots show no trend after the
+first cycles and the 20 sets mix. The distributions are practically unchanged: no category
+share moves by more than 0.26 percentage points (movement "stopped" 43.5% to 43.3%), the
+means and standard deviations stay the same (speed 6.49 to 6.39 mph, SD 11.1 in both), and
+no test finds a difference (median p at least 0.94). The links found in the EDA also stay:
+crash partner against injury V 0.24 before and 0.23 after, company against operator 0.72
+and 0.71, partner against partner contact areas eta 0.73 in both, and vulnerable road users
+are injured in 49% and 48% of crashes. On masked known values MICE is right about as often
+as the most common level (crash partner 64% against 68%, movement 49% against 37%), as
+expected for a method that draws plausible values instead of the most likely one.
+
+The sensitivity analysis gives the same conclusions under MAR and every MNAR scenario.
+The odds ratio for vulnerable road users is 8.5 under MAR and 7.2 to 9.1 otherwise; parking
+lot about 0.1; two or more contact areas of the ADS 2.2 to 3.6 and of the partner 2.3 to
+4.6, all significant in every scenario. Operator presence stays non-significant (1.2 to
+1.8) and night borderline (p 0.04 to 0.06). Using complete records only would change more:
+parking lots would have no injury at all and the model-year effect would reverse. So we
+treat the gaps as MAR and use the imputed data.
 
 ## Confirmatory Analysis
 

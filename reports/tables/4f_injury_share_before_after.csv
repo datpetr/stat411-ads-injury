@@ -1,0 +1,10 @@
+variable,level,injured before (%),injured after (%)
+Crash partner,fixed object/animal,6.1,5.6
+Crash partner,heavy vehicle,3.4,3.6
+Crash partner,light vehicle,12.2,11.9
+Crash partner,other/unknown,0.8,0.7
+Crash partner,vulnerable road user,48.8,47.6
+Road type,intersection,12.0,11.5
+Road type,other,10.4,10.4
+Road type,parking lot,0.7,0.7
+Road type,street,11.4,11.2

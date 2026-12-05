@@ -26,3 +26,9 @@ Art. no. 909231, 2015.
 
 \[7\] C. Nadeau and Y. Bengio, "Inference for the generalization error," *Machine Learning*,
 vol. 52, no. 3, pp. 239-281, 2003.
+
+\[8\] S. van Buuren, *Flexible Imputation of Missing Data*, 2nd ed. Boca Raton, FL, USA:
+Chapman and Hall/CRC, 2018.
+
+\[9\] D. B. Rubin, *Multiple Imputation for Nonresponse in Surveys*. New York, NY, USA:
+Wiley, 1987.
