@@ -1,0 +1,8 @@
+test,scale,difference (injured - not),95% CI low,95% CI high,Welch t p (Rubin),Hedges g (mean),fraction missing info,bootstrap CI low,bootstrap CI high,permutation p (median)
+Q4 model year,raw,-0.31214,-0.54615,-0.078128,0.0089541,-0.27742,0.071476,-0.55658,-0.085615,0.0096981
+Q4 vehicle age log(age + 1),log (sensitivity),0.086259,0.021726,0.15079,0.0088326,0.22557,0.11407,,,
+Q5a speed (mph),raw,0.31143,-1.4006,2.0235,0.72144,0.028302,0.024163,-1.334,2.0716,0.69906
+Q5a speed log(speed + 1),log (sensitivity),0.004897,-0.20468,0.21447,0.96347,0.0037758,0.014774,,,
+check: Q4 model year within company = waymo,stratum,-0.066092,-0.23363,0.10144,0.43872,-0.086546,0.18704,,,
+check: Q4 model year within company = other,stratum,-1.5858,-2.7738,-0.39789,0.0088872,-0.76577,0.022999,,,
+"check: Q4 model year blocked by company (OLS, HC3)",block,-0.30313,-0.5455,-0.06075,0.01425,,0.06815,,,

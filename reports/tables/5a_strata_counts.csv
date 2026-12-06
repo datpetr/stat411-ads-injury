@@ -1,0 +1,72 @@
+result,stratifier,stratum,exposed,records,injured,injuries < 5
+vulnerable road user,company2,other,False,281,23,False
+vulnerable road user,company2,other,True,11,4,True
+vulnerable road user,company2,waymo,False,1392,135,False
+vulnerable road user,company2,waymo,True,32,16,False
+vulnerable road user,partner2,light vehicle,False,1192,142,False
+vulnerable road user,partner2,other,False,481,16,False
+vulnerable road user,partner2,other,True,43,20,False
+vulnerable road user,inc_year,2025,False,547,53,False
+vulnerable road user,inc_year,2025,True,16,9,False
+vulnerable road user,inc_year,2026,False,1126,105,False
+vulnerable road user,inc_year,2026,True,27,11,False
+parking lot,company2,other,False,267,27,False
+parking lot,company2,other,True,25,0,True
+parking lot,company2,waymo,False,1302,150,False
+parking lot,company2,waymo,True,122,1,True
+parking lot,partner2,light vehicle,False,1149,141,False
+parking lot,partner2,light vehicle,True,43,1,True
+parking lot,partner2,other,False,420,36,False
+parking lot,partner2,other,True,104,0,True
+parking lot,inc_year,2025,False,514,61,False
+parking lot,inc_year,2025,True,49,1,True
+parking lot,inc_year,2026,False,1055,116,False
+parking lot,inc_year,2026,True,98,0,True
+ADS contact 2+,company2,other,False,239,16,False
+ADS contact 2+,company2,other,True,53,11,False
+ADS contact 2+,company2,waymo,False,1381,140,False
+ADS contact 2+,company2,waymo,True,43,11,False
+ADS contact 2+,partner2,light vehicle,False,1129,121,False
+ADS contact 2+,partner2,light vehicle,True,63,21,False
+ADS contact 2+,partner2,other,False,491,35,False
+ADS contact 2+,partner2,other,True,33,1,True
+ADS contact 2+,inc_year,2025,False,532,56,False
+ADS contact 2+,inc_year,2025,True,31,6,False
+ADS contact 2+,inc_year,2026,False,1088,100,False
+ADS contact 2+,inc_year,2026,True,65,16,False
+partner contact 2+,company2,other,False,258,19,False
+partner contact 2+,company2,other,True,34,8,False
+partner contact 2+,company2,waymo,False,1396,139,False
+partner contact 2+,company2,waymo,True,28,12,False
+partner contact 2+,partner2,light vehicle,False,1142,125,False
+partner contact 2+,partner2,light vehicle,True,50,17,False
+partner contact 2+,partner2,other,False,512,33,False
+partner contact 2+,partner2,other,True,12,3,True
+partner contact 2+,inc_year,2025,False,548,58,False
+partner contact 2+,inc_year,2025,True,15,4,True
+partner contact 2+,inc_year,2026,False,1106,100,False
+partner contact 2+,inc_year,2026,True,47,16,False
+night,company2,other,False,235,23,False
+night,company2,other,True,57,4,True
+night,company2,waymo,False,1045,96,False
+night,company2,waymo,True,379,55,False
+night,partner2,light vehicle,False,854,94,False
+night,partner2,light vehicle,True,338,48,False
+night,partner2,other,False,426,25,False
+night,partner2,other,True,98,11,False
+night,inc_year,2025,False,425,42,False
+night,inc_year,2025,True,138,20,False
+night,inc_year,2026,False,855,77,False
+night,inc_year,2026,True,298,39,False
+operator present,company2,other,False,87,6,False
+operator present,company2,other,True,205,21,False
+operator present,company2,waymo,False,1357,138,False
+operator present,company2,waymo,True,67,13,False
+operator present,partner2,light vehicle,False,1006,122,False
+operator present,partner2,light vehicle,True,186,20,False
+operator present,partner2,other,False,438,22,False
+operator present,partner2,other,True,86,14,False
+operator present,inc_year,2025,False,490,53,False
+operator present,inc_year,2025,True,73,9,False
+operator present,inc_year,2026,False,954,91,False
+operator present,inc_year,2026,True,199,25,False

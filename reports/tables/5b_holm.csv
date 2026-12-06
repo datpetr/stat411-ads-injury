@@ -1,0 +1,15 @@
+test,p,Holm p,significant (Holm < 0.05)
+Q1 omnibus: crash partner (5) x injury,4.5892e-18,6.4249e-17,True
+Q1 follow-up: heavy vehicle vs light vehicle,0.00022688,0.001815,True
+Q1 follow-up: fixed object/animal vs light vehicle,0.03605,0.10815,False
+Q1 follow-up: vulnerable road user vs light vehicle,3.146e-11,3.7752e-10,True
+Q1 follow-up: other/unknown vs light vehicle,0.00011844,0.0010659,True
+Q2a: ADS contact 2+ vs 0-1,0.00022777,0.001815,True
+Q2b: partner contact 2+ vs 0-1,2.8248e-08,3.1073e-07,True
+"Q2c: trend partner contact (0, 1, 2+)",0.22099,0.44197,False
+Q3a: road group (4) x injury,0.0015712,0.0094273,True
+Q3b: parking lot vs other roads,9.7315e-05,0.00097315,True
+Q3c: night (21-2 h) vs day,0.0033236,0.016618,True
+"Q4 model year, Welch t",0.0089541,0.035816,True
+"Q5a speed, Welch t",0.72144,0.72144,False
+"Q5b moving speed by road, Welch ANOVA",2.1726e-17,2.8244e-16,True

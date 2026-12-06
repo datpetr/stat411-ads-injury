@@ -1,0 +1,5 @@
+check,value,reading
+"Durbin-Watson (Pearson residuals of the logistic model, records ordered by year and report number)",1.925,about 2 = no serial dependence; below 1.5 or above 2.5 = dependence
+Wald-Wolfowitz runs test on the injury sequence,"z = -2.48, p = 0.013",p >= 0.05: the sequence looks random
+"company-clustered standard errors / ordinary (median, max)","0.66, 1.37",near 1: clustering by company changes little
+terms whose significance (5%) changes with clustered errors,"night, operator",none: ordinary errors are safe

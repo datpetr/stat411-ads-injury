@@ -1,0 +1,7 @@
+pair,difference (mph),95% CI low,95% CI high,Games-Howell p
+intersection - other,-28.165,-38.2,-18.131,1.2913e-08
+intersection - parking lot,7.0612,4.8951,9.2272,0
+intersection - street,-0.078295,-2.4026,2.246,0.99976
+other - parking lot,35.227,25.258,45.195,4.0117e-11
+other - street,28.087,18.102,38.072,1.5399e-08
+parking lot - street,-7.1395,-8.7535,-5.5254,1.2557e-13

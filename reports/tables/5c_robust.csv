@@ -1,0 +1,15 @@
+test,"main (imputed set 1, 1,716 known): Holm p","main (imputed set 1, 1,716 known): OR / diff",complete records only: Holm p,complete records only: OR / diff,all 28 unknown injured: Holm p,all 28 unknown injured: OR / diff,all 28 unknown not injured: Holm p,all 28 unknown not injured: OR / diff,significant in all four,same conclusion as main in all
+Q1 omnibus: crash partner (5) x injury,1.1609e-17,,0.0084732,,1.8503e-18,,2.9562e-16,,True,True
+Q1 follow-up: heavy vehicle vs light vehicle,0.0014703,0.27514,0.045,0.25035,0.00083261,0.27819,0.0016747,0.27804,True,True
+Q1 follow-up: fixed object/animal vs light vehicle,0.11576,0.43865,0.82233,0.51486,0.15644,0.50687,0.13421,0.43791,False,True
+Q1 follow-up: vulnerable road user vs light vehicle,4.8504e-10,6.4299,0.1242,3.721,4.7985e-12,6.9345,7.7801e-09,5.5608,False,False
+Q1 follow-up: other/unknown vs light vehicle,0.00066687,0.056018,0.93151,0.48728,0.017826,0.30207,0.00066937,0.054796,False,False
+Q2a: ADS contact 2+ vs 0-1,0.00033465,2.79,0.00020241,5.0076,1.6951e-05,2.9841,0.00066937,2.6545,True,True
+Q2b: partner contact 2+ vs 0-1,9.4419e-08,4.5087,0.00019683,6.602,4.6635e-10,4.9198,6.684e-07,4.091,True,True
+"Q2c: trend partner contact (0, 1, 2+)",0.45284,,0.21327,,0.23058,,0.51178,,False,True
+Q3a: road group (4) x injury,0.0048349,,0.34093,,0.0013661,,0.005533,,False,False
+Q3b: parking lot vs other roads,0.00050052,0.053866,0.070713,0.071097,0.00011186,0.046509,0.00066937,0.054949,False,False
+Q3c: night (21-2 h) vs day,0.061237,1.5268,0.070713,1.875,0.052716,1.4844,0.064858,1.5209,False,True
+"Q4 model year, Welch t",0.11576,-0.25315,0.82233,-0.20163,0.040365,-0.31151,0.13421,-0.24094,False,False
+"Q5a speed, Welch t",0.60602,0.44875,0.93151,0.82838,0.42695,0.687,0.63798,0.40939,False,True
+"Q5b moving speed by road, Welch ANOVA",3.9116e-31,,2.8619e-14,,8.3868e-32,,8.3868e-32,,True,True

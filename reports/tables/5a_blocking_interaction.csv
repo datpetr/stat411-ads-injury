@@ -1,0 +1,3 @@
+model,interaction p (HC3 Wald)
+model year ~ injury x company,0.010051073214588086
+speed ~ injury x road group,0.940205900004125

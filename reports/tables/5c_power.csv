@@ -1,0 +1,4 @@
+test,smallest detectable difference (80% power),observed
+Q5a speed (injured vs not),2.43 mph (d = 0.22),+0.31 mph (g 0.03)
+Q4 model year (injured vs not),0.25 years (d = 0.22),-0.31 years (g -0.28)
+Q1 fixed object vs light vehicle,"OR 2.04 (or 0.49 in the other direction, approx.)","OR 0.44, Holm p 0.11"

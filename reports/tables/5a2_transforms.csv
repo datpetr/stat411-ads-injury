@@ -1,0 +1,28 @@
+question,variable,transform,skewness (worst group),Shapiro W (all groups pooled),Levene p,SD ratio
+Q4,vehicle age (2026 - model year),none,2.2835,0.5922,0.0214,1.4034
+Q4,vehicle age (2026 - model year),sqrt,1.2943,0.5946,0.4093,1.0966
+Q4,vehicle age (2026 - model year),log(x+1),1.1215,0.6394,0.4073,1.0966
+Q4,vehicle age (2026 - model year),cube root,2.1653,0.5537,0.8167,1.0028
+Q4,vehicle age (2026 - model year),1/(x+1),2.4377,0.502,0.8659,1.0457
+Q4,vehicle age (2026 - model year),arcsinh,1.2287,0.6276,0.4667,1.0801
+Q4,vehicle age (2026 - model year),Box-Cox,0.9421,0.6429,0.1439,1.2132
+Q4,vehicle age (2026 - model year),Yeo-Johnson,0.9421,0.6416,0.1439,1.2132
+Q4,vehicle age (2026 - model year),normal scores,0.6006,0.6388,0.2573,1.1527
+Q5a,speed (mph),none,2.4609,0.6444,0.6049,1.0022
+Q5a,speed (mph),sqrt,1.0601,0.7885,0.7955,1.0432
+Q5a,speed (mph),log(x+1),0.702,0.7927,0.8577,1.0478
+Q5a,speed (mph),cube root,0.6122,0.806,0.9894,1.0443
+Q5a,speed (mph),1/(x+1),0.2848,0.7254,0.6705,1.0282
+Q5a,speed (mph),arcsinh,0.6223,0.7863,0.9023,1.0466
+Q5a,speed (mph),Box-Cox,0.4064,0.7734,0.8859,1.0404
+Q5a,speed (mph),Yeo-Johnson,0.4064,0.7629,0.8859,1.0404
+Q5a,speed (mph),normal scores,0.8576,0.7953,0.976,1.0364
+Q5b,moving speed (mph) by road,none,1.5686,0.8443,0.0,5.7892
+Q5b,moving speed (mph) by road,sqrt,0.8816,0.9493,0.0,2.7294
+Q5b,moving speed (mph) by road,log(x+1),1.4118,0.9607,0.0,1.5835
+Q5b,moving speed (mph) by road,cube root,1.0732,0.9664,0.0,2.1326
+Q5b,moving speed (mph) by road,1/(x+1),3.1313,0.7997,0.0036,1.5924
+Q5b,moving speed (mph) by road,arcsinh,1.538,0.9544,0.0,1.4807
+Q5b,moving speed (mph) by road,Box-Cox,1.3347,0.9617,0.0,1.6893
+Q5b,moving speed (mph) by road,Yeo-Johnson,1.3347,0.9616,0.0,1.6893
+Q5b,moving speed (mph) by road,normal scores,0.9766,0.9756,0.0,2.0589

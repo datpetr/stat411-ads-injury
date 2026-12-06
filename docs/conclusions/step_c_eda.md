@@ -73,12 +73,14 @@ right variables.
 **Conclusion:** The gaps of 10 predictors look MCAR; the partner-contact gaps are MAR given the partner, so the imputation model must use the partner (and speed, movement). Dropping incomplete records would lose 55%. The unknown outcome is not MCAR; a best/worst case bound (10.2% to 11.8%) is reported.
 
 ## Project questions for step 5 and the models
-1. **Crash partner:** are crashes with vulnerable road users more often injurious (OR about 7), and does this hold after adjusting for the rest? (main question)
+Five questions go into the confirmatory analysis (student, 5 Dec; each can be seen in a figure and needs a t-test, ANOVA or chi-square family test). Details in [step_5_test_plan.md](../planning/step_5_test_plan.md).
+1. **Crash partner:** does the injury share differ between crash partners (vulnerable road users 49% injured, OR about 7)? Follow-up: does it hold after adjusting for the rest?
 2. **Crash extent:** do more contact areas (ADS 2+, partner 2+) go with more injuries, and does this differ by partner?
-3. **Safety operator:** within a company, are crashes with an operator present more often injurious? (confounding by company; interaction with the partner)
-4. **Vehicle age:** do older model years have more injuries beyond the company?
-5. **Place and time:** are parking lots safer, and is night (21-2 h) riskier? (the night band was chosen after looking at the data, so it must be tested as a new hypothesis, e.g. on the test split or with care in the write-up)
-6. **Speed:** why is the ADS speed not linked to injury? (51% of the ADS vehicles were stopped, i.e. hit by others; the other vehicle's speed is not in the data)
+3. **Place and time:** are parking lots safer, and is night (21-2 h) riskier? (the night band was chosen after looking at the data, so it is also checked on the archive file)
+4. **Vehicle age:** do injured crashes involve older model years? (Welch t-test; company as a block)
+5. **Speed:** is the ADS speed linked to injury (Welch t-test), and does it differ by road type (one-way ANOVA)? (51% of the ADS vehicles were stopped, i.e. hit by others; the other vehicle's speed is not in the data)
+
+Moved to checks: the **safety operator** within a company (confounding by company, interaction with the partner) is tested with Cochran-Mantel-Haenszel and Simpson's tables; weather, movement and company go to the feature-selection filter in step 6.
 
 ## Variables: keep, group or drop
 | Variable | Proposal | Reason |

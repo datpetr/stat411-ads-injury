@@ -29,10 +29,15 @@ logistic regression showed what is linked to a missing injury status.
 
 ## Exploratory Analysis
 
-Before filling in any value, we described each numeric variable (histograms, box plots
-with jitter, Spearman correlations, which suit skewed data) and compared injury rates
-across bands. For categorical predictors we used chi-square tests, Cramér's V and odds
-ratios with 95% intervals, with a permutation p-value where expected counts were small.
+Before filling in any value, we described each variable (counts, means, quartiles,
+skewness, histograms and box plots) and measured its link with injury: the injury share per
+level with a Wilson interval, chi-square tests with Cramér's V and odds ratios with 95%
+intervals (a permutation p-value where expected counts were small, Fisher's exact test for
+2 x 2 tables), gamma for ordered counts, and a logistic fit for numbers. Links between
+predictors used Cramér's V (two categories), the correlation ratio eta (category and
+number) and Spearman's rho (two numbers), and the generalized VIF for collinearity. To look
+for Simpson's paradox and confounding, we computed odds ratios inside strata (company, year,
+partner), the Mantel-Haenszel common odds ratio and the Breslow-Day test.
 
 ## Imputation
 
@@ -64,12 +69,20 @@ rule: a parametric test if its assumptions hold, otherwise resampling, and a ran
 if nothing else works. For several groups we ran an overall (omnibus) test before comparing
 single groups. Chi-square tests need expected counts of at least 5 (Cochran's rule for
 larger tables), otherwise Fisher's exact test or a resampled p-value. A t-test needs normal
-group means: true for normal data or, by the central limit theorem, when each group has
-more than 25 x skew$^2$ records; we checked normality (Shapiro-Wilk, Q-Q plots) and equal
-variances (Levene). Each count test has an odds ratio and phi, Cramér's V or, for ordered
+group means. The Shapiro-Wilk test rejected normality in every group (p < 0.001) and no
+transform (log, square root, Box-Cox, rank-based) fixed it, so we relied on the central
+limit theorem and checked it by simulation: we made the group means equal, resampled the
+data 10,000 times (bootstrap) and ran the 5% Welch test each time. It rejected 5.2% to 5.4%
+of the time, and the resampled means were normal (Q-Q plots, Shapiro-Wilk W $\ge$ 0.998).
+Levene's test showed unequal variances, so we used Welch's t-test and Welch's ANOVA with
+Games-Howell comparisons (ordinary F rejected 20% of the time). As cross-checks we report
+bootstrap confidence intervals and permutation p-values (5,000 label shuffles) for the
+mean differences. Each count test has an odds ratio and phi, Cramér's V or, for ordered
 variables, gamma. We used blocking to reduce variance, compared odds ratios inside
 subgroups to find interactions and Simpson's paradox (Breslow-Day, Gail-Simon), repeated
-the tests on the archive file, and adjusted the 12 main p-values with the Holm method.
+the tests on the archive file, and adjusted the 14 main p-values with the Holm method. All
+tests ran on each of the 20 imputed sets and were pooled (Rubin's rules, the D2 rule for
+chi-square statistics, the median p for exact and permutation tests).
 
 ## Features and Dimension Reduction
 

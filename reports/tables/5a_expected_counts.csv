@@ -1,0 +1,25 @@
+question,table,source,cells,min expected,share < 5,empty cells,rule,test to use
+Q1 omnibus,crash partner (5) x injury,imputed set 1,10,4.46,0.1,0,"Cochran: none < 1, at most 20% < 5",chi-square
+Q2a,ADS contact 2+ x injury,imputed set 1,4,9.96,0.0,0,all expected >= 5,chi-square
+Q2b,partner contact 2+ x injury,imputed set 1,4,6.43,0.0,0,all expected >= 5,chi-square
+Q2c trend,ADS contact 0/1/2+ x injury,imputed set 1,4,9.96,0.0,0,all expected >= 5,chi-square
+Q2c trend,partner contact 0/1/2+ x injury,imputed set 1,6,6.43,0.0,0,"Cochran: none < 1, at most 20% < 5",chi-square
+Q3a omnibus,road group (4) x injury,imputed set 1,8,5.29,0.0,0,"Cochran: none < 1, at most 20% < 5",chi-square
+Q3c,night x injury,imputed set 1,4,45.23,0.0,0,all expected >= 5,chi-square
+Q1 follow-up,heavy vehicle vs light vehicle x injury,imputed set 1,4,23.64,0.0,0,all expected >= 5,chi-square
+Q1 follow-up,fixed object/animal vs light vehicle x injury,imputed set 1,4,14.14,0.0,0,all expected >= 5,chi-square
+Q1 follow-up,vulnerable road user vs light vehicle x injury,imputed set 1,4,5.64,0.0,0,all expected >= 5,chi-square
+Q1 follow-up,other/unknown vs light vehicle x injury,imputed set 1,4,14.35,0.0,0,all expected >= 5,chi-square
+Q3b,parking lot vs other roads x injury,imputed set 1,4,15.25,0.0,0,all expected >= 5,chi-square
+Q1 omnibus,crash partner (5) x injury,known values only,10,4.37,0.1,0,"Cochran: none < 1, at most 20% < 5",chi-square
+Q2a,ADS contact 2+ x injury,known values only,4,8.66,0.0,0,all expected >= 5,chi-square
+Q2b,partner contact 2+ x injury,known values only,4,6.23,0.0,0,all expected >= 5,chi-square
+Q2c trend,ADS contact 0/1/2+ x injury,known values only,4,8.66,0.0,0,all expected >= 5,chi-square
+Q2c trend,partner contact 0/1/2+ x injury,known values only,6,6.23,0.0,0,"Cochran: none < 1, at most 20% < 5",chi-square
+Q3a omnibus,road group (4) x injury,known values only,8,5.08,0.0,0,"Cochran: none < 1, at most 20% < 5",chi-square
+Q3c,night x injury,known values only,4,41.21,0.0,0,all expected >= 5,chi-square
+Q1 follow-up,heavy vehicle vs light vehicle x injury,known values only,4,22.37,0.0,0,all expected >= 5,chi-square
+Q1 follow-up,fixed object/animal vs light vehicle x injury,known values only,4,13.26,0.0,0,all expected >= 5,chi-square
+Q1 follow-up,vulnerable road user vs light vehicle x injury,known values only,4,5.54,0.0,0,all expected >= 5,chi-square
+Q1 follow-up,other/unknown vs light vehicle x injury,known values only,4,13.9,0.0,0,all expected >= 5,chi-square
+Q3b,parking lot vs other roads x injury,known values only,4,14.29,0.0,0,all expected >= 5,chi-square

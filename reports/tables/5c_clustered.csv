@@ -1,0 +1,15 @@
+term,OR,ordinary p,clustered p,SE ratio (clustered / ordinary),significance changes
+partner: fixed object/animal,0.73531,0.47791,0.59756,1.3443,False
+partner: heavy vehicle,0.31825,0.004342,0.00010736,0.73636,False
+partner: other/unknown,0.048873,0.004686,0.02654,1.2748,False
+partner: vulnerable road user,8.4877,5.0817e-10,6.2367e-29,0.55693,False
+road: intersection,0.93621,0.75814,0.7439,0.94255,False
+road: other,1.3314,0.58913,0.44919,0.7137,False
+road: parking lot,0.098546,0.021496,1.2731e-05,0.52677,False
+company: other,0.40784,0.02664,0.040716,1.0832,False
+company: zoox,0.21665,0.0019775,2.482e-11,0.4635,False
+operator,1.7076,0.10743,0.026463,0.72537,True
+old,1.5238,0.20642,0.068168,0.69273,False
+night,1.4739,0.041958,3.9371e-05,0.49474,False
+ads2,2.8432,0.0059341,7.9842e-07,0.55744,False
+cp2,4.363,0.00014505,2.2107e-06,0.80272,False

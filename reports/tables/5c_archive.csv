@@ -1,0 +1,15 @@
+test,n,injuries,method,current Holm p,current OR,archive OR,archive OR low,archive OR high,current difference,diff,p,Holm p (archive),same direction,current significant (Holm < 0.05),replicates
+Q1 omnibus: crash partner (5) x injury,1466,140,chi-square df 4,6.4249e-17,,,,,,,2.1237e-14,2.7608e-13,,True,True
+Q1 follow-up: heavy vehicle vs light vehicle,1190,103,chi-square,0.001815,0.26531,0.25112,0.078371,0.80466,,,0.012119,0.060595,True,True,False
+Q1 follow-up: fixed object/animal vs light vehicle,1130,102,chi-square,0.10815,0.4422,0.3407,0.081943,1.4166,,,0.12067,0.48269,True,False,False
+Q1 follow-up: vulnerable road user vs light vehicle,1143,126,chi-square,3.7752e-10,6.7307,5.4883,3.2528,9.2601,,,2.1893e-12,2.6272e-11,True,True,True
+Q1 follow-up: other/unknown vs light vehicle,1216,109,chi-square,0.0010659,0.061107,0.64257,0.3174,1.3009,,,0.2156,0.64681,True,True,False
+Q2a: ADS contact 2+ vs 0-1,1453,138,chi-square,0.001815,2.6563,2.2588,1.5399,3.3133,,,2.0631e-05,0.00020631,True,True,True
+Q2b: partner contact 2+ vs 0-1,1325,136,chi-square,3.1073e-07,4.537,3.3575,2.3008,4.8994,,,5.2721e-11,5.7993e-10,True,True,True
+"Q2c: trend partner contact (0, 1, 2+)",1325,136,Cochran-Armitage,0.44197,,,,,,,0.0020092,0.018083,True,False,True
+Q3a: road group (4) x injury,1464,140,chi-square df 3,0.0094273,,,,,,,0.0020704,0.018083,,True,True
+Q3b: parking lot vs other roads,1464,140,chi-square,0.00097315,0.068775,0.17739,0.043277,0.72713,,,0.0067948,0.040769,True,True,True
+Q3c: night (21-2 h) vs day,1464,140,chi-square,0.016618,1.6893,0.91899,0.60166,1.4037,,,0.6958,0.6958,False,True,False
+"Q4 model year, Welch t",1461,139,Welch t,0.035816,,,,,-0.31214,-0.56998,0.0052841,0.036988,True,True,True
+"Q5a speed, Welch t",1453,140,Welch t,0.72144,,,,,0.31143,0.96766,0.34052,0.68104,True,False,False
+"Q5b moving speed by road, Welch ANOVA",611,,Welch ANOVA,2.8244e-16,,,,,,,2.9318e-30,4.1045e-29,,True,True

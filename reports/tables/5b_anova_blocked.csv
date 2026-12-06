@@ -1,0 +1,2 @@
+test,injury effect (mph),p,injury x road interaction p (median)
+check: moving speed ~ injury + road (HC3),0.21327,0.88735,0.08763

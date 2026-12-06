@@ -1,0 +1,2 @@
+test,method,F (D2),p,n,eta2 (mean),omega2 (mean),permutation p (median),"ordinary F p (D2), shown for comparison"
+"Q5b Welch ANOVA, moving speed by road (4 groups)",Welch F x 3 pooled by D2,47.643,2.1726e-17,834,0.28128,0.27845,0.00019996,6.318e-30

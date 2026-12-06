@@ -2,22 +2,25 @@
 
 ## Data Cleaning
 
-Of the 1,792 rows in the file, 1,745 are the latest version of a report. The 47 older
-versions were dropped: updates changed the injury status of 7 crashes (5 from no to yes), so
-keeping them would count crashes twice with outdated outcomes. All 1,745 name ADS
-as engaged, and 1,744 remain with one record per crash and vehicle (one vehicle was reported
-by its operator and its manufacturer). Duplicates were found by NHTSA's crash and vehicle IDs,
-not by values: 479 records with the same values in all 13 kept columns and 8 pairs at the
-same month, time and city have different IDs, so they are separate crashes and were kept. Injury status is known for 1,716 records, and 178 of them (10.4%) report
-an injury, so the data are *imbalanced*. We found no repeated IDs, impossible values or label
-variants. Two codings were wrong and are corrected: 129 contact-area counts were 0 although
-the areas were only marked "Unknown" (now missing), and 18 vehicles had age -1 because a
-model year is sold the autumn before (now 0). Movement is recorded before the crash and speed
-at the crash [3], so we read the narrative of all 32 records where the two disagree. In 28
-the car was braking, creeping or yielding, so both fields are plausible; in 3 the narrative
-shows a wrong movement label (for example "Stopped" at 27 mph for a car proceeding
-straight), which we corrected from the narrative. Some road types and movements are very rare. Weather is always reported: clear 1,272, cloudy 237, partly cloudy
-171, rain 61 and other adverse conditions 3.
+\tref{tbl:clean} lists the cleaning steps in the order we did them. After them, 1,744 records
+remain and injury status is known for 1,716; 178 of these (10.4%) report an injury, so the
+data are *imbalanced*.
+
+| Step | What we did | Result |
+|:----------|:----------------------|:-----------------------|
+| 1. Versions | kept the latest version of each report | 1,792 to 1,745 rows; the 47 older versions would count crashes twice (updates changed injury for 7 crashes, 5 from no to yes) |
+| 2. Scope | reports with ADS engaged | all 1,745 |
+| 3. Duplicates | one record per crash ID and vehicle ID | 1,744 (one vehicle was reported by its operator and its manufacturer) |
+| 4. Identical rows | looked at values, not only IDs | 479 records with the same values in all 13 columns and 8 pairs at the same month, time and city have different IDs: separate crashes, kept |
+| 5. Outcome | yes = minor to fatal injury; no = none or property damage; unknown = missing | 1,716 known, 28 unknown |
+| 6. Labels and values | lower case; checked variants and impossible values | no variants, repeated IDs or impossible values |
+| 7. Contact areas | "Unknown" is not 0 | 129 counts changed from 0 to missing |
+| 8. Vehicle age | model year is sold the autumn before | 18 vehicles with age -1 set to 0 |
+| 9. Movement and speed | read the narrative of the 32 records where they disagree [3] | 28 plausible (braking, creeping, yielding); 3 wrong movement labels corrected |
+| 10. Weather | one variable, the most severe condition | clear 1,272, cloudy 237, partly cloudy 171, rain 61, other 3 |
+| 11. Columns | dropped Within ODD and month after the EDA | no link with injury (below) |
+
+: Cleaning steps {#tbl:clean .wide}
 
 ## Missing Data Analysis
 
@@ -28,9 +31,8 @@ is not an option. Gaps do not occur together (largest phi between missing flags 
 
 Of 132 tests of a missing flag against an observed variable, 13 have p < 0.05, against
 6.6 expected by chance. Seven of them concern the partner's contact areas: their gaps sit
-almost all in crashes with an "other/unknown" partner (101 of 131, Cramér's V 0.82), where
-only "Unknown" was ticked, and so they are also linked to speed, movement, road type,
-company and injury. These gaps are not MCAR, but they are explained by an observed variable
+almost all in crashes with an "other/unknown" partner (101 of 131, Cramér's V 0.82), and so
+they are also linked to speed, movement, road type, company and injury. These gaps are not MCAR, but they are explained by an observed variable
 (missing at random given the crash partner), so the imputation must use the partner. The
 other six links are weak (V or |r| from 0.05 to 0.16), about what chance gives, so the gaps
 of the other ten predictors look MCAR. Little's test on the whole data set rejects MCAR
@@ -48,132 +50,169 @@ modelling data. If all 28 were injuries, the injury share would be 11.8% instead
 
 ## Exploratory Analysis
 
-**Numeric variables.** Speed is zero in 51.5% of records and strongly skewed, as are model
-year (92.6% are 2024 or later) and the number of ADS contact areas (\tref{tbl:numeric}). We
-therefore compared injury rates across bands (\fref{fig:uni}). Speed, hour and model year
-show little pattern: the rates stay between 8% and 14%, close to the overall 10.4%. Contact
-areas differ: with 2 or more areas on the ADS vehicle, 23% of records (21 of 90) involve an
-injury, and with 2 or more on the partner 36% (20 of 56), against 9% to 10% otherwise; with a
-light vehicle as partner, 37% and 35% against 11%. The Spearman correlations are small (at
-most -0.36, speed against partner contact areas, because fixed-object crashes happen at
-higher speed and have no partner contact area; at most 0.10 with injury).
+**Each variable.** Speed is zero in 50% of records and skewed (skewness 2.4), model year is 2024
+in 77%, the weather is clear in 73%, and Waymo reports 83% of the crashes. The hour has two
+peaks, in the afternoon and around midnight, and a low from 3 to 5 h. Contact areas are
+almost always 1. Some levels are rare (fewer than 30 records: 3 road types, 8 movements, 15
+companies, 1 weather), so they are joined into groups in the analysis. Only 10.4% of the
+records are injuries, so accuracy alone will not do for the models.
 
-| Variable | No injury | Injury | Median | Skew |
-|:---------|----------:|-------:|-------:|-----:|
-| Speed (mph) | 6.26 | 6.74 | 0 | 2.43 |
-| Model year | 2024.02 | 2023.76 | 2024 | -2.18 |
-| Hour | 12.75 | 13.26 | 13 | -0.32 |
-| Month | 6.63 | 6.79 | 7 | -0.13 |
-| ADS contact areas | 1.05 | 1.17 | 1 | 6.01 |
-| Partner contact areas | 0.87 | 1.02 | 1 | 0.10 |
-
-: Numeric variables: mean by injury status, overall median and skew (1,716 records) {#tbl:numeric}
+**Links with injury and what we dropped.** We measured how strongly every variable is linked
+to injury (\fref{fig:eda}a: Cramér's V for categories, |r| for numbers, with odds ratios
+and permutation or Fisher p-values when expected counts were small). The crash partner is
+the strongest (V = 0.24, p < 0.0001), then the contact areas, road type and model year
+(0.10 to 0.11). **Within ODD** (V = 0.01; only 2 of 1,729 answers are "No"; Fisher p = 1.0)
+and **month** (r = 0.02) have no link, so we dropped both. Weather (p = 0.34), movement
+(p = 0.44) and speed (r = 0.00) are almost as weak, but they may matter together with other
+variables, so we keep them for now and decide in the feature selection. Company shows no link with injury (p = 0.70), but we keep it as an
+adjustment variable (below). Hour is not linear: injuries are more frequent at night
+(21 to 2 h: 14.6% against 9.0%, odds ratio 1.73, p = 0.001), so we use it as a night flag;
+we chose this band after looking at the data, so it needs a check on other data.
 
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.95\textwidth]{figures/04_numeric_bands.pdf}
-\caption{Numeric variables in bands. Top: number of records. Bottom: injury rate with a 95\%
-interval; the dotted line is the overall rate (10.4\%).}
-\label{fig:uni}
+\includegraphics[width=0.95\textwidth]{figures/r_eda_keep_trends.pdf}
+\caption{a) Strength of the link of each variable with injury; the two coloured variables have no link
+and were dropped (hour is kept only as a night flag, company as an adjustment variable). b) Main
+trends: odds ratio of injury with a 95\% interval against the group named above each block
+(orange: more injuries, blue: fewer, grey: unclear), and the share of injured records.}
+\label{fig:eda}
 \end{figure*}
 
-**Categorical variables.** Crash partner has the strongest link with injury
-(\tref{tbl:cat}): 49% of the 43 crashes with a vulnerable road user involve
-an injury, against 12% for light vehicles, 6% for fixed objects and 3% for heavy vehicles
-(odds ratio against light vehicles 7.0, interval 3.8 to 13.1). Parking lots have far fewer
-injuries than streets (1.4% against 11.2%; odds ratio 0.11). Movement and operator type show
-no clear link; for road type, movement and operator type many expected counts are below 5,
-and permutation p-values agree (0.042, 0.21, 0.25). Injury rates are similar for Waymo and
-other companies (10.6% and 9.2%), but operator type mostly reflects the company (V = 0.65).
+**Trends (\fref{fig:eda}b).** Of 41 crashes with a vulnerable road user, 49% involve an injury,
+against 12% for light vehicles, 6% for fixed objects, 3% for heavy vehicles and under 1% for
+other or unknown partners (odds ratio against light vehicles 6.9, interval 3.6 to 13.0).
+Parking lots have almost no injuries (0.7% against 11.4% on streets; odds ratio 0.06). More
+contact areas go with more injuries (2 areas on the ADS vehicle 2.3, on the partner 3.9), and
+older vehicles have more injuries (19% for model years 2021 or older; logistic p = 0.0002).
 
-| Variable | Chi-sq. | df | p | V |
-|:---------|--------:|---:|--:|--:|
-| Crash partner | 100.8 | 4 | <0.0001 | 0.24 |
-| Road type | 15.1 | 6 | 0.019 | 0.09 |
-| Vehicle movement | 17.1 | 13 | 0.19 | 0.10 |
-| Operator type | 4.7 | 4 | 0.32 | 0.05 |
-| Company | 0.5 | 1 | 0.48 | 0.02 |
+**Predictors against each other.** Some pairs are strongly linked: company and operator
+present (V = 0.78), crash partner and partner contact areas (eta = 0.73; fixed objects have
+none), movement and speed (0.63), road type and speed (0.51). There is no collinearity problem
+(largest generalized VIF^(1/(2df)) 2.0, limit 2.2). Splitting by company, year and partner
+reverses no odds ratio, so there is no Simpson's paradox. The company does hide an effect:
+operator present has an odds ratio of 1.44 (0.96 to 2.15) overall, but 1.98 within company
+(Mantel-Haenszel) and 2.41 among Waymo records, because companies that use an operator also
+have fewer injuries. So company stays in the models. The partner changes the size of three
+effects (Breslow-Day p < 0.05): operator present (0.93 with a light vehicle, 4.7 with other
+partners), 2 or more ADS contact areas (4.5 and 0.44) and 2 or more partner contact areas
+(4.1 and 29).
 
-: Chi-square tests against injury; V is Cramér's V; company is Waymo or other {#tbl:cat}
+**Questions for the confirmatory analysis.** (1) Does the injury share differ between crash
+partners, as the vulnerable road users in \fref{fig:eda}b suggest? (2) Do more contact areas
+go with more injuries? (3) Are parking lots safer and is night riskier? (4) Are injured
+crashes more often those of older vehicles? (5) Is the ADS speed linked to injury, and does
+it differ between road types? The operator effect, which the company hides, is checked
+together with Simpson's paradox.
 
 ## Imputation
 
-MICE filled all 1,342 missing predictor values. The trace plots show no trend after the
-first cycles and the 20 sets mix. The distributions are practically unchanged: no category
-share moves by more than 0.26 percentage points (movement "stopped" 43.5% to 43.3%), the
-means and standard deviations stay the same (speed 6.49 to 6.39 mph, SD 11.1 in both), and
-no test finds a difference (median p at least 0.94). The links found in the EDA also stay:
-crash partner against injury V 0.24 before and 0.23 after, company against operator 0.72
-and 0.71, partner against partner contact areas eta 0.73 in both, and vulnerable road users
-are injured in 49% and 48% of crashes. On masked known values MICE is right about as often
-as the most common level (crash partner 64% against 68%, movement 49% against 37%), as
-expected for a method that draws plausible values instead of the most likely one.
+**Before and after.** MICE filled all 1,342 missing predictor values. The trace plots show no
+trend and the 20 sets mix. The distributions are practically unchanged: no category share
+moves by more than 0.26 percentage points (movement "stopped" 43.5% to 43.3%), the means and
+standard deviations stay the same (speed 6.49 to 6.39 mph, SD 11.1 in both), and no test finds a
+difference (median p at least 0.94). The links found in the EDA also stay: crash partner against
+injury V 0.24 before and 0.23 after, company against operator 0.72 and 0.71, partner against
+partner contact areas eta 0.73 in both, and vulnerable road users are injured in 49% and 48%
+of crashes. On masked known values MICE is right about as often as the most common level
+(crash partner 64% against 68%, movement 49% against 37%), as expected for a method that
+draws plausible values instead of the most likely one.
 
-The sensitivity analysis gives the same conclusions under MAR and every MNAR scenario.
-The odds ratio for vulnerable road users is 8.5 under MAR and 7.2 to 9.1 otherwise; parking
-lot about 0.1; two or more contact areas of the ADS 2.2 to 3.6 and of the partner 2.3 to
-4.6, all significant in every scenario. Operator presence stays non-significant (1.2 to
-1.8) and night borderline (p 0.04 to 0.06). Using complete records only would change more:
-parking lots would have no injury at all and the model-year effect would reverse. So we
-treat the gaps as MAR and use the imputed data.
+**Does the mechanism matter?** MAR cannot be tested against MNAR, so we moved the imputed
+values on purpose and refitted one logistic model (\fref{fig:sens}). Partner contact areas
+were shifted by -1 and +1 or all set to 0 or 2, and the odds of injury for the 28 unknown
+outcomes were multiplied by 0.5 to 10 or all set to yes or no. The conclusions stay the same
+in every scenario: the odds ratio of vulnerable road users is 8.5 under MAR and 7.2 to 9.1
+otherwise, parking lots about 0.1, and 2 or more contact areas of the ADS (2.2 to 3.6) and of
+the partner (2.3 to 4.6) stay significant. Operator present stays non-significant (1.2 to 1.8)
+and night borderline (p 0.04 to 0.06). Using only complete records would change more than any
+scenario: no injury in parking lots, and the model-year effect would reverse. So we treat the
+gaps as MAR, impute with MICE, and use the 20 sets (pooled by Rubin's rules) in the tests.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/r_mice_sensitivity.pdf}
+\caption{Does the missing-data mechanism change the answer? Odds ratio of injury under MAR (dot,
+95\% interval) and the range of the 10 MNAR scenarios (grey band); the diamond uses complete
+records only (not estimable for parking lots, which have no injury among them). Right: the
+number of the 12 imputed scenarios in which the link is significant.}
+\label{fig:sens}
+\end{figure*}
 
 ## Confirmatory Analysis
 
-**Assumptions.** Records are independent (each is a different vehicle in a different crash).
-Expected counts were too small for vulnerable road users against others (4.5), so we used
-Fisher's exact test, and for road type with 7 levels, so we grouped it by meaning into 4
-(parking lot or garage; street and other; intersection; highway). Model year, hour and speed
-are not normal (Shapiro-Wilk p < 0.0001), and log, Yeo-Johnson and Lambert W [6] transforms
-did not help, but the groups are large enough for normal means (178 and 1,538 records; model
-year needs 167). We used Welch's t-test, because the groups differ in size and model year
-varies more in the injury group (SD 1.44 against 1.08). The contact-area odds ratios differed
-between crash partners (Breslow-Day p < 0.001), so we also tested them within light vehicles.
+**Assumptions.** Each record is a different vehicle in a different crash. Records ordered by
+report show only mild dependence (Durbin-Watson 1.93; runs test p = 0.013), and standard errors
+clustered by company did not change the results, except for the operator. All chi-square
+tables met the expected-count rule. Model year and speed are not normal in any group
+(Shapiro-Wilk p < 0.001) and no transform fixed it, but the central limit theorem holds:
+with equal means the Welch tests rejected 5.2% to 5.4% of the time and the resampled means
+were normal. Moving speed has very unequal variances between road groups (SD ratio 5.8, Levene
+p < 0.001; ordinary F rejected 20% of the time), so we used Welch's ANOVA with Games-Howell
+comparisons. All tests ran on the 20 imputed sets and were pooled; 14 main p-values were
+adjusted with the Holm method (\tref{tbl:tests}).
 
-| Question | Test | Holm p | Effect | Strength |
-|:---------|:-----|-------:|:-------|:---------|
-| Crash partner, 5 groups | chi-sq. 100.8 | <0.0001 | | V 0.24 |
-| Vulnerable road user vs other | Fisher | <0.0001 | OR 9.2 (5.0 to 17.1) | phi 0.20 |
-| Road, 4 groups | chi-sq. 12.7 | 0.027 | | V 0.09 |
-| Parking vs other roads | chi-sq. 12.5 | 0.002 | OR 0.16 (0.05 to 0.51) | phi 0.09 |
-| 2+ ADS contact areas$^a$ | chi-sq. 33.9 | <0.0001 | OR 4.9 (2.7 to 8.8) | $\gamma$ 0.67 |
-| 2+ partner contact areas$^a$ | chi-sq. 26.2 | <0.0001 | OR 4.5 (2.4 to 8.3) | $\gamma$ 0.65 |
-| Speed 0 vs moving | chi-sq. 0.7 | 0.73 | OR 1.1 (0.8 to 1.6) | phi 0.02 |
-| Model year | Welch t | 0.078 | -0.26 years (-0.48 to -0.04) | |
-| Hour | Welch t | 0.73 | +0.5 hours (-0.6 to 1.6) | |
-| Speed of moving vehicles | Welch t | 0.50 | +2.0 mph (-0.8 to 4.8) | |
+| Question and test | Effect (95% interval) | Strength | Holm p | Archive |
+|:------------------|:----------------------|:---------|-------:|:--------|
+| Q1 crash partner, 5 groups, chi-sq. 94.6 | | V 0.23 | <0.0001 | yes |
+| Vulnerable road user vs light vehicle | OR 6.7 (3.6 to 12.7) | phi 0.19 | <0.0001 | yes |
+| Heavy vehicle vs light vehicle | OR 0.27 (0.12 to 0.57) | phi 0.10 | 0.002 | p 0.06 |
+| Fixed object vs light vehicle | OR 0.44 (0.20 to 0.97) | phi 0.06 | 0.11 | no |
+| Other/unknown vs light vehicle | OR 0.06 (0.01 to 0.47) | phi 0.11 | 0.001 | no |
+| Q2 ADS contact areas 2+ vs 0-1 | OR 2.7 (1.6 to 4.5) | phi 0.09 | 0.002 | yes |
+| Partner contact areas 2+ vs 0-1 | OR 4.5 (2.5 to 8.1) | phi 0.14 | <0.0001 | yes |
+| Partner contact areas, trend 0, 1, 2+ | | gamma 0.09 | 0.44 | yes$^a$ |
+| Q3 road group, 4 groups, chi-sq. 15.7 | | V 0.10 | 0.009 | yes |
+| Parking lot vs other roads | OR 0.07 (0.01 to 0.47) | phi 0.10 | 0.001 | yes |
+| Night (21 to 2 h) vs day | OR 1.69 (1.19 to 2.40) | phi 0.08 | 0.017 | no |
+| Q4 model year, Welch t | -0.31 years (-0.55 to -0.08) | g -0.28 | 0.036 | yes |
+| Q5 speed, injured vs not, Welch t | +0.3 mph (-1.4 to 2.0) | g 0.03 | 0.72 | null in both |
+| Moving speed by road, Welch ANOVA 47.6 | | $\eta^2$ 0.28 | <0.0001 | yes |
 
-: Confirmatory tests (12 in total, Holm-adjusted; contact areas over all records not shown); $^a$ crashes with a light vehicle; $\gamma$: gamma over 0, 1, 2+ areas {#tbl:tests .wide}
+: Confirmatory tests (pooled over the 20 imputed sets, Holm-adjusted); "Archive": same direction and Holm p < 0.05 in the archive file; $^a$ significant there, not here {#tbl:tests .wide}
 
-**Results.** The tests confirm the figures (\tref{tbl:tests}). Crashes with a vulnerable road
-user involve an injury far more often (49% against 9%), and follow-up residuals show that
-crashes with heavy vehicles involve one less often. Road type matters only through parking
-places (2.0% against 11.2%). With 2 or more contact areas an injury is much more common, also
-within light vehicles (37% and 35% against 11%), and a trend test over 0, 1 and 2+ areas
-agrees (p < 0.001). Speed, model year and hour show no significant difference; bootstrap and
-permutation tests agree, and the tests could detect differences of about 4 mph, 1.6 hours or
-0.3 years. The odds ratios are large, while phi and V look small because they cannot get near
-1 when only 10% of records are injuries.
+**Results.** The tests confirm the figures. Crashes with a vulnerable road user involve an
+injury far more often than crashes with light vehicles (49% against 9%; Holm p < 0.0001), and
+crashes with heavy vehicles less often (p = 0.002). Parking lots are much safer than other
+roads (OR 0.07, p = 0.001). With 2 or more contact areas of the ADS or of the partner an
+injury is more common (OR 2.7 and 4.5), but a trend over 0, 1 and 2+ partner areas is not
+significant, because crashes with no partner contact are not the safest. Injured crashes involve
+slightly older vehicles (0.31 model years, Welch t, p = 0.036); bootstrap interval and
+permutation p (0.010) agree. Speed shows no link with injury (Welch t, p = 0.72, log scale
+0.96): the test could detect 2.4 mph and the difference found is 0.3 mph. Speed does differ
+by road type (Welch ANOVA, p < 0.0001): parking lots are 7 mph slower than streets and
+intersections, and other roads 28 mph faster (Games-Howell, all p < 0.0001). The odds ratios
+are large, while phi and V look small because they cannot get near 1 when only 10% of records
+are injuries.
 
-**Interactions and blocking.** We split each significant two-group result by company, crash
-partner, road group, stopped or moving, and year: no result changed direction in any subgroup
-(Gail-Simon test) or differed in size (Breslow-Day test), so there is no Simpson's paradox.
-Part of the parking effect comes from its crash partners (odds ratio 0.22 given crash partner),
-and the contact-area link is stronger within companies (8.4 and 6.3). Road type as a block
-reduced the spread of moving speed (residual SD 12.6 to 10.6 mph). The model-year difference,
-however, is not the same in every company (interaction p = 0.019): it comes from Zoox alone,
-where injury crashes involve older vehicles (8 of 28 injured for model years 2017 and 2019,
-3 of 56 for 2024 and 2026). Without Zoox it disappears (p = 0.51), so there is no general
-model-year link.
+**Confounding and interactions.** We split each result by company, crash partner and year
+(Cochran-Mantel-Haenszel, Breslow-Day and Gail-Simon tests): no odds ratio changed direction
+(Gail-Simon p $\ge$ 0.065), so there is no Simpson's paradox. Vulnerable road users (7.2 by
+company) and partner contact areas (4.3 by partner) are stable. The operator effect is hidden
+by the company: crude OR 1.33 (0.89 to 1.99), 1.93 (1.13 to 3.31) within company (p = 0.014); it
+also depends on the partner (0.90 with light vehicles, 3.76 with others; p = 0.001), and ADS
+contact areas matter with light vehicles (OR 4.3) but not with others (0.4; p = 0.010). The
+model-year difference exists in the other companies (-1.59 years, p = 0.009) but not in Waymo
+(-0.07 years, p = 0.44), and night is linked to injury in Waymo (OR 1.85) but not in the other
+companies (0.88).
 
-**Robustness and replication.** We chose these questions after looking at the same data, so
-we repeated all 12 tests on the archive file (1,466 other crashes, 2021 to 2025). All 8
-significant results were significant there too, in the same direction and of similar size
-(odds ratio 6.3 for vulnerable road users, 0.18 for parking). Only stopped against moving
-differed (archive: 7.1% against 13.1% injured); the reporting rules changed between the files,
-so we draw no conclusion about it. No conclusion changed without the 16 contradictory or the 51
-"Verified Not Engaged" records, or with the 28 unknown injuries counted as all yes or all no,
-except model year in the last case. These are associations among reported crashes, tested one
-variable at a time.
+**Replication and robustness.** We chose these questions after looking at the same data, so we
+repeated them on the archive file (1,466 other crashes, 2021 to 2025; \fref{fig:rep}). Eight of
+the 14 tests replicated with the same direction and similar size, including vulnerable road
+users (OR 5.5), parking lots (0.18) and model year (-0.57 years). Night did not (OR 0.92,
+p = 0.70) and is therefore only an exploratory finding. Heavy vehicles keep their direction
+(OR 0.25, p = 0.06 after Holm), but the very low odds of other/unknown partners (0.06) are
+specific to the current file (0.64 in the archive). On the 773 complete records the directions
+stay, but fewer results are significant (88 injuries), and model year is significant only if
+all 28 unknown injuries were injured. These are associations among reported crashes, not causes.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/r_replication.pdf}
+\caption{Do the results hold in other crashes? Odds ratios of injury in the current file (dots)
+and in the archive file (rings), with 95\% intervals.}
+\label{fig:rep}
+\end{figure}
 
 ## Features and Dimension Reduction
 
