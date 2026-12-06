@@ -154,3 +154,14 @@ sensitivity and specificity (Wilson intervals), kappa, F1, balanced accuracy and
 test, both adjusted by Holm. We then read each coefficient against the exploratory and
 confirmatory results and list which assumptions held. As an extra check we score the
 archive file with the same settings.
+
+## Software and Computing
+
+All analysis was done in Python 3.14 (primary tool; no other statistics software was used):
+pandas and NumPy for data, SciPy and statsmodels for tests and logistic models, scikit-learn
+1.9 for penalized models, cross-validation, PCA and LDA, imbalanced-learn for SMOTE-NC,
+umap-learn and Boruta for the selection and dimension-reduction checks, and Matplotlib for
+figures. We wrote the Firth fit, MICE, FAMD, ROSE, DeLong and McNemar steps ourselves in Python.
+Code ran as scripts and Jupyter notebooks with seed 411. Everything ran on one laptop (Lenovo,
+AMD Ryzen 5 4600H with 6 cores and 12 threads, 14 GB of memory, Linux); the longest run, the
+nested cross-validation of the penalized models, took about 14 minutes on 12 threads.
