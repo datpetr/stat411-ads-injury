@@ -291,78 +291,105 @@ is one distinct profile; its size is the number of records and its colour the sh
 
 ## Models and Evaluation
 
-**Assumptions.** Linearity of the log-odds failed for total contact areas (linear against
-groups p = 0.002): injury shares were 10.8%, 9.0% and 29.3% for 0-1, 2 and 3+ areas, a jump
-rather than a line. We therefore used three bands, which also raised the selected model's
-cross-validated AUC from 0.716 to 0.733. Vehicle age (p = 0.97) and hour (spline p = 0.996)
-were linear. In the all-features set, backing or parking manoeuvres had no injury (0 of 31),
-so the coefficient diverged; Firth's correction gave a finite odds ratio of 0.14. The selected
-model had no such problem, no collinearity (GVIF at most 1.43 on the square-root scale) and a
-good fit (Hosmer-Lemeshow p = 0.46). Only one record moved a coefficient by more than one
-standard error. In this model every link kept its EDA direction (vulnerable road user OR 6.0,
-parking 0.11, night 1.74, 3+ areas 6.6).
+**Assumptions and fit.** We fitted binary logistic regression on the 13 columns of the
+selected features. One assumption failed: separation. Parking lots hold 1 injury in 125
+records, and in 2 of the 5 imputed sets the ordinary fit diverged (odds ratio 0.00, interval
+0 to infinity). Firth's penalized likelihood gave a finite estimate (odds ratio 0.09, 0.01 to
+1.27), and we used it for all odds ratios. The other assumptions held. Vehicle age was
+linear on the log-odds (Box-Tidwell p = 0.54, spline p = 0.84, five age bands p = 0.81), the
+generalized VIF was 1.19, and the largest Cook's distance was 0.05; four injured records
+moved a coefficient by more than half a standard error, and without them only the small
+cells changed (partner "other/unknown", parking), in the same direction. The model was
+significant (likelihood-ratio 145.1 on 13 df, p < 0.001; McFadden $R^2$ 0.13), and every
+main feature had a significant Wald or likelihood-ratio test. The fit tests did not reject
+it: deviance and Pearson chi-square by covariate pattern (238 patterns, bootstrap p = 0.38
+and 0.45), Hosmer-Lemeshow (p = 0.72) and Stukel (p = 0.37). Observed and expected injuries
+agreed within one standard error in all 23 levels (out-of-fold risks), and 12 of 238
+patterns (5%) had a Pearson residual above 2. Speed, operator and movement added a little
+when put back (raw p 0.01 to 0.06), but not after the Holm correction. The in-sample AUC
+was 0.73 and the out-of-fold AUC 0.70 (\tref{tbl:or}).
 
-| Model | AUC | Sens. | Spec. | $\kappa$ | Slope |
-|:------|----:|----:|----:|----:|----:|
-| Logistic, selected | 0.733 | 0.59 | 0.75 | 0.19 | 0.83 |
-| Logistic, all | 0.746 | 0.61 | 0.73 | 0.18 | 0.75 |
-| Logistic, PCA | 0.730 | 0.68 | 0.63 | 0.14 | 0.97 |
-| Ridge | 0.743 | 0.60 | 0.73 | 0.18 | 1.04 |
-| Lasso | 0.745 | 0.63 | 0.72 | 0.19 | 1.02 |
-| Elastic Net | 0.745 | 0.64 | 0.72 | 0.19 | 1.02 |
-| Logistic, all, SMOTE-NC | 0.730 | 0.78 | 0.52 | 0.11 | 0.52 |
-| Logistic, all, ROSE | 0.739 | 0.67 | 0.67 | 0.17 | 0.64 |
-| Logistic, all, weights | 0.740 | 0.62 | 0.73 | 0.19 | 0.72 |
+| Feature | Odds ratio | 95% interval |
+|:--------|----:|:----------|
+| Vulnerable road user | 11.1 | 4.8 to 25.6 |
+| Partner contact areas 2+ | 3.5 | 1.4 to 8.6 |
+| ADS contact areas 2+ | 3.2 | 1.4 to 7.1 |
+| Night | 1.43 | 0.94 to 2.17 |
+| Vehicle age (per year) | 1.18 | 1.01 to 1.38 |
+| Heavy vehicle | 0.33 | 0.14 to 0.73 |
+| Partner "other/unknown" | 0.10 | 0.02 to 0.50 |
+| Parking lot | 0.09 | 0.01 to 1.27 |
+| Zoox | 0.23 | 0.07 to 0.77 |
 
-: Nested cross-validation on the training set (means over 15 outer folds); sens./spec. at the Youden threshold chosen in the inner folds; slope: calibration slope (ideal 1); penalized models use all features {#tbl:cv}
+: Odds ratios of injury, Firth fit pooled over the 5 imputed sets (reference: light vehicle, street, Waymo) {#tbl:or}
 
-**Penalized and balanced models.** All models ranked records about equally well (AUC 0.70 to
-0.75, \tref{tbl:cv}). Ridge, Lasso and Elastic Net did not raise the AUC, but corrected the
-overfitting of the all-features model: their calibration slope was about 1.0 against 0.75
-(Holm p = 0.03). Balancing gave no gain in AUC, kappa or F1 for any model after the Holm
-correction. With the threshold tuned (about 0.12), the imbalanced models already found about
-60% of injuries; class weights only moved the threshold. SMOTE-NC raised sensitivity to about
-0.78 but lowered specificity to 0.52. All balancing made the predicted risks too high
-(calibration intercept -1.4 to -2.2, Brier score 0.13 to 0.22 against 0.08).
+**Input sets and penalties.** We scored every model by nested cross-validation on the
+training set (15 outer folds; \tref{tbl:cv}). The full set (AUC 0.703) did not differ
+significantly from the set of three features chosen by BIC (0.679) or from the full set
+without ADS contact and night (0.682; corrected t-test, Holm p = 0.30 for both), although the
+likelihood-ratio tests favour its extra columns (ADS contact p = 0.003, night p = 0.017, vehicle age p = 0.003, road group
+p < 0.001). Ridge, Lasso and Elastic Net did not raise the AUC (0.703 to 0.705), but they removed the
+overconfidence of the plain fit: the calibration slope rose from 0.79 to 0.95 to 0.99, and the log-loss
+fell from 0.305 to 0.300 (not significant, raw p 0.27 to 0.30). Lasso kept 12.3 of the 13
+columns on average, so no column was dead weight; Elastic Net chose the lowest l1 ratio
+(0.1), like Ridge, and adding the three rejected candidate features (weather, movement and operator
+present) gave no gain (AUC 0.703 to 0.707). The LDA axis is a linear mix of the same 13 columns, so adding it
+cannot add information; alone it scored 0.705.
 
-| Model | AUC | Sens. | Spec. | $\kappa$ | F1 | Slope |
+| Model | AUC (SD) | Log-loss | Brier | Slope |
+|:------|----:|----:|----:|----:|
+| Logistic, full set | 0.703 (0.033) | 0.305 | 0.086 | 0.79 |
+| Logistic, without ADS contact and night | 0.682 (0.028) | 0.306 | 0.086 | 0.80 |
+| Logistic, BIC set (3 features) | 0.679 (0.033) | 0.310 | 0.086 | 0.88 |
+| Ridge | 0.705 (0.033) | 0.300 | 0.085 | 0.99 |
+| Lasso | 0.703 (0.033) | 0.301 | 0.086 | 0.95 |
+| Elastic Net | 0.704 (0.033) | 0.300 | 0.085 | 0.98 |
+
+: Nested cross-validation on the training set (means over 15 outer folds and 5 imputed sets); penalties chosen on log-loss in the inner folds; Slope: calibration slope (ideal 1); Ridge, Lasso and Elastic Net use the full set {#tbl:cv}
+
+**Balanced and imbalanced models.** We compared the original data with class weights
+(cost-sensitive learning), SMOTE-NC and ROSE for the plain logistic model and for each
+penalty, again in nested cross-validation (\tref{tbl:bal}; the inner folds chose the penalty and the
+sampling ratio by AUC and the label threshold by Youden's J). No version raised the AUC (0.70 for all 16 fits; Holm p = 1.0 for
+every comparison with the imbalanced fit), as expected, since resampling changes the
+operating point and not the order of the risks. Balancing did make the predicted risks too high: the Brier score
+rose from 0.086 to 0.10 (SMOTE-NC), 0.12 to 0.13 (ROSE) and 0.21 (class weights). At the default threshold of 0.5 the
+imbalanced fit called almost no crash an injury (sensitivity 0.06 to 0.11); with the threshold tuned, it found about
+60% of the injuries at a specificity of about 60%, and every version gave the same balanced accuracy
+(0.61 to 0.63), kappa (0.09 to 0.12) and F1 (0.24 to 0.26). SMOTE-NC moved the labels toward
+sensitivity (0.73 to 0.76, specificity about 0.50) and ROSE toward specificity
+(0.62 to 0.66). McNemar's test found different label errors for 8 of 12 comparisons
+(Holm p < 0.05), but the versions label 36% to 53% of crashes as injuries, so they differ
+in operating point and not in quality.
+
+| Model | AUC | Brier | Sens. | Spec. | $\kappa$ | F1 |
 |:------|----:|----:|----:|----:|----:|----:|
-| Logistic, selected | 0.687 | 0.50 | 0.75 | 0.14 | 0.27 | 0.59 |
-| Logistic, all | 0.657 | 0.42 | 0.79 | 0.13 | 0.26 | 0.55 |
-| Logistic, PCA | 0.623 | 0.47 | 0.69 | 0.08 | 0.23 | 0.53 |
-| Ridge | 0.658 | 0.47 | 0.76 | 0.14 | 0.27 | 0.67 |
-| Lasso | 0.660 | 0.44 | 0.76 | 0.13 | 0.26 | 0.65 |
-| Elastic Net | 0.660 | 0.47 | 0.76 | 0.14 | 0.27 | 0.67 |
-| Selected, SMOTE-N | 0.660 | 0.44 | 0.76 | 0.12 | 0.25 | 0.53 |
-| Selected, ROSE | 0.687 | 0.53 | 0.72 | 0.14 | 0.27 | 0.64 |
-| Selected, weights | 0.670 | 0.50 | 0.75 | 0.14 | 0.27 | 0.59 |
+| Logistic, imbalanced | 0.703 | 0.086 | 0.63 | 0.59 | 0.10 | 0.25 |
+| Logistic, class weights | 0.700 | 0.209 | 0.63 | 0.58 | 0.10 | 0.24 |
+| Logistic, SMOTE-NC | 0.704 | 0.103 | 0.76 | 0.49 | 0.09 | 0.25 |
+| Logistic, ROSE | 0.701 | 0.133 | 0.62 | 0.62 | 0.11 | 0.26 |
+| Ridge, imbalanced | 0.702 | 0.086 | 0.61 | 0.61 | 0.10 | 0.25 |
+| Ridge, class weights | 0.703 | 0.211 | 0.61 | 0.61 | 0.10 | 0.25 |
+| Ridge, SMOTE-NC | 0.700 | 0.099 | 0.73 | 0.51 | 0.09 | 0.24 |
+| Ridge, ROSE | 0.702 | 0.127 | 0.57 | 0.66 | 0.12 | 0.26 |
 
-: Test set (344 records, 36 injuries), scored once with the settings and thresholds fixed on the training set; first six rows imbalanced; SMOTE-N is SMOTE-NC for categorical inputs only {#tbl:test}
+: Balanced against imbalanced fits, full set, nested cross-validation (means over 15 outer folds and 5 imputed sets); sens., spec., $\kappa$ and F1 at the Youden threshold chosen in the inner folds; Lasso and Elastic Net behave like Ridge {#tbl:bal}
 
-**Test set.** We refitted all 24 versions on the whole training part, saved their settings
-and thresholds, and then scored the test set once (\tref{tbl:test}). The selected logistic
-model ranked best (AUC 0.687, DeLong interval 0.594 to 0.780) and found 18 of 36 injuries
-(sensitivity 0.50, 0.34 to 0.66) at specificity 0.75. No model differed from it in AUC
-(DeLong, Holm p = 1.0 for all 23). Balancing changed the labels only with SMOTE-NC on the
-larger input sets and with ROSE on PCA (McNemar, Holm p < 0.001). With all features, SMOTE-NC
-traded specificity (0.36 to 0.38) for sensitivity (0.75 to 0.78), as did ROSE on PCA (0.36
-and 0.78); SMOTE-NC on PCA lowered specificity to 0.56 with no gain in sensitivity (0.50). Accuracy (0.66 to 0.75 for the
-imbalanced models) is not informative here, since labelling every crash "no injury" gives
-0.90. Test AUCs were below the cross-validated means, by 0.05 for the selected model and by
-0.08 to 0.11 for the models with more inputs, so those models overfitted a little; 19 of 24
-stayed within two cross-validation SDs. The average predicted risk was right (calibration
-intercept about 0), but the predictions were too spread out (slope 0.53 to 0.67). Firth's
-estimates did not change the all-features AUC (0.660). On the archive file (1,457 records,
-139 injuries) the imbalanced models reached AUC 0.68 to 0.70, but overstated the risk
-(intercept -0.45 to -0.78), as expected under other reporting rules.
+**Choice of the final model.** Before opening the test set we fixed a rule: among the full-set
+penalized models without balancing, take the lowest cross-validated log-loss, and prefer
+Ridge if the differences are below 0.0005. Ridge, Elastic Net and Lasso were tied (0.3002,
+0.3003 and 0.3006), so the final model is Ridge with all 13 columns (AUC 0.705, Brier 0.085,
+calibration slope 0.99). Class weights, SMOTE-NC and ROSE are reported, but not used.
+
+<!-- Test set paragraph and table (step 8): to be written after the single scoring of the 344 test records with the final model. -->
 
 **Interpretation.** The coefficients agree with the EDA and the tests. Vulnerable road users
-(OR 6.0, 2.0 to 17.5) and three or more contact areas (6.6, 3.4 to 12.6) raise the odds of
-a reported injury; parking places (0.11) and heavy vehicles (0.25) lower them; night raises
-them (1.74), but only in this file. Zoox has lower odds (0.29) only with the other features
-fixed, so company acts as a confounder. Ridge, Lasso and Elastic Net give the same signs.
-Of the assumptions, independence, collinearity, influence and overall fit held; linearity
-failed for contact areas and was fixed with bands; separation was handled with Firth's
-correction; the all-features model had too few events per parameter (6.8), which
-penalization fixed in the cross-validation; and calibration on new data held only on
-average.
+(odds ratio 11.1) and records with 2 or more contact areas of the partner (3.5) or of the ADS
+vehicle (3.2) have higher odds of a reported injury; heavy vehicles (0.33), the partner group "other/unknown" (0.10) and parking lots (0.09) have lower odds. Older
+vehicles (1.18 per year) and night (1.43, interval including 1) lean toward injury, and night
+is exploratory because it did not replicate in the archive file. Zoox has lower odds (0.23)
+only with the other features fixed, so company acts as a confounder. Ridge, Lasso and Elastic
+Net give the same signs. Of the assumptions, independence, collinearity, influence, linearity and
+overall fit held; separation was fixed with Firth's correction; and the plain model's
+overconfidence (calibration slope 0.79) was fixed by the penalty. Even so, the model ranks
+records only modestly (AUC 0.70, kappa about 0.1), and balancing cannot improve that.

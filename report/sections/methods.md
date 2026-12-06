@@ -119,16 +119,30 @@ compared by AUC with the corrected resampled t-test [7].
 
 ## Modelling and Evaluation
 
-We fitted binary logistic regression on the training part. We checked linearity of the
-log-odds (Box-Tidwell, the linear term against one dummy per value, a spline for the hour),
-separation (with Firth's correction where needed), collinearity, influence (DFBETAS) and fit
-(Hosmer-Lemeshow, Stukel). Ridge, Lasso and Elastic Net were tuned on log-loss. For the
-imbalance (10% injuries) we compared SMOTE-NC, ROSE and class weights with the imbalanced
-fit. All 24 combinations of six models and four versions ran in the same nested
-cross-validation; penalties, sampling ratio and the classification threshold (Youden's J)
-were chosen in the inner folds, and resampling touched only training folds. Finally we
-refitted every version on the whole training part, fixed its settings, and scored the test
-part once: AUC with DeLong intervals and paired tests, sensitivity and specificity with
-Wilson intervals, kappa and F1 with bootstrap intervals (2,000 samples), McNemar's test for
-balanced against imbalanced labels, and Holm adjustment. As an extra check we scored the
-archive file with the same settings.
+We fitted binary logistic regression on the training part (no machine learning models).
+The fit used Firth's penalized likelihood where a level has almost no injuries (separation),
+and the 5 imputed sets were pooled by Rubin's rules. We checked linearity of the log-odds
+for the one numeric feature (Box-Tidwell, a spline and age bands, by likelihood-ratio
+tests), separation, collinearity (generalized VIF) and influence (Cook's distance and
+leave-one-out DFBETAS). We tested each coefficient (Wald t-test and likelihood-ratio test
+of the column) and the whole model against the intercept-only model, and judged the fit by
+the deviance and Pearson chi-square over covariate patterns (with bootstrap p-values,
+because the cells are small), Hosmer-Lemeshow, Stukel, observed against expected injuries
+in every level with out-of-fold risks, residuals by pattern, McFadden and Nagelkerke
+$R^2$, and the likelihood-ratio test of terms left out. Models were scored by nested
+cross-validation: 5 folds repeated 3 times (seed 411) only score, and every choice is made
+in 5 inner folds of the outer training part; all columns are z-scored, and resampling is
+applied, inside the training part. Each imputed set ran separately and the fold scores
+were averaged. Ridge, Lasso and Elastic Net were tuned on log-loss (penalty on a log grid
+of 25 values, l1 ratio 0.1 to 0.9), with the best value and the one-standard-error value.
+Because 10% of the crashes are injuries, we compared the imbalanced fit with class weights
+(cost-sensitive learning), SMOTE-NC and ROSE for the plain logistic model and for each
+penalty; the inner folds chose the penalty and the sampling ratio by AUC, and the label
+threshold by Youden's J. Scores were AUC, log-loss, Brier score, calibration slope,
+sensitivity, specificity, kappa and F1; models were compared with the corrected resampled
+t-test [7] and labels with McNemar's test, both adjusted by Holm. We fixed a rule for the
+final model before opening the test set (lowest cross-validated log-loss among the
+full-set penalized models without balancing, ties to Ridge). Finally we refit it on the
+whole training part and score the test part once (AUC with DeLong intervals, sensitivity
+and specificity with Wilson intervals, kappa and F1 with bootstrap intervals), and as an
+extra check score the archive file with the same settings.
