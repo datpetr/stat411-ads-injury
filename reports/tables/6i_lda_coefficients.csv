@@ -1,0 +1,14 @@
+column,LDA coefficient (z-scored column)
+partner_group=other/unknown,-0.304
+partner_group=heavy vehicle,-0.301
+road_group=parking lot,-0.24
+company_group=Zoox,-0.178
+partner_group=fixed object/animal,-0.117
+company_group=other,-0.059
+road_group=intersection,0.073
+road_group=other,0.096
+night,0.166
+ads_2plus,0.206
+vehicle_age,0.207
+cp_2plus,0.342
+partner_group=vulnerable road user,0.8

@@ -1,0 +1,16 @@
+method,setting,trustworthiness (k=10),KL divergence,silhouette (injury)
+t-SNE,perplexity 5,0.9534,0.3351,-0.0483
+t-SNE,perplexity 15,0.9595,0.4634,-0.0111
+t-SNE,perplexity 30,0.9666,0.4664,0.0177
+t-SNE,perplexity 50,0.9624,0.4077,0.0238
+UMAP,"n_neighbors 5, min_dist 0.0",0.947,,-0.0164
+UMAP,"n_neighbors 5, min_dist 0.1",0.9533,,-0.0179
+UMAP,"n_neighbors 5, min_dist 0.5",0.9359,,-0.0141
+UMAP,"n_neighbors 15, min_dist 0.0",0.9561,,0.0129
+UMAP,"n_neighbors 15, min_dist 0.1",0.9583,,0.0015
+UMAP,"n_neighbors 15, min_dist 0.5",0.9553,,-0.0101
+UMAP,"n_neighbors 50, min_dist 0.0",0.9579,,0.0396
+UMAP,"n_neighbors 50, min_dist 0.1",0.9583,,0.0528
+UMAP,"n_neighbors 50, min_dist 0.5",0.9572,,0.0696
+PCA (first 2),2 components,0.9081,,0.0378
+FAMD (first 2),2 components,0.9216,,0.0354

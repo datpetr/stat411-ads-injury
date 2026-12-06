@@ -1,6 +1,6 @@
 # Step 6 conclusion: split, features, scaling, filter and wrapper
 
-Status: split, features, scaling, filter and wrapper done (6 December 2026); dimension reduction (PCA, t-SNE, UMAP) run but not yet discussed (`src/step6f_dimension_reduction.py`). Plan: [step_6_plan.md](../planning/step_6_plan.md). Notebook: `notebooks/08_step6_features_selection.ipynb`.
+Status: split, features, scaling, filter and wrapper done (6 December 2026); dimension reduction (PCA, FAMD, LDA, t-SNE, UMAP) done (`src/step6i_dimension_reduction.py`, tables `6i_*`). Plan: [step_6_plan.md](../planning/step_6_plan.md). Notebook: `notebooks/08_step6_features_selection.ipynb`.
 Code: `src/step6a_split_impute.py`, `step6b_features_eda.py`, `step6c_scaling.py`, `step6c2_age_scaling.py`, `step6c3_scaling_plan.py`, `step6d_selection.py`, `step6g_selection_figures.py`, `step6_tools.py`, `feature_tools.py`.
 Tables: `reports/tables/6a_*` to `6g_*`. Figures: `reports/figures/step6_features/`. Data: `data/processed/step6_{train,test}_imputed.csv` (5 sets), `step6_features_{train,test}.csv`, `step6_design_{train,test}.csv`.
 Replaces the 3 December version (data before the gaps and the new EDA).
@@ -24,10 +24,12 @@ Build features from the EDA and step 5, scale them without leakage, and choose t
 | Filter (6d) | chi-square and ANOVA F (Holm): crash partner, partner contact 2+, road group; mutual information above chance adds ADS contact 2+, night, vehicle age; removed: operator (Holm 0.19), movement (0.72), weather (1.0); no near-zero variance column; company fixed |
 | Wrapper (6d) | on the survivors + company: backward AIC keeps all 7, backward BIC keeps partner, company, partner contact 2+, RFECV keeps the 7 (11 columns, AUC 0.707); stability over 5 imputed sets: AIC and RFECV 80 to 100%, BIC 0 to 20% for road, ADS, night, age |
 | Boruta (6h, secondary check) | package `boruta` 0.4.3; random forest depth 5, 100 rounds, alpha 0.05, all 10 candidates, 5 imputed sets: confirmed in all 5 sets: crash partner, road group, partner contact 2+, vehicle age; never confirmed: ADS contact 2+, night, company, operator, movement, weather. Kept although not confirmed: **company** (confounder of the operator effect, 1.33 crude to 1.93 within company; a forest cannot see this role), **ADS contact 2+** (rare flag, 6% of records; replicated in the archive, OR 2.7 and 2.3; AIC and RFECV; rank 3 in set 1), **night** (weakest: AIC and RFECV keep it, BIC and Boruta reject it, no replication; exploratory). Step 7 compares the full set with a set without ADS 2+ and night |
+| Dimension reduction (6i) | refitted inside 15 CV folds on the 13 columns (238 distinct profiles). Parallel analysis keeps 6 PCA and 8 FAMD components (80% rule: 9). CV AUC: logistic on 13 columns 0.695, PCA 0.682, FAMD 0.680, first 2 components 0.61, LDA one axis 0.705 (SD 0.035). t-SNE (perplexity 30, trustworthiness 0.967) and UMAP (0.958) on a Gower distance keep neighbours better than PCA (0.908) but injured crashes form no region (silhouette about 0). Kernel PCA and MDS skipped (student) |
 | Logistic checks | GVIF 1.19; Box-Tidwell p 0.54 (age linear); largest Cook's distance 0.086; 10.9 events per column in the selected set, 6.8 for all candidates |
 
 ## Conclusion
 **Selected set (7 features, 13 columns):** crash partner (4), road group (3), company (2, fixed), ADS contact 2+, partner contact 2+, night, vehicle age (z-scored). Crash partner, company and partner contact 2+ are chosen by all three wrappers; road, ADS contact, night and vehicle age by two of three (BIC is stricter), so they are weaker.
+**Dimension reduction:** no reduction beats the original columns; step 7 uses the 13 columns, plus LDA as one extra input. t-SNE and UMAP are pictures only.
 **Dropped:** sv_movement, weather, operator_present (filter), speed_mph (its features repeat movement); earlier Within ODD and month. Operator stays a confounding check from step 5.
 
 ## Decisions taken as defaults (student: "okay good", 6 Dec; to confirm)

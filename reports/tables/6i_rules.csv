@@ -1,0 +1,6 @@
+method,rule,components
+PCA (z-scored dummies),80% of variance,9
+PCA (z-scored dummies),Kaiser (eigenvalue > 1),6
+PCA (z-scored dummies),parallel analysis,6
+FAMD,80% of variance,9
+FAMD,parallel analysis,8

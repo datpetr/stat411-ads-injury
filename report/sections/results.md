@@ -265,22 +265,29 @@ column (6.8 for all candidates), no collinearity (GVIF 1.19), a linear log-odds 
 present is not a model feature: its effect appears only inside a company and depends on the
 partner, so it stays a confounding check (see the confirmatory analysis).
 
-**Dimension reduction.** The first two principal components explain only 12% and 10% of the
-variance. Parallel analysis keeps 8 components (60%); the 80% rule would need 13 of 20. PC1
-contrasts vehicle crashes on the street with many contact areas against parking and object
-crashes. Other reductions did no better on the same folds: FAMD 0.727 (9 dimensions), kernel
-PCA 0.741 (20 components) and LDA 0.730 (corrected p = 0.35, 0.71, 0.15). LDA reached this
-with a single axis, built mainly from vulnerable road user, contact areas, parking and night;
-its assumptions fail (Box's M p < 0.001), so we read it only as a projection. The best settings were perplexity 30 for t-SNE and 15 neighbours with minimum
-distance 0.1 for UMAP. Both keep local neighbourhoods far better than two principal components
-(trustworthiness 0.996 and 0.994 against 0.860). In all three maps (\fref{fig:dr}), injuries do
-not form their own region (silhouette at most 0.18). The groups are crash-partner groups of
-near-identical crashes (815 distinct profiles in 1,372 records), and the vulnerable-road-user
-group holds many of the injuries. We use the principal components as one model input set. We
-do not use t-SNE or UMAP coordinates: t-SNE cannot place new records, and in both methods the
-cluster positions change with the random seed (Procrustes disparity 0.65 to 0.81).
+**Dimension reduction.** We reduced the 13 selected columns, refitting inside each of 15
+cross-validation folds. The first two principal components explain 15% and 12% of the
+variance; parallel analysis keeps 6 components (the 80% rule would keep 9). PC1 mostly
+measures contact areas of both vehicles and Zoox, which occur together, not injury. FAMD (PCA
+for mixed data) keeps 8 dimensions. Neither helps prediction: cross-validated AUC is 0.68 for
+both, against 0.695 for logistic regression on all 13 columns, and 0.61 for the first two
+components. LDA, one supervised axis, gives 0.705 (SD 0.035), the same as the plain model; it
+is built mainly from vulnerable road user and partner contact 2+. t-SNE and UMAP on a Gower
+distance keep local neighbourhoods better than two components (trustworthiness 0.97 for
+t-SNE with perplexity 30, 0.96 for UMAP, against 0.91 for PCA), but in the maps
+(\fref{fig:dr}) injured crashes do not form their own region (silhouette about 0). The 1,372
+records hold only 238 distinct profiles, so the maps show clumps of identical crashes, and
+distances between clumps carry no meaning. We therefore use the original columns in the models,
+LDA as one extra input, and the maps only as pictures. Kernel PCA and MDS were not run, because
+no linear reduction beat the original columns.
 
-![Training records in PCA (first two components), UMAP and t-SNE maps with the tuned settings; left: injury (red), right: crash partner (VRU: vulnerable road user).](figures/16_comparison_column.pdf){#fig:dr width=100%}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/r_dimred.png}
+\caption{t-SNE of the training records on the Gower distance for four perplexities. One dot
+is one distinct profile; its size is the number of records and its colour the share injured.}
+\label{fig:dr}
+\end{figure*}
 
 ## Models and Evaluation
 

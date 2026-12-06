@@ -109,14 +109,13 @@ as a confounder. As a secondary check we ran Boruta [10], which adds a shuffled
 "shadow" copy of every column, fits a random forest (depth 5, balanced class weights) and
 confirms a column only if it beats the best shadow in more of 100 rounds than chance allows
 (alpha 0.05); we ran it on all candidates in the 5 imputed sets. It did not change the
-selection, but we state where it disagrees. To measure this honestly we used nested cross-validation: 5 outer folds repeated 3 times only
-score, and the whole selection, the Lasso penalty and the number of principal components are
-redone inside each outer training part. Models were compared by AUC with the corrected
-resampled t-test [7]. For PCA we chose the number of components by parallel analysis, and we
-compared it with FAMD (PCA for mixed data), LDA (one supervised axis) and kernel PCA (RBF,
-tuned in the inner loop) on the same folds. We
-tuned t-SNE (perplexity) and UMAP (neighbours, minimum distance) by trustworthiness, the
-share of near neighbours that a map keeps.
+selection, but we state where it disagrees. For dimension reduction we used PCA on the
+z-scored columns and FAMD (PCA for mixed data), with the number of components chosen by
+parallel analysis, and LDA (one supervised axis). Each was refitted inside every training fold
+(5 folds repeated 3 times) and judged by the cross-validated AUC of a logistic model on its
+components. t-SNE and UMAP, on a Gower distance, serve only as pictures; we tuned perplexity
+and neighbours by trustworthiness, the share of near neighbours that a map keeps. Models are
+compared by AUC with the corrected resampled t-test [7].
 
 ## Modelling and Evaluation
 

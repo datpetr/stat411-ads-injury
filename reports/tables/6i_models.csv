@@ -1,0 +1,7 @@
+model input,"CV AUC (training, 15 folds)",SD,components kept (mean over folds)
+logistic on all 13 columns,0.6953,0.0377,
+PCA (parallel analysis),0.6821,0.0497,5.9333
+"PCA, first 2",0.609,0.0366,2.0
+FAMD (parallel analysis),0.6802,0.0444,7.4
+"FAMD, first 2",0.6079,0.0428,2.0
+LDA (one axis),0.7054,0.0348,1.0
