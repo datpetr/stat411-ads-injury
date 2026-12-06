@@ -1,6 +1,6 @@
-# Step 7 conclusion: statistical models (in progress: 7.1 to 7.3 done)
+# Step 7 conclusion: statistical models (in progress: 7.1 to 7.4 done)
 
-Status: setup, base logistic regression and its assumption and fit checks done (6 December 2026); penalised models (7.4), balancing (7.5, 7.6) and the final comparison (7.7) to do. Plan: [step_7_plan.md](../planning/step_7_plan.md). Notebook: `notebooks/09_step7_models.ipynb`.
+Status: setup, base logistic regression, its assumption and fit checks and the penalised models done (6 December 2026); balancing (7.5, 7.6) and the final comparison (7.7) to do. Plan: [step_7_plan.md](../planning/step_7_plan.md). Notebook: `notebooks/09_step7_models.ipynb`.
 Code: `src/step7_tools.py`, `step7a_setup.py`, `step7b_logistic.py`, `step7b2_assumptions.py`, `step7b3_tests.py`, `step7b4_fit_check.py`. Tables: `reports/tables/7a_*`, `7b_*`. Figures: `reports/figures/step7_models/`.
 Replaces the 3 December version (old features, old scripts `18` to `22`).
 
@@ -26,6 +26,7 @@ Fit binary logistic regression on the 7 selected features with its assumptions c
 | Whole model | LR vs intercept-only 145.1 on 13 df (p < 0.001); joint Wald 89.6; McFadden R2 0.13, Nagelkerke 0.17; AIC 822, BIC 895 |
 | Goodness of fit | deviance 171.3 on 224 df (bootstrap p 0.38), Pearson 191.7 (0.45), Hosmer-Lemeshow p 0.72, Stukel p 0.37; none rejects (238 patterns, many small cells, so bootstrap p-values are used; power is low with 142 events) |
 | Fit by level | observed against expected injuries (out of fold) within 1 SE in all 23 levels; total predicted 146.5 against 142 observed (+3%, Firth bias); 12 of 238 patterns have \|Pearson residual\| above 2 (5%, chance level); in-sample AUC 0.73, out of fold 0.70 |
+| 7.4 Penalised models (`step7c_penalized.py`) | nested CV (15 outer folds, inner 5-fold on log-loss, 25 values of C, Elastic Net l1 ratio 0.1 to 0.9, columns z-scored inside the training part, 5 imputed sets run separately and averaged). AUC 0.703 to 0.707 for Ridge, Lasso, Elastic Net on Full and on All candidates against 0.703 and 0.704 unpenalised: no difference (Holm p 1.0, raw p 0.48 to 0.94). Log-loss 0.306 to 0.300 (Full), 0.309 to 0.301 (All), raw p 0.24 to 0.30. **Calibration slope 0.78 and 0.71 unpenalised, 0.95 to 1.02 penalised.** One-SE rule over-shrinks (slope 1.2 to 1.6, Lasso AUC 0.69 to 0.70); best rule used. Lasso keeps 12.3 of 13 Full columns (each in at least 75% of runs); All candidates adds nothing (weather, movement, operator kept in 43% to 99% of runs, small coefficients); Elastic Net picks l1 ratio 0.1 (like Ridge); 1.3% of runs at the edge of the C grid. Backing/parking (0 injuries in 29) has a coefficient that does not level off in the plain fit; the penalty keeps it finite |
 | Terms left out | added to Full: movement p 0.034, operator 0.012, log speed 0.022, weather 0.060 (medians over 5 sets); after Holm over 10 terms none significant (0.12 to 0.42); interactions not significant |
 
 Odds ratios (Firth, Full, pooled): vulnerable road user 11.1 (4.8 to 25.6), partner contact 2+ 3.5, ADS contact 2+ 3.2, heavy vehicle 0.33, other/unknown partner 0.10, Zoox 0.23 (crude 1.16: within the same partner and road type), night 1.43, vehicle age 1.18 per year.

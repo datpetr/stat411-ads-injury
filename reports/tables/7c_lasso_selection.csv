@@ -1,0 +1,35 @@
+input,column,share of runs with nonzero coefficient
+Full,partner_group=fixed object/animal,0.84
+Full,partner_group=heavy vehicle,1.0
+Full,partner_group=other/unknown,1.0
+Full,partner_group=vulnerable road user,1.0
+Full,road_group=intersection,0.747
+Full,road_group=other,0.947
+Full,road_group=parking lot,1.0
+Full,company_group=Zoox,1.0
+Full,company_group=other,0.787
+Full,ads_2plus,1.0
+Full,cp_2plus,1.0
+Full,night,1.0
+Full,vehicle_age,1.0
+All candidates,partner_group=fixed object/animal,0.827
+All candidates,partner_group=heavy vehicle,1.0
+All candidates,partner_group=other/unknown,1.0
+All candidates,partner_group=vulnerable road user,1.0
+All candidates,road_group=intersection,0.507
+All candidates,road_group=other,0.907
+All candidates,road_group=parking lot,1.0
+All candidates,company_group=Zoox,1.0
+All candidates,company_group=other,0.893
+All candidates,weather_group=other,0.493
+All candidates,weather_group=partly cloudy,0.747
+All candidates,movement_group=backing/parking,0.96
+All candidates,movement_group=lane change/merge,0.987
+All candidates,movement_group=other,0.68
+All candidates,movement_group=straight,0.547
+All candidates,movement_group=turning,0.427
+All candidates,operator_present,0.88
+All candidates,ads_2plus,1.0
+All candidates,cp_2plus,1.0
+All candidates,night,0.973
+All candidates,vehicle_age,1.0

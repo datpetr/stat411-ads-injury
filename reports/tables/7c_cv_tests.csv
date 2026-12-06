@@ -1,0 +1,25 @@
+input,model,rule,metric,mean difference (penalised - none),corrected t,p,Holm p (per input and metric)
+Full,Elastic Net,best,AUC,0.0014,0.4096,0.6883,1.0
+Full,Elastic Net,best,log-loss,-0.0058,-1.08,0.2984,1.0
+Full,Elastic Net,one SE,AUC,-0.0021,-0.2203,0.8289,1.0
+Full,Elastic Net,one SE,log-loss,-0.001,-0.1441,0.8875,1.0
+Full,Lasso,best,AUC,0.0007,0.1858,0.8552,1.0
+Full,Lasso,best,log-loss,-0.0055,-1.0796,0.2986,1.0
+Full,Lasso,one SE,AUC,-0.006,-0.6406,0.5322,1.0
+Full,Lasso,one SE,log-loss,-0.0013,-0.1813,0.8587,1.0
+Full,Ridge,best,AUC,0.0023,0.7197,0.4835,1.0
+Full,Ridge,best,log-loss,-0.006,-1.1458,0.2711,1.0
+Full,Ridge,one SE,AUC,0.0043,0.3235,0.7511,1.0
+Full,Ridge,one SE,log-loss,-0.0013,-0.183,0.8574,1.0
+All candidates,Elastic Net,best,AUC,0.0005,0.0734,0.9426,1.0
+All candidates,Elastic Net,best,log-loss,-0.0079,-1.1985,0.2506,1.0
+All candidates,Elastic Net,one SE,AUC,-0.0081,-0.6382,0.5336,1.0
+All candidates,Elastic Net,one SE,log-loss,-0.0031,-0.3675,0.7188,1.0
+All candidates,Lasso,best,AUC,-0.001,-0.13,0.8984,1.0
+All candidates,Lasso,best,log-loss,-0.0078,-1.2394,0.2356,1.0
+All candidates,Lasso,one SE,AUC,-0.0131,-0.9739,0.3466,1.0
+All candidates,Lasso,one SE,log-loss,-0.0028,-0.3334,0.7437,1.0
+All candidates,Ridge,best,AUC,0.0022,0.3415,0.7378,1.0
+All candidates,Ridge,best,log-loss,-0.0081,-1.2202,0.2425,1.0
+All candidates,Ridge,one SE,AUC,0.0041,0.302,0.7671,1.0
+All candidates,Ridge,one SE,log-loss,-0.0027,-0.3287,0.7473,1.0

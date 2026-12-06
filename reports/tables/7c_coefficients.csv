@@ -1,0 +1,103 @@
+input,model,C,l1 ratio,column,coefficient (z-scored column)
+Full,Ridge,0.1155,0.0,partner_group=fixed object/animal,-0.104
+Full,Ridge,0.1155,0.0,partner_group=heavy vehicle,-0.3526
+Full,Ridge,0.1155,0.0,partner_group=other/unknown,-0.4717
+Full,Ridge,0.1155,0.0,partner_group=vulnerable road user,0.3718
+Full,Ridge,0.1155,0.0,road_group=intersection,0.05
+Full,Ridge,0.1155,0.0,road_group=other,0.127
+Full,Ridge,0.1155,0.0,road_group=parking lot,-0.4806
+Full,Ridge,0.1155,0.0,company_group=Zoox,-0.2821
+Full,Ridge,0.1155,0.0,company_group=other,-0.0681
+Full,Ridge,0.1155,0.0,ads_2plus,0.231
+Full,Ridge,0.1155,0.0,cp_2plus,0.222
+Full,Ridge,0.1155,0.0,night,0.1347
+Full,Ridge,0.1155,0.0,vehicle_age,0.1624
+Full,Lasso,0.4217,1.0,partner_group=fixed object/animal,-0.0738
+Full,Lasso,0.4217,1.0,partner_group=heavy vehicle,-0.3666
+Full,Lasso,0.4217,1.0,partner_group=other/unknown,-0.5143
+Full,Lasso,0.4217,1.0,partner_group=vulnerable road user,0.3762
+Full,Lasso,0.4217,1.0,road_group=intersection,0.0291
+Full,Lasso,0.4217,1.0,road_group=other,0.1135
+Full,Lasso,0.4217,1.0,road_group=parking lot,-0.5787
+Full,Lasso,0.4217,1.0,company_group=Zoox,-0.2817
+Full,Lasso,0.4217,1.0,company_group=other,-0.0499
+Full,Lasso,0.4217,1.0,ads_2plus,0.2323
+Full,Lasso,0.4217,1.0,cp_2plus,0.2224
+Full,Lasso,0.4217,1.0,night,0.1272
+Full,Lasso,0.4217,1.0,vehicle_age,0.1575
+Full,Elastic Net,0.1778,0.1,partner_group=fixed object/animal,-0.0983
+Full,Elastic Net,0.1778,0.1,partner_group=heavy vehicle,-0.3649
+Full,Elastic Net,0.1778,0.1,partner_group=other/unknown,-0.5015
+Full,Elastic Net,0.1778,0.1,partner_group=vulnerable road user,0.3754
+Full,Elastic Net,0.1778,0.1,road_group=intersection,0.0449
+Full,Elastic Net,0.1778,0.1,road_group=other,0.1274
+Full,Elastic Net,0.1778,0.1,road_group=parking lot,-0.5247
+Full,Elastic Net,0.1778,0.1,company_group=Zoox,-0.2924
+Full,Elastic Net,0.1778,0.1,company_group=other,-0.0651
+Full,Elastic Net,0.1778,0.1,ads_2plus,0.238
+Full,Elastic Net,0.1778,0.1,cp_2plus,0.2247
+Full,Elastic Net,0.1778,0.1,night,0.1345
+Full,Elastic Net,0.1778,0.1,vehicle_age,0.1633
+All candidates,Ridge,0.0487,0.0,partner_group=fixed object/animal,-0.1118
+All candidates,Ridge,0.0487,0.0,partner_group=heavy vehicle,-0.2873
+All candidates,Ridge,0.0487,0.0,partner_group=other/unknown,-0.3808
+All candidates,Ridge,0.0487,0.0,partner_group=vulnerable road user,0.3494
+All candidates,Ridge,0.0487,0.0,road_group=intersection,0.0381
+All candidates,Ridge,0.0487,0.0,road_group=other,0.0787
+All candidates,Ridge,0.0487,0.0,road_group=parking lot,-0.3429
+All candidates,Ridge,0.0487,0.0,company_group=Zoox,-0.2392
+All candidates,Ridge,0.0487,0.0,company_group=other,-0.1559
+All candidates,Ridge,0.0487,0.0,weather_group=other,0.0224
+All candidates,Ridge,0.0487,0.0,weather_group=partly cloudy,-0.0206
+All candidates,Ridge,0.0487,0.0,movement_group=backing/parking,-0.2119
+All candidates,Ridge,0.0487,0.0,movement_group=lane change/merge,-0.1139
+All candidates,Ridge,0.0487,0.0,movement_group=other,0.0364
+All candidates,Ridge,0.0487,0.0,movement_group=straight,0.0445
+All candidates,Ridge,0.0487,0.0,movement_group=turning,-0.027
+All candidates,Ridge,0.0487,0.0,operator_present,0.1506
+All candidates,Ridge,0.0487,0.0,ads_2plus,0.1876
+All candidates,Ridge,0.0487,0.0,cp_2plus,0.2098
+All candidates,Ridge,0.0487,0.0,night,0.1219
+All candidates,Ridge,0.0487,0.0,vehicle_age,0.114
+All candidates,Lasso,0.2738,1.0,partner_group=fixed object/animal,-0.0719
+All candidates,Lasso,0.2738,1.0,partner_group=heavy vehicle,-0.3342
+All candidates,Lasso,0.2738,1.0,partner_group=other/unknown,-0.4755
+All candidates,Lasso,0.2738,1.0,partner_group=vulnerable road user,0.3637
+All candidates,Lasso,0.2738,1.0,road_group=intersection,0.0
+All candidates,Lasso,0.2738,1.0,road_group=other,0.0694
+All candidates,Lasso,0.2738,1.0,road_group=parking lot,-0.4824
+All candidates,Lasso,0.2738,1.0,company_group=Zoox,-0.2746
+All candidates,Lasso,0.2738,1.0,company_group=other,-0.1515
+All candidates,Lasso,0.2738,1.0,weather_group=other,0.0
+All candidates,Lasso,0.2738,1.0,weather_group=partly cloudy,0.0
+All candidates,Lasso,0.2738,1.0,movement_group=backing/parking,-0.2377
+All candidates,Lasso,0.2738,1.0,movement_group=lane change/merge,-0.1038
+All candidates,Lasso,0.2738,1.0,movement_group=other,0.0097
+All candidates,Lasso,0.2738,1.0,movement_group=straight,0.0216
+All candidates,Lasso,0.2738,1.0,movement_group=turning,0.0
+All candidates,Lasso,0.2738,1.0,operator_present,0.152
+All candidates,Lasso,0.2738,1.0,ads_2plus,0.2126
+All candidates,Lasso,0.2738,1.0,cp_2plus,0.2183
+All candidates,Lasso,0.2738,1.0,night,0.1117
+All candidates,Lasso,0.2738,1.0,vehicle_age,0.1093
+All candidates,Elastic Net,0.1155,0.1,partner_group=fixed object/animal,-0.1124
+All candidates,Elastic Net,0.1155,0.1,partner_group=heavy vehicle,-0.3311
+All candidates,Elastic Net,0.1155,0.1,partner_group=other/unknown,-0.4713
+All candidates,Elastic Net,0.1155,0.1,partner_group=vulnerable road user,0.3626
+All candidates,Elastic Net,0.1155,0.1,road_group=intersection,0.0243
+All candidates,Elastic Net,0.1155,0.1,road_group=other,0.0853
+All candidates,Elastic Net,0.1155,0.1,road_group=parking lot,-0.4348
+All candidates,Elastic Net,0.1155,0.1,company_group=Zoox,-0.2939
+All candidates,Elastic Net,0.1155,0.1,company_group=other,-0.1876
+All candidates,Elastic Net,0.1155,0.1,weather_group=other,0.0242
+All candidates,Elastic Net,0.1155,0.1,weather_group=partly cloudy,-0.0134
+All candidates,Elastic Net,0.1155,0.1,movement_group=backing/parking,-0.2717
+All candidates,Elastic Net,0.1155,0.1,movement_group=lane change/merge,-0.1234
+All candidates,Elastic Net,0.1155,0.1,movement_group=other,0.027
+All candidates,Elastic Net,0.1155,0.1,movement_group=straight,0.0427
+All candidates,Elastic Net,0.1155,0.1,movement_group=turning,-0.0141
+All candidates,Elastic Net,0.1155,0.1,operator_present,0.1798
+All candidates,Elastic Net,0.1155,0.1,ads_2plus,0.2202
+All candidates,Elastic Net,0.1155,0.1,cp_2plus,0.2235
+All candidates,Elastic Net,0.1155,0.1,night,0.126
+All candidates,Elastic Net,0.1155,0.1,vehicle_age,0.1118
