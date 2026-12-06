@@ -142,7 +142,15 @@ threshold by Youden's J. Scores were AUC, log-loss, Brier score, calibration slo
 sensitivity, specificity, kappa and F1; models were compared with the corrected resampled
 t-test [7] and labels with McNemar's test, both adjusted by Holm. We fixed a rule for the
 final model before opening the test set (lowest cross-validated log-loss among the
-full-set penalized models without balancing, ties to Ridge). Finally we refit it on the
-whole training part and score the test part once (AUC with DeLong intervals, sensitivity
-and specificity with Wilson intervals, kappa and F1 with bootstrap intervals), and as an
-extra check score the archive file with the same settings.
+full-set penalized models without balancing, ties to Ridge). To cover all features,
+selected features and reduced dimensions, logistic models on all candidates, on the
+selected columns and on the PCA and FAMD components were scored in the same folds; the best
+plain logistic model is the one with the lowest cross-validated log-loss (the fewest columns
+when AUCs are within one standard deviation). Finally we refit the models on the whole
+training part, fix every setting, and score the test part once, with the final model
+compared with the others and not replaced by them. Metrics are AUC (DeLong intervals),
+sensitivity and specificity (Wilson intervals), kappa, F1, balanced accuracy and Brier score
+(bootstrap intervals); AUCs are compared by the paired DeLong test and labels by McNemar's
+test, both adjusted by Holm. We then read each coefficient against the exploratory and
+confirmatory results and list which assumptions held. As an extra check we score the
+archive file with the same settings.

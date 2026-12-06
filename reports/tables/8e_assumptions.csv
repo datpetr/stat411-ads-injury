@@ -1,0 +1,13 @@
+assumption,result,evidence,what we did
+Independence of records,partly failed,Durbin-Watson 1.93; runs test p 0.013 (Waymo 0.002); injury share drifts 12.5% to 7.5% to 12.9% over time,Limitation; clustered errors as a check (step 5); intervals may be too narrow
+Linearity of the log-odds (vehicle age),held,Box-Tidwell p 0.54; spline p 0.84; age bands p 0.81,None needed
+No separation,failed,parking lot 1 injury in 125 records; plain fit diverges in 2 of 5 imputed sets,"Firth penalised likelihood (OR 0.09, interval 0.01 to 1.27); Ridge keeps it finite"
+No collinearity,held,GVIF^(1/(2 df)) at most 1.19,None needed
+No influential records,held with a note,largest Cook's distance 0.05; 4 injured records with DFBETAS above 0.5 move small cells,Direction of every effect holds without them
+Model fit,held,deviance bootstrap p 0.38; Pearson 0.45; Hosmer-Lemeshow 0.72; Stukel 0.37; observed matches expected in all 23 levels,Power is low with 142 events
+Enough events per column,borderline,10.9 injuries per column (Full); 6.8 for all candidates,Penalised models for the larger set
+Calibration,failed for plain fit,"slope 0.79 plain, 0.99 Ridge (CV); 0.67 on the test set",Ridge; test risks still somewhat overconfident
+No data leakage,held,9 checks in code passed; imputation without the outcome; test set read once,None needed
+Missing at random,held as far as testable,"Little's MCAR test rejected (p < 0.001), cause: partner contact areas; 13 delta-adjustment scenarios change no conclusion",MICE under MAR; MNAR cannot be tested
+Test assumptions (step 5),held after a check,normality rejected in every group; CLT by simulation: 5.2% to 5.4% rejections under H0; unequal variances,Welch t-test and Welch ANOVA; resampling cross-checks
+Test set representative,held,"stratified split: 10.3% injured in training, 10.5% in test",None needed

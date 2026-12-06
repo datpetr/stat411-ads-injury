@@ -381,7 +381,37 @@ Ridge if the differences are below 0.0005. Ridge, Elastic Net and Lasso were tie
 0.3003 and 0.3006), so the final model is Ridge with all 13 columns (AUC 0.705, Brier 0.085,
 calibration slope 0.99). Class weights, SMOTE-NC and ROSE are reported, but not used.
 
-<!-- Test set paragraph and table (step 8): to be written after the single scoring of the 344 test records with the final model. -->
+**Test set.** We fixed every setting on the training records, then scored the 344 test
+records (36 injuries) once (\tref{tbl:test}). The final model reached an AUC of 0.66 (95%
+interval 0.56 to 0.75), a sensitivity of 0.50 (0.35 to 0.65) and a specificity of 0.72 (0.67
+to 0.77), kappa 0.12, F1 0.26 and a calibration slope of 0.67. This is 1.4 standard deviations
+below the cross-validated AUC of 0.705, but the interval contains it, and with 36 injuries a
+gap of this size is likely by chance. No other model differed from the final one (paired
+DeLong test, Holm p = 1.0): plain logistic regression, Lasso and Elastic Net on the selected
+features all had an AUC of 0.66, models on all candidate features 0.67 to 0.68, and models on
+PCA and FAMD components 0.62 to 0.64. The models on all candidates call about 70% of
+records injured (sensitivity 0.86, specificity 0.32), so their small AUC gain is not useful.
+The three balanced versions of Ridge kept the same AUC (0.66) and only moved the labels
+(McNemar, Holm p < 0.001): SMOTE-NC toward sensitivity, class weights and ROSE toward
+specificity, with a Brier score of 0.10 to 0.23 against 0.091. As a check we scored the
+archive file (1,299 complete records, 134 injuries) without refitting: the final model gave an
+AUC of 0.71 (0.66 to 0.76), as in cross-validation, so the lower test value is probably a small-sample dip. The
+calibration slope was 0.65 there as well, so the predicted risks remain too extreme on new data.
+
+| Model | AUC (95% interval) | Sens. | Spec. | $\kappa$ | F1 | Brier | Archive AUC |
+|:------|----:|----:|----:|----:|----:|----:|----:|
+| Ridge, selected features (final) | 0.66 (0.56 to 0.75) | 0.50 | 0.72 | 0.12 | 0.26 | 0.091 | 0.71 |
+| Logistic, selected features | 0.66 (0.56 to 0.75) | 0.50 | 0.73 | 0.13 | 0.26 | 0.091 | 0.70 |
+| Lasso, selected features | 0.66 (0.57 to 0.76) | 0.50 | 0.76 | 0.15 | 0.28 | 0.091 | 0.71 |
+| Elastic Net, selected features | 0.66 (0.57 to 0.76) | 0.50 | 0.73 | 0.13 | 0.26 | 0.091 | 0.71 |
+| Logistic, all candidates | 0.67 (0.57 to 0.77) | 0.86 | 0.32 | 0.05 | 0.23 | 0.091 | 0.69 |
+| Logistic, PCA components | 0.62 (0.53 to 0.72) | 0.53 | 0.63 | 0.07 | 0.22 | 0.093 | 0.73 |
+| Logistic, FAMD components | 0.64 (0.54 to 0.74) | 0.86 | 0.32 | 0.05 | 0.22 | 0.093 | 0.72 |
+| Ridge, class weights | 0.66 (0.56 to 0.75) | 0.42 | 0.81 | 0.15 | 0.27 | 0.225 | 0.71 |
+| Ridge, SMOTE-NC | 0.66 (0.56 to 0.76) | 0.81 | 0.39 | 0.06 | 0.23 | 0.103 | 0.71 |
+| Ridge, ROSE | 0.66 (0.56 to 0.75) | 0.42 | 0.79 | 0.14 | 0.26 | 0.105 | 0.71 |
+
+: Scores on the 344 test records (36 injuries); labels use the threshold set on the training records; AUC interval by DeLong; "Archive AUC": same models, no refitting, on 1,299 records of the archive file {#tbl:test .wide}
 
 **Interpretation.** The coefficients agree with the EDA and the tests. Vulnerable road users
 (odds ratio 11.1) and records with 2 or more contact areas of the partner (3.5) or of the ADS
@@ -392,4 +422,5 @@ only with the other features fixed, so company acts as a confounder. Ridge, Lass
 Net give the same signs. Of the assumptions, independence, collinearity, influence, linearity and
 overall fit held; separation was fixed with Firth's correction; and the plain model's
 overconfidence (calibration slope 0.79) was fixed by the penalty. Even so, the model ranks
-records only modestly (AUC 0.70, kappa about 0.1), and balancing cannot improve that.
+records only modestly (AUC 0.66 on the test set, 0.70 in cross-validation and on the archive file; kappa about 0.1), and
+balancing and dimension reduction cannot improve that.

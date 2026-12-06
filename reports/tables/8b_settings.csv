@@ -1,0 +1,76 @@
+model,input,reduction,version,imputed set,C,l1 ratio,sampling ratio,components,threshold (this set),threshold (pooled)
+"Logistic, Full",Full,none,Imbalanced,1,inf,0.0,,,0.11285,0.11365
+"Logistic, Full",Full,none,Imbalanced,2,inf,0.0,,,0.11737,0.11365
+"Logistic, Full",Full,none,Imbalanced,3,inf,0.0,,,0.11501,0.11365
+"Logistic, Full",Full,none,Imbalanced,4,inf,0.0,,,0.11783,0.11365
+"Logistic, Full",Full,none,Imbalanced,5,inf,0.0,,,0.07304,0.11365
+"Logistic, All candidates",All candidates,none,Imbalanced,1,inf,0.0,,,0.06395,0.07204
+"Logistic, All candidates",All candidates,none,Imbalanced,2,inf,0.0,,,0.07542,0.07204
+"Logistic, All candidates",All candidates,none,Imbalanced,3,inf,0.0,,,0.12794,0.07204
+"Logistic, All candidates",All candidates,none,Imbalanced,4,inf,0.0,,,0.12133,0.07204
+"Logistic, All candidates",All candidates,none,Imbalanced,5,inf,0.0,,,0.08397,0.07204
+"Logistic, PCA",Full,PCA,Imbalanced,1,inf,0.0,,6.0,0.09455,0.09862
+"Logistic, PCA",Full,PCA,Imbalanced,2,inf,0.0,,6.0,0.09601,0.09862
+"Logistic, PCA",Full,PCA,Imbalanced,3,inf,0.0,,6.0,0.09238,0.09862
+"Logistic, PCA",Full,PCA,Imbalanced,4,inf,0.0,,6.0,0.07638,0.09862
+"Logistic, PCA",Full,PCA,Imbalanced,5,inf,0.0,,6.0,0.09613,0.09862
+"Logistic, FAMD",Full,FAMD,Imbalanced,1,inf,0.0,,8.0,0.10118,0.07665
+"Logistic, FAMD",Full,FAMD,Imbalanced,2,inf,0.0,,8.0,0.07627,0.07665
+"Logistic, FAMD",Full,FAMD,Imbalanced,3,inf,0.0,,8.0,0.07553,0.07665
+"Logistic, FAMD",Full,FAMD,Imbalanced,4,inf,0.0,,8.0,0.10503,0.07665
+"Logistic, FAMD",Full,FAMD,Imbalanced,5,inf,0.0,,7.0,0.08332,0.07665
+"Ridge, PCA",Full,PCA,Imbalanced,1,0.0487,0.0,,6.0,0.11393,0.09927
+"Ridge, PCA",Full,PCA,Imbalanced,2,0.0487,0.0,,6.0,0.09472,0.09927
+"Ridge, PCA",Full,PCA,Imbalanced,3,0.0487,0.0,,6.0,0.08075,0.09927
+"Ridge, PCA",Full,PCA,Imbalanced,4,0.03162,0.0,,6.0,0.0877,0.09927
+"Ridge, PCA",Full,PCA,Imbalanced,5,0.03162,0.0,,6.0,0.10861,0.09927
+"Ridge, FAMD",Full,FAMD,Imbalanced,1,0.03162,0.0,,8.0,0.10113,0.1101
+"Ridge, FAMD",Full,FAMD,Imbalanced,2,0.0487,0.0,,8.0,0.07905,0.1101
+"Ridge, FAMD",Full,FAMD,Imbalanced,3,0.0487,0.0,,8.0,0.09911,0.1101
+"Ridge, FAMD",Full,FAMD,Imbalanced,4,0.0487,0.0,,8.0,0.1156,0.1101
+"Ridge, FAMD",Full,FAMD,Imbalanced,5,0.0487,0.0,,7.0,0.10599,0.1101
+"Ridge, Full",Full,none,Imbalanced,1,0.11548,0.0,,,0.11768,0.11209
+"Ridge, Full",Full,none,Imbalanced,2,0.27384,0.0,,,0.11371,0.11209
+"Ridge, Full",Full,none,Imbalanced,3,0.17783,0.0,,,0.1155,0.11209
+"Ridge, Full",Full,none,Imbalanced,4,0.4217,0.0,,,0.11727,0.11209
+"Ridge, Full",Full,none,Imbalanced,5,0.11548,0.0,,,0.07621,0.11209
+"Lasso, Full",Full,none,Imbalanced,1,0.4217,1.0,,,0.11622,0.11412
+"Lasso, Full",Full,none,Imbalanced,2,1.0,1.0,,,0.12299,0.11412
+"Lasso, Full",Full,none,Imbalanced,3,0.4217,1.0,,,0.1179,0.11412
+"Lasso, Full",Full,none,Imbalanced,4,1.0,1.0,,,0.11804,0.11412
+"Lasso, Full",Full,none,Imbalanced,5,0.4217,1.0,,,0.08684,0.11412
+"Elastic Net, Full",Full,none,Imbalanced,1,0.11548,0.1,,,0.11695,0.11281
+"Elastic Net, Full",Full,none,Imbalanced,2,1.0,0.9,,,0.12389,0.11281
+"Elastic Net, Full",Full,none,Imbalanced,3,0.17783,0.1,,,0.11351,0.11281
+"Elastic Net, Full",Full,none,Imbalanced,4,1.0,0.9,,,0.118,0.11281
+"Elastic Net, Full",Full,none,Imbalanced,5,0.11548,0.1,,,0.07707,0.11281
+"Ridge, All candidates",All candidates,none,Imbalanced,1,0.07499,0.0,,,0.06652,0.07289
+"Ridge, All candidates",All candidates,none,Imbalanced,2,0.07499,0.0,,,0.07714,0.07289
+"Ridge, All candidates",All candidates,none,Imbalanced,3,0.07499,0.0,,,0.12764,0.07289
+"Ridge, All candidates",All candidates,none,Imbalanced,4,0.17783,0.0,,,0.11947,0.07289
+"Ridge, All candidates",All candidates,none,Imbalanced,5,0.07499,0.0,,,0.0826,0.07289
+"Lasso, All candidates",All candidates,none,Imbalanced,1,0.27384,1.0,,,0.08928,0.08288
+"Lasso, All candidates",All candidates,none,Imbalanced,2,0.4217,1.0,,,0.08473,0.08288
+"Lasso, All candidates",All candidates,none,Imbalanced,3,0.27384,1.0,,,0.12528,0.08288
+"Lasso, All candidates",All candidates,none,Imbalanced,4,0.4217,1.0,,,0.12071,0.08288
+"Lasso, All candidates",All candidates,none,Imbalanced,5,0.27384,1.0,,,0.09172,0.08288
+"Elastic Net, All candidates",All candidates,none,Imbalanced,1,0.11548,0.25,,,0.06994,0.08146
+"Elastic Net, All candidates",All candidates,none,Imbalanced,2,0.27384,0.75,,,0.06288,0.08146
+"Elastic Net, All candidates",All candidates,none,Imbalanced,3,0.27384,0.9,,,0.1259,0.08146
+"Elastic Net, All candidates",All candidates,none,Imbalanced,4,0.4217,0.9,,,0.12099,0.08146
+"Elastic Net, All candidates",All candidates,none,Imbalanced,5,0.17783,0.5,,,0.09297,0.08146
+"Ridge, Full, Class weights",Full,none,Class weights,1,0.11548,0.0,,,0.54825,0.55236
+"Ridge, Full, Class weights",Full,none,Class weights,2,0.27384,0.0,,,0.53901,0.55236
+"Ridge, Full, Class weights",Full,none,Class weights,3,0.17783,0.0,,,0.53028,0.55236
+"Ridge, Full, Class weights",Full,none,Class weights,4,0.4217,0.0,,,0.55858,0.55236
+"Ridge, Full, Class weights",Full,none,Class weights,5,0.11548,0.0,,,0.40712,0.55236
+"Ridge, Full, SMOTE-NC",Full,none,SMOTE-NC,1,0.01,0.0,0.25,,0.2295,0.18239
+"Ridge, Full, SMOTE-NC",Full,none,SMOTE-NC,2,1.0,0.0,0.25,,0.14354,0.18239
+"Ridge, Full, SMOTE-NC",Full,none,SMOTE-NC,3,1.0,0.0,0.25,,0.17137,0.18239
+"Ridge, Full, SMOTE-NC",Full,none,SMOTE-NC,4,10.0,0.0,0.25,,0.17822,0.18239
+"Ridge, Full, SMOTE-NC",Full,none,SMOTE-NC,5,1.0,0.0,0.25,,0.14758,0.18239
+"Ridge, Full, ROSE",Full,none,ROSE,1,0.00316,0.0,0.25,,0.21069,0.25754
+"Ridge, Full, ROSE",Full,none,ROSE,2,3.16228,0.0,0.25,,0.22827,0.25754
+"Ridge, Full, ROSE",Full,none,ROSE,3,0.31623,0.0,0.25,,0.22344,0.25754
+"Ridge, Full, ROSE",Full,none,ROSE,4,0.00316,0.0,0.5,,0.35242,0.25754
+"Ridge, Full, ROSE",Full,none,ROSE,5,0.31623,0.0,0.25,,0.23708,0.25754

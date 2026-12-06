@@ -1,0 +1,16 @@
+model,CV AUC,CV SD,test AUC,test low,test high,(test - CV) / SD,CV mean inside test interval
+"Logistic, Full",0.7028,0.0334,0.6586,0.563,0.7542,-1.3234,True
+"Logistic, All candidates",0.7044,0.0351,0.6697,0.5737,0.7657,-0.9886,True
+"Logistic, PCA",0.68,0.0471,0.6224,0.5261,0.7188,-1.2229,True
+"Logistic, FAMD",0.6841,0.0455,0.6418,0.5433,0.7404,-0.9297,True
+"Ridge, PCA",0.6826,0.0469,0.6241,0.5282,0.7199,-1.2473,True
+"Ridge, FAMD",0.6875,0.0461,0.6437,0.5448,0.7427,-0.9501,True
+"Ridge, Full",0.7051,0.0328,0.6577,0.5617,0.7536,-1.4451,True
+"Lasso, Full",0.7034,0.0325,0.6608,0.5659,0.7558,-1.3108,True
+"Elastic Net, Full",0.7042,0.0328,0.6607,0.5656,0.7557,-1.3262,True
+"Ridge, All candidates",0.7066,0.034,0.6668,0.5711,0.7624,-1.1706,True
+"Lasso, All candidates",0.7034,0.0325,0.6761,0.5812,0.7711,-0.84,True
+"Elastic Net, All candidates",0.7049,0.0328,0.6739,0.5789,0.7688,-0.9451,True
+"Ridge, Full, Class weights",0.7028,0.0372,0.6561,0.5591,0.7531,-1.2554,True
+"Ridge, Full, SMOTE-NC",0.6998,0.041,0.6611,0.565,0.7573,-0.9439,True
+"Ridge, Full, ROSE",0.7015,0.0336,0.6566,0.5602,0.753,-1.3363,True

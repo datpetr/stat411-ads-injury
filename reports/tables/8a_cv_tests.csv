@@ -1,0 +1,11 @@
+metric,model,mean difference from Full,corrected t,p,Holm p
+AUC,"Logistic, All candidates",0.0015,0.1861,0.855,1.0
+AUC,"Logistic, FAMD",-0.0188,-1.0707,0.3024,1.0
+AUC,"Logistic, PCA",-0.0228,-1.0823,0.2974,1.0
+AUC,"Ridge, FAMD",-0.0153,-0.8552,0.4069,1.0
+AUC,"Ridge, PCA",-0.0203,-0.9549,0.3558,1.0
+log-loss,"Logistic, All candidates",0.0025,0.7624,0.4585,1.0
+log-loss,"Logistic, FAMD",0.0051,1.0991,0.2903,1.0
+log-loss,"Logistic, PCA",0.0066,1.0109,0.3292,1.0
+log-loss,"Ridge, FAMD",0.0044,0.8882,0.3895,1.0
+log-loss,"Ridge, PCA",0.0063,0.9957,0.3363,1.0
