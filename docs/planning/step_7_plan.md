@@ -33,7 +33,7 @@ Nothing runs before approval. Replaces `step_f_plan.md` (old features). The old 
 | BIC | partner (4), company (2), partner contact 2+ (1) = 7 | 20 |
 | No exploratory | Full without ADS contact 2+ and night = 11 | 12.9 |
 | All candidates | 10 candidates, about 21 columns (penalised models only) | 6.8 |
-| Full + LDA | Full and the LDA axis | - |
+| Full + LDA | Full and the LDA axis | retired in 7.7: the LDA axis is a linear mix of the same 13 columns, so adding it cannot add information; its one-axis model scored AUC 0.705 in step 6 (same as Full) |
 
 Output: a table of folds and sets; a leakage checklist in the notebook.
 

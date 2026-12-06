@@ -1,0 +1,28 @@
+step,input,model,version,AUC,AUC SD,log-loss,Brier,calibration slope,sensitivity (Youden),specificity (Youden),balanced accuracy,kappa,F1
+7.2,BIC,"No penalty (plain, 5-set average)",Imbalanced,0.6794,0.0335,0.3095,0.0863,0.8753,,,,,
+7.2,Full,"No penalty (plain, 5-set average)",Imbalanced,0.7028,0.0334,0.3048,0.0855,0.7928,,,,,
+7.2,No exploratory,"No penalty (plain, 5-set average)",Imbalanced,0.6821,0.0281,0.3063,0.086,0.7978,,,,,
+7.4,All candidates,Elastic Net,Imbalanced,0.7049,0.0328,0.301,0.0855,0.9914,,,,,
+7.4,All candidates,Lasso,Imbalanced,0.7034,0.0325,0.3011,0.0855,0.9674,,,,,
+7.4,All candidates,No penalty,Imbalanced,0.7044,0.0349,0.3089,0.0859,0.7098,,,,,
+7.4,All candidates,Ridge,Imbalanced,0.7066,0.034,0.3008,0.0854,1.0182,,,,,
+7.4,Full,Elastic Net,Imbalanced,0.7042,0.0328,0.3003,0.0854,0.978,,,,,
+7.4,Full,Lasso,Imbalanced,0.7034,0.0325,0.3006,0.0855,0.9545,,,,,
+7.4,Full,No penalty,Imbalanced,0.7027,0.0337,0.3061,0.0855,0.7777,,,,,
+7.4,Full,Ridge,Imbalanced,0.7051,0.0328,0.3002,0.0853,0.9931,,,,,
+7.6,Full,Elastic Net,Class weights,0.6965,0.0343,,0.2104,1.1826,0.6373,0.5789,0.6081,0.0955,0.2429
+7.6,Full,Elastic Net,Imbalanced,0.7015,0.0328,,0.0855,1.0309,0.658,0.5721,0.615,0.1004,0.2479
+7.6,Full,Elastic Net,ROSE,0.7032,0.0327,,0.1237,1.0743,0.5859,0.6499,0.6179,0.1181,0.2567
+7.6,Full,Elastic Net,SMOTE-NC,0.6988,0.0387,,0.0984,1.2962,0.7146,0.5227,0.6186,0.0896,0.2444
+7.6,Full,Lasso,Class weights,0.6982,0.0336,,0.2092,0.9501,0.663,0.5536,0.6083,0.0918,0.2415
+7.6,Full,Lasso,Imbalanced,0.7029,0.0329,,0.0855,0.9147,0.6574,0.5695,0.6135,0.0983,0.2465
+7.6,Full,Lasso,ROSE,0.6997,0.036,,0.1312,0.827,0.6021,0.6284,0.6152,0.1142,0.255
+7.6,Full,Lasso,SMOTE-NC,0.7004,0.0381,,0.0983,0.8738,0.7516,0.5,0.6258,0.0908,0.2469
+7.6,Full,No penalty,Class weights,0.6998,0.0347,,0.2094,0.7309,0.6302,0.5827,0.6065,0.0969,0.2426
+7.6,Full,No penalty,Imbalanced,0.7027,0.0337,,0.0855,0.7777,0.63,0.5948,0.6124,0.1039,0.2485
+7.6,Full,No penalty,ROSE,0.7008,0.035,,0.1334,0.6841,0.6161,0.6235,0.6198,0.1148,0.256
+7.6,Full,No penalty,SMOTE-NC,0.7043,0.0419,,0.1025,0.6494,0.7598,0.4913,0.6256,0.09,0.2465
+7.6,Full,Ridge,Class weights,0.7028,0.0372,,0.2114,1.3853,0.6118,0.6145,0.6131,0.1048,0.249
+7.6,Full,Ridge,Imbalanced,0.7017,0.0361,,0.0858,1.2828,0.611,0.612,0.6115,0.104,0.2484
+7.6,Full,Ridge,ROSE,0.7015,0.0336,,0.1272,1.5111,0.5712,0.6632,0.6172,0.1206,0.2577
+7.6,Full,Ridge,SMOTE-NC,0.6998,0.041,,0.0991,1.2912,0.7317,0.5082,0.6199,0.0884,0.2441

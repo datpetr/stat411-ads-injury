@@ -1,0 +1,2 @@
+final model,cross-validated AUC,log-loss,Brier,calibration slope,models within 0.0005 log-loss of the best,to fit in step 8,test set use
+"Ridge, imbalanced, Full set (13 columns)",0.7051,0.3002,0.0853,0.9931,"Ridge, Elastic Net, Lasso","on the whole training set: z-score all columns; penalty (and l1 ratio) by 5-fold CV on log-loss, best value; threshold = Youden's J on the 5-fold out-of-fold training probabilities",scored once in step 8

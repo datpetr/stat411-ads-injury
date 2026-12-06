@@ -1,0 +1,13 @@
+model,version,AUC difference,AUC corrected t,AUC p,records right only imbalanced,records right only balanced,McNemar p,AUC Holm p,McNemar Holm p
+No penalty,Class weights,-0.0029,-1.0789,0.2989,77,90,0.3531,1.0,1.0
+No penalty,SMOTE-NC,0.0015,0.1307,0.8979,96,54,0.0008,1.0,0.0053
+No penalty,ROSE,-0.0019,-0.2562,0.8015,135,150,0.407,1.0,1.0
+Ridge,Class weights,0.0011,0.2829,0.7814,30,10,0.0022,1.0,0.0133
+Ridge,SMOTE-NC,-0.0019,-0.1365,0.8934,202,67,0.0,1.0,0.0
+Ridge,ROSE,-0.0002,-0.0337,0.9736,158,144,0.4545,1.0,1.0
+Lasso,Class weights,-0.0048,-1.3751,0.1907,40,88,0.0,1.0,0.0002
+Lasso,SMOTE-NC,-0.0026,-0.213,0.8344,48,83,0.0028,1.0,0.0141
+Lasso,ROSE,-0.0032,-0.3731,0.7146,64,130,0.0,1.0,0.0
+Elastic Net,Class weights,-0.005,-1.3589,0.1957,32,46,0.1405,1.0,0.5622
+Elastic Net,SMOTE-NC,-0.0028,-0.2189,0.8299,17,91,0.0,1.0,0.0
+Elastic Net,ROSE,0.0017,0.2959,0.7717,127,243,0.0,1.0,0.0
