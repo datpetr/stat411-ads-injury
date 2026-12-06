@@ -1,0 +1,11 @@
+feature,test,p,strength (V or |r|),mutual information,Holm p,chi-square Holm p (smallest column),ANOVA F Holm p (smallest column),MI above chance (any column),low variance (all columns),filter keeps
+partner_group,chi-square,0.0,0.26452,0.02623,0.0,0.0,0.0,True,False,True
+road_group,chi-square,0.00178,0.10471,0.00822,0.01425,0.00867,0.00439,True,False,True
+company_group,chi-square,0.63977,0.02552,0.00034,1.0,1.0,1.0,False,False,False
+weather_group,chi-square,0.63336,0.0258,0.00035,1.0,1.0,1.0,False,False,False
+movement_group,chi-square,0.2401,0.07013,0.00363,0.72031,0.94203,0.77126,False,False,False
+ads_2plus,chi-square,0.01103,0.06862,0.00197,0.07721,0.21828,0.16512,True,False,True
+cp_2plus,chi-square,2e-05,0.11512,0.00481,0.00018,0.00056,0.00038,True,False,True
+night,chi-square,0.03075,0.05832,0.00161,0.1548,0.88716,0.43069,True,False,True
+operator_present,chi-square,0.04681,0.05367,0.00134,0.18725,0.94203,0.60912,False,False,False
+vehicle_age,Welch t,0.0258,0.07807,0.01824,0.1548,1.0,0.06097,True,False,True

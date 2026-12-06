@@ -1,0 +1,4 @@
+scale of vehicle age,skewness,max |value|,share beyond 3,AIC (no penalty),coefficient p,Box-Tidwell p,CV AUC Ridge C=0.05,CV AUC Ridge C=1,CV AUC Lasso C=0.05,CV AUC Lasso C=1
+z-score,2.308,6.0537,0.0211,822.1574,0.0469,0.5393,0.694,0.7025,0.519,0.6992
+"robust (median, IQR)",2.308,7.0,0.0211,822.1574,0.0469,0.5393,0.6937,0.7024,0.5378,0.6995
+"log(1 + age), then z",-0.2232,3.3631,0.0044,822.953,0.0808,0.6517,0.6884,0.7035,0.5069,0.6989

@@ -1,0 +1,22 @@
+set,column,feature,decision,rank
+1,partner_group=fixed object/animal,partner_group,rejected,5
+1,partner_group=heavy vehicle,partner_group,confirmed,1
+1,partner_group=other/unknown,partner_group,confirmed,1
+1,partner_group=vulnerable road user,partner_group,confirmed,1
+1,road_group=intersection,road_group,rejected,8
+1,road_group=other,road_group,rejected,15
+1,road_group=parking lot,road_group,confirmed,1
+1,company_group=Zoox,company_group,rejected,14
+1,company_group=other,company_group,rejected,10
+1,weather_group=other,weather_group,rejected,11
+1,weather_group=partly cloudy,weather_group,rejected,13
+1,movement_group=backing/parking,movement_group,rejected,9
+1,movement_group=lane change/merge,movement_group,rejected,6
+1,movement_group=other,movement_group,rejected,16
+1,movement_group=straight,movement_group,rejected,7
+1,movement_group=turning,movement_group,rejected,12
+1,ads_2plus,ads_2plus,rejected,3
+1,cp_2plus,cp_2plus,confirmed,1
+1,night,night,rejected,2
+1,operator_present,operator_present,rejected,4
+1,vehicle_age,vehicle_age,confirmed,1

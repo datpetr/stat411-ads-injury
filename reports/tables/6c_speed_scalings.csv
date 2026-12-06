@@ -1,0 +1,5 @@
+scaling,skewness,max |value|,share above 3
+raw (mph),2.429,65.0,0.362
+z-score of speed,2.429,5.29,0.021
+"log(1 + speed), then z",0.681,2.374,0.0
+"robust (median, IQR)",2.429,7.222,0.058

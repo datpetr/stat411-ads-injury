@@ -1,0 +1,12 @@
+feature,test,p,V / phi,OR,OR low,OR high,Holm p
+partner_group,chi-square,0.0,0.26452,,,,0.0
+road_group,chi-square,0.00178,0.10471,,,,0.02315
+company_group,chi-square,0.63977,0.02552,,,,1.0
+weather_group,chi-square,0.63336,0.0258,,,,1.0
+movement_group,chi-square,0.2401,0.07013,,,,1.0
+ads_2plus,chi-square,0.01103,0.06862,2.1169,1.1728,3.82098,0.12132
+cp_2plus,chi-square,2e-05,0.11512,3.73438,1.95722,7.12518,0.00028
+night,chi-square,0.03075,0.05832,1.5163,1.03718,2.21677,0.27678
+old_vehicle,chi-square,0.04875,0.05321,1.75483,0.9965,3.09025,0.3745
+stopped,chi-square,0.65106,0.01221,1.08358,0.76517,1.5345,1.0
+operator_present,chi-square,0.04681,0.05367,1.53825,1.0034,2.35821,0.3745

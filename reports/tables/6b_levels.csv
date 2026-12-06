@@ -1,0 +1,34 @@
+feature,level,records,injured,injury share %,95% low,95% high
+partner_group,fixed object/animal,101,5,4.95,2.133,11.07
+partner_group,heavy vehicle,181,6,3.315,1.528,7.042
+partner_group,light vehicle,948,111,11.709,9.815,13.912
+partner_group,other/unknown,110,2,1.818,0.5,6.388
+partner_group,vulnerable road user,32,18,56.25,39.325,71.835
+road_group,intersection,257,34,13.23,9.624,17.918
+road_group,other,38,5,13.158,5.754,27.327
+road_group,parking lot,125,1,0.8,0.141,4.393
+road_group,street,952,102,10.714,8.905,12.839
+company_group,Waymo,1128,119,10.55,8.889,12.478
+company_group,Zoox,77,9,11.688,6.272,20.745
+company_group,other,167,14,8.383,5.059,13.579
+weather_group,clear,979,105,10.725,8.938,12.819
+weather_group,other,257,26,10.117,6.998,14.411
+weather_group,partly cloudy,136,11,8.088,4.576,13.903
+movement_group,backing/parking,29,0,0.0,0.0,11.697
+movement_group,lane change/merge,57,3,5.263,1.806,14.37
+movement_group,other,18,3,16.667,5.836,39.222
+movement_group,stopped/parked,695,74,10.647,8.567,13.161
+movement_group,straight,476,54,11.345,8.8,14.508
+movement_group,turning,97,8,8.247,4.238,15.438
+ads_2plus,0,1292,127,9.83,8.323,11.574
+ads_2plus,1,80,15,18.75,11.705,28.659
+cp_2plus,0,1323,128,9.675,8.197,11.387
+cp_2plus,1,49,14,28.571,17.849,42.409
+night,0,1047,98,9.36,7.741,11.276
+night,1,325,44,13.538,10.242,17.687
+old_vehicle,0,1273,126,9.898,8.376,11.661
+old_vehicle,1,99,16,16.162,10.2,24.651
+stopped,0,672,67,9.97,7.928,12.468
+stopped,1,700,75,10.714,8.634,13.224
+operator_present,0,1152,111,9.635,8.063,11.476
+operator_present,1,220,31,14.091,10.108,19.307

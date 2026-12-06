@@ -1,0 +1,11 @@
+feature,df,gvif,gvif_adj,set
+partner_group,4,1.752,1.073,after removing near-copies
+road_group,3,1.649,1.087,after removing near-copies
+company_group,2,3.31,1.349,after removing near-copies
+weather_group,2,1.1,1.024,after removing near-copies
+movement_group,5,1.596,1.048,after removing near-copies
+ads_2plus,1,1.457,1.207,after removing near-copies
+cp_2plus,1,1.371,1.171,after removing near-copies
+night,1,1.09,1.044,after removing near-copies
+operator_present,1,2.579,1.606,after removing near-copies
+vehicle_age,1,1.288,1.135,after removing near-copies

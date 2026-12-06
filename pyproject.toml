@@ -3,6 +3,7 @@ name = "stat411-ads-injury"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "boruta>=0.4.3",
     "imbalanced-learn",
     "matplotlib",
     "numpy",

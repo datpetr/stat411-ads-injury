@@ -1,0 +1,4 @@
+method,criterion,features
+backward AIC,822.158,7
+backward BIC,881.402,3
+"RFECV (5-fold, AUC)",0.707,7

@@ -216,37 +216,54 @@ and in the archive file (rings), with 95\% intervals.}
 
 ## Features and Dimension Reduction
 
-**New features.** The training part has 1,372 records (142 injuries). The grouped features kept
-the earlier links. One link was new: crashes at night involve an injury more often (14.7%
-against 8.2%, OR 1.91, 1.35 to 2.72, Holm p = 0.003), with no change within companies. The
-mean hour had shown nothing, because hour is circular. Night, however, was found by
-exploring and did not replicate in the archive (OR 0.93, p = 0.69), so we read it with care.
-The redundancy check removed five features: stopped, log speed, no partner contact,
-partner-contact band and hour cosine. Each added nothing to a related feature (likelihood-ratio
-p from 0.19 to 0.80); for example, the movement group already contains "stopped". No
-generalized VIF was high (at most 2.06 on the square-root scale), and ten candidates remained.
+**New features and scaling.** The training part has 1,372 records (142 injuries) and the test
+part 344 (36 injuries). The redundancy check removed stopped and log speed (they repeat the
+movement group), the old-vehicle flag (repeats vehicle age) and the hour sine and cosine (the
+night flag replaces them), and ten candidates remained (generalized VIF at most 1.15 on the
+square-root scale). Each column was scaled by its own rule. Dummies stay 0/1. Vehicle age
+(skew 2.3) is a z-score: the log scale removes the skew ($-0.22$) but does not improve the fit
+(AUC 0.70 for the z-score, the robust scale and the log scale), and robust scaling by median
+and IQR leaves the skew unchanged. Speed, which is zero for half of the vehicles, is logged
+first (skew 2.4 to 0.7). Scaling does not change a plain logistic regression, but it matters
+with a penalty: Lasso with a strong penalty had an AUC of 0.50 on unscaled columns and 0.67
+when all columns were z-scored, so the penalized models z-score every column inside each fold.
 
-| Feature | Filter | AIC | Lasso | Folds |
-|:--------|:------:|:---:|------:|------:|
-| Crash partner | yes | yes | 100% | 100% |
-| Road group | yes | yes | 100% | 87% |
-| Night | yes | yes | 99% | 100% |
-| Total contact areas | yes | yes | 97% | 80% |
-| Company group | no | yes | 98% | 100% |
-| Operator present | no | yes | 62% | 40% |
-| Movement group | no | no | 100% | 40% |
-| Age, ADS band, hour | no | no | 48-72% | 0-13% |
+| Feature | Filter | AIC | BIC | RFECV | Kept | Boruta |
+|:--------|:------:|:---:|:---:|:-----:|:----:|:------:|
+| Crash partner | yes | yes | yes | yes | yes | 5/5 |
+| Partner contact 2+ | yes | yes | yes | yes | yes | 5/5 |
+| Company group (fixed) | - | yes | yes | yes | yes | 0/5 |
+| Road group | yes | yes | no | yes | yes | 5/5 |
+| ADS contact 2+ | MI | yes | no | yes | yes | 0/5 |
+| Night | MI | yes | no | yes | yes | 0/5 |
+| Vehicle age | MI | yes | no | yes | yes | 5/5 |
+| Operator present | no | - | - | - | no | 0/5 |
+| Movement group | no | - | - | - | no | 0/5 |
+| Weather group | no | - | - | - | no | 0/5 |
 
-: Feature selection on the training set; Lasso: share of bootstrap samples with a non-zero coefficient; folds: share of the 15 outer nested-CV folds that selected the feature; age: vehicle age {#tbl:select}
+: Feature selection on the training set; Filter: chi-square or ANOVA F (Holm p < 0.05), "MI" = only mutual information above chance; wrappers saw only the filter survivors; "Kept": chosen by at least two wrappers, or fixed; Boruta (secondary check, run on all ten candidates): number of the 5 imputed sets in which it confirmed the feature {#tbl:select .wide}
 
-**Selection.** Five features were selected (\tref{tbl:select}): crash partner, road group,
-night, total contact areas and company. Company has no link on its own (p = 0.61), but the
-AIC and Lasso methods keep it next to the others, as a confounder. In nested cross-validation,
-logistic regression with all ten features reached an AUC of 0.744 (SD 0.042), with the
-selected five 0.716 (0.053), with 8 principal components 0.730, and Lasso 0.745. None of the
-differences is significant (corrected t-test p = 0.11, 0.47, 0.78). Selection therefore gives
-a smaller model, not a better one, and its core (crash partner, night, company) was chosen in
-every fold.
+**Selection.** The filter kept crash partner, partner contact 2+ and road group by
+chi-square and ANOVA F (Holm p $\le$ 0.014), and mutual information above its chance level
+added ADS contact 2+, night and vehicle age; weather, movement and operator showed no link
+(\tref{tbl:select}). The wrappers, which saw only these features and company, kept all seven
+in at least two of three methods. BIC alone chose only crash partner, company and partner
+contact, and it dropped road group, ADS contact, night and age in most imputed sets, so those
+four are weaker than the first three. Boruta, our secondary check, confirmed crash partner,
+road group, partner contact and vehicle age in all five imputed sets, and confirmed nothing
+else. We kept three features that it did not confirm, for different reasons. Company is a
+confounder: it hides the operator effect (odds ratio 1.33 crude, 1.93 within company), and a
+forest looks only at what a column adds to prediction, so it cannot see that role. ADS contact
+2+ is a rare flag (6% of the records), which gives a forest little to split on, yet it was
+replicated in the archive file (odds ratio 2.7 and 2.3) and chosen by AIC and RFECV; in set 1
+Boruta ranked it third, just behind the confirmed columns. Night is the weakest case: AIC and
+RFECV keep it and the current file supports it (odds ratio 1.69), but BIC and Boruta reject it
+and the archive file does not replicate it. We kept it as an exploratory feature, and the
+models compare the full set with a set without ADS contact and night. The selected model has 13 columns and 10.9 events per
+column (6.8 for all candidates), no collinearity (GVIF 1.19), a linear log-odds in vehicle age
+(Box-Tidwell p = 0.54) and no influential record (largest Cook's distance 0.09). Operator
+present is not a model feature: its effect appears only inside a company and depends on the
+partner, so it stays a confounding check (see the confirmatory analysis).
 
 **Dimension reduction.** The first two principal components explain only 12% and 10% of the
 variance. Parallel analysis keeps 8 components (60%); the 80% rule would need 13 of 20. PC1

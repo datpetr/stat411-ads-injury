@@ -1,0 +1,8 @@
+model,CV AUC (training),SD
+logistic on first 1 PCs,0.5814,0.0755
+logistic on first 2 PCs,0.5909,0.038
+logistic on first 3 PCs,0.6611,0.0548
+logistic on first 6 PCs,0.6754,0.0482
+logistic on first 9 PCs,0.6805,0.0573
+logistic on first 13 PCs,0.6955,0.0465
+logistic on the 13 selected columns,0.6956,0.0466

@@ -32,3 +32,6 @@ Chapman and Hall/CRC, 2018.
 
 \[9\] D. B. Rubin, *Multiple Imputation for Nonresponse in Surveys*. New York, NY, USA:
 Wiley, 1987.
+
+\[10\] M. B. Kursa and W. R. Rudnicki, "Feature selection with the Boruta package,"
+*Journal of Statistical Software*, vol. 36, no. 11, pp. 1-13, 2010.

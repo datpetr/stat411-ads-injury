@@ -86,17 +86,30 @@ chi-square statistics, the median p for exact and permutation tests).
 
 ## Features and Dimension Reduction
 
-We first split the records 80/20 with stratification by injury (seed 411); every step that
-learns from data used the training part only. New features came from the earlier findings:
-grouped road type and movement, 0/1/2+ contact-area bands and their total, a night flag (8 p.m.
-to 6 a.m.) and the hour as sine and cosine, vehicle age, a stopped flag and log speed, and
-company (Waymo, Zoox, other). For pairs of features with an association above 0.7 we kept a
-feature only if a likelihood-ratio test showed it added information given the other, and
-checked the rest with generalized VIF. We then selected features with three methods: a
-filter (Holm-adjusted tests and Cramér's V), a wrapper (backward elimination by AIC) and an
-embedded method (Lasso with the one-standard-error penalty, kept if non-zero in 70% of 500
-bootstrap samples). We kept features chosen by two methods, and company as a confounder.
-To measure this honestly we used nested cross-validation: 5 outer folds repeated 3 times only
+We first split the records 80/20 with stratification by injury (seed 411). Every step that
+learns from data used the training part only; the missing values were filled again with chained
+equations fitted on the training records without the outcome (5 sets), and the test records
+were filled with those models. New features came from the earlier findings: crash partner,
+road type in four groups, company (Waymo, Zoox, other), flags for 2 or more contact areas of
+the ADS and of the partner, a night flag (9 p.m. to 3 a.m.), vehicle age, movement and weather
+groups and operator present, with a stopped flag, log speed, the old-vehicle flag and the hour
+as sine and cosine as alternatives. When two features had an association of 0.7 or more
+(Cramér's V, correlation ratio or Spearman correlation) we kept the one with the stronger link
+to injury, except that company stays and night replaces the hour sine and cosine; generalized
+VIF checked the rest. Each column got its own scaling, fitted on the training set: dummies stay
+0/1, vehicle age is a z-score, and skewed speed is logged before the z-score (robust scaling by
+median and IQR keeps the skew). For models with a penalty all columns are z-scored inside each
+cross-validation fold. Feature selection had two stages. The filter used chi-square and ANOVA F
+tests (Holm-adjusted) and mutual information compared with its chance level (the 95th
+percentile with shuffled injury labels), and would remove columns with almost no variance. The
+wrapper then worked only on the survivors, with company forced in: backward elimination by AIC
+and by BIC, and recursive feature elimination with cross-validation (RFECV, AUC), repeated in
+the 5 imputed sets and in 5 folds. We kept features chosen by at least two wrappers, and company
+as a confounder. As a secondary check we ran Boruta [10], which adds a shuffled
+"shadow" copy of every column, fits a random forest (depth 5, balanced class weights) and
+confirms a column only if it beats the best shadow in more of 100 rounds than chance allows
+(alpha 0.05); we ran it on all candidates in the 5 imputed sets. It did not change the
+selection, but we state where it disagrees. To measure this honestly we used nested cross-validation: 5 outer folds repeated 3 times only
 score, and the whole selection, the Lasso penalty and the number of principal components are
 redone inside each outer training part. Models were compared by AUC with the corrected
 resampled t-test [7]. For PCA we chose the number of components by parallel analysis, and we

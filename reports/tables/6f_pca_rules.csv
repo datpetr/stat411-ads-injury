@@ -1,0 +1,4 @@
+rule,components
+80% of variance,9
+Kaiser (eigenvalue > 1),6
+parallel analysis (95th percentile),6

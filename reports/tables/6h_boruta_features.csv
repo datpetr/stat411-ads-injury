@@ -1,0 +1,11 @@
+feature,confirmed in sets (of 5),tentative in sets (of 5),set 1: confirmed,set 1: tentative,filter keeps,wrapper votes (of 3),in the selected set
+partner_group,5,0,True,False,True,3,True
+road_group,5,0,True,False,True,2,True
+company_group,0,0,False,False,False,3,True
+weather_group,0,0,False,False,False,0,False
+movement_group,0,0,False,False,False,0,False
+ads_2plus,0,0,False,False,True,2,True
+cp_2plus,5,0,True,False,True,3,True
+night,0,0,False,False,True,2,True
+operator_present,0,0,False,False,False,0,False
+vehicle_age,5,0,True,False,True,2,True

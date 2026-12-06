@@ -1,0 +1,5 @@
+check,value,reading
+events per column (142 events),10.9 for 13 columns in the selected set; 6.8 for all candidates,below 10 for the full set: penalised models in step 7
+"collinearity, largest GVIF^(1/(2 df)) of the selected set",1.19,below 2.2: fine
+linearity of the log-odds in vehicle age (Box-Tidwell term),p = 0.539,p >= 0.05: a straight line is acceptable
+largest Cook's distance,0.086 (record 314),below 1: no record drives the fit

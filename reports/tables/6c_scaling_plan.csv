@@ -1,0 +1,19 @@
+column,method,train mean,train SD,median,IQR,skewness before,skewness after,after: train mean,after: train SD,after: test mean,after: test SD,max |value| after (train),reason,in the selected set
+partner_group=fixed object/animal,none,0.074,0.261,0.0,0.0,3.266,3.266,0.074,0.261,0.067,0.25,1.0,0/1 dummy: the coefficient stays 'yes against no'; the z-score of a rare dummy only inflates its penalty-free size,True
+partner_group=heavy vehicle,none,0.132,0.339,0.0,0.0,2.175,2.175,0.132,0.339,0.125,0.331,1.0,0/1 dummy: the coefficient stays 'yes against no'; the z-score of a rare dummy only inflates its penalty-free size,True
+partner_group=other/unknown,none,0.08,0.272,0.0,0.0,3.092,3.092,0.08,0.272,0.067,0.25,1.0,0/1 dummy: the coefficient stays 'yes against no'; the z-score of a rare dummy only inflates its penalty-free size,True
+partner_group=vulnerable road user,none,0.023,0.151,0.0,0.0,6.317,6.317,0.023,0.151,0.026,0.16,1.0,0/1 dummy: the coefficient stays 'yes against no'; the z-score of a rare dummy only inflates its penalty-free size,True
+road_group=intersection,none,0.187,0.39,0.0,0.0,1.603,1.603,0.187,0.39,0.227,0.419,1.0,0/1 dummy: the coefficient stays 'yes against no'; the z-score of a rare dummy only inflates its penalty-free size,True
+road_group=other,none,0.028,0.164,0.0,0.0,5.756,5.756,0.028,0.164,0.029,0.168,1.0,0/1 dummy: the coefficient stays 'yes against no'; the z-score of a rare dummy only inflates its penalty-free size,True
+road_group=parking lot,none,0.091,0.288,0.0,0.0,2.842,2.842,0.091,0.288,0.07,0.255,1.0,0/1 dummy: the coefficient stays 'yes against no'; the z-score of a rare dummy only inflates its penalty-free size,True
+company_group=Zoox,none,0.056,0.23,0.0,0.0,3.857,3.857,0.056,0.23,0.047,0.211,1.0,0/1 dummy: the coefficient stays 'yes against no'; the z-score of a rare dummy only inflates its penalty-free size,True
+company_group=other,none,0.122,0.327,0.0,0.0,2.314,2.314,0.122,0.327,0.102,0.303,1.0,0/1 dummy: the coefficient stays 'yes against no'; the z-score of a rare dummy only inflates its penalty-free size,True
+ads_2plus,none,0.058,0.234,0.0,0.0,3.77,3.77,0.058,0.234,0.038,0.191,1.0,0/1 dummy: the coefficient stays 'yes against no'; the z-score of a rare dummy only inflates its penalty-free size,True
+cp_2plus,none,0.036,0.186,0.0,0.0,5.004,5.004,0.036,0.186,0.038,0.191,1.0,0/1 dummy: the coefficient stays 'yes against no'; the z-score of a rare dummy only inflates its penalty-free size,True
+night,none,0.237,0.425,0.0,0.0,1.238,1.238,0.237,0.425,0.262,0.44,1.0,0/1 dummy: the coefficient stays 'yes against no'; the z-score of a rare dummy only inflates its penalty-free size,True
+vehicle_age,z,1.68,1.209,2.0,1.0,2.308,2.308,-0.0,1.0,0.077,0.898,6.054,"number with a short tail (value 0 to 9, no zero spike): z-score gives 'per SD' and puts it on the dummies' scale for penalties",True
+log_speed,log_z,6.434,11.07,0.0,9.0,2.429,0.681,0.0,1.0,-0.049,0.984,2.374,"skew 2.4 and a spike at 0: the log first (skew 0.68), then z; robust scaling would keep the skew (median 0, IQR 9)",False
+hour_sin,none,-0.137,0.662,-0.259,1.207,0.297,0.297,-0.137,0.662,-0.095,0.678,1.0,already between -1 and 1; z-score changes nothing useful,False
+hour_cos,none,-0.15,0.722,-0.259,1.573,0.368,0.368,-0.15,0.722,-0.094,0.725,1.0,already between -1 and 1; z-score changes nothing useful,False
+n_sv_contact,none,1.067,0.283,1.0,0.0,4.553,4.553,1.067,0.283,1.047,0.26,3.0,"replaced by the 0/1 flag 'ADS contact 2+' (skew 4.6, almost always 1)",False
+n_cp_contact,none,0.957,0.396,1.0,0.0,0.693,0.693,0.957,0.396,0.962,0.368,3.0,replaced by the 0/1 flag 'partner contact 2+',False

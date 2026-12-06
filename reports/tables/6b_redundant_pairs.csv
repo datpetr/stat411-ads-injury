@@ -1,0 +1,7 @@
+feature 1,feature 2,association,link with injury 1,link with injury 2,keep
+company_group,operator_present,0.712,0.026,0.054,both
+movement_group,stopped,0.944,0.07,0.012,movement_group
+movement_group,log_speed,0.853,0.07,0.007,movement_group
+night,hour_cos,0.8,0.058,0.075,night
+old_vehicle,vehicle_age,0.752,0.053,0.078,vehicle_age
+stopped,log_speed,0.864,0.012,0.007,stopped

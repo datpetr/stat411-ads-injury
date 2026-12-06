@@ -1,0 +1,5 @@
+feature,mean injured,mean not injured,difference,Welch t p,Hedges g,worst skewness,large-sample rule (n > 25 x skew^2) met,point-biserial r,Holm p
+vehicle_age,1.95775,1.64797,0.30978,0.0258,0.25674,2.36225,True,0.07807,0.25799
+log_speed,1.12855,1.09716,0.03139,0.79274,0.02411,0.68934,True,0.00735,1.0
+hour_sin,-0.19301,-0.13091,-0.0621,0.27522,-0.09379,0.43198,True,-0.02859,1.0
+hour_cos,0.00951,-0.16848,0.17798,0.0079,0.24695,0.41892,True,0.07511,0.09479

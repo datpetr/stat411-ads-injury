@@ -1,0 +1,22 @@
+column,feature,variance,share of ones,chi-square,chi-square p,ANOVA F,ANOVA F p,mutual information,MI 95th percentile of shuffled labels,low variance (< 1% ones),MI above chance,chi-square Holm p,ANOVA F Holm p
+partner_group=fixed object/animal,partner_group,0.06825,0.07362,3.17337,0.07485,3.42911,0.06427,0.0015,0.00116,False,True,0.94203,0.77126
+partner_group=heavy vehicle,partner_group,0.1146,0.13192,9.65414,0.00189,11.19586,0.00084,0.00518,0.00126,False,True,0.03401,0.01516
+partner_group=other/unknown,partner_group,0.0738,0.08017,8.6293,0.00331,9.43228,0.00217,0.00489,0.00193,False,True,0.05624,0.03696
+partner_group=vulnerable road user,partner_group,0.0228,0.02332,72.65958,0.0,78.54529,0.0,0.01554,0.00135,False,True,0.0,0.0
+road_group=intersection,road_group,0.15234,0.18732,2.29693,0.12963,2.82806,0.09286,0.00097,0.00189,False,False,1.0,0.92858
+road_group=other,road_group,0.02695,0.0277,0.32293,0.56985,0.33172,0.56474,0.00011,0.00126,False,False,1.0,1.0
+road_group=parking lot,road_group,0.08287,0.09111,12.28622,0.00046,13.63241,0.00023,0.00772,0.00142,False,True,0.00867,0.00439
+company_group=Zoox,company_group,0.05301,0.05612,0.14867,0.69981,0.1573,0.69172,6e-05,0.00121,False,False,1.0,1.0
+company_group=other,company_group,0.10698,0.12172,0.6961,0.4041,0.79188,0.37369,0.0003,0.00145,False,False,1.0,1.0
+weather_group=other,weather_group,0.15234,0.18732,0.01505,0.90235,0.0185,0.89184,1e-05,0.00098,False,False,1.0,1.0
+weather_group=partly cloudy,weather_group,0.08936,0.09913,0.74971,0.38657,0.83149,0.362,0.00032,0.0014,False,False,1.0,1.0
+movement_group=backing/parking,movement_group,0.02071,0.02114,3.34797,0.06729,3.42381,0.06448,0.00234,0.00234,False,False,0.94203,0.77126
+movement_group=lane change/merge,movement_group,0.03985,0.04155,1.5895,0.2074,1.65799,0.19809,0.00072,0.00142,False,False,1.0,1.0
+movement_group=other,movement_group,0.01296,0.01312,0.77408,0.37896,0.78367,0.37618,0.00025,0.00144,False,False,1.0,1.0
+movement_group=straight,movement_group,0.22674,0.34694,0.50756,0.47619,0.77652,0.37836,0.00028,0.00142,False,False,1.0,1.0
+movement_group=turning,movement_group,0.06575,0.0707,0.46209,0.49665,0.4967,0.48107,0.00019,0.00138,False,False,1.0,1.0
+ads_2plus,ads_2plus,0.05495,0.05831,6.08385,0.01364,6.48166,0.01101,0.00197,0.00116,False,True,0.21828,0.16512
+cp_2plus,cp_2plus,0.03446,0.03571,17.53407,3e-05,18.40084,2e-05,0.00481,0.00111,False,True,0.00056,0.00038
+night,night,0.1809,0.23688,3.56123,0.05914,4.67578,0.03076,0.00161,0.00133,False,True,0.88716,0.43069
+operator_present,operator_present,0.13474,0.16035,3.31838,0.06851,3.95773,0.04686,0.00134,0.00167,False,False,0.94203,0.60912
+vehicle_age,vehicle_age,1.4621,1.68003,0.80795,0.36873,8.40051,0.00381,0.01824,0.01325,False,True,1.0,0.06097
