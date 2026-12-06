@@ -1,0 +1,4 @@
+A,B,mean AUC A - B,corrected t,p,Holm p
+Full,BIC,0.0234,1.7347,0.1047,0.2966
+Full,No exploratory,0.0207,1.7678,0.0989,0.2966
+No exploratory,BIC,0.0027,0.2868,0.7785,0.7785

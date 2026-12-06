@@ -1,0 +1,24 @@
+feature,level,records,observed injured,expected (out of fold),(O - E) / SE,p
+partner_group,fixed object/animal,101,5,6.306,-0.564,0.572
+partner_group,heavy vehicle,181,6,7.381,-0.524,0.6
+partner_group,light vehicle,948,111,113.11,-0.216,0.829
+partner_group,other/unknown,110,2,2.565,-0.369,0.712
+partner_group,vulnerable road user,32,18,17.099,0.334,0.739
+road_group,intersection,257,34,34.258,-0.05,0.96
+road_group,other,38,5,5.893,-0.419,0.676
+road_group,parking lot,125,1,1.852,-0.651,0.515
+road_group,street,952,102,104.458,-0.267,0.789
+company_group,Waymo,1128,119,122.277,-0.33,0.741
+company_group,Zoox,77,9,9.708,-0.266,0.79
+company_group,other,167,14,14.477,-0.139,0.889
+ads_2plus,0,1292,127,131.198,-0.406,0.685
+ads_2plus,1,80,15,15.263,-0.081,0.935
+cp_2plus,0,1323,128,132.191,-0.402,0.688
+cp_2plus,1,49,14,14.271,-0.092,0.927
+night,0,1047,98,101.175,-0.349,0.727
+night,1,325,44,45.287,-0.218,0.827
+age_band,age 0,141,9,11.22,-0.732,0.464
+age_band,age 1,448,48,43.173,0.816,0.414
+age_band,age 2,690,69,76.064,-0.899,0.369
+age_band,age 3-4,41,5,5.361,-0.175,0.861
+age_band,age 5+,52,11,10.643,0.132,0.895

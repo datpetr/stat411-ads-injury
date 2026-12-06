@@ -1,0 +1,32 @@
+,set,OR,low,high,p,crude OR (set 1)
+partner_group=fixed object/animal,Full,0.627,0.226,1.739,0.37,0.431
+partner_group=heavy vehicle,Full,0.302,0.129,0.708,0.006,0.266
+partner_group=other/unknown,Full,0.073,0.011,0.51,0.009,0.148
+partner_group=vulnerable road user,Full,11.587,4.971,27.008,0.0,12.608
+road_group=intersection,Full,1.101,0.695,1.745,0.682,1.422
+road_group=other,Full,2.771,1.004,7.652,0.049,1.324
+road_group=parking lot,Full,0.0,0.0,inf,1.0,0.063
+company_group=Zoox,Full,0.205,0.058,0.731,0.016,1.156
+company_group=other,Full,0.794,0.412,1.532,0.492,0.77
+ads_2plus,Full,3.203,1.408,7.284,0.005,2.117
+cp_2plus,Full,3.534,1.398,8.935,0.008,3.734
+night,Full,1.429,0.933,2.187,0.1,1.516
+vehicle_age,Full,1.183,1.007,1.389,0.04,1.191
+partner_group=fixed object/animal,No exploratory,0.68,0.247,1.869,0.455,0.431
+partner_group=heavy vehicle,No exploratory,0.286,0.123,0.664,0.004,0.266
+partner_group=other/unknown,No exploratory,0.102,0.015,0.69,0.02,0.148
+partner_group=vulnerable road user,No exploratory,10.637,4.659,24.286,0.0,12.608
+road_group=intersection,No exploratory,1.108,0.702,1.748,0.661,1.422
+road_group=other,No exploratory,2.419,0.883,6.628,0.086,1.324
+road_group=parking lot,No exploratory,0.0,0.0,inf,1.0,0.063
+company_group=Zoox,No exploratory,0.318,0.102,0.996,0.049,1.156
+company_group=other,No exploratory,0.791,0.411,1.523,0.484,0.77
+cp_2plus,No exploratory,5.387,2.332,12.444,0.0,3.734
+vehicle_age,No exploratory,1.178,1.004,1.382,0.045,1.191
+partner_group=fixed object/animal,BIC,0.447,0.176,1.135,0.09,0.431
+partner_group=heavy vehicle,BIC,0.273,0.118,0.631,0.002,0.266
+partner_group=other/unknown,BIC,0.093,0.014,0.618,0.015,0.148
+partner_group=vulnerable road user,BIC,9.731,4.582,20.666,0.0,12.608
+company_group=Zoox,BIC,0.448,0.168,1.194,0.107,1.156
+company_group=other,BIC,0.732,0.391,1.372,0.33,0.77
+cp_2plus,BIC,5.514,2.488,12.222,0.0,3.734

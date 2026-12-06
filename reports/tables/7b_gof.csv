@@ -1,0 +1,3 @@
+test,statistic,df,chi-square p (unreliable: small cells),"bootstrap p (1,000 simulations)",patterns
+deviance by covariate pattern,171.2582,224,0.9964,0.3756,238
+Pearson chi-square by covariate pattern,191.7065,224,0.9423,0.4505,238

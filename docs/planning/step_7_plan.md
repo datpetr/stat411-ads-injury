@@ -51,7 +51,8 @@ Output: a table of folds and sets; a leakage checklist in the notebook.
 | No (quasi-)complete separation | injured and not injured present in every level; small levels (partner "other/unknown") | Firth's penalised likelihood, shown next to the plain fit |
 | Enough events per column | 10 or more (Full 10.9; All candidates 6.8) | penalised models (7.4) |
 | No influential records | Cook's distance (done: 0.086), DFBETAS, refit without records above 4/n | report; no deletion without reason |
-| Fit and calibration | Hosmer-Lemeshow, Stukel test, calibration plot and slope in CV | add the missing term |
+| Fit and calibration | Hosmer-Lemeshow, Stukel test, deviance and Pearson chi-square by covariate pattern (bootstrap p), calibration plot and slope in CV | add the missing term |
+| Adequacy tests (added by the student) | Wald t-test of each coefficient (pooled over 5 sets), likelihood-ratio test of each column, likelihood-ratio and joint Wald test of the whole model against the intercept-only model, McFadden and Nagelkerke R-squared, AIC, BIC | report; a column that fails stays only if the selection of step 6 justifies it |
 
 Output: assumption table, figures (empirical logit, calibration), a "fixed or not needed" line for each row.
 

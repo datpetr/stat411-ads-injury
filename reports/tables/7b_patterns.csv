@@ -1,0 +1,9 @@
+nj,yj,pj,expected,Pearson residual,deviance residual,description
+1,1,0.049,0.049,4.385,2.452,"heavy vehicle, intersection, Waymo, , night"
+1,1,0.073,0.073,3.56,2.287,"light vehicle, street, Zoox, ADS 2+"
+1,1,0.083,0.083,3.315,2.229,"fixed object/animal, street, Waymo, , night"
+1,1,0.096,0.096,3.062,2.163,"fixed object/animal, other, Zoox"
+4,1,0.027,0.109,2.737,1.695,"light vehicle, street, Zoox"
+2,1,0.057,0.114,2.702,1.753,"heavy vehicle, other, other"
+1,1,0.128,0.128,2.606,2.026,"other/unknown, street, Waymo, ADS 2+, partner 2+"
+1,1,0.136,0.136,2.519,1.997,"other/unknown, intersection, other, ADS 2+, partner 2+"

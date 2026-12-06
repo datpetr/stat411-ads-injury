@@ -1,0 +1,14 @@
+column,records with level,injured among them,injured outside,plain fit diverges (|coef| > 8) in n of 5 sets
+partner_group=fixed object/animal,101,5,137.0,0
+partner_group=heavy vehicle,181,6,136.0,0
+partner_group=other/unknown,110,2,140.0,0
+partner_group=vulnerable road user,32,18,124.0,0
+road_group=intersection,257,34,108.0,0
+road_group=other,38,5,137.0,0
+road_group=parking lot,125,1,141.0,2
+company_group=Zoox,77,9,133.0,0
+company_group=other,167,14,128.0,0
+ads_2plus,80,15,127.0,0
+cp_2plus,49,14,128.0,0
+night,325,44,98.0,0
+vehicle_age,1372,142,,0

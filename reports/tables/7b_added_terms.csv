@@ -1,0 +1,11 @@
+added term,extra columns,mean LR chi-square,median p,largest p,negative LR statistic = no gain,Holm p
+weather group (2 columns),2,5.7678,0.0598,0.0813,False,0.4188
+movement group (4 columns),5,11.9518,0.0337,0.048,False,0.2698
+operator present,1,5.6937,0.0115,0.0741,False,0.1153
+log speed,1,5.2202,0.0223,0.0231,False,0.2005
+old vehicle (2023 or older),1,1.2187,0.274,0.2851,False,1.0
+vulnerable road user x partner contact 2+,1,-6.8545,1.0,1.0,True,1.0
+vulnerable road user x night,1,2.2977,0.1156,0.3184,False,0.6938
+heavy vehicle x ADS contact 2+,1,-0.6063,1.0,1.0,True,1.0
+Zoox x night,1,0.4278,0.653,1.0,False,1.0
+ADS contact 2+ x partner contact 2+,1,1.7716,0.2218,0.2582,False,1.0

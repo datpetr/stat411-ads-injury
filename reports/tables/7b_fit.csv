@@ -1,0 +1,3 @@
+test,statistic,df,p
+Hosmer-Lemeshow (9 groups),4.5442,7,0.7154
+Stukel (two extra terms),2.0074,2,0.3665

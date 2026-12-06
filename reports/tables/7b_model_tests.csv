@@ -1,0 +1,7 @@
+test or measure,value,df,p
+likelihood-ratio test against the intercept-only model (Firth),145.0691,13.0,0.0
+joint Wald test that all slopes are 0 (Firth),89.6138,13.0,0.0
+"McFadden R-squared (ordinary fit, set 1)",0.1301,,
+"Nagelkerke R-squared (ordinary fit, set 1)",0.1707,,
+"AIC (ordinary fit, set 1)",822.1574,,
+"BIC (ordinary fit, set 1)",895.2938,,

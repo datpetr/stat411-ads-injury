@@ -1,0 +1,15 @@
+column,max |DFBETAS|,records above 2/sqrt(n) = 0.054,OR with all records,OR without influential records
+const,0.209,90,0.089,0.086
+partner_group=fixed object/animal,0.477,21,0.726,0.771
+partner_group=heavy vehicle,0.43,8,0.318,0.322
+partner_group=other/unknown,0.681,18,0.124,0.027
+partner_group=vulnerable road user,0.283,34,12.589,11.439
+road_group=intersection,0.184,51,1.134,1.122
+road_group=other,0.488,28,2.601,2.853
+road_group=parking lot,1.193,7,0.122,0.047
+company_group=Zoox,0.536,46,0.237,0.226
+company_group=other,0.29,33,0.82,0.794
+ads_2plus,0.3,38,3.244,3.194
+cp_2plus,0.32,36,3.565,3.073
+night,0.17,100,1.408,1.453
+vehicle_age,0.28,58,1.151,1.173

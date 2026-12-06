@@ -1,0 +1,4 @@
+set,AUC mean,AUC std,log-loss mean,log-loss std,Brier mean,Brier std,calibration slope mean,calibration slope std
+BIC,0.6794,0.0335,0.3095,0.0139,0.0863,0.0038,0.8753,0.2888
+Full,0.7028,0.0334,0.3048,0.0136,0.0855,0.0039,0.7928,0.2357
+No exploratory,0.6821,0.0281,0.3063,0.0113,0.086,0.004,0.7978,0.2065

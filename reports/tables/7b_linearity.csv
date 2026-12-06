@@ -1,0 +1,4 @@
+check,statistic,df,p
+"Box-Tidwell (age + 1) x ln(age + 1) term, set 1 (Firth)",0.6099,1,0.5419
+"natural cubic spline (4 df) against linear age, median of 5 sets",0.8526,3,0.8369
+"5 age bands against linear age, median of 5 sets",0.9789,3,0.8064

@@ -1,0 +1,12 @@
+check,passed,detail
+scored parts never overlap their training part,True,15 folds
+every record scored once per repeat,True,each record scored exactly 3 times (3 repeats)
+injury share of every scored part close to the whole,True,10.2% to 10.5% (whole 10.3%)
+"the 5 imputed sets have the same records and outcome in the same order, so one fold list serves all",True,"5 sets, 1,372 records"
+no test record is in the training data,True,"344 test records, 1372 training records, no shared ID"
+scaling uses the training part of the fold,True,vehicle-age mean 1.6819 in the training part against 1.6800 in all data; scored part mean after scaling -0.007 (not forced to 0)
+scored part is coded with the training part's reference levels and columns,True,"13 columns in both; reference partner 'light vehicle', road 'street', company 'Waymo' from the training part"
+SMOTE-NC changes the training part only,True,training part 1097 to 1968 records (injured 113 to 984); scored part stays 275
+inner folds sit inside the outer training part,True,"5 inner folds on the 1,097 or so training records of one outer fold"
+"imputation fitted on training records without the outcome (by construction, step 6a)",True,"MICE refitted on 1,372 training records, injury not a predictor; test records filled with those models"
+test set not used for fitting (by construction),True,the test file is read in this script only to compare record IDs; no test value enters any fit or score in step 7

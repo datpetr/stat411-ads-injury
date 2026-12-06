@@ -1,0 +1,6 @@
+set,features,columns,injured / column,feature list
+Full,7,13,10.92,"partner_group, road_group, company_group, ads_2plus, cp_2plus, night, vehicle_age"
+BIC,3,7,20.29,"partner_group, company_group, cp_2plus"
+No exploratory,5,11,12.91,"partner_group, road_group, company_group, cp_2plus, vehicle_age"
+All candidates,10,21,6.76,"partner_group, road_group, company_group, weather_group, movement_group, operator_present, ads_2plus, cp_2plus, night, vehicle_age"
+Full + LDA axis,7,14,10.14,"Full, plus one LDA axis refitted in each fold"

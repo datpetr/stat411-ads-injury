@@ -1,0 +1,4 @@
+smaller set,larger set,extra columns,mean LR chi-square,median p over 5 sets,largest p
+BIC,No exploratory,4,21.9923,0.0003,0.0014
+No exploratory,Full,2,10.0273,0.007,0.008
+BIC,Full,6,32.0196,0.0,0.0001
