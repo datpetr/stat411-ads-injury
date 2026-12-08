@@ -73,3 +73,16 @@ def cramers_v_matrix(df: pd.DataFrame) -> pd.DataFrame:
             chi2 = chi2_contingency(t, correction=False)[0]
             out.loc[a, b] = out.loc[b, a] = np.sqrt(chi2 / (t.to_numpy().sum() * (min(t.shape) - 1)))
     return out
+
+
+def restore_dropped(d):
+    """Add back within_odd and inc_month from the raw file: C1 and C2 are the evidence for dropping them."""
+    import pandas as pd
+
+    from area_groups import latest_raw
+
+    raw = latest_raw().loc[d["report_id"]]
+    odd = raw["Within ODD?"].str.strip()
+    d["within_odd"] = odd.map({"Yes": "yes", "No, see Narrative": "no", "Exiting ODD": "no"}).to_numpy()
+    d["inc_month"] = pd.to_datetime(raw["Incident Date"].replace("", pd.NA), format="%b-%Y").dt.month.to_numpy()
+    return d

@@ -1,6 +1,6 @@
 """Step 3, C1: one variable at a time, on the data with its gaps (real and created).
 
-Run before Within ODD and month were dropped; its outputs are from commit 105e2eb's data.
+Run before Within ODD and month were dropped; both are read back from the raw file (restore_dropped).
 """
 from pathlib import Path
 
@@ -10,7 +10,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from eda_tools import wilson
+from area_groups import PREFIX, area_groups
+from eda_tools import wilson, restore_dropped
 from matplotlib.ticker import MaxNLocator
 from scipy import stats
 
@@ -19,6 +20,7 @@ TABLES, FIG = ROOT / "reports" / "tables", ROOT / "reports" / "figures"
 BLUE, GREY = "#4C78A8", "#BBBBBB"
 RARE = 30  # a level with fewer records is "rare"
 d = pd.read_csv(ROOT / "data/processed/sgo_ads_gaps_current.csv", keep_default_na=False, na_values=[""])
+d = restore_dropped(d)
 CAT = ["crash_with", "roadway_type", "sv_movement", "reporting_entity", "weather", "operator_present", "within_odd"]
 NUM = ["speed_mph", "model_year", "hour", "inc_month", "n_sv_contact", "n_cp_contact"]
 NAMES = {"injury": "Injury", "crash_with": "Crash partner", "roadway_type": "Road type",
@@ -92,7 +94,9 @@ SPREAD = [c for c in NUM if c not in FEW]  # speed, hour, month
 def bar_panel(ax, c):
     """Records per level: rare levels red, missing grey, count and share written."""
     counts = d[c].value_counts()
-    if c in FEW:  # keep the numeric order of the values
+    if c in PREFIX:  # sides hit, not the number of areas
+        counts = area_groups(d, c).sum()
+    elif c in FEW:  # keep the numeric order of the values
         counts = counts.sort_index(ascending=True)
         counts.index = [f"{v:g}" for v in counts.index]
     counts["missing"] = d[c].isna().sum()
@@ -104,7 +108,7 @@ def bar_panel(ax, c):
         ax.text(n, i, f" {n} ({100 * n / len(d):.1f}%)", va="center", fontsize=NOTE_SIZE)
     ax.set_xlim(0, counts.max() * 1.45)
     ax.set_xlabel("Records")
-    ax.set_title(NAMES[c])
+    ax.set_title(NAMES[c] + (" (a record can have several)" if c in PREFIX else ""))
 
 
 def hist_panel(ax, c):
@@ -153,7 +157,7 @@ for c in ["injury"] + CAT + FEW:
     fig, ax = plt.subplots(figsize=(7, 1.6 + 0.38 * (d[c].nunique() + 1)))
     bar_panel(ax, c)
     ax.set_ylabel(NAMES[c])
-    ax.set_title(f"{NAMES[c]}: records per level\n(red: fewer than {RARE} records; grey: missing)")
+    ax.set_title(f"{NAMES[c]}: records per {'side hit' if c in PREFIX else 'level'}\n(red: fewer than {RARE} records; grey: missing)")
     fig.tight_layout()
     save(fig, c, "variables")
     plt.close(fig)
@@ -200,7 +204,7 @@ bar_panel(fig.add_subplot(grid[1, 0]), "n_sv_contact")
 bar_panel(fig.add_subplot(grid[1, 1]), "n_cp_contact")
 bar_panel(fig.add_subplot(grid[2, :]), "model_year")
 fig.suptitle(f"Numerical: the crash (speed, contact areas) and the vehicle (model year)\n"
-             f"(bars: one per value; {NOTE})")
+             f"(contact areas: one bar per side hit; model year: one per value; {NOTE})")
 fig.tight_layout()
 save(fig, "num_crash_vehicle", "overview")
 plt.close(fig)

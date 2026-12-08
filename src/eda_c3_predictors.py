@@ -7,6 +7,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from area_groups import area_groups
 from scipy import stats
 from statsmodels.stats.contingency_tables import StratifiedTable
 
@@ -180,6 +181,30 @@ def share_bars(ax, row, col, title, col_order=None):
     ax.set_title(title)
 
 
+def area_bars(ax, title):
+    """100% bar per crash partner: which sides of the partner were hit (a record can have several)."""
+    colors = {"Front": BLUE, "Side": "#54A24B", "Rear": ORANGE, "Top/Bottom": "#B279A2", "none ticked": "#D0D0D0"}
+    p = d.dropna(subset=["crash_with", "n_cp_contact"])  # same records as the counts: unknown areas left out
+    t = area_groups(p, "n_cp_contact").groupby(p["crash_with"]).sum()
+    records = p["crash_with"].value_counts()
+    t = t.loc[records.index]
+    shares = t.div(t.sum(axis=1), axis=0) * 100
+    pos = np.arange(len(t))[::-1]
+    left = np.zeros(len(t))
+    for a, color in colors.items():
+        ax.barh(pos, shares[a], left=left, color=color, height=0.65, label=a, edgecolor="white", linewidth=0.5)
+        left += shares[a].to_numpy()
+    for p_, n_ in zip(pos, records):
+        ax.text(101.5, p_, f"n = {n_}", va="center", fontsize=NOTE_SIZE)
+    ax.set_yticks(pos, t.index)
+    ax.set_xlim(0, 115)
+    ax.set_xticks(range(0, 101, 20))
+    ax.spines["bottom"].set_bounds(0, 100)
+    ax.set_xlabel("Share of the row's hit sides (%)")
+    ax.legend(title="Partner area hit", frameon=False, loc="upper left", bbox_to_anchor=(1.08, 1.05), fontsize=NOTE_SIZE)
+    ax.set_title(title)
+
+
 def box_by(ax, cat, num, title, k=8):
     """Box plot of a number by category level, with jitter; largest k levels."""
     p = d[[cat, num]].dropna()
@@ -205,8 +230,7 @@ NAMES["company_top"] = "Company"
 share_bars(axes[0], "company_top", "operator_present",
            f"Operator present by company (V = {V.loc['reporting_entity', 'operator_present']:.2f})",
            col_order=["no", "yes"])
-share_bars(axes[1], "crash_with", "n_cp_contact",
-           f"Partner contact areas by crash partner (eta = {E.loc['crash_with', 'n_cp_contact']:.2f})")
+area_bars(axes[1], "Partner contact areas by crash partner")
 fig.tight_layout()
 save(fig, "pairs_company_operator_partner_contact", "variables")
 

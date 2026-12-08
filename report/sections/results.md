@@ -86,6 +86,12 @@ Parking lots have almost no injuries (0.7% against 11.4% on streets; odds ratio 
 contact areas go with more injuries (2 areas on the ADS vehicle 2.3, on the partner 3.9), and
 older vehicles have more injuries (19% for model years 2021 or older; logistic p = 0.0002).
 
+**Side hit.** We also grouped the ticked areas by side; a record with several sides counts in
+each, so these shares are descriptive and not tested. On the ADS vehicle the rear is hit most
+often (835 of the records with known injury and areas), then the front (478); 13% and 8% of
+them involve an injury. On the partner the front is hit most often (850), with 16% injured,
+against 4% for its sides and 5% for its rear.
+
 **Predictors against each other.** Some pairs are strongly linked: company and operator
 present (V = 0.78), crash partner and partner contact areas (eta = 0.73; fixed objects have
 none), movement and speed (0.63), road type and speed (0.51). There is no collinearity problem

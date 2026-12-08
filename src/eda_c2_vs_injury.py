@@ -1,6 +1,6 @@
 """Step 3, C2: each predictor against injury, on the data with its gaps (known values of each pair).
 
-Run before Within ODD and month were dropped (this step is the evidence); outputs are from commit 105e2eb's data.
+Run before Within ODD and month were dropped; both are read back from the raw file (restore_dropped).
 """
 from pathlib import Path
 
@@ -10,7 +10,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from eda_tools import chi_square_report, gamma_somers, odds_ratios, wilson
+from area_groups import PREFIX, area_groups
+from eda_tools import chi_square_report, gamma_somers, odds_ratios, wilson, restore_dropped
 from matplotlib.patches import Rectangle
 from scipy import stats
 
@@ -20,6 +21,7 @@ TABLES = ROOT / "reports" / "tables"
 OUT_FIG = ROOT / "reports" / "figures" / "c2_vs_injury"
 BLUE, ORANGE, GREY = "#4C78A8", "#F58518", "#888888"
 d = pd.read_csv(ROOT / "data/processed/sgo_ads_gaps_current.csv", keep_default_na=False, na_values=[""])
+d = restore_dropped(d)
 k = d.dropna(subset=["injury"]).copy()  # 1,716 records with a known outcome
 k["y"] = (k["injury"] == "yes").astype(int)
 OVERALL = k["y"].mean()
@@ -128,7 +130,13 @@ def label(lv):
 
 def share_panel(ax, c):
     """100% bar per level (a mosaic plot with equal widths): orange = injured, blue = not injured."""
-    r = level_table(c)
+    if c in PREFIX:  # sides hit, not the number of areas; groups overlap, so no single test
+        g = area_groups(k, c)
+        r = pd.DataFrame([{"level": a, "records": int(g[a].sum()), "injuries": int(k.loc[g.index, "y"][g[a]].sum())}
+                          for a in g if g[a].any()])
+        r["rate"] = r["injuries"] / r["records"]
+    else:
+        r = level_table(c)
     pos = np.arange(len(r))[::-1]
     ax.barh(pos, 100 * r["rate"], color=ORANGE, height=0.65)
     ax.barh(pos, 100 * (1 - r["rate"]), left=100 * r["rate"], color=BLUE, height=0.65)
@@ -144,6 +152,9 @@ def share_panel(ax, c):
     ax.set_xticks(range(0, 101, 20))
     ax.spines["bottom"].set_bounds(0, 100)
     ax.set_xlabel("Share of the level's records (%)")
+    if c in PREFIX:
+        ax.set_title(f"{NAMES[c]}: injury share by side hit (a record can have several)")
+        return
     t = tests.set_index("variable").loc[c]
     extra = f", gamma {t['gamma']:.2f}" if c in ORDERED else ""
     ax.set_title(f"{NAMES[c]}: p = {t['p_value']:.3g} ({t['p_from']}), V = {t['cramers_v']:.2f}{extra}")
@@ -251,7 +262,7 @@ SHARE_NOTE = (f"orange: injured, blue: not injured; dashed: all records {OVERALL
 OR_NOTE = "odds ratios only for levels with 20 or more records; orange: higher odds, blue: lower, grey: unclear"
 for c in NOMINAL + list(ORDERED):
     n_levels = (rates["variable"] == c).sum()
-    has_or = (or_all["variable"] == c).any()
+    has_or = c not in PREFIX and (or_all["variable"] == c).any()
     fig, axes = plt.subplots(1, 2 if has_or else 1, figsize=(16 if has_or else 9, 1.8 + 0.42 * n_levels),
                              squeeze=False)
     share_panel(axes[0, 0], c)
@@ -271,7 +282,7 @@ for c in BANDS:
 GROUPS = {"cat_crash": ("Injury share by crash situation", ["crash_with", "roadway_type", "sv_movement", "weather"]),
           "cat_vehicle": ("Injury share by company, operator and design domain",
                           ["reporting_entity", "operator_present", "within_odd"]),
-          "count_contact": ("Injury share by contact areas (ordered counts)", ["n_sv_contact", "n_cp_contact"])}
+          "count_contact": ("Injury share by contact area", ["n_sv_contact", "n_cp_contact"])}
 for name, (title, cols) in GROUPS.items():
     heights = [(rates["variable"] == c).sum() + 2 for c in cols]
     fig, axes = plt.subplots(len(cols), 1, figsize=(10, 0.42 * sum(heights) + 0.9 * len(cols)),
