@@ -1,7 +1,7 @@
 # Where things are
 
 The report is in `../report/` (`report/build/report.pdf`). The step notebooks are in
-`../notebooks/` (`step_b_data_cleaning.ipynb`, `step_c_eda.ipynb`, `step_b2_imputation.ipynb`, `step_b3_numeric_imputation_test.ipynb`, `step_d_confirmatory.ipynb`).
+`../notebooks/`, in order: `01_data_preparation`, `02_eda_c1_univariate` to `05_eda_c4_missingness`, `06_step4_imputation`, `06b_filled_cells`, `07_step5_confirmatory`, `08_step6_features_selection`, `09_step7_models`, `10_step8_evaluation` (`.ipynb`).
 
 | File | What is in it |
 |---|---|

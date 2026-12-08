@@ -64,7 +64,7 @@ uv run python src/comparison/03_cross_file_duplicates.py
 | `data/processed/` | `sgo_ads_clean_current.csv` (**main**), `sgo_ads_clean_archive.csv` (later), incident groups and a cleaning log for each; `sgo_ads_imputed_current.csv`; `sgo_ads_features.csv` (step E features with the train/test split) |
 | `src/` | main analysis scripts; `missing_data.py` holds Little's test |
 | `reports/figures/` | figures from the main scripts |
-| `notebooks/` | `step_b_data_cleaning.ipynb`, `step_c_eda.ipynb`, `step_b2_imputation.ipynb`, `step_b3_numeric_imputation_test.ipynb`, `step_d_confirmatory.ipynb`, `step_e_features.ipynb`, `step_f_models.ipynb`, `step_g_evaluation.ipynb`: each step shown with its results |
+| `notebooks/` | `01_data_preparation`, `02_eda_c1_univariate` to `05_eda_c4_missingness`, `06_step4_imputation`, `06b_filled_cells`, `07_step5_confirmatory`, `08_step6_features_selection`, `09_step7_models`, `10_step8_evaluation` (`.ipynb`): each step shown with its results, in this order |
 | `src/comparison/` | current against archive checks |
 | `reports/tables/` | tables from the main scripts |
 | `reports/comparison/` | tables from the comparison scripts |

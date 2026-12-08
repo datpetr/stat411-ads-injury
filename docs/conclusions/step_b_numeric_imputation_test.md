@@ -1,6 +1,6 @@
 # Step B conclusion, part 4: testing predictive mean matching on numeric variables
 
-Status: done (2 December 2026). **Optional test.** No numeric predictor has a missing value, so nothing was filled in and no saved data changed. Notebook: `notebooks/step_b3_numeric_imputation_test.ipynb`. Code: `NumericImputer` in `src/imputation.py`, `src/06_numeric_imputation_test.py`. Tables: `reports/tables/06_*.csv`. Figure: `reports/figures/06_numeric_imputation.*`.
+Status: done (2 December 2026). **Optional test.** No numeric predictor has a missing value, so nothing was filled in and no saved data changed. Code: `NumericImputer` in `src/imputation.py`, `src/06_numeric_imputation_test.py`. Tables: `reports/tables/06_*.csv`. Figure: `reports/figures/06_numeric_imputation.*`.
 
 ## Objective
 Find out which imputation method suits the numeric predictors, using the methods taught in the course, in case the instructor asks for 5-10% missing values.
