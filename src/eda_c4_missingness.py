@@ -87,18 +87,17 @@ fig.tight_layout()
 save(fig, "amount", "overview")
 
 # 2. Where: pattern matrix (records sorted by pattern) and which gaps occur together
-code = real.astype(int) * 2 + created.astype(int)  # 0 known, 1 created, 2 real
+code = miss.astype(int)  # 0 known, 1 gap
 order = miss.astype(int).apply(lambda r: "".join(map(str, r)), axis=1).sort_values(ascending=False).index
 fig, axes = plt.subplots(1, 2, figsize=(16, 7), gridspec_kw={"width_ratios": [1, 1.05]})
 ax = axes[0]
-cmap = matplotlib.colors.ListedColormap(["#F2F2F2", "#9AB3CF", DARK])
-ax.imshow(code.loc[order].to_numpy(), aspect="auto", cmap=cmap, vmin=0, vmax=2, interpolation="nearest")
+cmap = matplotlib.colors.ListedColormap(["#F2F2F2", DARK])
+ax.imshow(code.loc[order].to_numpy(), aspect="auto", cmap=cmap, vmin=0, vmax=1, interpolation="nearest")
 ax.set_xticks(range(len(PRED)), [NAMES[c] for c in PRED], rotation=40, ha="right")
 ax.set_ylabel("Records (sorted by gap pattern)")
 ax.set_title("Pattern of missing values (one row per record)")
-ax.legend(handles=[Patch(color=DARK, label="real gap"), Patch(color="#9AB3CF", label="created gap"),
-                   Patch(color="#F2F2F2", label="known")], frameon=False, loc="upper left",
-          bbox_to_anchor=(0, -0.28), ncol=3)
+ax.legend(handles=[Patch(color=DARK, label="gap"), Patch(color="#F2F2F2", label="known")], frameon=False,
+          loc="upper left", bbox_to_anchor=(0, -0.28), ncol=2)
 co = miss.astype(float).corr()  # phi between missing flags
 ax = axes[1]
 im = ax.imshow(co.to_numpy(), cmap="RdBu_r", vmin=-1, vmax=1)
@@ -195,21 +194,17 @@ g = d[d["crash_with"].notna()]
 t = (pd.DataFrame({"partner": g["crash_with"], "real": real.loc[g.index, "n_cp_contact"],
                    "created": created.loc[g.index, "n_cp_contact"]})
      .groupby("partner")[["real", "created"]].agg(["sum", "size"]))
-share_real = 100 * t[("real", "sum")] / t[("real", "size")]
-share_created = 100 * t[("created", "sum")] / t[("real", "size")]
-o = share_real.sort_values().index
+share = 100 * (t[("real", "sum")] + t[("created", "sum")]) / t[("real", "size")]
+o = share.sort_values().index
 yy = np.arange(len(o))
-ax.barh(yy, share_real.loc[o], color=DARK, label="real gap")
-ax.barh(yy, share_created.loc[o], left=share_real.loc[o], color="#9AB3CF", label="created gap")
+ax.barh(yy, share.loc[o], color=DARK)
 for i, lv in zip(yy, o):
-    ax.text(share_real[lv] + share_created[lv] + 1, i,
-            f"{int(t.loc[lv, ('real', 'sum')])} real of {int(t.loc[lv, ('real', 'size')])}", va="center",
-            fontsize=NOTE_SIZE)
+    n = int(t.loc[lv, ("real", "sum")] + t.loc[lv, ("created", "sum")])
+    ax.text(share[lv] + 1, i, f"{n} gap{'' if n == 1 else 's'} of {int(t.loc[lv, ('real', 'size')])}", va="center", fontsize=NOTE_SIZE)
 ax.set_yticks(yy, o)
 ax.set_xlim(0, 100)
 ax.set_xlabel("Records with partner contact areas missing (%)")
-ax.legend(frameon=False, loc="lower right")
-ax.set_title("Real gaps in partner contact areas sit in 'other/unknown' partners (not MCAR: depends on the partner)")
+ax.set_title("Gaps in partner contact areas sit in 'other/unknown' partners (not MCAR: depends on the partner)")
 fig.tight_layout()
 save(fig, "partner_contact_by_partner", "variables")
 
