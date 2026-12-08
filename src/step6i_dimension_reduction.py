@@ -196,18 +196,27 @@ fig.tight_layout(); fig.savefig(FIGS / "6i_pca_famd_lda.png", dpi=150); plt.clos
 
 def grid(method, fname, ncol):
     items = [(k, v) for k, v in embeds.items() if k[0] == method]
-    nrow = int(np.ceil(len(items) / ncol))
+    pca_panel = method == "t-SNE"  # PCA map beside the t-SNE maps (the report figure)
+    nrow = int(np.ceil((len(items) + pca_panel) / ncol))
     fig, axes = plt.subplots(nrow, ncol, figsize=(3.4 * ncol, 3.2 * nrow))
     for ax, ((_, s), e) in zip(np.ravel(axes), items):
         t = float(emb[(emb.method == method) & (emb.setting == s)]["trustworthiness (k=10)"].iloc[0])
         scatter(ax, e, f"{s}\ntrustworthiness {t:.3f}"); ax.set_xticks([]); ax.set_yticks([])
-    for ax in np.ravel(axes)[len(items):]:
+    if pca_panel:
+        ax = np.ravel(axes)[len(items)]
+        t = float(emb[emb.method == "PCA (first 2)"]["trustworthiness (k=10)"].iloc[0])
+        scatter(ax, p_tr[:, :2], f"PCA, first 2 components\ntrustworthiness {t:.3f}"); ax.set_xticks([]); ax.set_yticks([])
+    for ax in np.ravel(axes)[len(items) + pca_panel:]:
         ax.axis("off")
-    fig.suptitle(f"{method} on the Gower distance (dot size = records, orange = share injured)")
-    fig.tight_layout(); fig.savefig(FIGS / fname, dpi=140); plt.close(fig)
+    fig.suptitle(f"{method} on the Gower distance{' and PCA' if pca_panel else ''} (dot size = records)")
+    fig.tight_layout(rect=(0, 0.07, 1, 1))
+    bar = fig.colorbar(plt.cm.ScalarMappable(plt.Normalize(0, 0.5), CMAP), cax=fig.add_axes((0.3, 0.045, 0.4, 0.02)),
+                       orientation="horizontal", extend="max")
+    bar.set_ticks([0, 0.25, 0.5], labels=["not injured (0%)", "25% injured", "injured (50% or more)"])
+    fig.savefig(FIGS / fname, dpi=140); plt.close(fig)
 
 
-grid("t-SNE", "6i_tsne.png", 4)
+grid("t-SNE", "6i_tsne.png", 3)
 grid("UMAP", "6i_umap.png", 3)
 pd.set_option("display.width", 230, "display.max_columns", 30)
 print(pd.read_csv(TABLES / "6i_facts.csv").to_string(index=False)); print(rules.to_string(index=False)); print(models.round(3).to_string(index=False))

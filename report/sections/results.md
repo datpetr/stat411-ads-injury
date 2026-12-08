@@ -281,7 +281,7 @@ both, against 0.695 for logistic regression on all 13 columns, and 0.61 for the 
 components. LDA, one supervised axis, gives 0.705 (SD 0.035), the same as the plain model; it
 is built mainly from vulnerable road user and partner contact 2+. t-SNE and UMAP on a Gower
 distance keep local neighbourhoods better than two components (trustworthiness 0.97 for
-t-SNE with perplexity 30, 0.96 for UMAP, against 0.91 for PCA), but in the maps
+t-SNE with perplexity 15, 0.96 for UMAP, against 0.91 for PCA), but in the maps
 (\fref{fig:dr}) injured crashes do not form their own region (silhouette about 0). The 1,372
 records hold only 238 distinct profiles, so the maps show clumps of identical crashes, and
 distances between clumps carry no meaning. We therefore use the original columns in the models,
@@ -291,8 +291,9 @@ no linear reduction beat the original columns.
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{figures/r_dimred.png}
-\caption{t-SNE of the training records on the Gower distance for four perplexities. One dot
-is one distinct profile; its size is the number of records and its colour the share injured.}
+\caption{t-SNE of the training records on the Gower distance for four perplexities, and the first
+two principal components (last panel). One dot is one distinct spot; its size is the number of
+records and its colour the share injured.}
 \label{fig:dr}
 \end{figure*}
 
