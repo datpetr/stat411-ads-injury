@@ -35,11 +35,11 @@ for i, (lab, key) in enumerate(ROWS):
     ax.plot(a["archive OR"], y - 0.14, "o", mfc="white", mec=GREY, mew=1.8, ms=6)
     ok = bool(a["replicates"])
     if ok:
-        note, col = "replicates", DARK
+        note, col = "confirmed in archive", DARK
     elif not c["OR"] > 1 and not a["archive OR"] > 1 or (c["OR"] > 1 and a["archive OR"] > 1):
-        note, col = f"archive: same direction,\nHolm p = {a['Holm p (archive)']:.2f}", "#555555"
+        note, col = f"not confirmed: same direction,\nHolm p = {a['Holm p (archive)']:.2f}", "#555555"
     else:
-        note, col = "opposite direction", "#b05500"
+        note, col = "not confirmed: opposite direction", "#b05500"
     ax.text(1.02, (y - 0.5) / len(ROWS), note, transform=ax.transAxes, va="center", ha="left", fontsize=8.5, color=col, clip_on=False)
 ax.axvline(1, color="k", lw=0.8)
 ax.set_xscale("log"); ax.set_xlim(0.005, 100)
