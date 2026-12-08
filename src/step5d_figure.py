@@ -33,21 +33,23 @@ for i, (lab, key) in enumerate(ROWS):
     ax.plot(c["OR"], y + 0.14, "o", color=DARK, ms=6)
     ax.plot([a["archive OR low"], a["archive OR high"]], [y - 0.14] * 2, color=GREY, lw=1.8)
     ax.plot(a["archive OR"], y - 0.14, "o", mfc="white", mec=GREY, mew=1.8, ms=6)
-    ok = bool(a["replicates"])
-    if ok:
-        note, col = "confirmed in archive", DARK
-    elif not c["OR"] > 1 and not a["archive OR"] > 1 or (c["OR"] > 1 and a["archive OR"] > 1):
-        note, col = f"not confirmed: same direction,\nHolm p = {a['Holm p (archive)']:.2f}", "#555555"
+    side = "more" if c["OR"] > 1 else "fewer"
+    if bool(a["replicates"]):
+        note, col = f"Yes: {side} injuries there too", DARK
+    elif (c["OR"] > 1) == (a["archive OR"] > 1):
+        note, col = f"Unsure: {side} injuries there too,\nbut may be chance (p = {a['Holm p (archive)']:.2f})", "#555555"
     else:
-        note, col = "not confirmed: opposite direction", "#b05500"
+        note, col = f"No: not {side} injuries there", "#b05500"
     ax.text(1.02, (y - 0.5) / len(ROWS), note, transform=ax.transAxes, va="center", ha="left", fontsize=8.5, color=col, clip_on=False)
+ax.text(1.02, 1.01, "Seen in the older reports too?", transform=ax.transAxes, ha="left", va="bottom", fontsize=9,
+        fontweight="bold", clip_on=False)
 ax.axvline(1, color="k", lw=0.8)
 ax.set_xscale("log"); ax.set_xlim(0.005, 100)
 ax.set_xticks([0.01, 0.1, 1, 10]); ax.set_xticklabels(["0.01", "0.1", "1", "10"])
 ax.set_yticks(range(len(ROWS), 0, -1)); ax.set_yticklabels([r[0] for r in ROWS])
 ax.set_xlabel("odds ratio of injury (95% interval)\n<- fewer injuries | more injuries ->")
-ax.plot([], [], "o", color=DARK, label="current file (20 imputed sets pooled)")
-ax.plot([], [], "o", mfc="white", mec=GREY, mew=1.8, label="archive file (known values)")
+ax.plot([], [], "o", color=DARK, label="our finding (current reports)")
+ax.plot([], [], "o", mfc="white", mec=GREY, mew=1.8, label="check on older reports (2021-2025)")
 ax.legend(loc="upper center", bbox_to_anchor=(0.4, -0.22), ncol=2, frameon=False, fontsize=8.5)
 for s in ["top", "right"]:
     ax.spines[s].set_visible(False)

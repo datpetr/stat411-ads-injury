@@ -215,8 +215,9 @@ all 28 unknown injuries were injured. These are associations among reported cras
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{figures/r_replication.pdf}
-\caption{Do the results hold in other crashes? Odds ratios of injury in the current file (dots)
-and in the archive file (rings), with 95\% intervals.}
+\caption{Do the results hold in other crashes? Odds ratios of injury in the current reports (dots)
+and in the older 2021-2025 archive (rings), with 95\% intervals. ``Yes'': same direction and Holm
+p < 0.05 in the archive.}
 \label{fig:rep}
 \end{figure}
 
