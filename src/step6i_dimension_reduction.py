@@ -194,30 +194,40 @@ fig.suptitle("PCA, FAMD and LDA on the training records (dot size = records, ora
 fig.tight_layout(); fig.savefig(FIGS / "6i_pca_famd_lda.png", dpi=150); plt.close(fig)
 
 
-def grid(method, fname, ncol):
+def key(fig):
+    """Colour key on the right: from not injured to injured."""
+    bar = fig.colorbar(plt.cm.ScalarMappable(plt.Normalize(0, 0.5), CMAP), cax=fig.add_axes((0.82, 0.2, 0.025, 0.6)),
+                       extend="max")
+    bar.set_ticks([0, 0.25, 0.5], labels=["not\ninjured", "25%\ninjured", "50% or\nmore"])
+
+
+def grid(method, fname, ncol, size, folder=FIGS):
     items = [(k, v) for k, v in embeds.items() if k[0] == method]
-    pca_panel = method == "t-SNE"  # PCA map beside the t-SNE maps (the report figure)
-    nrow = int(np.ceil((len(items) + pca_panel) / ncol))
-    fig, axes = plt.subplots(nrow, ncol, figsize=(3.4 * ncol, 3.2 * nrow))
+    nrow = int(np.ceil(len(items) / ncol))
+    fig, axes = plt.subplots(nrow, ncol, figsize=size)
     for ax, ((_, s), e) in zip(np.ravel(axes), items):
         t = float(emb[(emb.method == method) & (emb.setting == s)]["trustworthiness (k=10)"].iloc[0])
-        scatter(ax, e, f"{s}\ntrustworthiness {t:.3f}"); ax.set_xticks([]); ax.set_yticks([])
-    if pca_panel:
-        ax = np.ravel(axes)[len(items)]
-        t = float(emb[emb.method == "PCA (first 2)"]["trustworthiness (k=10)"].iloc[0])
-        scatter(ax, p_tr[:, :2], f"PCA, first 2 components\ntrustworthiness {t:.3f}"); ax.set_xticks([]); ax.set_yticks([])
-    for ax in np.ravel(axes)[len(items) + pca_panel:]:
-        ax.axis("off")
-    fig.suptitle(f"{method} on the Gower distance{' and PCA' if pca_panel else ''} (dot size = records)")
-    fig.tight_layout(rect=(0, 0.07, 1, 1))
-    bar = fig.colorbar(plt.cm.ScalarMappable(plt.Normalize(0, 0.5), CMAP), cax=fig.add_axes((0.3, 0.045, 0.4, 0.02)),
-                       orientation="horizontal", extend="max")
-    bar.set_ticks([0, 0.25, 0.5], labels=["not injured (0%)", "25% injured", "injured (50% or more)"])
-    fig.savefig(FIGS / fname, dpi=140); plt.close(fig)
+        scatter(ax, e, f"{method}, {s}\ntrustworthiness {t:.3f}"); ax.set_xticks([]); ax.set_yticks([])
+    fig.tight_layout(rect=(0, 0, 0.8, 1))
+    key(fig)
+    fig.savefig(folder / fname, dpi=220); plt.close(fig)
 
 
-grid("t-SNE", "6i_tsne.png", 3)
-grid("UMAP", "6i_umap.png", 3)
+def pca_map(folder):
+    t = float(emb[emb.method == "PCA (first 2)"]["trustworthiness (k=10)"].iloc[0])
+    fig, ax = plt.subplots(figsize=(5, 3.2))
+    scatter(ax, p_tr[:, :2], f"PCA, 2 components\ntrustworthiness {t:.3f}")
+    ax.set_xlabel(f"PC1 ({pca.explained_variance_ratio_[0]:.0%})"); ax.set_ylabel(f"PC2 ({pca.explained_variance_ratio_[1]:.0%})")
+    fig.tight_layout(rect=(0, 0, 0.8, 1))
+    key(fig)
+    fig.savefig(folder / "r_pca.png", dpi=220); plt.close(fig)
+
+
+REPORT = FIGS.parents[2] / "report" / "figures"
+grid("t-SNE", "6i_tsne.png", 2, (6, 5))
+grid("t-SNE", "r_dimred.png", 2, (6, 5), REPORT)
+grid("UMAP", "6i_umap.png", 3, (11, 9))
+pca_map(REPORT)
 pd.set_option("display.width", 230, "display.max_columns", 30)
 print(pd.read_csv(TABLES / "6i_facts.csv").to_string(index=False)); print(rules.to_string(index=False)); print(models.round(3).to_string(index=False))
 print(emb.round(3).to_string(index=False)); print(lda_coef.round(2).to_string(index=False)); print(test_check.to_string(index=False))

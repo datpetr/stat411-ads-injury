@@ -3,9 +3,9 @@ t-SNE,perplexity 5,0.9601,0.3603,-0.0543
 t-SNE,perplexity 15,0.9731,0.4811,-0.011
 t-SNE,perplexity 30,0.963,0.4693,0.025
 t-SNE,perplexity 50,0.9623,0.4057,0.0274
-UMAP,"n_neighbors 5, min_dist 0.0",0.9438,,-0.0175
-UMAP,"n_neighbors 5, min_dist 0.1",0.9481,,-0.002
-UMAP,"n_neighbors 5, min_dist 0.5",0.9457,,-0.0363
+UMAP,"n_neighbors 5, min_dist 0.0",0.9471,,0.0053
+UMAP,"n_neighbors 5, min_dist 0.1",0.9467,,-0.0082
+UMAP,"n_neighbors 5, min_dist 0.5",0.942,,-0.0137
 UMAP,"n_neighbors 15, min_dist 0.0",0.9583,,0.015
 UMAP,"n_neighbors 15, min_dist 0.1",0.9579,,0.0237
 UMAP,"n_neighbors 15, min_dist 0.5",0.9597,,0.0102
