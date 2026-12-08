@@ -47,10 +47,14 @@ order = summary.sort_values(["confirmed in sets (of 5)", "wrapper votes (of 3)"]
 fig, ax = plt.subplots(figsize=(8, 4.4))
 ax.barh(range(len(order)), summary.loc[order, "confirmed in sets (of 5)"] / 5, color="#444444", label="confirmed")
 ax.barh(range(len(order)), summary.loc[order, "tentative in sets (of 5)"] / 5, left=summary.loc[order, "confirmed in sets (of 5)"] / 5, color="#aaaaaa", label="tentative")
+for i, f in enumerate(order):  # an empty row is a result, not missing data
+    if summary.loc[f, "confirmed in sets (of 5)"] == 0 and summary.loc[f, "tentative in sets (of 5)"] == 0:
+        ax.text(0.01, i, "rejected in all 5", va="center", fontsize=9, color="#555555")
 ax.set_yticks(range(len(order)))
 ax.set_yticklabels([f.replace("_", " ") + ("   (filter: out)" if not filt[f] else "") for f in order])
 ax.set_xlim(0, 1); ax.set_xlabel("share of the 5 imputed sets in which Boruta\nconfirms any column of the feature")
-ax.legend(frameon=False, loc="lower right")
+if summary["tentative in sets (of 5)"].sum():  # legend only when there is a second kind of bar
+    ax.legend(frameon=False, loc="lower right")
 ax.set_title("Boruta on the training set, all 10 candidate features")
 fig.tight_layout(); fig.savefig(FIGS / "6h_boruta.png", dpi=150); plt.close(fig)
 
