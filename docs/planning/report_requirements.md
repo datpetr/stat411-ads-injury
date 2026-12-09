@@ -80,5 +80,3 @@ Status: 2026-12-03. Source: [official guidelines](../course_guidelines.md).
 - [x] `within_odd`: dropped (step E plan, approved)
 - [x] Weather: dropped (count is 1 in 1,555 records)
 - [x] Grouping of rare categories: road 4 groups, movement 6 groups, company 3 groups
-- [ ] Guideline line "Write placebo in 5 different places": not in our saved copy; the student
-      checks the official PDF

@@ -1,7 +1,7 @@
 ---
 title: 'Circumstances Associated with Reported Injury in Crashes Involving Automated Driving Systems'
 running-title: 'Reported Injury in ADS Crashes'
-running-right: 'STAT 411 term project report · draft'
+running-right: 'STAT 411 term project report'
 author-block: 'Petr Datsenko'
 affiliation-block: 'Middle East Technical University'
 keywords: ['automated driving systems', 'crash reports', 'injury', 'logistic regression', 'class imbalance']
