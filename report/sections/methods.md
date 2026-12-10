@@ -20,13 +20,6 @@ Records was split by 80/20 proportion, stratified by injury (seed 411). Everythi
 
 ## Modelling and Evaluation
 
-Binary logistic regression was rerun, with Firth's penalized likelihood with a level that has almost no injuries (separation), and linearity of the log-odds, collinearity, were assesed that might have impact on goodness of fit. Ridge, Lasso and Elastic Net were tuned on log-loss. For the imbalance was compared the raw data with class weights, SMOTE-NC and ROSE, tuning on AUC and choosing the label threshold by Youden's J. Models were scored by nested cross-validation (5
-outer folds repeated 3 times, 5 inner folds) and compared by the corrected resampled
-t-test [6]. Before opening the test set we fixed the rule for the final model: the lowest
-cross-validated log-loss among the penalized models without balancing, ties to Ridge. The test
-set was scored once (AUC with DeLong intervals, sensitivity, specificity, kappa, F1, Brier
-score; DeLong and McNemar tests with Holm's correction), and the archive file was scored
-without refitting.
+Binary logistic regression was rerun, with Firth's penalized likelihood with a level that has almost no injuries (separation), and linearity of the log-odds, collinearity, were assesed that might have impact on goodness of fit. Ridge, Lasso and Elastic Net were tuned on log-loss. For the imbalance was proceed on the raw data with class weights, SMOTE-NC and ROSE, tuning on AUC and choosing the label threshold by Youden's J. Models were assesed by nested cross-validation (5 outer folds repeated 3 times, 5 inner folds) and compared by the contrasted resampled t-test [6]. Before going to the test set rule has to be fixed for the decided model: the lowest cross-validated log-loss across the penalized models without balancing, ties to Ridge. The test set was assesed once (AUC with DeLong intervals, sensitivity, specificity, kappa, F1, Brier score; DeLong and McNemar tests with Holm's correction), and the archive file was asessed without rerunning.
 
-Everything was done in Python with pandas, SciPy, statsmodels, scikit-learn, imbalanced-learn,
-umap-learn and Boruta; we wrote the Firth, MICE, FAMD, ROSE and DeLong steps ourselves.
+Everything else was done in Python with pandas, SciPy, statsmodels, scikit-learn, imbalanced-learn, umap-learn and Boruta; The Firth, MICE, FAMD, ROSE and DeLong steps were written by ourselves.
