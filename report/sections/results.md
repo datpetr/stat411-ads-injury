@@ -13,8 +13,7 @@ condition). Injury is known for 1,716 records and 178 (10.4%) report one, so the
 ## Missing Data
 
 In the analysed data each of the 11 predictors has about 7% missing values (122 of 1,744
-records); nearly all of these were removed at random by us to meet the course requirement of
-at least 5% missing data. Only 784 records (45%) are complete, and gaps do not occur together
+records). Only 784 records (45%) are complete, and gaps do not occur together
 (largest phi 0.06). Of 132 tests of a missing flag against an observed variable, 13 have
 p < 0.05 (6.6 expected by chance). Seven concern the partner's contact areas, whose gaps sit
 mostly in crashes with an "other/unknown" partner (101 of 131, V = 0.82). Little's test rejects

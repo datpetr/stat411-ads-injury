@@ -2,54 +2,25 @@
 
 ## Cleaning and Missing Data
 
-We kept the latest version of each report, reports with ADS engaged, and one record per crash
-ID and vehicle ID, and checked label variants, impossible values and related fields against
-NHTSA's definitions [3]. Missingness was studied before any imputation: counts and patterns,
-a test of each missing flag against every observed variable (chi-square with Cramér's V, or
-Welch's t-test), and Little's test of missing completely at random (MCAR).
+The latest version of every observation was kept, reports with ADS engaged, and one record per crash ID and vehicle ID, and checked label variations, impossible values and associated fields against
+NHTSA's definitions [3]. Missingness was analyzed before any imputation: amount and patterns, a statical test of every missing flag against each reported variable (chi-square with Cramér's V, or Welch's t-test), and Little's test of missing completely at random (MCAR).
 
-We imputed by multiple imputation by chained equations (MICE) [7]: logistic models for
-categories and predictive mean matching for numbers, 10 cycles, 20 completed data sets,
-pooled by Rubin's rules [8]. The unknown outcomes are never filled in. We compared the
-distributions before and after, and because missing at random (MAR) cannot be tested against
-missing not at random (MNAR), we shifted the imputed values and unknown outcomes on purpose
-(delta adjustment) and refitted a logistic model.
+Missing values were imputed by multiple iterative variable-by-variable imputation(MICE) [7]: logistic models was used for categorical columns and predictive mean matching for numerical columns, 10 cycles, 20 completed data sets, filled by Rubin's rules [8]. The undertemined outcomes are never filled in. Distributions were compared before and after imputiond, and since missing at random (MAR) cannot be verified against missing not at random (MNAR), sensitivity analysis was applied,imputed values and unknown outcomes were shifted on purpose (delta adjustment) and refitted a logistic model.
 
 ## Exploratory and Confirmatory Analysis
 
-Before imputation we described each variable and measured its link with injury (Cramér's V,
-odds ratios, gamma for ordered counts) and the links between predictors (Spearman's rho,
-correlation ratio, generalized VIF).
+Before imputation each variable was described and measured its relation with injury (Cramér's V, odds ratios, gamma for ordered counts) and the association between predictors (Spearman's rho, correlation ratio, generalized VIF).
 
-We wrote a test plan before testing. Counts were tested by chi-square, or Fisher's exact
-test when expected counts were below 5. Numbers were compared by Welch's t-test or Welch's
-ANOVA with Games-Howell comparisons, with bootstrap intervals and permutation p-values as
-cross-checks. Confounding, interactions and Simpson's paradox were checked within strata
-(Mantel-Haenszel, Breslow-Day, Gail-Simon). Tests ran on all 20 imputed sets and were
-pooled, the 14 main p-values were adjusted by Holm's method, and the tests were repeated on
-the archive file.
+A test plan was written before testing. Counts were tested accross ditinct tests such as chi-square, or Fisher's exact test when expected counts were below 5. Numbers were assesed by Welch's t-test or Welch's ANOVA with Games-Howell comparisons, with bootstrap intervals and permutation p-values as cross-checks. Confounding, interactions and Simpson's paradox were taken into account within a strata (Mantel-Haenszel, Breslow-Day, Gail-Simon). Tests included all 20 imputed sets and were aggregated, the 14 main p-values were adjusted by Holm's method, and the tests were replicated on the archive file.
 
 ## Features and Dimension Reduction
 
-We split the records 80/20, stratified by injury (seed 411). Everything that learns from data,
-including a new imputation without the outcome (5 sets), was fitted on the training part only.
-Of two features with an association of 0.7 or more we kept the one more linked to injury.
-Dummy columns stay 0/1 and numeric columns are z-scored (speed after a log); penalized models
-z-score every column inside each fold. Selection had two stages: a filter (chi-square, ANOVA F,
-mutual information against shuffled labels), then three wrappers on the survivors (backward
-elimination by AIC and by BIC, and recursive elimination with cross-validation). We kept
-features chosen by at least two wrappers, plus company as a confounder, and used Boruta [9] as
-a secondary check. PCA, FAMD (PCA for mixed data; components by parallel analysis) and LDA
-were refitted inside every training fold and judged by the AUC of a logistic model. t-SNE and
-UMAP on a Gower distance, tuned by trustworthiness, serve only as pictures.
+Records was split by 80/20 proportion, stratified by injury (seed 411). Everything that learns from data, including a new imputation without the outcome (5 sets), was fitted on the training part only. When two features with an measure of association 0.7 or more, only the one with stronger link to injury was kept. Dummy columns were not transformed (only 0/1) and numeric columns were scaled by a z-score method (speed after a log transformation); for every penalized models all columns were standrdized by a z-score with only usage of the training part of the cross-validation fold. Selection was consisted of two steps: a filter (chi-square, ANOVA F, mutual information against shuffled labels), consequentially three wrappers on the remained predictors (backward elimination by AIC and by BIC, and recursive elimination with cross-validation). Chosen features were kept by principle of aggrement of at least two wrappers, additionaly company as a confounder, and used Boruta [9] as a plausability check. PCA, FAMD (PCA for mixed data; components by asyncronical analysis) and LDA were rerunned inside every training fold and evaluated by the AUC of a logistic model. t-SNE and UMAP on a Gower distance, were tuned by crediability, and utiliezed only as visualization of a simular observation.
+
 
 ## Modelling and Evaluation
 
-We fitted binary logistic regression, with Firth's penalized likelihood where a level has
-almost no injuries (separation), and checked linearity of the log-odds, collinearity,
-influence and goodness of fit. Ridge, Lasso and Elastic Net were tuned on log-loss. For the
-imbalance we compared the plain data with class weights, SMOTE-NC and ROSE, tuning on AUC and
-choosing the label threshold by Youden's J. Models were scored by nested cross-validation (5
+Binary logistic regression was rerun, with Firth's penalized likelihood with a level that has almost no injuries (separation), and linearity of the log-odds, collinearity, were assesed that might have impact on goodness of fit. Ridge, Lasso and Elastic Net were tuned on log-loss. For the imbalance was compared the raw data with class weights, SMOTE-NC and ROSE, tuning on AUC and choosing the label threshold by Youden's J. Models were scored by nested cross-validation (5
 outer folds repeated 3 times, 5 inner folds) and compared by the corrected resampled
 t-test [6]. Before opening the test set we fixed the rule for the final model: the lowest
 cross-validated log-loss among the penalized models without balancing, ties to Ridge. The test
