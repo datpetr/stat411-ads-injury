@@ -1,5 +1,12 @@
-# the repo root ignores *.toml; this project needs its pyproject.toml tracked
-!pyproject.toml
+# environment and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.idea/
+*.log
+
+# fitted models (recreated by src/step8b_fit.py)
+data/processed/step8_models.joblib
 
 # report build: keep only the PDF
 report/build/*
