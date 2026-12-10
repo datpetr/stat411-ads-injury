@@ -69,7 +69,7 @@ groups = [("Crash partner (against light vehicles: %s)", ("crash_with", "light v
           ("Operator (against none: %s)", ("operator_present", "no"), [("Operator present", "operator_present", "yes")])]
 y, ticks, labels = 0, [], []
 b.text(1.04, 1.0, "injured", transform=b.transAxes, fontsize=8.5, fontweight="bold", va="bottom")
-b.text(1.42, 1.0, "odds ratio (95% interval)", transform=b.transAxes, fontsize=8.5, fontweight="bold", va="bottom")
+b.text(1.34, 1.0, "odds ratio (95% CI)", transform=b.transAxes, fontsize=8.5, fontweight="bold", va="bottom")
 for head, ref, rows in groups:  # group header inside the plot, on its own line
     b.text(0.01, y, head % f"{rate(*ref)[0]:.0f}% injured", transform=b.get_yaxis_transform(), ha="left", va="center",
            fontsize=8, fontweight="bold", color=DARK, bbox=dict(fc="white", ec="none", pad=1.5))
@@ -80,8 +80,8 @@ for head, ref, rows in groups:  # group header inside the plot, on its own line
         b.plot([e.ci_low, e.ci_high], [y, y], color=c, lw=2.2, solid_capstyle="butt")
         b.plot(e.odds_ratio, y, "o", color=c, ms=5.5)
         b.text(-0.03, y, lab, transform=b.get_yaxis_transform(), ha="right", va="center", fontsize=8.5)
-        b.text(1.04, y, f"{pct:.0f}% (n = {n})", transform=b.get_yaxis_transform(), va="center", fontsize=8.5)
-        b.text(1.42, y, f"{e.odds_ratio:.2f} ({e.ci_low:.2f}-{e.ci_high:.2f})", transform=b.get_yaxis_transform(), va="center",
+        b.text(1.04, y, f"{pct:.0f}%", transform=b.get_yaxis_transform(), va="center", fontsize=8.5)
+        b.text(1.34, y, f"{e.odds_ratio:.2f} ({e.ci_low:.2f}-{e.ci_high:.2f})", transform=b.get_yaxis_transform(), va="center",
                fontsize=8.5, color=c if c != GREY else "black")
         y += 1
     y += 0.4
@@ -92,7 +92,14 @@ b.set_yticks([])
 b.spines["left"].set_visible(False)
 b.set_xlabel("odds ratio of injury (log scale)\n$\\leftarrow$ fewer injuries     more injuries $\\rightarrow$")
 b.set_title("b) Main trends", loc="left")
-fig.savefig(OUT / "r_eda_keep_trends.pdf", bbox_inches="tight")
+# each panel is saved on its own, so that both fit into one column of the report
+for shown, hidden, name in ((a, b, "r_eda_strength.pdf"), (b, a, "r_eda_trends.pdf")):
+    hidden.set_visible(False)
+    shown.set_visible(True)
+    if shown is b:
+        b.set_position([0.3, 0.12, 0.31, 0.8])
+        fig.set_size_inches(7.2, 4.1)
+    fig.savefig(OUT / name, bbox_inches="tight")
 plt.close(fig)
 
 # ---------------------------------------------------------------- Figure 2: MICE sensitivity

@@ -6,7 +6,7 @@
 \usepackage{amsmath,amssymb}
 \usepackage{newtxtext,newtxmath} % Times-like font
 \usepackage{microtype}
-\usepackage{booktabs,array,graphicx,enumitem,xurl}
+\usepackage{booktabs,array,graphicx,enumitem,xurl,float,placeins}
 \usepackage[font=small,labelsep=period,justification=centering,skip=4pt]{caption}
 \usepackage{fancyhdr,titlesec}
 \usepackage[hidelinks]{hyperref}
@@ -27,6 +27,16 @@
 \titlespacing*{\section}{0pt}{1.4ex plus .4ex}{0.8ex}
 \titlespacing*{\subsection}{0pt}{1.2ex plus .3ex}{0.6ex}
 \renewcommand{\thetable}{\Roman{table}}
+
+% floats stay near their text, and the space around them is not stretched
+\raggedbottom
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\bottomfraction}{0.9}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\floatpagefraction}{0.9}
 
 \pagestyle{fancy}
 \fancyhf{}

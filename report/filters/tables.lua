@@ -59,18 +59,19 @@ function Table(tbl)
 
   local out = {}
   local env = wide and 'table*' or 'table'
-  table.insert(out, '\\begin{' .. env .. '}[t]')
+  table.insert(out, '\\begin{' .. env .. '}' .. (wide and '[t]' or '[!htbp]'))
   table.insert(out, '\\centering\\footnotesize\\setlength{\\tabcolsep}{3pt}')
   local caption = render(tbl.caption.long)
   if caption ~= '' then table.insert(out, '\\caption{' .. caption .. '}') end
   if tbl.attr.identifier ~= '' then table.insert(out, '\\label{' .. tbl.attr.identifier .. '}') end
+  table.insert(out, '\\resizebox{\\ifdim\\width>\\linewidth\\linewidth\\else\\width\\fi}{!}{%')
   table.insert(out, '\\begin{tabular}{' .. table.concat(cols) .. '}')
   table.insert(out, '\\toprule')
   for _, row in ipairs(head_rows) do table.insert(out, line(row)) end
   if #head_rows > 0 then table.insert(out, '\\midrule') end
   for _, row in ipairs(body_rows) do table.insert(out, line(row)) end
   table.insert(out, '\\bottomrule')
-  table.insert(out, '\\end{tabular}')
+  table.insert(out, '\\end{tabular}}')
   table.insert(out, '\\end{' .. env .. '}')
   return pandoc.RawBlock('latex', table.concat(out, '\n'))
 end

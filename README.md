@@ -28,31 +28,59 @@ Or run the scripts one by one:
 
 ```bash
 uv sync
-uv run python src/01_build_clean.py                    # main table (current)
-uv run python src/01_build_clean.py --source archive   # archive table, for later
-uv run python src/02_tidy_checks.py                    # duplicates, contradictions
-uv run python src/03_missingness.py                    # missing values and why
-uv run python src/04_eda.py                            # exploratory analysis
-uv run python src/05_imputation.py                     # fill in missing predictors
-uv run python src/06_numeric_imputation_test.py        # optional: PMM and others on numeric variables
-uv run python src/07_assumptions.py                    # assumption checks for step D
-uv run python src/08_confirmatory.py                   # confirmatory tests
-uv run python src/09_bootstrap_transform.py            # check: can a transformation make the data normal
-uv run python src/10_simpson.py                        # Simpson's paradox check
-uv run python src/11_robustness.py                     # follow-ups, sensitivity reruns, power
-uv run python src/12_replication.py                    # the 12 main tests on the archive file (needs its table)
-uv run python src/13_interactions.py                   # interactions: size and direction in subgroups
-uv run python src/14_features.py                       # step E: split, new features, EDA on them
-uv run python src/15_selection.py                      # filter, wrapper, embedded selection; nested CV
-uv run python src/16_dimension_reduction.py            # PCA, t-SNE, UMAP with tuning
-uv run python src/17_more_reduction.py                 # FAMD, LDA, kernel PCA in the same nested CV (about 10 min)
-uv run python src/18_logistic.py                       # step F: base logistic regression and its assumptions
-uv run python src/19_penalized.py                      # Ridge, Lasso, Elastic Net on the training set
-uv run python src/20_balancing.py                      # 24 models x versions in nested CV (about 25 min)
-uv run python src/21_evaluation.py                     # step G: final fits, test set once, archive check
-uv run python src/22_not_engaged.py                    # models without the 51 verified-not-engaged records
-uv run python src/report.py                            # report/build/report.pdf
+uv run python src/01_build_clean.py                   # build the main table
+uv run python src/01_build_clean.py --source archive  # build the archive table
+uv run python src/02_tidy_checks.py                   # duplicates, contradictions
+uv run python src/02b_create_gaps.py                  # create random gaps up to 7% per predictor
+uv run python src/eda_c1_univariate.py                # EDA: one variable at a time
+uv run python src/eda_c2_vs_injury.py                 # EDA: each predictor against injury
+uv run python src/eda_c3_predictors.py                # EDA: predictors against each other
+uv run python src/eda_c4_missingness.py               # EDA: missing values
+uv run python src/step4a_little_test.py               # Little's MCAR test
+uv run python src/step4b_mice.py                      # MICE imputation, 20 sets
+uv run python src/step4c_diagnostics.py               # imputation diagnostics
+uv run python src/step4d_sensitivity.py               # MAR against MNAR
+uv run python src/step4e_final_imputed.py             # write the final imputed table
+uv run python src/step4f_before_after.py              # distributions before and after
+uv run python src/step4g_filled_cells.py              # list every filled cell
+uv run python src/report_figures.py                   # report figures: EDA trends, sensitivity
+uv run python src/report_eda_figures.py               # report figures: distributions, correlation, mosaic
+uv run python src/step5a_assumptions.py               # assumption checks for the tests
+uv run python src/step5a2_clt_transforms.py           # central limit theorem, transforms
+uv run python src/step5b_tests.py                     # confirmatory tests
+uv run python src/step5c_confounding.py               # Simpson's paradox, confounding
+uv run python src/step5c_archive.py                   # replication on the archive file
+uv run python src/step5c_robust.py                    # robustness and power
+uv run python src/step5d_figure.py                    # replication figure
+uv run python src/step6a_split_impute.py              # train/test split, imputation
+uv run python src/step6b_features_eda.py              # new features and their EDA
+uv run python src/step6c_scaling.py                   # scaling
+uv run python src/step6d_selection.py                 # filter and wrapper selection
+uv run python src/step6c2_age_scaling.py              # three scales for vehicle age
+uv run python src/step6c3_scaling_plan.py             # scaling rule per column
+uv run python src/step6g_selection_figures.py         # selection figures
+uv run python src/step6h_boruta.py                    # Boruta check
+uv run python src/step6i_dimension_reduction.py       # PCA, FAMD, LDA, t-SNE, UMAP
+uv run python src/step7a_setup.py                     # folds and leakage checks
+uv run python src/step7b_logistic.py                  # logistic regression
+uv run python src/step7b2_assumptions.py              # logistic assumptions, Firth fit
+uv run python src/step7b3_tests.py                    # coefficient and goodness-of-fit tests
+uv run python src/step7b4_fit_check.py                # where the model fits
+uv run python src/step7c_penalized.py                 # Ridge, Lasso, Elastic Net (about 14 min)
+uv run python src/step7d_balancing.py                 # class balancing (about 10 min)
+uv run python src/step7e_choice.py                    # choose the final model
+uv run python src/step8a_reduction.py                 # models on PCA and FAMD components
+uv run python src/step8b_fit.py                       # final fits on the training set
+uv run python src/step8c_test.py                      # score the test set
+uv run python src/step8d_compare.py                   # compare models on the test set
+uv run python src/step8e_interpret.py                 # interpret coefficients
+uv run python src/step8f_archive.py                   # score the archive file
+uv run python src/report.py                           # build report/build/report.pdf
 ```
+
+The numbered scripts `src/03_*.py` to `src/22_*.py` are an earlier version of the analysis,
+without the created gaps. The report does not come from them, and `src/05_imputation.py`
+overwrites the imputed table.
 
 Records: [work log](docs/work_log.md), [checklist](docs/planning/report_requirements.md),
 [index](docs/README.md).
