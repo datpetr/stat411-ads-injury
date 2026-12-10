@@ -20,6 +20,9 @@ meta = front.rstrip("\n") + "\nabstract: |\n" + textwrap.indent(abstract, "  ")
 joined = f"---\n{meta}\n---\n\n" + "\n\n".join(parts)
 
 BUILD.mkdir(exist_ok=True)
+# start clean: a build that was interrupted leaves half-written helper files that break the next one
+for ext in ("aux", "out", "fls", "fdb_latexmk"):
+    (BUILD / f"report.{ext}").unlink(missing_ok=True)
 subprocess.run(["pandoc", "-s", "-N", "-f", "markdown", "-t", "latex",
                 "--template", str(REPORT / "template.latex"),
                 "--lua-filter", str(REPORT / "filters" / "tables.lua"),
