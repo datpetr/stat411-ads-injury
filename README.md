@@ -18,6 +18,14 @@ part of the main analysis.
 
 ## Run
 
+Interactive menu (arrow keys to move, space to select several, Enter to run):
+
+```bash
+uv run python manage.py
+```
+
+Or run the scripts one by one:
+
 ```bash
 uv sync
 uv run python src/01_build_clean.py                    # main table (current)
