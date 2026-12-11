@@ -111,7 +111,7 @@ Variances are unequal (Levene p < 0.001), hence the Welch versions.
 | Speed (Welch t) | +0.3 mph | 0.72 | null |
 | Speed by road (Welch ANOVA) | $\eta^2$ 0.28 | <0.0001 | yes |
 
-Confirmatory tests, pooled over 20 imputed sets; Arch.: same direction and Holm p < 0.05 in the archive file (null: no effect in either); $^a$ significant only there; $^b$ same direction, p = 0.06 {#tbl:tests}
+: Confirmatory tests, pooled over 20 imputed sets; Arch.: same direction and Holm p < 0.05 in the archive file (null: no effect in either); $^a$ significant only there; $^b$ same direction, p = 0.06 {#tbl:tests}
 
 **Results** (\tref{tbl:tests}). Injury is much more common with vulnerable road users (49%
 against 9% for light vehicles) and with two or more contact areas, and much less common in

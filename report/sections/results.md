@@ -77,7 +77,8 @@ Before making any conclusions assumptions have to be checkd. In the case of inde
 | Speed (Welch t) | +0.3 mph | 0.72 | null |
 | Speed by road (Welch ANOVA) | $\eta^2$ 0.28 | <0.0001 | yes |
 
-As it can be observed confirmatory tests were done over 20 imputed sets, having the same direction and Holm $p < 0.05$ in the arhieve file, where $^a$ is substantialonly there and where $^b$ same direction, $p = 0.06$ {#tbl:tests} 
+: Confirmatory tests, pooled over 20 imputed sets:
+As it can be observed confirmatory tests were done over 20 imputed sets; having the same direction and Holm $p < 0.05$ in the archieve fill; where $^a$ is substantialonly there; $^b$ same direction, $p = 0.06$ {#tbl:tests} 
 
 **Results:** (\tref{tbl:tests}). In the case of vulnerable road users in injury (light cars $49%$ against $9%$) for the case two or more contact, while it can be observed muc h less for the parking lots. Crashes a little bit more older vehicles with permutation test $p = 0.01$. Speed does not show any substantial association with injury, while not surprisingly in differnt type of the roads such as parking lots and other roads type demosntrate substantial difference (all p < 0.0001).
 
@@ -88,3 +89,21 @@ As it can be observed confirmatory tests were done over 20 imputed sets, having 
 
 ## Features and Dimension Reduction
 
+After setting a ground on which variables are usefull we need to see whether indeed the newly created (road type, company, flags for contact and night, vechile age, and the weather groups) and chosen features explained something in terms of target. Redunancy check made clear that flag, log speed, and od-vechile flag and the hour (as sine and cosine) not so usefull as other remained ten condidates, where generilized VIF was at most 1.15. During penality procedure scaling was applied in order to not priotize one variable over another: Lasson had AUC for unscaled data as 0.5 while 0.67 on z-scored. 
+
+| Feature | Filter | AIC | BIC | RFECV | Kept | Boruta |
+|:--------|:------:|:---:|:---:|:-----:|:----:|:------:|
+| Crash partner | yes | yes | yes | yes | yes | 5/5 |
+| Partner contact 2+ | yes | yes | yes | yes | yes | 5/5 |
+| Company group (fixed) | - | yes | yes | yes | yes | 0/5 |
+| Road group | yes | yes | no | yes | yes | 5/5 |
+| ADS contact 2+ | MI | yes | no | yes | yes | 0/5 |
+| Night | MI | yes | no | yes | yes | 0/5 |
+| Vehicle age | MI | yes | no | yes | yes | 5/5 |
+| Operator present | no | - | - | - | no | 0/5 |
+| Movement group | no | - | - | - | no | 0/5 |
+| Weather group | no | - | - | - | no | 0/5 |
+
+: Feature selection on the training set; "MI": passed the filter on mutual information only; Boruta: imputed sets (of 5) that confirmed the feature {#tbl:select}
+
+Only seven features (13 columns) was sustained as it can be seven (\tref{tbl:select}). BIC 
