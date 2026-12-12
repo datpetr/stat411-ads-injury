@@ -6,9 +6,9 @@ Initially dataset (collected from 16 June 2025 to October 2026) had 1792 rows, f
 
 ## Handling missing data
 
-After data cleaning step, each predictor had around $7%$ of missed values, where only $784$ ($45%$) records had completed rows. All phi correlations were less than $0.06$ that indicated missing values in two columns are unrelated. 
+After data cleaning step, each predictor had around $7\%$ of missed values, where only $784$ ($45\%$) records had completed rows. All phi correlations were less than $0.06$ that indicated missing values in two columns are unrelated. 
 
-Little's test reject $H0:$ **missing values follow MCAR pattern** (statistic $X^2$ df = 2438, $p < 0.00001$). Next just by accident it was figured out if partner's contact areas and injury were left out the Little's test would give $p = 0.95%. Most part of missed values occurred in crash column with undentified partner (statistic 101 of 131, Cramer's V = 0.82), implyting MAR is approriate for that column. 
+Little's test reject $H0:$ **missing values follow MCAR pattern** (statistic $X^2$ df = 2438, $p < 0.00001$). Next just by accident it was figured out if partner's contact areas and injury were left out the Little's test would give $p = 0.95$. Most part of missed values occurred in crash column with undentified partner (statistic 101 of 131, Cramer's V = 0.82), implyting MAR is approriate for that column. 
 
 Since **MAR** cannot be statiscally verfied against **MNAR** sensitivity came to a hand. Sensitvity demonstrated that the main conlusions have not changed, ecnouraging proceed imputation under MAR with a help of MICE.
 
@@ -16,7 +16,7 @@ $28$ empty cells were spotted in injury status. It was observed that it usually 
 
 ## Exploratory Analysis
 
-About $50%$ data in speed is $0$, that also skwewed (skewness $2.4$). Most of the vechiles were produced in 2024 ($77%$), and in the distribution demonstrates crashes reached it apex in the afternoon and around midnight (\fref{fig:dist}). The weather is clear in most cases ($73%$), while vechile of company **Waymo** has $83%$ of crashes. For the groups that have very less observation ($<= 30$), general joint groups were considered. Numerical variables among each other weakly correlated as it can be seen in a figure (\fref{fig:corr}). Speed among injured and non-injured cases are not different.
+About $50\%$ data in speed is $0$, that also skwewed (skewness $2.4$). Most of the vechiles were produced in 2024 ($77\%$), and in the distribution demonstrates crashes reached it apex in the afternoon and around midnight (\fref{fig:dist}). The weather is clear in most cases ($73\%$), while vechile of company **Waymo** has $83\%$ of crashes. For the groups that have very less observation ($<= 30$), general joint groups were considered. Numerical variables among each other weakly correlated as it can be seen in a figure (\fref{fig:corr}). Speed among injured and non-injured cases are not different.
 
 \begin{figure}[!htbp]
 \centering
@@ -34,7 +34,7 @@ About $50%$ data in speed is $0$, that also skwewed (skewness $2.4$). Most of th
 
 The strongest association between injury was found with crash partener column (statistic $V = 0.24$, p < 0.0001). 
 
-AS it can be seen in the following plot a vulnurable road user involve an injury (\fref{fig:mosaic}), while variables such as contact areas, road type and model year ranges from $0.10$ to $0.11$ \fref{fig:eda}. Columns Within ODD and month have deem relation with a target, encouraging a decision of dropping them. Weather, movement and speed by themself have week connection to a target but was kept since they might have interaction effect with other variables. It was found out before that injuries are more commin during a night (in time interval from from 21 to 2 with $14.6%$ and $9.0%$ respectefully), leading a decision of creating night flag. Varely, varely I tell that these ranges were applied after data's investigation, therefore additional checks have to be done before these band applied on other data.
+AS it can be seen in the following plot a vulnurable road user involve an injury (\fref{fig:mosaic}), while variables such as contact areas, road type and model year ranges from $0.10$ to $0.11$ \fref{fig:eda}. Columns Within ODD and month have deem relation with a target, encouraging a decision of dropping them. Weather, movement and speed by themself have week connection to a target but was kept since they might have interaction effect with other variables. It was found out before that injuries are more commin during a night (in time interval from from 21 to 2 with $14.6\%$ and $9.0\%$ respectefully), leading a decision of creating night flag. Varely, varely I tell that these ranges were applied after data's investigation, therefore additional checks have to be done before these band applied on other data.
 
 \begin{figure}[!htbp]
 \centering
@@ -58,7 +58,7 @@ Pairs of predictors: company and operator, movement and speed demonstrate strong
 MICE was on disposal that handled $1342$ missing predictors values, without having distributions changed substantially: none of catrgories share more than $0.26$. For instance, speed mean chaged from 6.49 to 6.39, having $S^2=11.1$ for both cases. None of test reveals signficant difference ($p-value >= 0.94$), having the same measure of association between crash partner and injury (statitics $V = 0.24$ and $V = 0.23$ respecfully). For every scenario of sensitivity, conclusions about MNAR hold. For example, vulnerable road users' odds ratio is 8.5 under MAR and ranging from 7.2 to 9.1 otherwise. Using only complete observations might significally change reasoning and conclsion, that motivated to use 20 imputed sets.
 
 ## Confirmatory Analysis
-Before making any conclusions assumptions have to be checkd. In the case of independence Durbin-Watson yield 1.93 that might suggests moderate dependence. In the case of contigency tables all cells met the expected-count rule. Normlity did not hold for the **model year** and **speed** demonstrating Shapiro-Wilk p < 0.001. For these columns log, square root, Box-cox and rank based tranformation but none of them could cope with non-normality. For the sake of **central linear theorem** normality hold: Welch test rejeced between $5.2%$ and $5.4%$ of the time within 10000 bootstrap samples having equal means that demonstread normality by Q-Q plots, W $\ge$ 0.998. Levene test showed p-value < 0.001 that variances are unequal, motivating Welch versions usage.
+Before making any conclusions assumptions have to be checkd. In the case of independence Durbin-Watson yield 1.93 that might suggests moderate dependence. In the case of contigency tables all cells met the expected-count rule. Normlity did not hold for the **model year** and **speed** demonstrating Shapiro-Wilk p < 0.001. For these columns log, square root, Box-cox and rank based tranformation but none of them could cope with non-normality. For the sake of **central linear theorem** normality hold: Welch test rejeced between $5.2\%$ and $5.4\%$ of the time within 10000 bootstrap samples having equal means that demonstread normality by Q-Q plots, W $\ge$ 0.998. Levene test showed p-value < 0.001 that variances are unequal, motivating Welch versions usage.
 
 | Comparison | OR (95% CI) | Holm p | Arch. |
 |:--------------|:-------------|------:|:----|
@@ -77,10 +77,9 @@ Before making any conclusions assumptions have to be checkd. In the case of inde
 | Speed (Welch t) | +0.3 mph | 0.72 | null |
 | Speed by road (Welch ANOVA) | $\eta^2$ 0.28 | <0.0001 | yes |
 
-: Confirmatory tests, pooled over 20 imputed sets:
-As it can be observed confirmatory tests were done over 20 imputed sets; having the same direction and Holm $p < 0.05$ in the archieve fill; where $^a$ is substantialonly there; $^b$ same direction, $p = 0.06$ {#tbl:tests} 
+: Confirmatory tests, pooled over 20 imputed sets; Arch.: same direction and Holm $p < 0.05$ in the archive file (null: no effect in either); $^a$ significant only there; $^b$ same direction, $p = 0.06$ {#tbl:tests} 
 
-**Results:** (\tref{tbl:tests}). In the case of vulnerable road users in injury (light cars $49%$ against $9%$) for the case two or more contact, while it can be observed muc h less for the parking lots. Crashes a little bit more older vehicles with permutation test $p = 0.01$. Speed does not show any substantial association with injury, while not surprisingly in differnt type of the roads such as parking lots and other roads type demosntrate substantial difference (all p < 0.0001).
+**Results:** (\tref{tbl:tests}). In the case of vulnerable road users in injury (light cars $49\%$ against $9\%$) for the case two or more contact, while it can be observed muc h less for the parking lots. Crashes a little bit more older vehicles with permutation test $p = 0.01$. Speed does not show any substantial association with injury, while not surprisingly in differnt type of the roads such as parking lots and other roads type demosntrate substantial difference (all p < 0.0001).
 
 
 **Confounding** checks were also proceed. No odds changed its direction within the company, patner or year, suggesting there is no significany evidence of Simpson's paradox. However effect of an operator was hidden by company. The odds ratio changed from 1.33 to 1.93 in different cases of scenario. Additionaly the partner effect the sife of the operator effect having 0.9 for light vechicles, and 3.76 for the others, having ADS conctact areas changed as well (4.3 and 0.4). Company waymo is more common during the night time (1.85) but in other parts of the data less common (0.88). 
@@ -106,9 +105,9 @@ After setting a ground on which variables are usefull we need to see whether ind
 
 : Feature selection on the training set; "MI": passed the filter on mutual information only; Boruta: imputed sets (of 5) that confirmed the feature {#tbl:select}
 
-Only seven features (13 columns) was sustained as it can be seen (\tref{tbl:select}). One of criterias was BIC thta chose three features such as partner, company and partner contact, while remained 4 did not prove to be significant with BIC score. Even though BORUTA did not choose 3 features, one of these features company was kept since random forest by itself does not account for confounder. For the ADS contact BORUTA did not choose likely because of it is not common flag (only $6%$ of observations), however to have more robust results flag's effect was kept, since its effect can be seen in archieve. Again we use the archieve as not guideline, but rather the reference.
+Only seven features (13 columns) was sustained as it can be seen (\tref{tbl:select}). One of criterias was BIC thta chose three features such as partner, company and partner contact, while remained 4 did not prove to be significant with BIC score. Even though BORUTA did not choose 3 features, one of these features company was kept since random forest by itself does not account for confounder. For the ADS contact BORUTA did not choose likely because of it is not common flag (only $6\%$ of observations), however to have more robust results flag's effect was kept, since its effect can be seen in archieve. Again we use the archieve as not guideline, but rather the reference.
 
-The parallel analysis gave a result where PCA gave 6 principal components and FAMD gave 8 dimesnsions. PCA's the first two components explain $15%$ and $12%$ respectufully of the variance (\fref{fig:pca}). Retrained components demonstrated AUC score as $0.68$ in cross-validation, while for the first two score gave 0.61 (in original 13 features). For single axis of LDA achieved $0.705$, that is very simullar score of a 13 column usage. t-SNE that had perplexity of 15, while UMAP finds and hold together simullar observation taht PCA (Gower ditance demonstrated trustworthiness 0.97, 0.96 and 0.91), however non of the mapping splits injuted from no injured cases (\fref{fig:dr}). $238$ distinct profiles were found, underlying that distances for the clumos does not mean something particular. All these results heavily imply that dimension reduction not as usefull compared to model inputs. 
+The parallel analysis gave a result where PCA gave 6 principal components and FAMD gave 8 dimesnsions. PCA's the first two components explain $15\%$ and $12\%$ respectufully of the variance (\fref{fig:pca}). Retrained components demonstrated AUC score as $0.68$ in cross-validation, while for the first two score gave 0.61 (in original 13 features). For single axis of LDA achieved $0.705$, that is very simullar score of a 13 column usage. t-SNE that had perplexity of 15, while UMAP finds and hold together simullar observation taht PCA (Gower ditance demonstrated trustworthiness 0.97, 0.96 and 0.91), however non of the mapping splits injuted from no injured cases (\fref{fig:dr}). $238$ distinct profiles were found, underlying that distances for the clumos does not mean something particular. All these results heavily imply that dimension reduction not as usefull compared to model inputs. 
 
 \begin{figure}[!htbp]
 \centering
@@ -164,9 +163,7 @@ The parallel analysis gave a result where PCA gave 6 principal components and FA
 
 : Nested cross-validation on the training set; sensitivity, specificity and F1 at the tuned threshold ($\kappa$ 0.09 to 0.12 for all) {#tbl:cv}
 
-**Test set** (\tref{tbl:test}).
-
-**Test set** (\tref{tbl:test}). The apex that was reached of an AUC = 0.66 for the final model (where $95%$ confidence interval ranges from 0.56 to 0.75), A brier score of 0.0901 and calibrated slope of 0.67. Of course, it is less that cross-validated score of 0.705, however it is fine since the test AUC's confidence intreavl containes 0.705. Archieve file gives AUC of 0.71, so it is very likely that gap comes from a change with only 46 injuries. All variations of models is not significantly different from the final one (DeLong, Holm p = 1.0). The models on all series of candidates gave about 70% of records injured, where balanced versions only capable of trade sensitivity against specificity (McNemar, Holm p < 0.001).
+**Test set** (\tref{tbl:test}). The apex that was reached of an AUC = 0.66 for the final model (where $95\%$ confidence interval ranges from 0.56 to 0.75), A brier score of 0.0901 and calibrated slope of 0.67. Of course, it is less that cross-validated score of 0.705, however it is fine since the test AUC's confidence intreavl containes 0.705. Archieve file gives AUC of 0.71, so it is very likely that gap comes from a change with only 46 injuries. All variations of models is not significantly different from the final one (DeLong, Holm p = 1.0). The models on all series of candidates gave about 70% of records injured, where balanced versions only capable of trade sensitivity against specificity (McNemar, Holm p < 0.001).
 
 | Model | AUC | Sens. | Spec. | $\kappa$ | F1 | Arch. |
 |:-------------|----:|----:|----:|----:|----:|----:|
