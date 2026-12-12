@@ -123,3 +123,62 @@ The parallel analysis gave a result where PCA gave 6 principal components and FA
 \caption{t-SNE of the training records for four perplexities; dots and colours as in the PCA map.}
 \label{fig:dr}
 \end{figure}
+
+
+## Models
+
+**Assumptions and fit.** Everything worked out expect seperation: for the parking lots we had very few injuries (1 out 125), where ordinary fit gave different results in 2 of 5 filled in sets. On log-odds vechicle age demonstrated linearity, where generalized VIF gave $1.19$, proving with Cook's distnace (at max 0.05) that there is no an influential obsevation. Liklihood ratio test fail to reject that model is significnat (statistcs LRT = 145.1 with 13 df, where p-value < 0.001 and McFadden $R^2$ 0.13). In addition, also goodness of tests fail to reject that model is good fit for data (Hosmer-Lemeshow p-value = 0.72, deviance p = 0.38).
+
+| Feature | Odds ratio | 95% interval |
+|:--------|----:|:----------|
+| Vulnerable road user | 11.1 | 4.8 to 25.6 |
+| Partner contact areas 2+ | 3.5 | 1.4 to 8.6 |
+| ADS contact areas 2+ | 3.2 | 1.4 to 7.1 |
+| Night | 1.43 | 0.94 to 2.17 |
+| Vehicle age (per year) | 1.18 | 1.01 to 1.38 |
+| Heavy vehicle | 0.33 | 0.14 to 0.73 |
+| Partner "other/unknown" | 0.10 | 0.02 to 0.50 |
+| Parking lot | 0.09 | 0.01 to 1.27 |
+| Zoox | 0.23 | 0.07 to 0.77 |
+
+: Odds ratios of injury, Firth fit (reference: light vehicle, street, Waymo) {#tbl:or}
+
+**Interpretation** (\tref{tbl:or}). As it can be seen the table's results agree with exploratory analysis hyphotesis, strengthing by tests: greater number of injureis in the vulnerable road users, few contact areas, older vechiles and during night time. Number of injuries much less with heavy vechiles and in parking lots. Cofounder proved to exist, for example, for Zoox company demonstrated lower odds of injury while other variables fixed. Penalized models gave same conclusions' direction and signs. 
+
+**Penalties and balancing** (\tref{tbl:cv}). Penelazation have not improved AUC, however it was in a good help in terms of overconfidence (calibrated slop from 0.79 to 0.95-0.99). Also it was observed that three of the observed features do not impreove much model in terms of AUC (AUC 0.68, p = 0.3). Attempt of balancing do not provide a significane improvment for AUC (Holm p = 1.0), on the contrast it made the predict risks overestimated (increased Brier score to 0.21). Imbalanced fit do not find any injuries for a treshold of 0.5 (sensitivity ranged from 0.06 to 0.11). However when a treshold optimized all variations have a similar balanced accuracy (0.61 to 0.63), leading to a conclison that only benefit of balcning is movement of operating point.
+
+| Model | AUC | Brier | Slope | Sens. | Spec. | F1 |
+|:-------------|----:|----:|----:|----:|----:|----:|
+| Logistic, full set | 0.703 | 0.086 | 0.79 | 0.63 | 0.59 | 0.25 |
+| Without ADS, night | 0.682 | 0.086 | 0.80 | - | - | - |
+| BIC set (3 features) | 0.679 | 0.086 | 0.88 | - | - | - |
+| Ridge | 0.705 | 0.085 | 0.99 | 0.61 | 0.61 | 0.25 |
+| Lasso | 0.703 | 0.086 | 0.95 | - | - | - |
+| Elastic Net | 0.704 | 0.085 | 0.98 | - | - | - |
+| Logistic, weights | 0.700 | 0.209 | - | 0.63 | 0.58 | 0.24 |
+| Logistic, SMOTE-NC | 0.704 | 0.103 | - | 0.76 | 0.49 | 0.25 |
+| Logistic, ROSE | 0.701 | 0.133 | - | 0.62 | 0.62 | 0.26 |
+| Ridge, weights | 0.703 | 0.211 | - | 0.61 | 0.61 | 0.25 |
+| Ridge, SMOTE-NC | 0.700 | 0.099 | - | 0.73 | 0.51 | 0.24 |
+| Ridge, ROSE | 0.702 | 0.127 | - | 0.57 | 0.66 | 0.26 |
+
+: Nested cross-validation on the training set; sensitivity, specificity and F1 at the tuned threshold ($\kappa$ 0.09 to 0.12 for all) {#tbl:cv}
+
+**Test set** (\tref{tbl:test}).
+
+**Test set** (\tref{tbl:test}). The apex that was reached of an AUC = 0.66 for the final model (where $95%$ confidence interval ranges from 0.56 to 0.75), A brier score of 0.0901 and calibrated slope of 0.67. Of course, it is less that cross-validated score of 0.705, however it is fine since the test AUC's confidence intreavl containes 0.705. Archieve file gives AUC of 0.71, so it is very likely that gap comes from a change with only 46 injuries. All variations of models is not significantly different from the final one (DeLong, Holm p = 1.0). The models on all series of candidates gave about 70% of records injured, where balanced versions only capable of trade sensitivity against specificity (McNemar, Holm p < 0.001).
+
+| Model | AUC | Sens. | Spec. | $\kappa$ | F1 | Arch. |
+|:-------------|----:|----:|----:|----:|----:|----:|
+| Ridge (final) | 0.66 | 0.50 | 0.72 | 0.12 | 0.26 | 0.71 |
+| Logistic | 0.66 | 0.50 | 0.73 | 0.13 | 0.26 | 0.70 |
+| Lasso | 0.66 | 0.50 | 0.76 | 0.15 | 0.28 | 0.71 |
+| Elastic Net | 0.66 | 0.50 | 0.73 | 0.13 | 0.26 | 0.71 |
+| All candidates | 0.67 | 0.86 | 0.32 | 0.05 | 0.23 | 0.69 |
+| PCA components | 0.62 | 0.53 | 0.63 | 0.07 | 0.22 | 0.73 |
+| FAMD components | 0.64 | 0.86 | 0.32 | 0.05 | 0.22 | 0.72 |
+| Ridge, weights | 0.66 | 0.42 | 0.81 | 0.15 | 0.27 | 0.71 |
+| Ridge, SMOTE-NC | 0.66 | 0.81 | 0.39 | 0.06 | 0.23 | 0.71 |
+| Ridge, ROSE | 0.66 | 0.42 | 0.79 | 0.14 | 0.26 | 0.71 |
+
+: Scores on the 344 test records (36 injuries); Arch.: AUC on 1,299 archive records without refitting. Final model AUC interval: 0.56 to 0.75 {#tbl:test}
