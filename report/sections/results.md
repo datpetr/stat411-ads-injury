@@ -106,4 +106,20 @@ After setting a ground on which variables are usefull we need to see whether ind
 
 : Feature selection on the training set; "MI": passed the filter on mutual information only; Boruta: imputed sets (of 5) that confirmed the feature {#tbl:select}
 
-Only seven features (13 columns) was sustained as it can be seven (\tref{tbl:select}). BIC 
+Only seven features (13 columns) was sustained as it can be seen (\tref{tbl:select}). One of criterias was BIC thta chose three features such as partner, company and partner contact, while remained 4 did not prove to be significant with BIC score. Even though BORUTA did not choose 3 features, one of these features company was kept since random forest by itself does not account for confounder. For the ADS contact BORUTA did not choose likely because of it is not common flag (only $6%$ of observations), however to have more robust results flag's effect was kept, since its effect can be seen in archieve. Again we use the archieve as not guideline, but rather the reference.
+
+The parallel analysis gave a result where PCA gave 6 principal components and FAMD gave 8 dimesnsions. PCA's the first two components explain $15%$ and $12%$ respectufully of the variance (\fref{fig:pca}). Retrained components demonstrated AUC score as $0.68$ in cross-validation, while for the first two score gave 0.61 (in original 13 features). For single axis of LDA achieved $0.705$, that is very simullar score of a 13 column usage. t-SNE that had perplexity of 15, while UMAP finds and hold together simullar observation taht PCA (Gower ditance demonstrated trustworthiness 0.97, 0.96 and 0.91), however non of the mapping splits injuted from no injured cases (\fref{fig:dr}). $238$ distinct profiles were found, underlying that distances for the clumos does not mean something particular. All these results heavily imply that dimension reduction not as usefull compared to model inputs. 
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.9\columnwidth]{figures/r_pca.png}
+\caption{First two principal components of the training records; dot area shows the number of records, colour the share injured.}
+\label{fig:pca}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.9\columnwidth]{figures/r_dimred.png}
+\caption{t-SNE of the training records for four perplexities; dots and colours as in the PCA map.}
+\label{fig:dr}
+\end{figure}
