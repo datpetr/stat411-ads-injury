@@ -30,9 +30,9 @@
 
 % floats stay near their text, and the space around them is not stretched
 \raggedbottom
-\setlength{\intextsep}{8pt plus 2pt minus 2pt}
-\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
-\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{6pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
 \renewcommand{\topfraction}{0.95}
 \renewcommand{\bottomfraction}{0.9}
 \renewcommand{\textfraction}{0.05}

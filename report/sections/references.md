@@ -1,6 +1,6 @@
 # References {-}
 
-\small
+\footnotesize
 \setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
 
 \[1\] National Highway Traffic Safety Administration, "Standing General Order on Crash

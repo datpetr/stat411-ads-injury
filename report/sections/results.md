@@ -20,7 +20,7 @@ About $50\%$ of the data in speed is $0$, which is also skewed (skewness $2.4$).
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=\columnwidth]{figures/r_distributions.pdf}
+\includegraphics[width=0.9\columnwidth]{figures/r_distributions.pdf}
 \caption{a) Distributions of the numeric variables before imputation; b) box plots of speed with every record as a jittered dot.}
 \label{fig:dist}
 \end{figure}
@@ -38,7 +38,7 @@ As can be seen in the following plot, a vulnerable road user involves an injury 
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=\columnwidth]{figures/r_mosaic.pdf}
+\includegraphics[width=0.8\columnwidth]{figures/r_mosaic.pdf}
 \caption{Mosaic plot of crash partner and injury; column width shows the number of records.}
 \label{fig:mosaic}
 \end{figure}
@@ -46,7 +46,7 @@ As can be seen in the following plot, a vulnerable road user involves an injury 
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.72\columnwidth]{figures/r_eda_strength.pdf}\\[4pt]
-\includegraphics[width=\columnwidth]{figures/r_eda_trends.pdf}
+\includegraphics[width=0.9\columnwidth]{figures/r_eda_trends.pdf}
 \caption{a) Strength of the link of each variable with injury; the two coloured variables were dropped. b) Odds ratios of injury with 95\% intervals against the group named above each block.}
 \label{fig:eda}
 \end{figure}
@@ -111,14 +111,14 @@ The parallel analysis gave a result where PCA gave 6 principal components and FA
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.9\columnwidth]{figures/r_pca.png}
+\includegraphics[width=0.82\columnwidth]{figures/r_pca.png}
 \caption{First two principal components of the training records; dot area shows the number of records, colour the share injured.}
 \label{fig:pca}
 \end{figure}
 
 \begin{figure}[!htbp]
 \centering
-\includegraphics[width=0.9\columnwidth]{figures/r_dimred.png}
+\includegraphics[width=0.82\columnwidth]{figures/r_dimred.png}
 \caption{t-SNE of the training records for four perplexities; dots and colours as in the PCA map.}
 \label{fig:dr}
 \end{figure}
