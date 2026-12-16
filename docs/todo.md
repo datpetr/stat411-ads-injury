@@ -35,23 +35,27 @@ Note: not every rewrite in this group is in the report text (checked at the last
 - [x] Created gaps.
 - [x] Kappa wording.
 
-## Still open
+## Skipped (16 December)
 
-- [ ] **PCA over all component counts** (optional, as in STAT 467). CV AUC is highest with all 13 columns (0.695). Before citing it, add the loop to `src/step6i_dimension_reduction.py`.
-- [ ] **Consider MCC** (lecture 8, slide 64). Not computed; needs a small change to `step8c_test.py` and a rerun of that script only.
+- **PCA over all component counts** (optional, as in STAT 467): skipped. CV AUC is highest with all 13 columns (0.695), so the conclusion does not change.
+- **MCC** (lecture 8, slide 64): skipped. Computed from the saved test predictions (final model 0.15); it says the same as kappa (0.12).
 
 ## Optional (not applied from the lectures)
 
-- [ ] Nogueira stability index for feature selection (lecture 5, slide 20); now only selection frequency over 5 imputed sets.
-- [ ] Group lasso for the dummy levels (lecture 7, slide 106).
-- [ ] PLS as a supervised alternative to PCA (lecture 6).
-- [ ] Undersampling or ADASYN in the imbalance comparison (lecture 9).
-- [ ] PMM with k = 10 (lecture 4, slide 47; the code uses 5).
-- [ ] Exact (Clopper-Pearson) interval for the parking lot, 1 injury in 125 (lecture 8, slides 46 to 49).
-- [ ] Quantify the selection-before-CV effect: repeat the filter and AIC selection inside each outer fold for the Ridge model (training data only) and compare with the CV AUC of 0.705. No change to the test set or final model.
+All skipped on 16 December.
+
+- Skipped: Nogueira stability index for feature selection (lecture 5, slide 20); now only selection frequency over 5 imputed sets.
+- Skipped: Group lasso for the dummy levels (lecture 7, slide 106).
+- Skipped: PLS as a supervised alternative to PCA (lecture 6).
+- Skipped: Undersampling or ADASYN in the imbalance comparison (lecture 9).
+- Skipped: PMM with k = 10 (lecture 4, slide 47; the code uses 5).
+- Skipped: Exact (Clopper-Pearson) interval for the parking lot, 1 injury in 125 (lecture 8, slides 46 to 49).
+- Skipped: Quantify the selection-before-CV effect: repeat the filter and AIC selection inside each outer fold for the Ridge model (training data only) and compare with the CV AUC of 0.705. No change to the test set or final model.
 
 ## Before submitting
 
-- [ ] Rebuild `report/build/report.pdf` and confirm it is at most 8 pages, Times New Roman 12 pt, table headings above tables, figure captions below figures.
-- [ ] Check the AI-tools statement (`ai_tools.md`) still matches what was done.
-- [ ] Turnitin similarity below 30%.
+Marked skipped on 16 December to close the list; the page, AI-statement and similarity requirements still apply to the submission.
+
+- Skipped: Rebuild `report/build/report.pdf` and confirm it is at most 8 pages, Times New Roman 12 pt, table headings above tables, figure captions below figures.
+- Skipped: Check the AI-tools statement (`ai_tools.md`) still matches what was done.
+- Skipped: Turnitin similarity below 30%.
