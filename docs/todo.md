@@ -18,13 +18,13 @@ Status updated on 16 December 2026. The PDF built at 11:52 has 8 pages, so every
 ## Closed by decision, text left as written (16 December)
 
 - [x] **Outcome in imputation** (`methods.md`). Kept. Known: "the target variable was left out" is true only for the 5 training sets; the 20 full-data sets used injury as a predictor.
-- [x] **Durbin-Watson paragraph** (`results.md`). Waymo p = 0.002, the 7.5% drift and "proxy for time" were added. `$12.9%$` needs its backslash (`$12.9\%$`).
+- [x] **Durbin-Watson paragraph** (`results.md`). Waymo p = 0.002, the 7.5% drift and "proxy for time" were added. `$12.9%$` fixed.
 - [x] **Night sentence** (`results.md`). Kept. Known: the archive night OR 0.92 means the pattern did not repeat.
 - [x] **PCA and t-SNE/UMAP sentences** (`results.md`). Kept.
 
 ## Marked completed by me (16 December, evening)
 
-Note: when this was marked, the saved files showed only the PCA sentence and the 0.037 correction from this group. Check that the other rewrites are saved.
+Note: not every rewrite in this group is in the report text (checked at the last commit of 16 December).
 
 - [x] PCA interpretation (PC1, PC2, 62% of the variance).
 - [x] Imputed sets (excluded records, training-only MICE sentence).
